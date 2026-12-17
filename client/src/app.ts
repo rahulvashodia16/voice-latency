@@ -1,10 +1,10 @@
 import './style.css'
-import {Caller,stereoWav, type Endpoint} from './audio'
+import {Caller,stereoWav, type Endpoint, type Capture} from './audio'
 
-type Trial={id:string,worker:string,question:string,answer:string,gap:number|null,status:string,
+type Trial={id:string,worker:string,setting:string,question:string,answer:string,gap:number|null,status:string,
   end:number,first:number|null,seconds:number,peaks:number[][],history:string}
-type Summary={worker:string,label:string,attempts:number,valid:number,passed:number,early:number,
-  valid_p50:number|null,valid_p95:number|null,model_p50:number|null,tts_p50:number|null}
+type Summary={worker:string,label:string,attempts:number,valid:number,passed:number,early:number,inconclusive:number,stable_passed:number,
+  speech_p50:number|null,valid_p50:number|null,valid_p95:number|null,model_p50:number|null,tts_p50:number|null}
 type Section={title:string,description:string,rows:Summary[],trials:Trial[]}
 type Settings={paid:boolean,clips:Record<string,{text:string,end:number,history:string}>}
 type Trace={event:string,state?:string,text?:string,kind?:string}
@@ -47,7 +47,8 @@ el('app').innerHTML=`
         </article>
         <article class="card listen" id="player">
           <div class="cap"><h2>Listen to a trial</h2><select aria-label="Saved trial" id="trial"></select></div>
-          <div class="wave"><canvas id="waves" role="img" aria-label="Caller above, agent below. Lines mark input end and reply onset."></canvas><span id="gap"></span></div>
+          <div class="wave"><canvas id="waves" role="img" aria-label="Caller above, agent below. White lines mark caller end and reply onset. The dashed line marks 500 ms."></canvas><span id="gap"></span></div>
+          <div class="wavekey"><span>Caller</span><span>Agent</span><span>500 ms goal</span></div>
           <audio id="sound" controls preload="metadata" aria-label="Conversation"></audio>
           <p id="history"></p><div class="quote"><b>Caller</b><span id="question"></span></div>
           <div class="quote"><b id="who"></b><span id="reply"></span></div>
@@ -55,9 +56,13 @@ el('app').innerHTML=`
         </article>
       </div>
       <article class="card detail"><h2>Turn breakdown</h2>
-        <div class="table-scroll"><table><thead><tr><th>Setting</th><th>Valid</th><th>Under 500</th><th>Median</th><th>p95</th><th>Model¹</th><th>Speech²</th></tr></thead>
+        <span class="scroll-note">Scroll horizontally for timing →</span>
+        <div class="table-scroll" role="region" aria-label="Results by setting" tabindex="0"><table><thead><tr><th>Setting</th><th>Valid</th><th>Under 500</th><th>Early</th><th>First audio</th><th>Valid p50</th><th>Valid p95</th><th>Model¹</th><th>Speech²</th></tr></thead>
         <tbody id="details"></tbody></table></div>
-        <p>¹ Request to first text token. &nbsp; ² First synthesis request to first audio chunk. Stage medians can overlap. A dash means unavailable.</p>
+        <p id="sensitivity" hidden></p>
+        <p>First audio is the median across timed replies. Valid p50 and p95 show the median and 95th percentile for valid replies.</p>
+        <p>¹ Request to first exposed text token. &nbsp; ² First synthesis request to first audio chunk. Stage medians can overlap. A dash means unavailable.</p>
+        <p>Valid answers contain the requested fact or clarification. An extra claim such as “daily” is flagged separately in the trial details. A negative gap means speech overlapped the caller.</p>
       </article>
     </div>
   </section>
@@ -79,6 +84,7 @@ el('app').innerHTML=`
       <article class="card monitor">
         <div class="cap"><h2 id="phase" aria-live="polite">Ready</h2><small id="elapsed">00.0 s</small></div>
         <div class="meters"><div>Caller<meter id="in" value="0" max="0.14"></meter></div><div>Agent<meter id="out" value="0" max="0.14"></meter></div></div>
+        <p id="timing" aria-live="polite" hidden></p>
         <div id="chat" aria-live="polite">The transcript will appear here.</div>
         <div id="download" hidden><audio controls id="take" aria-label="Last recording"></audio><a id="save" download="call.wav">Download stereo WAV</a></div>
       </article>
@@ -87,6 +93,8 @@ el('app').innerHTML=`
   <footer>Half Second <span>Local voice lab &nbsp; · &nbsp; Synthetic test callers &nbsp; · &nbsp; No carrier calls</span></footer>
 </div>`
 
+const offline=document.getElementById('evidence')
+const sounds:Record<string,string>=offline?JSON.parse(el('media').textContent||'{}'):{}
 const sound=el<HTMLAudioElement>('sound')
 const experiment=select('experiment'), trial=select('trial')
 let current:Trial|undefined
@@ -130,6 +138,14 @@ function draw(){
     c.fillStyle='#ffffff80'
     c.fillRect(pos*w,0,1,h)
   }
+  const goal=(t.end+.5/t.seconds)*w
+  c.strokeStyle='#ffb17c'
+  c.setLineDash([4,4])
+  c.lineWidth=1.5
+  c.beginPath()
+  c.moveTo(goal,0)
+  c.lineTo(goal,h)
+  c.stroke()
   if(sound.currentTime>0){
     c.fillStyle='white'
     c.fillRect(sound.currentTime/t.seconds*w,0,2,h)
@@ -141,8 +157,8 @@ function replay(){
   const t=current=section.trials[+trial.value]
   el('player').hidden=!t
   if(!t)return
-  sound.src='/audio/'+encodeURIComponent(t.id)+'.wav'
-  set('gap',ms(t.gap))
+  sound.src=offline?sounds[t.id]:'/audio/'+encodeURIComponent(t.id)+'.wav'
+  set('gap',t.gap!=null&&t.gap<0?ms(-t.gap)+' early':ms(t.gap))
   set('question',t.question)
   set('history',t.history?'Previous offer · '+t.history:'')
   set('who',agent(t.worker))
@@ -163,6 +179,11 @@ function update(){
   set('valid',fmt(sum('valid')))
   set('passed',fmt(sum('passed'))+' / '+sum('attempts'))
   set('early',fmt(sum('early')))
+  const sensitive=rows.filter(r=>r.inconclusive)
+  el('sensitivity').hidden=!sensitive.length
+  set('sensitivity',sensitive.map(r=>
+    r.label+' · '+r.inconclusive+' inconclusive at the 500 ms boundary. '+r.stable_passed+'/'+r.attempts+' clear the target across all tested thresholds.'
+  ).join(' '))
   const count=Math.max(2,Math.ceil(Math.max(...rows.map(r=>r.valid_p95||0))/500))
   const width=(val:number|null)=>Math.min(100,(val||0)/5/count)+'%'
   const bars=el('bars')
@@ -179,7 +200,7 @@ function update(){
     bar.querySelector('em')!.style.left=width(500)
     bars.append(bar)
     const tr=document.createElement('tr')
-    for(const x of [row.label, row.valid+'/'+row.attempts, row.passed+'/'+row.attempts, ...[row.valid_p50,row.valid_p95,row.model_p50,row.tts_p50].map(v=>v==null?'–':ms(v))]){
+    for(const x of [row.label, row.valid+'/'+row.attempts, row.passed+'/'+row.attempts,fmt(row.early), ...[row.speech_p50,row.valid_p50,row.valid_p95,row.model_p50,row.tts_p50].map(v=>v==null?'–':ms(v))]){
       const td=document.createElement('td')
       td.textContent=x
       tr.append(td)
@@ -192,7 +213,7 @@ function update(){
   axis.querySelector('span')!.style.left=width(500)
   axis.querySelector('b')!.textContent=ms(count*500)
   bars.append(axis)
-  trial.replaceChildren(...section.trials.map((t,i)=>option(t.id+' · '+agent(t.worker),String(i))))
+  trial.replaceChildren(...section.trials.map((t,i)=>option([t.id,agent(t.worker),t.setting].filter(Boolean).join(' · '),String(i))))
   replay()
 }
 
@@ -202,6 +223,7 @@ const rt=()=>worker.value==='livekit_realtime'
 function choices(){
   const modes=rt()?['low','medium','high']:['A · Baseline','B1 · Prepare early at 0.60','B2 · Prepare early at 0.40','C1 · End at 0.50','C2 · End at 0.90']
   if(worker.value==='livekit')modes.push('E · Prepare speech early')
+  if(!rt())modes.push('F · Draft office hours while listening','G · Draft and check for a pause','N · Office hours control')
   setting.replaceChildren(...modes.map(m=>option(m,m.split(' ')[0])))
   if(rt())setting.value='medium'
 }
@@ -232,6 +254,21 @@ function chat(events:Trace[]){
   }))
 }
 
+async function measure({pcm,meta}:Capture){
+  if(meta.rate!==48000||typeof meta.inputEnd!=='number'||!Array.isArray(meta.gaps)||meta.gaps.length)
+    return 'Timing unavailable · check the recording'
+  const agentTrack=new Int16Array(pcm.length/2)
+  for(let i=0;i<agentTrack.length;i++)agentTrack[i]=pcm[2*i+1]
+  const response=await fetch('/api/onset',{method:'POST',
+    headers:{'Content-Type':'application/octet-stream','X-Session-Id':room},
+    body:agentTrack.buffer,signal:AbortSignal.timeout(3000)})
+  if(!response.ok)return 'Timing unavailable'
+  const frame=await response.json()
+  if(frame===null)return 'No agent speech detected'
+  const gap=Math.round((frame-meta.inputEnd)/48)
+  return 'First agent audio · '+ms(Math.abs(gap))+(gap<0?' early':' after caller')
+}
+
 async function start(){
   if(caller){
     caller.stop()
@@ -252,6 +289,7 @@ async function start(){
     set('phase','Preparing agent')
     set('chat','Waiting for speech…')
     el('download').hidden=true
+    el('timing').hidden=true
     el<HTMLAudioElement>('take').pause()
     config.disabled=button('review').disabled=true
     set('call','End call')
@@ -273,6 +311,11 @@ async function start(){
     el<HTMLAudioElement>('take').src=saved
     el<HTMLAnchorElement>('save').href=saved
     el('download').hidden=false
+    if(!mic&&!caller.cancelled){
+      button('call').disabled=true
+      set('timing',await measure(take).catch(()=>'Timing unavailable'))
+      el('timing').hidden=false
+    }
     set('phase','Call complete')
   }catch(e){
     set('phase',e instanceof Error?e.message:'Could not start the call')
@@ -297,12 +340,14 @@ window.addEventListener('pagehide',()=>{
 })
 
 async function boot(){
-  const [env,report]=await Promise.all(['/api/status','/api/report'].map(async u=>(await fetch(u)).json()))
+  const [env,report]=offline?[{paid:false,clips:{}},JSON.parse(offline.textContent||'[]')]:
+    await Promise.all(['/api/status','/api/report'].map(async u=>(await fetch(u)).json()))
   settings=env
   data=report
   set('mode',settings.paid?'Live enabled':'Replay only')
+  if(offline)document.querySelector('nav')!.hidden=true
   button('call').disabled=!settings.paid
-  set('policy',settings.paid?'A call uses paid speech and language services. Audio is sent to the providers. The recording stays in this tab unless you save it.':'Start the server with --paid and provider keys to enable calls. Saved trials need no keys.')
+  set('policy',settings.paid?'Calls use paid providers and send them audio or text. For recorded questions, the local server times the agent track in memory. Save your WAV before starting another call.':'Start the server with --paid and provider keys to enable calls. Saved trials need no keys.')
   clip.replaceChildren(...Object.entries(settings.clips).map(([k,v])=>option(k+' · '+v.text,k)),option('Use microphone','mic'))
   choices()
   question()

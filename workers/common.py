@@ -1,4 +1,5 @@
 """Shared protocol between the controller and the two isolated Python workers."""
+
 from __future__ import annotations
 
 import asyncio
@@ -20,9 +21,15 @@ PACKET_MS = 40
 CHAT_MODEL = "gpt-4.1-mini"
 RT_MODEL = "gpt-realtime-mini"
 SETTINGS = {
-    "A": (.70, None), "B1": (.70,.60), "B2": (.70,.40),
-    "C1": (.50,None), "C2": (.90,None),
-    "E": (.70,.40),
+    "A": (0.70, None),
+    "B1": (0.70, 0.60),
+    "B2": (0.70, 0.40),
+    "C1": (0.50, None),
+    "C2": (0.90, None),
+    "E": (0.70, 0.40),
+    "F": (0.50, 0.40),
+    "G": (0.50, 0.40),
+    "N": (0.50, None),
 }
 MAX_CALLS = 5
 MAX_CHARS = 240
@@ -31,8 +38,12 @@ RT_SECONDS = 25
 
 
 def send(event, **data):
-    print(json.dumps(dict(event=event, ns=time.monotonic_ns(), clock_id="worker", **data),
-                     separators=(",",":")),flush=True)
+    print(
+        json.dumps(
+            dict(event=event, ns=time.monotonic_ns(), clock_id="worker", **data), separators=(",", ":")
+        ),
+        flush=True,
+    )
 
 
 class Trace:
@@ -48,66 +59,71 @@ class Trace:
         self.last_speech = 0
         self.ended = False
 
-    def log(self,event,**data):
-        send(event,turn_id=self.turn,attempt_id=self.attempt,**data)
+    def log(self, event, **data):
+        send(event, turn_id=self.turn, attempt_id=self.attempt, **data)
 
-    def input(self,duration,pcm):
-        self.frames+=1
-        ms=round(duration*1000,1)
-        self.input_sizes[str(ms)]=self.input_sizes.get(str(ms),0)+1
-        if self.frames==1:
-            self.log("input_audio",frame_ms=ms)
+    def input(self, duration, pcm):
+        self.frames += 1
+        ms = round(duration * 1000, 1)
+        self.input_sizes[str(ms)] = self.input_sizes.get(str(ms), 0) + 1
+        if self.frames == 1:
+            self.log("input_audio", frame_ms=ms)
         # Diagnostic only. No server-side subtraction enters the caller's score.
-        if max(memoryview(pcm).cast("B").cast("h"),default=0)>900:
+        if max(memoryview(pcm).cast("B").cast("h"), default=0) > 900:
             if not self.last_speech:
                 self.log("input_voice")
-            self.last_speech=time.monotonic_ns()
+            self.last_speech = time.monotonic_ns()
 
     def begin(self):
         if not self.receiving:
-            self.turn+=1
-            self.receiving=True
+            self.turn += 1
+            self.receiving = True
             self.log("speech_start")
 
     def request(self):
-        if self.attempt>=MAX_CALLS:
+        if self.attempt >= MAX_CALLS:
             raise RuntimeError("model request cap reached")
         self.attempt += 1
-        self.audio_seen=self.voiced=False
+        self.audio_seen = self.voiced = False
         self.log("llm_request")
 
-    def text(self,s):
-        if self.chars+len(s)>MAX_CHARS:
+    def text(self, s):
+        if self.chars + len(s) > MAX_CHARS:
             raise RuntimeError("speech character cap reached")
-        self.chars+=len(s)
+        self.chars += len(s)
 
-    def audio(self,pcm):
+    def audio(self, pcm):
         if not self.audio_seen:
             self.log("first_pcm")
-            self.audio_seen=True
-        if not self.voiced and max(memoryview(pcm).cast("B").cast("h"),default=0)>400:
+            self.audio_seen = True
+        if not self.voiced and max(memoryview(pcm).cast("B").cast("h"), default=0) > 400:
             self.log("voiced_pcm")
-            self.voiced=True
+            self.voiced = True
 
-    def sent(self,nbytes):
-        if not hasattr(self,"sent_at"):
-            self.sent_at=[]
-        self.sent_at.append([time.monotonic_ns(),nbytes])
+    def sent(self, nbytes):
+        if not hasattr(self, "sent_at"):
+            self.sent_at = []
+        self.sent_at.append([time.monotonic_ns(), nbytes])
 
     def end(self):
         if self.ended:
             return
-        self.ended=True
-        self.log("stt_packets",packets=getattr(self,"sent_at",[]))
-        self.log("input_stats",frames=self.frames,sizes=self.input_sizes,
-                 last_voice_ns=self.last_speech,tts_chars=self.chars)
+        self.ended = True
+        self.log("stt_packets", packets=getattr(self, "sent_at", []))
+        self.log(
+            "input_stats",
+            frames=self.frames,
+            sizes=self.input_sizes,
+            last_voice_ns=self.last_speech,
+            tts_chars=self.chars,
+        )
 
 
 def config(spec):
-    final,early=SETTINGS[spec["condition"]]
-    params=dict(model=STT_MODEL,eot_threshold=final,eot_timeout_ms=5000)
+    final, early = SETTINGS[spec["condition"]]
+    params = dict(model=STT_MODEL, eot_threshold=final, eot_timeout_ms=5000)
     if early is not None:
-        params["eager_eot_threshold"]=early
+        params["eager_eot_threshold"] = early
     return params
 
 
@@ -115,39 +131,48 @@ async def serve(run):
     """One process per framework, one room at a time, reset all conversation state."""
     reader = asyncio.StreamReader()
     loop = asyncio.get_running_loop()
-    await loop.connect_read_pipe(lambda: asyncio.StreamReaderProtocol(reader),sys.stdin)
+    await loop.connect_read_pipe(lambda: asyncio.StreamReaderProtocol(reader), sys.stdin)
     send("boot")
     while raw := await reader.readline():
-        spec=json.loads(raw)
-        if spec.get("action")!="start":
+        spec = json.loads(raw)
+        if spec.get("action") != "start":
             continue
-        trace=Trace()
-        stop=asyncio.Event()
-        async def monitor():
+        trace = Trace()
+        stop = asyncio.Event()
+
+        async def monitor(trace=trace, stop=stop):
             while True:
-                line=await reader.readline()
-                if not line or json.loads(line).get("action")=="stop":
+                line = await reader.readline()
+                if not line or json.loads(line).get("action") == "stop":
                     trace.end()
                     stop.set()
                     return
-        watcher=asyncio.create_task(monitor())
+
+        watcher = asyncio.create_task(monitor())
         try:
-            rt=spec["worker"]=="livekit_realtime"
-            trace.log("config",worker=spec["worker"],condition=spec["condition"],
-                      models=([RT_MODEL] if rt else [STT_MODEL,CHAT_MODEL,TTS_MODEL]),
-                      voice="marin" if rt else VOICE,stt_url=None if rt else STT_URL,
-                      settings={"eagerness":spec["eagerness"]} if rt else config(spec))
+            rt = spec["worker"] == "livekit_realtime"
+            trace.log(
+                "config",
+                worker=spec["worker"],
+                condition=spec["condition"],
+                models=([RT_MODEL] if rt else [STT_MODEL, CHAT_MODEL, TTS_MODEL]),
+                voice="marin" if rt else VOICE,
+                stt_url=None if rt else STT_URL,
+                settings={"eagerness": spec["eagerness"]} if rt else config(spec),
+            )
             async with asyncio.timeout(RT_SECONDS if rt else MAX_SECONDS):
-                await run(spec,trace,stop)
+                await run(spec, trace, stop)
         except Exception as exc:
             # Avoid provider responses and tokens in the published event stream.
-            location=[Path(f.filename).name+":"+str(f.lineno)
-                      for f in traceback.extract_tb(exc.__traceback__)[-5:]]
-            trace.log("error",kind=type(exc).__name__,location=location)
-            if os.environ.get("VOICE_DEBUG")=="1":
+            location = [
+                Path(f.filename).name + ":" + str(f.lineno)
+                for f in traceback.extract_tb(exc.__traceback__)[-5:]
+            ]
+            trace.log("error", kind=type(exc).__name__, location=location)
+            if os.environ.get("VOICE_DEBUG") == "1":
                 traceback.print_exc(file=sys.stderr)
         finally:
             watcher.cancel()
-            await asyncio.gather(watcher,return_exceptions=True)
+            await asyncio.gather(watcher, return_exceptions=True)
             trace.end()
             send("done")

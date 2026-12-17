@@ -1,4 +1,5 @@
 """Pre-authorize bounded sessions. The ledger deliberately never returns unused amounts."""
+
 from __future__ import annotations
 
 import sqlite3
@@ -19,20 +20,28 @@ class Budget:
             elevenlabs INTEGER, openai INTEGER)""")
 
     def total(self):
-        row = self.db.execute("SELECT sum(deepgram),sum(elevenlabs),sum(openai) FROM reservations").fetchone()
-        return {k: v or 0 for k,v in zip(LIMITS,row,strict=True)}
+        row = self.db.execute(
+            "SELECT sum(deepgram),sum(elevenlabs),sum(openai) FROM reservations"
+        ).fetchone()
+        return {k: v or 0 for k, v in zip(LIMITS, row, strict=True)}
 
     def reserve(self, session: str, worker: str):
-        cents = {"livekit_realtime": REALTIME, "chat":dict(deepgram=0,elevenlabs=0,openai=2),
-                 "flux":dict(deepgram=2,elevenlabs=0,openai=0)}.get(worker, CASCADE)
+        cents = {
+            "livekit_realtime": REALTIME,
+            "narration": dict(deepgram=0, elevenlabs=6, openai=0),
+            "chat": dict(deepgram=0, elevenlabs=0, openai=2),
+            "flux": dict(deepgram=2, elevenlabs=0, openai=0),
+        }.get(worker, CASCADE)
         with self.db:
             self.db.execute("BEGIN IMMEDIATE")
             total = self.total()
-            for name,cap in LIMITS.items():
-                if total[name]+cents[name]>=cap:
+            for name, cap in LIMITS.items():
+                if total[name] + cents[name] >= cap:
                     raise RuntimeError(f"{name} session reservation would reach the spending limit")
-            self.db.execute("INSERT INTO reservations VALUES (?,?,?,?,?)",
-                            (session,time.time(),*(cents[k] for k in LIMITS)))
+            self.db.execute(
+                "INSERT INTO reservations VALUES (?,?,?,?,?)",
+                (session, time.time(), *(cents[k] for k in LIMITS)),
+            )
         return cents.copy()
 
     def close(self):

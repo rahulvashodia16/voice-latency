@@ -127,7 +127,8 @@ export class Caller {
           tap.port.onmessage=({data})=>{
             if(data.done){resolve();return}
             if(data.skipped){
-              if(data.skipped<0||data.skipped>rate){reject(Error('Audio clock discontinuity'));return}
+              // Preserve the evidence even if the renderer reports a repeated quantum.
+              if(Math.abs(data.skipped)>rate){reject(Error('Audio clock discontinuity'));return}
               gaps.push([data.position,data.skipped])
               return
             }

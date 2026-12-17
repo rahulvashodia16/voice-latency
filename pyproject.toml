@@ -6,3 +6,9 @@ testpaths = ["tests"]
 target-version = "py312"
 line-length = 105
 exclude = [".local", ".venv", "client", "runs"]
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","B","I"]
+
+[tool.ruff.lint.per-file-ignores]
+"workers/pipecat/agent.py" = ["E402","I001"]  # Configure private diagnostics before importing Pipecat.

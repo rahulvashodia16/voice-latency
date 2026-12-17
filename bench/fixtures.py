@@ -1,4 +1,5 @@
 """Make the fixed caller corpus with the system synthesizer on macOS."""
+
 from __future__ import annotations
 
 import hashlib
@@ -28,9 +29,12 @@ LINES = {
         ("When do you start in the morning?", "nine"),
     ],
     "short": [
-        ("Yes.", "confirm"), ("Yes please.", "confirm"),
-        ("Sure.", "confirm"), ("That works.", "confirm"),
-        ("Okay.", "confirm"), ("Yes, that works.", "confirm"),
+        ("Yes.", "confirm"),
+        ("Yes please.", "confirm"),
+        ("Sure.", "confirm"),
+        ("That works.", "confirm"),
+        ("Okay.", "confirm"),
+        ("Yes, that works.", "confirm"),
     ],
     "pause": [
         ("Can I come on|Thursday at three?", "slot"),
@@ -49,27 +53,33 @@ LINES = {
         ("I'd like Wednesday.|Sorry, Thursday at three instead.", "slot"),
     ],
     "unclear": [
-        ("Can I come then?", "clarify"), ("Will that time work?", "clarify"),
-        ("Can you do that day?", "clarify"), ("Could I come at that time?", "clarify"),
-        ("Does that work for you?", "clarify"), ("Can I have that one?", "clarify"),
+        ("Can I come then?", "clarify"),
+        ("Will that time work?", "clarify"),
+        ("Can you do that day?", "clarify"),
+        ("Could I come at that time?", "clarify"),
+        ("Does that work for you?", "clarify"),
+        ("Can I have that one?", "clarify"),
     ],
     "noise": [
-        ("What time do you open?", "nine"), ("What time do you close?", "five"),
-        ("What are your opening hours?", "hours"), ("When does the office close?", "five"),
-        ("At what time do you open?", "nine"), ("When do you close the office?", "five"),
+        ("What time do you open?", "nine"),
+        ("What time do you close?", "five"),
+        ("What are your opening hours?", "hours"),
+        ("When does the office close?", "five"),
+        ("At what time do you open?", "nine"),
+        ("When do you close the office?", "five"),
     ],
 }
 
 
-def voiced_bounds(samples, sr=RATE):
+def voiced_bounds(samples, sr=RATE, *, floor=0.0018):
     # Reference marks come from clean speech, before adding background noise.
     block = sr // 1000
-    rms = np.sqrt(np.mean(samples[:len(samples)//block*block].reshape(-1, block)**2, axis=1))
-    mask = np.convolve((rms > 0.0018).astype(int), np.ones(6), mode="same") >= 3
+    rms = np.sqrt(np.mean(samples[: len(samples) // block * block].reshape(-1, block) ** 2, axis=1))
+    mask = np.convolve((rms > floor).astype(int), np.ones(6), mode="same") >= 3
     indices = np.flatnonzero(mask)
     if not len(indices):
         raise ValueError("silent fixture")
-    return int(indices[0]*block), int((indices[-1]+1)*block)
+    return int(indices[0] * block), int((indices[-1] + 1) * block)
 
 
 def speak(text, voice, speed):
@@ -78,7 +88,7 @@ def speak(text, voice, speed):
         subprocess.run(["say", "-v", voice, "-r", str(speed), "-o", str(out), text], check=True)
         x, rate = sf.read(out)
     g = math.gcd(rate, RATE)
-    audio = resample_poly(x, RATE//g, rate//g)
+    audio = resample_poly(x, RATE // g, rate // g)
     start, end = voiced_bounds(audio)
     return audio[start:end]
 
@@ -89,30 +99,38 @@ def main():
     index = {}
     for group, examples in LINES.items():
         for i, (utterance, goal) in enumerate(examples):
-            name = f"{'dev' if i<2 else 'test'}-{group}-{i+1 if i<2 else i-1:02}"
+            name = f"{'dev' if i < 2 else 'test'}-{group}-{i + 1 if i < 2 else i - 1:02}"
             voice = VOICES[i]
             speed = [165, 174, 168, 156, 192, 180][i]
             parts = [speak(part, voice, speed) for part in utterance.split("|")]
-            gap = [600, 900, 300, 600, 900, 300][i] if len(parts)>1 else 0
+            gap = [600, 900, 300, 600, 900, 300][i] if len(parts) > 1 else 0
             sound = parts[0]
             if gap:
-                sound = np.concatenate([sound, np.zeros(gap*48), parts[1]])
-            sound = sound * (0.81/np.max(abs(sound)))
-            speech = np.pad(sound, (RATE//5, RATE//4))
+                sound = np.concatenate([sound, np.zeros(gap * 48), parts[1]])
+            sound = sound * (0.81 / np.max(abs(sound)))
+            speech = np.pad(sound, (RATE // 5, RATE // 4))
             start, end = voiced_bounds(speech)
-            if group=="noise":
-                speech += rng.normal(0, .0035, len(speech))
+            if group == "noise":
+                speech += rng.normal(0, 0.0035, len(speech))
             path = FIXTURES / f"{name}.wav"
             sf.write(path, speech, RATE, subtype="PCM_16")
             index[name] = dict(
-                voice=voice, source="macOS say", speed=speed, text=utterance.replace("|"," "),
-                goal=goal, rate=RATE, start=start, end=end, gap_ms=gap,
-                gap_start=RATE//5+len(parts[0]) if gap else None,
-                history=OFFER if group=="short" else "", sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                voice=voice,
+                source="macOS say",
+                speed=speed,
+                text=utterance.replace("|", " "),
+                goal=goal,
+                rate=RATE,
+                start=start,
+                end=end,
+                gap_ms=gap,
+                gap_start=RATE // 5 + len(parts[0]) if gap else None,
+                history=OFFER if group == "short" else "",
+                sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
             )
-            print(name, voice, round((end-start)/RATE,2), flush=True)
-    (FIXTURES/"index.json").write_text(json.dumps(index, indent=2)+"\n")
+            print(name, voice, round((end - start) / RATE, 2), flush=True)
+    (FIXTURES / "index.json").write_text(json.dumps(index, indent=2) + "\n")
 
 
-if __name__=="__main__":
+if __name__ == "__main__":
     main()

@@ -16,3 +16,6 @@ runs/
 *.sqlite*
 *.pem
 *.properties
+Start Voice Lab.command
+submission/
+*.zip

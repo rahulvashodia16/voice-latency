@@ -1,0 +1,66 @@
+"""Validate the review package without provider credentials or raw recordings."""
+
+import csv
+import json
+from collections import Counter
+
+import pytest
+import soundfile as sf
+
+from bench.export import DEST
+from bench.fixtures import FIXTURES
+from bench.run import ROOT, digest
+from bench.scoring import on_time, speech_regions
+
+pytestmark = pytest.mark.skipif(
+    not (DEST / "dashboard.json").exists(), reason="export the results first"
+)
+
+
+def table(name):
+    with (DEST / name).open() as src:
+        return list(csv.DictReader(src))
+
+
+def test_public_tables_keep_every_trial_including_failures():
+    attempts = table("attempts.csv")
+    keys = {r["trial_id"] for r in attempts}
+    assert len(keys) == len(attempts)
+    expected = set()
+    for path in (DEST / "manifests").glob("*.json"):
+        m = json.loads(path.read_text())
+        expected.update(r["trial_id"] for r in m["plan"])
+        for field in ("locks", "worker_code", "caller_code"):
+            for name, sha in m.get(field, {}).items():
+                snapshots = (DEST / "revisions").glob("**/" + name + ".txt")
+                assert digest(ROOT / name) == sha or any(digest(s) == sha for s in snapshots), name
+    assert keys == expected == {r["trial_id"] for r in table("turns.csv")}
+    inputs = {p.stem: digest(p) for p in FIXTURES.glob("*.wav")}
+    generations = Counter(r["trial_id"] for r in table("generations.csv"))
+    for row in attempts:
+        assert inputs[row["clip_id"]] == row["input_sha256"]
+        assert int(row["requests"]) == generations[row["trial_id"]]
+        delay = float(row["first_content_ms"]) if row["first_content_ms"] else None
+        assert (row["passed"] == "True") == on_time(delay, row["valid"] == "True")
+        assert row["session_id"] in ("", "session-" + row["trial_id"])
+
+
+def test_every_preview_matches_its_measurement():
+    rows = {r["trial_id"]: r for r in table("attempts.csv")}
+    for path in (DEST / "audio").glob("*.wav"):
+        assert digest(path) == rows[path.stem]["stereo_sha256"]
+    sections = json.loads((DEST / "dashboard.json").read_text())
+    for section in sections:
+        attempts = [r for r in rows.values() if r["phase"] == section["phase"]]
+        assert sum(group["attempts"] for group in section["rows"]) == len(attempts)
+        for key in ("valid", "passed", "early"):
+            assert sum(group[key] for group in section["rows"]) == sum(
+                r[key] == "True" for r in attempts
+            )
+        for item in section["trials"]:
+            row = rows[item["id"]]
+            path = DEST / "audio" / (item["id"] + ".wav")
+            audio, sr = sf.read(path, dtype="int16")
+            onset = speech_regions(audio[:, 1], sr)[0][0]
+            assert onset == int(row["onset_frame"])
+            assert item["gap"] == round(1000 * (onset - int(row["input_end_frame"])) / sr, 3)

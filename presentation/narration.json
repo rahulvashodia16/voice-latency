@@ -1,0 +1,22 @@
+[
+  "Can a voice agent answer in half a second? Across two hundred and forty held-out turns, neither agent did.",
+  "Listen for the gap. The orange line is the deadline. The hour is right, but the desk never said daily.",
+  "Both frameworks used the same caller, Deepgram, OpenAI, and ElevenLabs. The browser recorded both voices on one clock.",
+  "The caller changes Wednesday to Thursday. Here's LiveKit.",
+  "Here's Pipecat on the same recording.",
+  "Both agents discarded drafts. Starting four hundred milliseconds early still left a long wait for text.",
+  "Listen to Pipecat start speaking before this correction ends.",
+  "Pipecat's quickest setting gave only seven valid answers in twelve attempts.",
+  "OpenAI Realtime confirmed every eagerness setting. High interrupted a caller. Medium gave the lowest median.",
+  "Both medians were near two seconds. LiveKit avoided cutoffs. The paired speed difference was inconclusive.",
+  "The wait for text alone exceeded the target. What if the model started earlier?",
+  "Early synthesis alone gave no passes. Predictions arrived too late.",
+  "Longer questions gave us time to generate a fresh answer during speech, then wait for confirmation.",
+  "Here's one correct answer in three hundred eighty-nine milliseconds.",
+  "The pause check helped LiveKit. It could prepare speech while Pipecat held text.",
+  "On new questions, LiveKit's valid median reached four hundred twenty-two milliseconds. Pipecat's was seven hundred. Both interrupted once.",
+  "Listen to the closing-time question through a local SIP call.",
+  "Forty SIP calls used no phone number. The timed control detected the extra hundred milliseconds. Carrier delay remains unknown.",
+  "Both recovered every correction. Only Pipecat consistently stopped its first reply.",
+  "I'd pilot LiveKit with early text, limit early speech to office hours, and verify facts before speaking."
+]
