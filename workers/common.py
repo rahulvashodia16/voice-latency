@@ -8,7 +8,9 @@ import os
 import sys
 import time
 import traceback
+from contextlib import contextmanager
 from pathlib import Path
+from unittest.mock import patch
 
 PROMPT = """You run a fictional appointment desk. Give one direct spoken answer in ten words or less. Spell out numbers. Start with the answer. No greetings or filler.
 If a request refers to an unspecified time or day (then, that, that one) without a previous offer, ONLY ask which day or time. Never assume the free slot. If a previous offer exists, confirm a clear acceptance with its day and time. Honor the last correction. Never claim an actual booking.
@@ -119,6 +121,28 @@ class Trace:
         )
 
 
+@contextmanager
+def observe_output(trace):
+    # One room per isolated worker. Both transports submit audio through this RTC source.
+    from livekit import rtc
+
+    original = rtc.AudioSource.capture_frame
+    heard = False
+
+    async def observe(source, frame):
+        nonlocal heard
+        if heard or max(map(abs, frame.data), default=0) <= 400:
+            return await original(source, frame)
+        queued_ms = round(1000 * source.queued_duration, 2)
+        submitted = time.monotonic_ns()
+        await original(source, frame)
+        heard = True
+        trace.log("output_accepted", submitted_ns=submitted, queued_ms=queued_ms)
+
+    with patch.object(rtc.AudioSource, "capture_frame", observe):
+        yield
+
+
 def config(spec):
     final, early = SETTINGS[spec["condition"]]
     params = dict(model=STT_MODEL, eot_threshold=final, eot_timeout_ms=5000)
@@ -161,7 +185,8 @@ async def serve(run):
                 settings={"eagerness": spec["eagerness"]} if rt else config(spec),
             )
             async with asyncio.timeout(RT_SECONDS if rt else MAX_SECONDS):
-                await run(spec, trace, stop)
+                with observe_output(trace):
+                    await run(spec, trace, stop)
         except Exception as exc:
             # Avoid provider responses and tokens in the published event stream.
             location = [

@@ -1,0 +1,21 @@
+{
+  "recordings": 700,
+  "reviewed": 79,
+  "input_mismatch": [
+    "T372",
+    "X022"
+  ],
+  "near": [
+    "X016",
+    "Q027",
+    "Q047",
+    "Q048",
+    "V006",
+    "V012"
+  ],
+  "sensitive": [
+    "G089",
+    "Q027"
+  ],
+  "sensitivity_p95_ms": 33.0
+}

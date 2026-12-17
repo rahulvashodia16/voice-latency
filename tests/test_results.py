@@ -64,3 +64,21 @@ def test_every_preview_matches_its_measurement():
             onset = speech_regions(audio[:, 1], sr)[0][0]
             assert onset == int(row["onset_frame"])
             assert item["gap"] == round(1000 * (onset - int(row["input_end_frame"])) / sr, 3)
+
+
+@pytest.mark.skipif(not (DEST / "live-check.json").is_file(), reason="optional interface checks")
+def test_downloaded_interface_audio_matches_first_audio():
+    fixtures = json.loads((FIXTURES / "extra.json").read_text())
+    calls = json.loads((DEST / "live-check.json").read_text())
+    assert {c["worker"] for c in calls} == {"livekit", "pipecat"}
+    for call in calls:
+        path = DEST / "interface" / (call["worker"] + ".wav")
+        audio, sr = sf.read(path, dtype="int16")
+        assert sr == call["rate"] == 48000 and audio.shape[1] == 2
+        reference, rate = sf.read(FIXTURES / (call["clip"] + ".wav"), dtype="int16")
+        assert rate == sr
+        start = round(0.85 * sr)
+        end = fixtures[call["clip"]]["end"]
+        assert abs(audio[start : start + end, 0].astype(int) - reference[:end]).max() <= 1
+        onset = speech_regions(audio[:, 1], sr)[0][0]
+        assert round((onset - start - end) * 1000 / sr) == call["first_audio_ms"]

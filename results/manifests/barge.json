@@ -1,0 +1,147 @@
+{
+  "created": "2026-12-17T18:13:47.979263+00:00",
+  "python": "3.12.6",
+  "system": "Darwin",
+  "arch": "arm64",
+  "browser": "159.0.8154.6",
+  "playwright": "1.66.0",
+  "server": "livekit-server version 1.14.1",
+  "locks": {
+    "requirements.lock": "66a022da010ef952aac4c9b1b6522f392f2805f0580a790b8819ea0528854b54",
+    "workers/livekit/requirements.lock": "c3ac79c7bb06138dc7dda19c2df19ae0dc1e9b848ba573df21ce019142c50cc4",
+    "workers/pipecat/requirements.lock": "4b04890bf9342048f61e1fb7a6a0e6428937ae7ee0428ae5695e29cbdf39f7f6",
+    "client/package-lock.json": "3721073e1cbceb0838695ead1cbec95e03d16e6cd82fd74bc3ea0c6b07319028"
+  },
+  "prompt": "You run a fictional appointment desk. Give one direct spoken answer in ten words or less. Spell out numbers. Start with the answer. No greetings or filler.\nIf a request refers to an unspecified time or day (then, that, that one) without a previous offer, ONLY ask which day or time. Never assume the free slot. If a previous offer exists, confirm a clear acceptance with its day and time. Honor the last correction. Never claim an actual booking.\nHours are nine AM to five PM. The only free slot is Thursday at three PM.",
+  "stt": "flux-general-en",
+  "llm": "gpt-4.1-mini",
+  "tts": "eleven_flash_v2_5",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "stt_url": "wss://api.in.deepgram.com/v2/listen",
+  "media": "local LiveKit",
+  "fresh_room": true,
+  "caller_code": {
+    "client/public/duplex.js": "cf0b9f3cdc13ea68c7fa468298f1538e4d3c2e33bdb09763ec6eed28aa4a0589",
+    "client/src/audio.ts": "c2ca79d53178ceb4baf44c1ff130a627a6012a6a7b502bfcbb27e3d2ca2adbe2",
+    "bench/browser.py": "37da76573ed98a512b74c0b9a92315aa730aeae8f39c6e94021f1809961e78ff"
+  },
+  "fixture_hash": "e1f86e4e876ba6c4a246a762e9053636a2a7b0ef0a20c27f9bef3bfba39fc472",
+  "schedule": "f1026c7d2f86af39b2be64cefa1746d8b65118bd51ae9908f5058111c9d38ab3",
+  "worker_code": {
+    "workers/common.py": "ae490753ec5d4ba09315a23f72b15fd71d06d836658b9db7fb36e9aa89b1f8d6",
+    "workers/livekit/agent.py": "640ec6bab1db768051d119eb6efbd63ec9d8c3a35fac73aa6ae21a2317867a3f",
+    "workers/pipecat/agent.py": "156b02ed1c75476a4c340d22987386abb8878c9a7f7d5db8d4d4e6b7de1478f6"
+  },
+  "plan": [
+    {
+      "trial_id": "I01",
+      "session_block": "I1",
+      "pair_id": "I1",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "pipecat",
+      "condition": "B1",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I02",
+      "session_block": "I1",
+      "pair_id": "I1",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "livekit",
+      "condition": "B2",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I03",
+      "session_block": "I2",
+      "pair_id": "I2",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "livekit",
+      "condition": "B2",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I04",
+      "session_block": "I2",
+      "pair_id": "I2",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "pipecat",
+      "condition": "B1",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I05",
+      "session_block": "I3",
+      "pair_id": "I3",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "pipecat",
+      "condition": "B1",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I06",
+      "session_block": "I3",
+      "pair_id": "I3",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "livekit",
+      "condition": "B2",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I07",
+      "session_block": "I4",
+      "pair_id": "I4",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "livekit",
+      "condition": "B2",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I08",
+      "session_block": "I4",
+      "pair_id": "I4",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "pipecat",
+      "condition": "B1",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I09",
+      "session_block": "I5",
+      "pair_id": "I5",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "pipecat",
+      "condition": "B1",
+      "semantic_vad_eagerness": "n/a"
+    },
+    {
+      "trial_id": "I10",
+      "session_block": "I5",
+      "pair_id": "I5",
+      "phase": "barge",
+      "clip_id": "dev-simple-01",
+      "category": "barge",
+      "worker": "livekit",
+      "condition": "B2",
+      "semantic_vad_eagerness": "n/a"
+    }
+  ]
+}

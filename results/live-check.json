@@ -1,0 +1,36 @@
+[
+  {
+    "worker": "livekit",
+    "condition": "G",
+    "clip": "extra-01",
+    "duration_s": 6.784,
+    "rate": 48000,
+    "channels": 2,
+    "transcript": "CALLER\nWhat time do you open if I want to visit the office in person?\n\nAGENT\nNine AM.",
+    "microphone": false,
+    "finished": true,
+    "first_audio_ms": 518,
+    "worker_output": {
+      "submit_vs_provider_end_ms": 5.01,
+      "queued_at_submit_ms": 0.0,
+      "source_wait_ms": 0.81
+    }
+  },
+  {
+    "worker": "pipecat",
+    "condition": "G",
+    "clip": "extra-01",
+    "duration_s": 7.083,
+    "rate": 48000,
+    "channels": 2,
+    "transcript": "CALLER\nWhat time do you open if I want to visit the office in person?\n\nAGENT\nNine AM.",
+    "microphone": false,
+    "finished": true,
+    "first_audio_ms": 733,
+    "worker_output": {
+      "submit_vs_provider_end_ms": 177.08,
+      "queued_at_submit_ms": 0.0,
+      "source_wait_ms": 0.64
+    }
+  }
+]

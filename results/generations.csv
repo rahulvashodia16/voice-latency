@@ -1,0 +1,948 @@
+trial_id,session_id,clip_id,pair_id,worker,phase,route,condition,attempt_id,turn_id,request_vs_end_ms,model_token_before_gate_ms,first_token_ms,synthesis_input_ms,first_pcm_ms,voiced_pcm_ms,cancelled_ms,answer_ms,spoken_text,output_tokens
+T157,session-T157,test-noise-04,H1-001,pipecat,confirm,browser,B1,1,1,1.02,,1582.33,1889.79,2117.59,2117.91,,4016.48,We close the office at five PM daily.,9
+T158,session-T158,test-noise-04,H1-001,livekit,confirm,browser,B2,1,1,-15.99,,991.06,1155.5,1367.03,1367.21,,3768.12,We close the office at five PM daily.,9
+T159,session-T159,test-correction-04,H1-002,livekit,confirm,browser,B2,1,1,-543.44,,563.85,712.72,1171.4,1171.58,,4321.08,Thursday at three PM is available. Shall I book it?,12
+T160,session-T160,test-correction-04,H1-002,pipecat,confirm,browser,B1,1,1,-80.82,,932.06,1029.08,1235.46,1235.89,,4090.62,Thursday at three PM is available. Shall I book it?,12
+T161,session-T161,test-short-04,H1-003,pipecat,confirm,browser,B1,1,1,-307.82,,736.63,890.14,1083.06,1083.82,,3183.21,Appointment confirmed for Thursday at three PM.,8
+T162,session-T162,test-short-04,H1-003,livekit,confirm,browser,B2,1,1,-465.65,,1097.92,1215.0,1406.32,1406.46,,3745.26,Your appointment is Thursday at three PM.,8
+T163,session-T163,test-correction-02,H1-004,livekit,confirm,browser,B2,1,1,-3680.22,,,,,,402.02,,,0
+T163,session-T163,test-correction-02,H1-004,livekit,confirm,browser,B2,2,1,-788.72,,956.74,1038.0,1232.85,1233.21,,4568.92,Thursday at three PM is available. Shall I note it?,12
+T164,session-T164,test-correction-02,H1-004,pipecat,confirm,browser,B1,1,1,0.68,,613.4,699.11,978.09,978.44,,3938.0,Thursday at three PM is available. Confirm this appointment?,11
+T165,session-T165,test-pause-03,H1-005,pipecat,confirm,browser,B1,1,1,0.88,,,,,,,720.64,,0
+T165,session-T165,test-pause-03,H1-005,pipecat,confirm,browser,B1,2,2,-121.54,,,,,,39.61,,,0
+T165,session-T165,test-pause-03,H1-005,pipecat,confirm,browser,B1,3,2,-1.76,,1159.26,1352.17,1541.29,1542.0,,4420.36,Thursday at three PM is available. Would you like it?,12
+T166,session-T166,test-pause-03,H1-005,livekit,confirm,browser,B2,1,1,-473.85,,638.07,857.11,1059.77,1059.91,,,,12
+T166,session-T166,test-pause-03,H1-005,livekit,confirm,browser,B2,2,2,2.8,,658.18,944.75,1100.27,1100.43,,4375.82,Thursday at three PM is available. Shall I book it?,12
+T167,session-T167,test-short-03,H1-006,livekit,confirm,browser,B2,1,1,-239.98,,1127.71,1243.54,1510.75,1510.96,,4379.57,Appointment confirmed for Thursday at three PM.,8
+T168,session-T168,test-short-03,H1-006,pipecat,confirm,browser,B1,1,1,-300.5,,1103.82,1375.7,1563.14,1563.47,,3550.31,Appointment set for Thursday at three PM.,8
+T169,session-T169,test-simple-04,H1-007,pipecat,confirm,browser,B1,1,1,-37.05,,883.58,1061.89,1397.11,1397.45,,3046.22,We start at nine AM every morning.,8
+T170,session-T170,test-simple-04,H1-007,livekit,confirm,browser,B2,1,1,-199.4,,1036.31,1245.91,1447.1,1447.39,,3755.15,We start at nine AM every morning.,8
+T171,session-T171,test-noise-03,H1-008,livekit,confirm,browser,B2,1,1,-25.12,,807.94,902.03,1116.51,1116.79,,2989.22,We open at nine AM daily.,7
+T172,session-T172,test-noise-03,H1-008,pipecat,confirm,browser,B1,1,1,0.38,,942.7,1060.15,1268.72,1269.23,,2510.41,We open at nine AM daily.,7
+T173,session-T173,test-pause-04,H1-009,pipecat,confirm,browser,B1,1,1,-78.14,,1042.86,1141.17,1324.91,1325.22,,4239.13,Thursday at three PM is available. Shall I book it?,12
+T174,session-T174,test-pause-04,H1-009,livekit,confirm,browser,B2,1,1,-145.87,,1801.25,2059.68,2246.31,2246.45,,5520.26,Thursday at three PM is available for your appointment.,10
+T175,session-T175,test-short-01,H1-010,livekit,confirm,browser,B2,1,1,-543.56,,960.09,1002.42,1204.43,1204.55,,3980.34,Appointment confirmed for Thursday at three PM.,8
+T176,session-T176,test-short-01,H1-010,pipecat,confirm,browser,B1,1,1,0.4,,838.86,1024.16,1215.3,1215.62,,3490.06,Appointment confirmed for Thursday at three PM.,8
+T177,session-T177,test-short-02,H1-011,pipecat,confirm,browser,B1,1,1,-31.13,,610.69,796.78,986.24,986.55,,2821.0,Which day or time do you prefer for the appointment?,11
+T178,session-T178,test-short-02,H1-011,livekit,confirm,browser,B2,1,1,-321.04,,993.1,1405.21,1818.02,1818.11,,5060.83,Thursday at three PM is confirmed for your appointment.,10
+T179,session-T179,test-pause-02,H1-012,livekit,confirm,browser,B2,1,1,-719.0,,1497.09,1692.11,2178.78,2178.97,,5423.35,Thursday at three PM is available for your appointment.,10
+T180,session-T180,test-pause-02,H1-012,pipecat,confirm,browser,B1,1,1,-37.24,,629.34,765.93,987.13,987.96,,3456.29,Thursday at three PM is available for your appointment.,10
+T181,session-T181,test-correction-03,H1-013,pipecat,confirm,browser,B1,1,1,1.13,,1109.97,1117.03,,,,1119.38,,0
+T181,session-T181,test-correction-03,H1-013,pipecat,confirm,browser,B1,2,2,-19.76,,733.47,812.33,985.11,985.42,,3829.58,Thursday at three PM is available. Shall I note it?,12
+T182,session-T182,test-correction-03,H1-013,livekit,confirm,browser,B2,1,1,-1.57,,1023.17,1072.98,1263.1,1263.4,,,,8
+T182,session-T182,test-correction-03,H1-013,livekit,confirm,browser,B2,2,2,1.79,,656.37,774.96,948.82,948.89,,4223.93,Thursday at three PM is available. Shall I note it?,12
+T183,session-T183,test-unclear-01,H1-014,livekit,confirm,browser,B2,1,1,-477.55,,798.8,1126.59,1323.06,1323.85,,4503.85,Thursday at three PM is available. Shall I book?,11
+T184,session-T184,test-unclear-01,H1-014,pipecat,confirm,browser,B1,1,1,-263.12,,1163.71,1251.34,1450.0,1450.3,,4120.08,Thursday at three PM is available. Shall I book?,11
+T185,session-T185,test-simple-03,H1-015,pipecat,confirm,browser,B1,1,1,-25.81,,923.94,1021.92,1218.8,1219.33,,2601.3,We close at five PM daily.,7
+T186,session-T186,test-simple-03,H1-015,livekit,confirm,browser,B2,1,1,-32.47,,756.33,1014.65,1229.98,1230.2,,3196.31,We close at five PM daily.,7
+T187,session-T187,test-noise-01,H1-016,livekit,confirm,browser,B2,1,1,-79.3,,905.19,1086.62,1521.02,1521.25,,4390.39,We are open nine AM to five PM daily.,10
+T188,session-T188,test-noise-01,H1-016,pipecat,confirm,browser,B1,1,1,0.6,,987.45,1150.4,1332.51,1333.15,,3816.39,We are open nine AM to five PM daily.,10
+T189,session-T189,test-pause-01,H1-017,pipecat,confirm,browser,B1,1,1,1.57,,,,,,2458.67,718.51,,0
+T189,session-T189,test-pause-01,H1-017,pipecat,confirm,browser,B1,2,2,-41.19,,769.13,845.03,1029.97,1030.55,,,,0
+T189,session-T189,test-pause-01,H1-017,pipecat,confirm,browser,B1,3,2,1127.79,,565.69,2.58,18.88,18.93,,2703.67,Thursday at three PM is available. Shall I book it?,21
+T190,session-T190,test-pause-01,H1-017,livekit,confirm,browser,B2,1,1,-1643.68,,,,,,20.32,,,0
+T190,session-T190,test-pause-01,H1-017,livekit,confirm,browser,B2,2,1,-1544.43,,,,,,560.02,,,0
+T190,session-T190,test-pause-01,H1-017,livekit,confirm,browser,B2,3,1,-262.71,,793.83,870.76,1188.21,1188.36,,4524.08,Thursday at three PM is available. Shall I book it?,12
+T191,session-T191,test-noise-02,H1-018,livekit,confirm,browser,B2,1,1,-78.18,,904.4,995.51,1181.04,1181.12,,3521.19,Office closes at five PM daily.,7
+T192,session-T192,test-noise-02,H1-018,pipecat,confirm,browser,B1,1,1,0.89,,1176.89,1177.34,1377.38,1377.67,,3252.41,Office closes at five PM daily.,7
+T193,session-T193,test-correction-01,H1-019,pipecat,confirm,browser,B1,1,1,-2579.11,,,,,,178.39,,,0
+T193,session-T193,test-correction-01,H1-019,pipecat,confirm,browser,B1,2,1,-40.74,,1164.48,1268.05,1746.18,1747.24,,4646.93,Thursday at three PM is available. Shall I book it?,12
+T194,session-T194,test-correction-01,H1-019,livekit,confirm,browser,B2,1,1,-30.75,,950.11,1086.87,1267.53,1267.96,,,,8
+T194,session-T194,test-correction-01,H1-019,livekit,confirm,browser,B2,2,2,5.29,,689.83,1088.23,1252.48,1252.72,,4808.28,Thursday at three PM is available. Confirm this appointment?,11
+T195,session-T195,test-unclear-02,H1-020,livekit,confirm,browser,B2,1,1,-499.95,,865.44,1017.39,1206.54,1206.7,,3357.66,Is that Thursday at three PM you mean?,9
+T196,session-T196,test-unclear-02,H1-020,pipecat,confirm,browser,B1,1,1,-32.35,,1029.55,1297.07,1486.88,1487.18,,2933.61,Which day do you mean for that time?,9
+T197,session-T197,test-unclear-04,H1-021,pipecat,confirm,browser,B1,1,1,-33.48,,1027.28,1230.91,1413.46,1413.76,,2831.04,Which day do you mean for that appointment?,9
+T198,session-T198,test-unclear-04,H1-021,livekit,confirm,browser,B2,1,1,-19.66,,1813.71,2213.71,2408.77,2408.86,,4468.39,Which day do you mean for that appointment?,9
+T199,session-T199,test-unclear-03,H1-022,livekit,confirm,browser,B2,1,1,-25.93,,1023.19,1201.09,1402.04,1402.35,,3742.66,Which day and time do you mean exactly?,9
+T200,session-T200,test-unclear-03,H1-022,pipecat,confirm,browser,B1,1,1,-37.09,,917.83,998.59,1487.55,1488.4,,3004.98,Which day and time do you mean exactly?,9
+T201,session-T201,test-simple-02,H1-023,pipecat,confirm,browser,B1,1,1,-11.52,,925.85,1060.51,1274.3,1275.89,,2793.1,Office opens at nine AM daily.,7
+T202,session-T202,test-simple-02,H1-023,livekit,confirm,browser,B2,1,1,-17.36,,816.29,1167.56,1744.48,1744.61,,3958.54,Office opens at nine AM daily.,7
+T203,session-T203,test-simple-01,H1-024,livekit,confirm,browser,B2,1,1,-225.6,,747.44,856.32,1381.44,1381.47,,3440.35,We close at five PM daily.,7
+T204,session-T204,test-simple-01,H1-024,pipecat,confirm,browser,B1,1,1,-64.52,,878.38,1004.31,1209.3,1210.12,,2706.24,We close at five PM daily.,7
+T205,session-T205,test-noise-01,H2-001,pipecat,confirm,browser,B1,1,1,-30.91,,1125.69,1280.42,1487.75,1488.55,,3807.72,"Nine AM to five PM, Monday through Friday.",10
+T206,session-T206,test-noise-01,H2-001,livekit,confirm,browser,B2,1,1,-19.21,,1024.73,1105.98,2224.24,2224.28,,5128.64,"Nine AM to five PM, Monday through Friday.",10
+T207,session-T207,test-unclear-03,H2-002,livekit,confirm,browser,B2,1,1,-7.03,,797.89,1159.89,1352.04,1352.17,,3692.12,Which day and time do you mean exactly?,9
+T208,session-T208,test-unclear-03,H2-002,pipecat,confirm,browser,B1,1,1,-16.05,,1177.59,1224.81,1419.81,1420.11,,3115.08,"Which day and time do you mean by ""that""?",11
+T209,session-T209,test-unclear-02,H2-003,pipecat,confirm,browser,B1,1,1,-459.36,,720.69,907.89,1103.3,1103.61,,2728.47,"Which day do you mean by ""that time""?",10
+T210,session-T210,test-unclear-02,H2-003,livekit,confirm,browser,B2,1,1,-18.58,,749.58,801.74,996.14,996.17,,3149.25,"Which day do you mean by ""that time""?",10
+T211,session-T211,test-short-03,H2-004,livekit,confirm,browser,B2,1,1,-93.52,,1083.32,1201.2,1437.38,1437.47,,4337.19,Appointment confirmed for Thursday at three PM.,8
+T212,session-T212,test-short-03,H2-004,pipecat,confirm,browser,B1,1,1,-40.96,,1020.93,1064.35,1534.27,1534.95,,3728.38,Appointment confirmed for Thursday at three PM.,8
+T213,session-T213,test-correction-01,H2-005,pipecat,confirm,browser,B1,1,1,-2840.89,,,,,,478.57,,,0
+T213,session-T213,test-correction-01,H2-005,pipecat,confirm,browser,B1,2,1,-200.58,,970.24,1070.59,1271.99,1272.64,,4127.3,Thursday at three PM is available. Shall I book it?,12
+T214,session-T214,test-correction-01,H2-005,livekit,confirm,browser,B2,1,1,-2.11,,877.5,923.88,1802.02,1802.22,,,,12
+T214,session-T214,test-correction-01,H2-005,livekit,confirm,browser,B2,2,2,4.05,,803.87,1006.62,1178.81,1178.97,,4608.06,Thursday at three PM is available. Confirm this slot?,11
+T215,session-T215,test-unclear-01,H2-006,livekit,confirm,browser,B2,1,1,-319.56,,668.31,775.94,960.09,960.19,,4017.13,Thursday at three PM is available. Shall I book?,11
+T216,session-T216,test-unclear-01,H2-006,pipecat,confirm,browser,B1,1,1,1.13,,996.46,1003.22,1202.24,1203.06,,3813.8,Thursday at three PM is available. Shall I book?,11
+T217,session-T217,test-simple-01,H2-007,pipecat,confirm,browser,B1,1,1,-79.15,,763.63,950.66,1299.41,1300.96,,2607.03,We close at five PM daily.,7
+T218,session-T218,test-simple-01,H2-007,livekit,confirm,browser,B2,1,1,-159.61,,989.55,1085.36,1362.4,1362.57,,3297.35,We close at five PM daily.,7
+T219,session-T219,test-noise-04,H2-008,livekit,confirm,browser,B2,1,1,-22.04,,1013.36,1176.5,1363.77,1363.92,,3859.67,We close the office at five PM daily.,9
+T220,session-T220,test-noise-04,H2-008,pipecat,confirm,browser,B1,1,1,-8.95,,710.97,822.51,1018.84,1019.15,,2911.03,We close the office at five PM daily.,9
+T221,session-T221,test-pause-04,H2-009,pipecat,confirm,browser,B1,1,1,0.69,,568.93,738.5,937.86,938.94,,3919.51,Thursday at three PM is available. Shall I book it?,12
+T222,session-T222,test-pause-04,H2-009,livekit,confirm,browser,B2,1,1,-160.99,,1268.78,1348.34,1552.7,1552.94,,4703.62,Thursday at three PM is available. Shall I book it?,12
+T223,session-T223,test-correction-02,H2-010,livekit,confirm,browser,B2,1,1,-3598.22,,,,,,320.1,,,0
+T223,session-T223,test-correction-02,H2-010,livekit,confirm,browser,B2,2,1,-797.83,,950.53,1059.94,1247.31,1247.42,,4521.53,Thursday at three PM is available. Shall I note it?,12
+T224,session-T224,test-correction-02,H2-010,pipecat,confirm,browser,B1,1,1,-79.93,,741.17,811.51,1003.01,1003.31,,3929.63,Thursday at three PM is available. Shall I note it?,12
+T225,session-T225,test-pause-03,H2-011,pipecat,confirm,browser,B1,1,1,-26.85,,,,,,,729.72,,0
+T225,session-T225,test-pause-03,H2-011,pipecat,confirm,browser,B1,2,2,-28.5,,1166.14,1226.45,1406.05,1406.38,,4494.06,Thursday at three PM is available. Would you like it?,12
+T226,session-T226,test-pause-03,H2-011,livekit,confirm,browser,B2,1,1,-320.21,,578.46,699.14,1007.01,1007.17,,,,12
+T226,session-T226,test-pause-03,H2-011,livekit,confirm,browser,B2,2,2,1.41,,755.1,876.78,1040.37,1040.46,,4282.64,Thursday at three PM is available. Would you like it?,12
+T227,session-T227,test-simple-02,H2-012,livekit,confirm,browser,B2,1,1,-1.16,,717.15,778.53,1923.23,1923.34,,4138.94,Office opens at nine AM daily.,7
+T228,session-T228,test-simple-02,H2-012,pipecat,confirm,browser,B1,1,1,-44.61,,1112.5,1231.63,1492.74,1493.65,,3141.49,Office opens at nine AM daily.,7
+T229,session-T229,test-correction-04,H2-013,pipecat,confirm,browser,B1,1,1,-86.53,,613.0,697.23,878.32,878.62,,3804.46,Thursday at three PM is available. Shall I note it?,12
+T230,session-T230,test-correction-04,H2-013,livekit,confirm,browser,B2,1,1,-159.46,,786.57,1108.81,1294.13,1294.22,,4538.03,Thursday at three PM is available. Shall I book?,11
+T231,session-T231,test-short-01,H2-014,livekit,confirm,browser,B2,1,1,-319.56,,1077.83,1183.18,1398.91,1398.98,,4205.26,Appointment confirmed for Thursday at three PM.,8
+T232,session-T232,test-short-01,H2-014,pipecat,confirm,browser,B1,1,1,-77.7,,691.45,821.6,1016.82,1017.51,,3244.48,Appointment confirmed for Thursday at three PM.,8
+T233,session-T233,test-pause-01,H2-015,pipecat,confirm,browser,B1,1,1,-37.52,,,,,,,766.72,,0
+T233,session-T233,test-pause-01,H2-015,pipecat,confirm,browser,B1,2,2,-73.0,,2002.59,2105.27,2290.36,2290.65,,4532.56,Thursday at three PM is booked for you.,9
+T234,session-T234,test-pause-01,H2-015,livekit,confirm,browser,B2,1,1,-2566.14,,,,,,159.77,,,0
+T234,session-T234,test-pause-01,H2-015,livekit,confirm,browser,B2,2,1,-2325.78,,,,,,560.81,,,0
+T234,session-T234,test-pause-01,H2-015,livekit,confirm,browser,B2,3,1,-869.54,,775.38,956.65,1130.62,1130.77,,4374.65,Thursday at three PM is available. Shall I book it?,12
+T235,session-T235,test-simple-03,H2-016,livekit,confirm,browser,B2,1,1,-1.52,,838.86,955.59,1147.75,1147.77,,3176.19,We close at five PM daily.,7
+T236,session-T236,test-simple-03,H2-016,pipecat,confirm,browser,B1,1,1,-26.88,,687.38,852.11,1047.94,1048.78,,2625.45,We close at five PM daily.,7
+T237,session-T237,test-simple-04,H2-017,pipecat,confirm,browser,B1,1,1,-160.33,,970.31,1079.49,1269.29,1270.1,,2918.31,We start at nine AM every morning.,8
+T238,session-T238,test-simple-04,H2-017,livekit,confirm,browser,B2,1,1,-159.55,,624.98,723.71,910.76,910.99,,3063.26,We start at nine AM every morning.,8
+T239,session-T239,test-pause-02,H2-018,livekit,confirm,browser,B2,1,1,-76.42,,864.87,1039.33,1280.42,1280.57,,4523.33,Thursday at three PM is available for your appointment.,10
+T240,session-T240,test-pause-02,H2-018,pipecat,confirm,browser,B1,1,1,-259.56,,732.97,1537.92,1731.11,1731.45,,4052.59,Thursday at three PM is available for your appointment.,10
+T241,session-T241,test-short-04,H2-019,pipecat,confirm,browser,B1,1,1,-310.05,,2007.39,2257.06,2468.06,2468.41,,4476.68,Appointment noted for Thursday at three PM.,8
+T242,session-T242,test-short-04,H2-019,livekit,confirm,browser,B2,1,1,-239.16,,985.8,1152.47,1342.98,1343.14,,4149.75,Appointment confirmed for Thursday at three PM.,8
+T243,session-T243,test-correction-03,H2-020,livekit,confirm,browser,B2,1,1,-79.39,,672.12,955.57,1133.62,1133.93,,,,8
+T243,session-T243,test-correction-03,H2-020,livekit,confirm,browser,B2,2,2,2.85,,707.09,810.86,981.4,981.55,,4254.88,Thursday at three PM is available. Shall I book it?,12
+T244,session-T244,test-correction-03,H2-020,pipecat,confirm,browser,B1,1,1,-35.18,,940.38,1119.91,,,,1199.4,,8
+T244,session-T244,test-correction-03,H2-020,pipecat,confirm,browser,B1,2,2,-159.48,,574.76,689.3,851.53,852.29,,3845.62,Thursday at three PM is available. Shall I note it?,12
+T245,session-T245,test-short-02,H2-021,pipecat,confirm,browser,B1,1,1,-197.86,,,,,,90.79,,,0
+T245,session-T245,test-short-02,H2-021,pipecat,confirm,browser,B1,2,1,-39.71,,1380.1,1380.54,1565.9,1566.23,,3634.08,Which day or time do you prefer for the appointment?,11
+T246,session-T246,test-short-02,H2-021,livekit,confirm,browser,B2,1,1,-78.97,,724.58,828.4,1055.4,1055.76,,3675.14,Which day or time do you prefer for the appointment?,11
+T247,session-T247,test-unclear-04,H2-022,livekit,confirm,browser,B2,1,1,-240.2,,864.08,1011.43,1187.49,1187.62,,3245.71,Which day do you mean for that appointment?,9
+T248,session-T248,test-unclear-04,H2-022,pipecat,confirm,browser,B1,1,1,-85.82,,987.83,1111.9,1290.59,1291.34,,2648.35,Which day do you mean for that appointment?,9
+T249,session-T249,test-noise-03,H2-023,pipecat,confirm,browser,B1,1,1,-33.67,,717.51,834.72,1024.55,1025.87,,2278.33,We open at nine AM daily.,7
+T250,session-T250,test-noise-03,H2-023,livekit,confirm,browser,B2,1,1,-23.85,,998.73,1132.08,1328.37,1328.49,,3201.64,We open at nine AM daily.,7
+T251,session-T251,test-noise-02,H2-024,livekit,confirm,browser,B2,1,1,-238.15,,550.47,658.72,843.69,843.83,,3277.57,Office closes at five PM daily.,7
+T252,session-T252,test-noise-02,H2-024,pipecat,confirm,browser,B1,1,1,-38.29,,809.26,906.76,1103.66,1103.97,,2694.74,Office closes at five PM daily.,7
+T253,session-T253,test-short-04,H3-001,livekit,confirm,browser,B2,1,1,-155.59,,901.95,1028.31,1219.11,1219.26,,4181.78,Appointment confirmed for Thursday at three PM.,8
+T254,session-T254,test-short-04,H3-001,pipecat,confirm,browser,B1,1,1,-244.03,,630.87,749.85,937.51,937.95,,3015.98,Appointment noted for Thursday at three PM.,8
+T255,session-T255,test-noise-01,H3-002,pipecat,confirm,browser,B1,1,1,-160.48,,815.99,1059.41,1255.48,1255.79,,3542.78,"Nine AM to five PM, Monday through Friday.",10
+T256,session-T256,test-noise-01,H3-002,livekit,confirm,browser,B2,1,1,-119.63,,860.68,1009.98,1397.44,1397.53,,4452.59,"Nine AM to five PM, Monday through Friday.",10
+T257,session-T257,test-simple-01,H3-003,livekit,confirm,browser,B2,1,1,-400.23,,823.0,928.74,1131.49,1131.83,,3002.81,We close at five PM daily.,7
+T258,session-T258,test-simple-01,H3-003,pipecat,confirm,browser,B1,1,1,-77.19,,907.84,993.72,1211.98,1212.75,,2952.5,Closing time is five PM daily.,7
+T259,session-T259,test-unclear-02,H3-004,pipecat,confirm,browser,B1,1,1,-81.22,,1418.2,1606.57,1813.58,1814.42,,3193.88,Which day do you mean for that time?,9
+T260,session-T260,test-unclear-02,H3-004,livekit,confirm,browser,B2,1,1,-159.0,,862.96,1082.17,1279.84,1280.12,,3493.62,"Which day do you mean by ""that time""?",10
+T261,session-T261,test-simple-04,H3-005,livekit,confirm,browser,B2,1,1,-20.66,,675.71,768.41,957.56,957.73,,3266.25,We start at nine AM every morning.,8
+T262,session-T262,test-simple-04,H3-005,pipecat,confirm,browser,B1,1,1,-27.17,,937.81,1054.31,1286.92,1287.21,,2946.66,We start at nine AM every weekday.,8
+T263,session-T263,test-unclear-03,H3-006,pipecat,confirm,browser,B1,1,1,-22.28,,814.09,971.5,1243.27,1243.58,,2788.05,Which day and time do you mean exactly?,9
+T264,session-T264,test-unclear-03,H3-006,livekit,confirm,browser,B2,1,1,-16.97,,538.11,656.54,852.78,852.94,,3192.94,Which day and time do you mean exactly?,9
+T265,session-T265,test-noise-04,H3-007,livekit,confirm,browser,B2,1,1,-24.75,,860.81,959.08,1178.18,1178.4,,3112.34,We close at five PM daily.,7
+T266,session-T266,test-noise-04,H3-007,pipecat,confirm,browser,B1,1,1,-45.1,,873.43,1110.74,1297.92,1298.7,,3098.07,We close the office at five PM daily.,9
+T267,session-T267,test-pause-01,H3-008,pipecat,confirm,browser,B1,1,1,-35.37,,,,,,,721.44,,0
+T267,session-T267,test-pause-01,H3-008,pipecat,confirm,browser,B1,2,2,-79.66,,931.78,1015.81,1227.51,1227.82,,3989.19,Thursday at three PM is available. Shall I book it?,12
+T268,session-T268,test-pause-01,H3-008,livekit,confirm,browser,B2,1,1,-243.02,,838.73,1005.91,1199.8,1199.87,,,,10
+T268,session-T268,test-pause-01,H3-008,livekit,confirm,browser,B2,2,2,1.33,,697.1,837.52,1001.85,1001.96,,4181.74,Thursday at three PM is available. Shall I book it?,12
+T269,session-T269,test-short-02,H3-009,livekit,confirm,browser,B2,1,1,-503.19,,787.17,941.1,1129.65,1129.68,,4465.94,Thursday at three PM is confirmed for your appointment.,10
+T270,session-T270,test-short-02,H3-009,pipecat,confirm,browser,B1,1,1,-18.58,,1034.79,1204.12,1389.21,1389.51,,3351.2,Which day or time do you prefer for the appointment?,11
+T271,session-T271,test-unclear-01,H3-010,pipecat,confirm,browser,B1,1,1,-160.1,,924.99,1109.34,1341.82,1342.51,,2386.59,Which day do you mean exactly?,7
+T272,session-T272,test-unclear-01,H3-010,livekit,confirm,browser,B2,1,1,-314.0,,955.32,1149.09,1336.34,1336.46,,4391.38,Thursday at three PM is available. Shall I book?,11
+T273,session-T273,test-pause-02,H3-011,livekit,confirm,browser,B2,1,1,-2400.54,,701.13,,,,,,,11
+T273,session-T273,test-pause-02,H3-011,livekit,confirm,browser,B2,2,1,-80.08,,627.95,803.4,992.09,992.18,,4234.22,Thursday at three PM is available for your appointment.,10
+T274,session-T274,test-pause-02,H3-011,pipecat,confirm,browser,B1,1,1,-30.37,,742.34,871.9,1056.83,1057.14,,3450.13,Thursday at three PM is available for your appointment.,10
+T275,session-T275,test-correction-04,H3-012,pipecat,confirm,browser,B1,1,1,-78.4,,870.72,923.95,1110.65,1110.95,,3839.67,Thursday at three PM is available. Shall I book?,11
+T276,session-T276,test-correction-04,H3-012,livekit,confirm,browser,B2,1,1,-320.0,,930.59,1017.87,1218.61,1218.71,,4461.08,Thursday at three PM is available. Shall I book it?,12
+T277,session-T277,test-correction-02,H3-013,livekit,confirm,browser,B2,1,1,-3640.14,,,,,,322.83,,,0
+T277,session-T277,test-correction-02,H3-013,livekit,confirm,browser,B2,2,1,-639.14,,685.76,776.15,958.04,958.14,,4138.37,Thursday at three PM is available. Shall I book it?,12
+T278,session-T278,test-correction-02,H3-013,pipecat,confirm,browser,B1,1,1,-81.71,,912.01,958.89,1160.17,1160.47,,3982.82,Thursday at three PM is available. Shall I book it?,12
+T279,session-T279,test-correction-03,H3-014,pipecat,confirm,browser,B1,1,1,-39.96,,634.29,742.39,930.78,931.08,,1199.24,Which,8
+T279,session-T279,test-correction-03,H3-014,pipecat,confirm,browser,B1,2,2,-77.02,,1106.85,1199.92,1365.21,1365.51,,4395.94,Thursday at three PM is available. Confirm this slot?,11
+T280,session-T280,test-correction-03,H3-014,livekit,confirm,browser,B2,1,1,-19.85,,1081.56,1195.44,1385.2,1385.36,,,,8
+T280,session-T280,test-correction-03,H3-014,livekit,confirm,browser,B2,2,2,1.99,,634.91,700.65,871.21,871.3,,4145.73,Thursday at three PM is available. Shall I note it?,12
+T281,session-T281,test-short-03,H3-015,livekit,confirm,browser,B2,1,1,-439.68,,1007.75,1079.36,1298.32,1298.41,,4012.54,Appointment confirmed for Thursday at three PM.,8
+T282,session-T282,test-short-03,H3-015,pipecat,confirm,browser,B1,1,1,-239.55,,807.29,935.99,1129.11,1129.4,,4170.6,"Appointment set for Thursday at three PM. Confirm, please.",12
+T283,session-T283,test-simple-03,H3-016,pipecat,confirm,browser,B1,1,1,-32.95,,813.13,971.95,1273.07,1273.99,,2665.62,We close at five PM daily.,7
+T284,session-T284,test-simple-03,H3-016,livekit,confirm,browser,B2,1,1,-29.23,,1075.11,1134.99,1349.62,1349.81,,3314.73,We close at five PM daily.,7
+T285,session-T285,test-correction-01,H3-017,livekit,confirm,browser,B2,1,1,-162.17,,697.87,915.05,1103.56,1103.65,,,,12
+T285,session-T285,test-correction-01,H3-017,livekit,confirm,browser,B2,2,2,1.27,,905.76,1060.57,1225.34,1225.44,,4406.94,Thursday at three PM is available. Shall I book it?,12
+T286,session-T286,test-correction-01,H3-017,pipecat,confirm,browser,B1,1,1,-25.15,,,,,,,720.37,,0
+T286,session-T286,test-correction-01,H3-017,pipecat,confirm,browser,B1,2,2,-347.84,,,,,,240.03,,,0
+T286,session-T286,test-correction-01,H3-017,pipecat,confirm,browser,B1,3,2,-26.81,,643.71,720.43,912.26,912.57,,3711.07,Thursday at three PM is available. Shall I note it?,12
+T287,session-T287,test-pause-03,H3-018,pipecat,confirm,browser,B1,1,1,-34.07,,687.82,713.74,,,,715.39,,0
+T287,session-T287,test-pause-03,H3-018,pipecat,confirm,browser,B1,2,2,-33.72,,928.39,998.45,1165.16,1165.48,,4136.93,Thursday at three PM is available. Would you like it?,12
+T288,session-T288,test-pause-03,H3-018,livekit,confirm,browser,B2,1,1,-239.59,,588.98,706.51,914.12,914.27,,,,12
+T288,session-T288,test-pause-03,H3-018,livekit,confirm,browser,B2,2,2,5.58,,667.62,839.0,1002.22,1002.31,,4183.75,Thursday at three PM is available. Shall I book it?,12
+T289,session-T289,test-simple-02,H3-019,livekit,confirm,browser,B2,1,1,-3.64,,1086.21,1320.74,1814.39,1814.57,,4062.11,Office opens at nine AM daily.,7
+T290,session-T290,test-simple-02,H3-019,pipecat,confirm,browser,B1,1,1,-34.89,,619.22,719.31,990.53,992.67,,2588.21,Office opens at nine AM daily.,7
+T291,session-T291,test-short-01,H3-020,pipecat,confirm,browser,B1,1,1,-83.56,,982.35,1162.85,1368.72,1369.02,,3795.03,Which day and time would you prefer for the store appointment?,12
+T292,session-T292,test-short-01,H3-020,livekit,confirm,browser,B2,1,1,-398.99,,1384.95,1535.96,1719.01,1719.09,,4526.38,Appointment confirmed for Thursday at three PM.,8
+T293,session-T293,test-unclear-04,H3-021,livekit,confirm,browser,B2,1,1,-480.95,,811.65,931.82,1118.7,1118.88,,3238.8,Which day do you mean for that appointment?,9
+T294,session-T294,test-unclear-04,H3-021,pipecat,confirm,browser,B1,1,1,-166.43,,938.37,1068.94,1260.86,1261.17,,2537.26,Which day do you mean for the appointment?,9
+T295,session-T295,test-noise-03,H3-022,pipecat,confirm,browser,B1,1,1,-8.34,,583.61,737.46,989.44,990.7,,2288.2,We open at nine AM daily.,7
+T296,session-T296,test-noise-03,H3-022,livekit,confirm,browser,B2,1,1,-22.84,,1616.82,1736.07,1925.67,1926.07,,3766.19,We open at nine AM daily.,7
+T297,session-T297,test-noise-02,H3-023,livekit,confirm,browser,B2,1,1,-119.23,,1190.46,1284.97,1480.84,1481.05,,3727.81,Office closes at five PM daily.,7
+T298,session-T298,test-noise-02,H3-023,pipecat,confirm,browser,B1,1,1,-28.69,,1015.3,1103.94,1294.07,1294.39,,2966.51,Office closes at five PM daily.,7
+T299,session-T299,test-pause-04,H3-024,pipecat,confirm,browser,B1,1,1,-82.25,,1105.53,1170.88,1376.26,1376.56,,4254.59,Thursday at three PM is available. Shall I book it?,12
+T300,session-T300,test-pause-04,H3-024,livekit,confirm,browser,B2,1,1,-322.0,,559.44,741.47,931.48,931.58,,3895.04,Thursday at three PM is available for your appointment.,10
+T301,session-T301,test-short-02,H4-001,livekit,confirm,browser,B2,1,1,-240.55,,2120.62,2495.01,2675.2,2675.29,,5295.83,Which day or time do you prefer for the appointment?,11
+T302,session-T302,test-short-02,H4-001,pipecat,confirm,browser,B1,1,1,-80.6,,930.59,1023.52,1222.77,1223.21,,3441.05,Appointment confirmed for Thursday at three PM.,8
+T303,session-T303,test-simple-03,H4-002,pipecat,confirm,browser,B1,1,1,-39.88,,1178.39,1294.53,1538.6,1540.09,,2952.12,We close at five PM daily.,7
+T304,session-T304,test-simple-03,H4-002,livekit,confirm,browser,B2,1,1,-37.22,,724.47,860.58,1056.42,1056.73,,3021.99,We close at five PM daily.,7
+T305,session-T305,test-correction-01,H4-003,livekit,confirm,browser,B2,1,1,-1918.77,,,,,,320.48,,,0
+T305,session-T305,test-correction-01,H4-003,livekit,confirm,browser,B2,2,1,-479.4,,749.27,1045.11,1231.51,1231.6,,4755.96,Thursday at three PM is available. Confirm your booking?,11
+T306,session-T306,test-correction-01,H4-003,pipecat,confirm,browser,B1,1,1,-2720.73,,,,,,399.07,,,0
+T306,session-T306,test-correction-01,H4-003,pipecat,confirm,browser,B1,2,1,-80.72,,920.79,999.66,1191.82,1192.12,,4200.68,Thursday at three PM is available. Confirm this appointment?,11
+T307,session-T307,test-unclear-02,H4-004,pipecat,confirm,browser,B1,1,1,-156.56,,723.64,854.59,1087.89,1088.18,,2690.21,Is that time Thursday at three PM?,8
+T308,session-T308,test-unclear-02,H4-004,livekit,confirm,browser,B2,1,1,-241.33,,898.03,1047.93,1224.75,1224.99,,3097.73,Which day do you mean for that time?,9
+T309,session-T309,test-noise-01,H4-005,livekit,confirm,browser,B2,1,1,-717.58,,602.04,752.83,939.52,939.6,,4088.37,"Nine AM to five PM, Monday through Friday.",10
+T310,session-T310,test-noise-01,H4-005,pipecat,confirm,browser,B1,1,1,-79.25,,777.31,987.41,1178.41,1178.71,,3570.16,We are open nine AM to five PM daily.,10
+T311,session-T311,test-short-01,H4-006,pipecat,confirm,browser,B1,1,1,-79.54,,706.68,924.52,1120.14,1120.45,,3315.12,Appointment confirmed for Thursday at three PM.,8
+T312,session-T312,test-short-01,H4-006,livekit,confirm,browser,B2,1,1,-318.98,,725.7,891.62,1073.06,1073.15,,3942.7,Appointment confirmed for Thursday at three PM.,8
+T313,session-T313,test-pause-04,H4-007,livekit,confirm,browser,B2,1,1,-479.43,,740.17,882.61,1084.36,1084.45,,4451.97,Thursday at three PM is available. Shall I book it?,12
+T314,session-T314,test-pause-04,H4-007,pipecat,confirm,browser,B1,1,1,-80.96,,724.47,726.01,915.27,916.43,,3816.91,Thursday at three PM is available. Shall I book it?,12
+T315,session-T315,test-simple-02,H4-008,pipecat,confirm,browser,B1,1,1,-26.84,,912.44,1016.42,1216.27,1216.85,,2690.44,Office opens at nine AM daily.,7
+T316,session-T316,test-simple-02,H4-008,livekit,confirm,browser,B2,1,1,-15.71,,789.92,951.19,1168.96,1169.09,,3415.07,Office opens at nine AM daily.,7
+T317,session-T317,test-correction-04,H4-009,livekit,confirm,browser,B2,1,1,-157.74,,735.94,863.77,1056.83,1056.92,,4205.64,Thursday at three PM is available. Shall I book it?,12
+T318,session-T318,test-correction-04,H4-009,pipecat,confirm,browser,B1,1,1,-58.51,,599.51,715.94,911.32,911.62,,3652.51,Thursday at three PM is available. Shall I book?,11
+T319,session-T319,test-pause-03,H4-010,pipecat,confirm,browser,B1,1,1,-2.38,,,,,,,722.61,,0
+T319,session-T319,test-pause-03,H4-010,pipecat,confirm,browser,B1,2,2,-4.24,,1164.72,1237.28,1438.0,1438.66,,4316.7,Thursday at three PM is available. Would you like it?,12
+T320,session-T320,test-pause-03,H4-010,livekit,confirm,browser,B2,1,1,-398.74,,1018.79,1134.25,1394.13,1394.28,,,,12
+T320,session-T320,test-pause-03,H4-010,livekit,confirm,browser,B2,2,2,2.82,,720.37,759.29,931.79,932.03,,4174.66,Thursday at three PM is available. Shall I book it?,12
+T321,session-T321,test-noise-04,H4-011,livekit,confirm,browser,B2,1,1,-18.32,,859.61,970.04,1168.0,1168.14,,3569.26,We close the office at five PM daily.,9
+T322,session-T322,test-noise-04,H4-011,pipecat,confirm,browser,B1,1,1,-26.76,,954.23,1118.08,1302.07,1302.37,,3171.95,We close the office at five PM daily.,9
+T323,session-T323,test-noise-03,H4-012,pipecat,confirm,browser,B1,1,1,-17.96,,826.74,939.87,1140.15,1140.69,,2452.32,We open at nine AM daily.,7
+T324,session-T324,test-noise-03,H4-012,livekit,confirm,browser,B2,1,1,-27.11,,880.83,985.13,1196.36,1196.38,,3037.68,We open at nine AM daily.,7
+T325,session-T325,test-noise-02,H4-013,livekit,confirm,browser,B2,1,1,-38.29,,665.1,743.0,933.67,933.87,,3615.35,Office closes at five PM daily.,7
+T326,session-T326,test-noise-02,H4-013,pipecat,confirm,browser,B1,1,1,-36.17,,828.9,1019.13,1215.52,1216.2,,2896.82,Office closes at five PM daily.,7
+T327,session-T327,test-unclear-04,H4-014,pipecat,confirm,browser,B1,1,1,1.25,,789.94,921.55,1120.85,1121.16,,2515.44,Which day do you mean for that appointment?,9
+T328,session-T328,test-unclear-04,H4-014,livekit,confirm,browser,B2,1,1,-0.92,,1050.41,1167.64,1475.3,1475.38,,3597.17,Which day do you mean for the appointment?,9
+T329,session-T329,test-pause-01,H4-015,livekit,confirm,browser,B2,1,1,-336.48,,972.8,1102.78,1290.14,1290.22,,,,10
+T329,session-T329,test-pause-01,H4-015,livekit,confirm,browser,B2,2,2,1.35,,693.89,810.33,981.25,981.35,,4069.59,Thursday at three PM is available. Shall I book it?,12
+T330,session-T330,test-pause-01,H4-015,pipecat,confirm,browser,B1,1,1,-20.44,,,,,,,720.77,,0
+T330,session-T330,test-pause-01,H4-015,pipecat,confirm,browser,B1,2,2,-160.15,,1843.06,1977.29,2163.19,2163.49,,5018.22,Thursday at three PM is available. Shall I book it?,12
+T331,session-T331,test-correction-03,H4-016,pipecat,confirm,browser,B1,1,1,-197.23,,,,,,79.84,,,0
+T331,session-T331,test-correction-03,H4-016,pipecat,confirm,browser,B1,2,1,-31.42,,712.07,871.74,1056.7,1057.41,,1196.93,Which,8
+T331,session-T331,test-correction-03,H4-016,pipecat,confirm,browser,B1,3,2,-33.51,,574.82,648.63,810.22,810.56,,3817.17,Thursday at three PM is available. Confirm this slot?,11
+T332,session-T332,test-correction-03,H4-016,livekit,confirm,browser,B2,1,1,-8.39,,1451.74,1684.86,1874.25,1874.59,,,,8
+T332,session-T332,test-correction-03,H4-016,livekit,confirm,browser,B2,2,2,1.48,,711.63,881.86,1039.86,1039.96,,4470.21,Thursday at three PM is available. Shall I note it?,12
+T333,session-T333,test-short-03,H4-017,livekit,confirm,browser,B2,1,1,-479.14,,753.77,852.87,1030.75,1030.83,,4180.75,Appointment confirmed for Thursday at three PM.,8
+T334,session-T334,test-short-03,H4-017,pipecat,confirm,browser,B1,1,1,-238.07,,705.27,797.85,980.83,981.13,,3198.34,Appointment confirmed for Thursday at three PM.,8
+T335,session-T335,test-pause-02,H4-018,pipecat,confirm,browser,B1,1,1,-770.78,,,,,,121.89,,,0
+T335,session-T335,test-pause-02,H4-018,pipecat,confirm,browser,B1,2,1,-10.15,,845.98,1033.15,1219.38,1219.68,,3703.49,Thursday at three PM is available for your appointment.,10
+T336,session-T336,test-pause-02,H4-018,livekit,confirm,browser,B2,1,1,-793.05,,613.53,795.17,983.98,984.11,,4320.24,Thursday at three PM is available for your appointment.,10
+T337,session-T337,test-unclear-01,H4-019,livekit,confirm,browser,B2,1,1,-558.61,,629.73,764.95,961.7,961.88,,4112.75,Thursday at three PM is available. Shall I book?,11
+T338,session-T338,test-unclear-01,H4-019,pipecat,confirm,browser,B1,1,1,-238.91,,941.27,1023.38,1245.3,1245.6,,3763.89,Thursday at three PM is available. Shall I book?,11
+T339,session-T339,test-simple-04,H4-020,pipecat,confirm,browser,B1,1,1,-27.33,,1048.77,1149.18,1331.97,1332.28,,2935.05,We start at nine AM every morning.,8
+T340,session-T340,test-simple-04,H4-020,livekit,confirm,browser,B2,1,1,-15.58,,530.98,678.12,872.76,872.9,,3181.39,We start at nine AM every weekday.,8
+T341,session-T341,test-unclear-03,H4-021,livekit,confirm,browser,B2,1,1,-41.44,,794.74,949.78,1132.61,1132.7,,3439.75,Which day and time do you mean exactly?,9
+T342,session-T342,test-unclear-03,H4-021,pipecat,confirm,browser,B1,1,1,-35.49,,1287.69,1419.21,1604.43,1605.46,,3191.74,Which day and time do you mean exactly?,9
+T343,session-T343,test-correction-02,H4-022,pipecat,confirm,browser,B1,1,1,-239.61,,1180.65,1263.3,1452.48,1452.97,,4391.15,Thursday at three PM is available. Confirm this appointment?,11
+T344,session-T344,test-correction-02,H4-022,livekit,confirm,browser,B2,1,1,-3478.93,,,,,,318.97,,,0
+T344,session-T344,test-correction-02,H4-022,livekit,confirm,browser,B2,2,1,-519.58,,1016.12,1123.59,1318.83,1318.93,,4561.73,Thursday at three PM is available. Shall I note it?,12
+T345,session-T345,test-simple-01,H4-023,livekit,confirm,browser,B2,1,1,-113.73,,640.84,771.13,965.94,966.14,,2931.4,We close at five PM daily.,7
+T346,session-T346,test-simple-01,H4-023,pipecat,confirm,browser,B1,1,1,-87.17,,789.21,897.54,1102.58,1103.16,,2587.79,We close at five PM daily.,7
+T347,session-T347,test-short-04,H4-024,pipecat,confirm,browser,B1,1,1,-80.51,,887.82,1104.39,1296.91,1297.78,,3561.22,Appointment confirmed for Thursday at three PM.,8
+T348,session-T348,test-short-04,H4-024,livekit,confirm,browser,B2,1,1,-79.93,,1359.36,1514.51,1721.91,1722.26,,4342.62,Appointment noted for Thursday at three PM.,8
+T349,session-T349,test-noise-01,H5-001,pipecat,confirm,browser,B1,1,1,-37.39,,832.1,967.27,1163.89,1164.55,,3427.06,"Nine AM to five PM, Monday through Friday.",10
+T350,session-T350,test-noise-01,H5-001,livekit,confirm,browser,B2,1,1,-78.25,,640.91,752.1,943.04,943.22,,4123.83,"Nine AM to five PM, Monday through Friday.",10
+T351,session-T351,test-unclear-04,H5-002,livekit,confirm,browser,B2,1,1,-169.73,,814.05,1010.12,1213.82,1213.99,,3273.54,Which day do you mean for that appointment?,9
+T352,session-T352,test-unclear-04,H5-002,pipecat,confirm,browser,B1,1,1,-81.2,,1003.02,1270.53,1490.32,1490.66,,2918.22,Which day do you mean for that appointment?,9
+T353,session-T353,test-simple-04,H5-003,pipecat,confirm,browser,B1,1,1,-79.87,,632.49,750.37,946.5,946.8,,2677.09,We start at nine AM every weekday.,8
+T354,session-T354,test-simple-04,H5-003,livekit,confirm,browser,B2,1,1,-27.0,,1066.71,1190.78,1377.86,1378.06,,3716.3,We start at nine AM every morning.,8
+T355,session-T355,test-noise-04,H5-004,livekit,confirm,browser,B2,1,1,-15.02,,896.29,988.92,1171.9,1172.1,,3574.65,We close the office at five PM daily.,9
+T356,session-T356,test-noise-04,H5-004,pipecat,confirm,browser,B1,1,1,-23.15,,833.75,944.76,1374.6,1374.91,,3232.47,We close the office at five PM daily.,9
+T357,session-T357,test-simple-03,H5-005,pipecat,confirm,browser,B1,1,1,-8.79,,876.28,981.52,1186.96,1187.52,,2545.3,We close at five PM daily.,7
+T358,session-T358,test-simple-03,H5-005,livekit,confirm,browser,B2,1,1,-13.01,,596.64,711.88,977.37,977.57,,3005.83,We close at five PM daily.,7
+T359,session-T359,test-pause-01,H5-006,livekit,confirm,browser,B2,1,1,-239.53,,646.71,786.39,970.38,970.46,,,,10
+T359,session-T359,test-pause-01,H5-006,livekit,confirm,browser,B2,2,2,1.62,,628.28,697.3,869.31,869.45,,4143.69,Thursday at three PM is available. Shall I book it?,12
+T360,session-T360,test-pause-01,H5-006,pipecat,confirm,browser,B1,1,1,-23.13,,,,,,,721.93,,0
+T360,session-T360,test-pause-01,H5-006,pipecat,confirm,browser,B1,2,2,-83.68,,881.24,948.78,1123.93,1124.58,,4106.36,Thursday at three PM is available. Confirm this appointment?,11
+T361,session-T361,test-simple-02,H5-007,pipecat,confirm,browser,B1,1,1,-35.79,,895.84,1005.3,1210.75,1211.37,,2786.91,Office opens at nine AM daily.,7
+T362,session-T362,test-simple-02,H5-007,livekit,confirm,browser,B2,1,1,-1.41,,684.03,791.53,1051.04,1051.17,,3266.63,Office opens at nine AM daily.,7
+T363,session-T363,test-noise-02,H5-008,livekit,confirm,browser,B2,1,1,-211.14,,731.51,853.95,1073.92,1074.07,,3318.72,Office closes at five PM daily.,7
+T364,session-T364,test-noise-02,H5-008,pipecat,confirm,browser,B1,1,1,-30.5,,879.16,1026.82,1220.53,1220.84,,2973.14,Office closes at five PM daily.,7
+T365,session-T365,test-unclear-02,H5-009,pipecat,confirm,browser,B1,1,1,-23.76,,927.16,1058.12,1246.21,1246.51,,2652.23,"Which day do you mean by ""that time""?",10
+T366,session-T366,test-unclear-02,H5-009,livekit,confirm,browser,B2,1,1,-199.84,,894.53,1080.12,1280.51,1280.59,,3215.38,Which day do you mean for that time?,9
+T367,session-T367,test-unclear-01,H5-010,livekit,confirm,browser,B2,1,1,-478.69,,622.31,713.1,901.81,902.08,,4144.45,Thursday at three PM is available. Shall I book?,11
+T368,session-T368,test-unclear-01,H5-010,pipecat,confirm,browser,B1,1,1,-80.11,,692.38,829.83,1019.36,1019.81,,3528.69,Thursday at three PM is available. Shall I book?,11
+T369,session-T369,test-pause-04,H5-011,pipecat,confirm,browser,B1,1,1,-80.21,,914.34,1055.04,1236.91,1237.22,,3617.09,Thursday at three PM is available for your appointment.,10
+T370,session-T370,test-pause-04,H5-011,livekit,confirm,browser,B2,1,1,-77.03,,969.65,1125.22,1339.92,1340.06,,4708.13,Thursday at three PM is available for your appointment.,10
+T371,session-T371,test-short-04,H5-012,livekit,confirm,browser,B2,1,1,-238.79,,1081.23,1195.09,1400.06,1400.15,,4081.44,Appointment noted for Thursday at three PM.,8
+T372,session-T372,test-short-04,H5-012,pipecat,confirm,browser,B1,1,1,-25.22,,893.61,1035.7,1233.01,1233.32,,3474.05,Appointment confirmed for Thursday at three PM.,8
+T373,session-T373,test-simple-01,H5-013,pipecat,confirm,browser,B1,1,1,-29.48,,1019.35,1101.33,1325.04,1326.09,,2984.02,Closing time is five PM daily.,7
+T374,session-T374,test-simple-01,H5-013,livekit,confirm,browser,B2,1,1,-477.1,,1323.05,1403.79,1677.69,1677.84,,3985.49,Closing time is five PM daily.,7
+T375,session-T375,test-short-03,H5-014,livekit,confirm,browser,B2,1,1,-240.28,,1223.37,1316.99,1523.83,1523.98,,5296.51,"Appointment set for Thursday at three PM. Confirm, please.",12
+T376,session-T376,test-short-03,H5-014,pipecat,confirm,browser,B1,1,1,-78.61,,598.6,698.83,882.28,882.61,,3018.93,Appointment confirmed for Thursday at three PM.,8
+T377,session-T377,test-unclear-03,H5-015,pipecat,confirm,browser,B1,1,1,-32.31,,698.26,843.3,1066.76,1067.05,,2658.59,Which day and time do you mean exactly?,9
+T378,session-T378,test-unclear-03,H5-015,livekit,confirm,browser,B2,1,1,-21.2,,756.62,878.2,1056.77,1056.85,,3394.99,Which day and time do you mean exactly?,9
+T379,session-T379,test-correction-04,H5-016,livekit,confirm,browser,B2,1,1,-240.78,,627.71,747.47,927.64,927.72,,4201.57,Thursday at three PM is available. Shall I note it?,12
+T380,session-T380,test-correction-04,H5-016,pipecat,confirm,browser,B1,1,1,-167.21,,776.31,937.49,1127.85,1128.15,,3694.68,Thursday at three PM is available. Shall I book?,11
+T381,session-T381,test-short-02,H5-017,pipecat,confirm,browser,B1,1,1,-177.23,,933.91,1085.58,1286.02,1287.29,,3573.1,Appointment confirmed for Thursday at three PM.,8
+T382,session-T382,test-short-02,H5-017,livekit,confirm,browser,B2,1,1,-15.28,,992.42,1136.79,1317.37,1317.52,,3998.8,Which day or time do you prefer for the appointment?,11
+T383,session-T383,test-correction-02,H5-018,livekit,confirm,browser,B2,1,1,-759.49,,650.35,773.33,955.16,955.24,,4135.42,Thursday at three PM is available. Shall I book it?,12
+T384,session-T384,test-correction-02,H5-018,pipecat,confirm,browser,B1,1,1,-238.34,,1119.57,1199.85,1423.79,1424.09,,4233.72,Thursday at three PM is available. Shall I book it?,12
+T385,session-T385,test-noise-03,H5-019,pipecat,confirm,browser,B1,1,1,-32.08,,920.85,1023.98,1256.61,1257.47,,2510.78,We open at nine AM daily.,7
+T386,session-T386,test-noise-03,H5-019,livekit,confirm,browser,B2,1,1,-5.88,,557.6,639.54,882.85,883.48,,2724.8,We open at nine AM daily.,7
+T387,session-T387,test-pause-03,H5-020,livekit,confirm,browser,B2,1,1,-237.74,,1010.51,1115.91,1319.89,1320.04,,,,12
+T387,session-T387,test-pause-03,H5-020,livekit,confirm,browser,B2,2,2,1.23,,585.75,684.26,843.67,843.99,,4024.76,Thursday at three PM is available. Shall I book it?,12
+T388,session-T388,test-pause-03,H5-020,pipecat,confirm,browser,B1,1,1,-31.24,,,,,,,961.18,,0
+T388,session-T388,test-pause-03,H5-020,pipecat,confirm,browser,B1,2,2,-33.46,,645.65,722.95,898.37,898.68,,3720.36,Thursday at three PM is available. Would you like it?,12
+T389,session-T389,test-pause-02,H5-021,pipecat,confirm,browser,B1,1,1,-800.61,,,,,,399.75,,,0
+T389,session-T389,test-pause-02,H5-021,pipecat,confirm,browser,B1,2,1,-240.58,,921.61,1031.7,1245.04,1245.34,,3763.43,Thursday at three PM is available for your appointment.,10
+T390,session-T390,test-pause-02,H5-021,livekit,confirm,browser,B2,1,1,-30.61,,586.05,927.57,1134.02,1134.25,,4190.64,Thursday at three PM is available for your appointment.,10
+T391,session-T391,test-correction-03,H5-022,livekit,confirm,browser,B2,1,1,-1.37,,623.66,744.93,926.99,927.08,,,,8
+T391,session-T391,test-correction-03,H5-022,livekit,confirm,browser,B2,2,2,5.14,,786.64,921.91,1081.34,1081.52,,4262.9,Thursday at three PM is available. Shall I book it?,12
+T392,session-T392,test-correction-03,H5-022,pipecat,confirm,browser,B1,1,1,-34.16,,644.44,742.21,930.43,931.23,,1202.91,Which,8
+T392,session-T392,test-correction-03,H5-022,pipecat,confirm,browser,B1,2,2,-243.31,,566.52,692.66,866.86,867.26,,3687.92,Thursday at three PM is available. Confirm appointment?,10
+T393,session-T393,test-short-01,H5-023,pipecat,confirm,browser,B1,1,1,-10.32,,1036.97,1240.27,1424.99,1425.29,,3712.03,Appointment confirmed for Thursday at three PM.,8
+T394,session-T394,test-short-01,H5-023,livekit,confirm,browser,B2,1,1,-239.99,,831.31,929.08,1135.42,1135.52,,4004.17,Appointment confirmed for Thursday at three PM.,8
+T395,session-T395,test-correction-01,H5-024,livekit,confirm,browser,B2,1,1,-2999.75,,,,,,199.46,,,0
+T395,session-T395,test-correction-01,H5-024,livekit,confirm,browser,B2,2,1,-2669.29,,,,,,108.87,,,0
+T395,session-T395,test-correction-01,H5-024,livekit,confirm,browser,B2,3,1,-360.53,,805.09,1034.05,1215.07,1215.17,,4365.65,Thursday at three PM is available for your appointment.,10
+T396,session-T396,test-correction-01,H5-024,pipecat,confirm,browser,B1,1,1,-80.11,,,,,,,564.2,,0
+T396,session-T396,test-correction-01,H5-024,pipecat,confirm,browser,B1,2,2,-27.12,,739.6,825.16,1017.0,1017.66,,3849.53,Thursday at three PM is available. Shall I book it?,12
+T001,session-T001,dev-short-01,S1-001,pipecat,screen,browser,C1,1,1,0.44,,1223.89,1359.91,1562.39,1562.71,,3754.24,Appointment confirmed for Thursday at three PM.,8
+T002,session-T002,dev-short-01,S1-001,livekit,screen,browser,C1,1,1,1.77,,1198.9,1346.09,1558.13,1558.29,,4333.42,Appointment confirmed for Thursday at three PM.,8
+T003,session-T003,dev-unclear-01,S1-002,livekit,screen,browser,B2,1,1,-171.85,,649.43,808.07,1000.16,1000.31,,3432.64,"Which day or time do you mean by ""then""?",11
+T004,session-T004,dev-unclear-01,S1-002,pipecat,screen,browser,B2,1,1,-776.5,,1120.7,1296.36,1488.15,1488.89,,3391.95,"Which day or time do you mean by ""then""?",11
+T005,session-T005,dev-short-01,S1-003,pipecat,screen,browser,A,1,1,0.69,,819.33,1002.38,1300.58,1301.0,,4736.53,Appointment tentatively set for Thursday at three PM. Confirm?,12
+T006,session-T006,dev-short-01,S1-003,livekit,screen,browser,A,1,1,1.47,,1036.96,1175.14,1364.74,1364.9,,3766.03,Your appointment is Thursday at three PM.,8
+T007,session-T007,dev-unclear-01,S1-004,livekit,screen,browser,A,1,1,1.87,,1030.11,1158.85,1350.75,1350.88,,3752.26,"Which day or time do you mean by ""then""?",11
+T008,session-T008,dev-unclear-01,S1-004,pipecat,screen,browser,A,1,1,0.66,,958.69,1035.48,1497.06,1497.81,,3191.58,"Which day or time do you mean by ""then""?",11
+T009,session-T009,dev-pause-01,S1-005,pipecat,screen,browser,B2,1,1,-7.7,,814.86,823.66,1016.17,1016.56,,2338.81,Which day and time would you prefer?,8
+T009,session-T009,dev-pause-01,S1-005,pipecat,screen,browser,B2,2,2,-18.77,,700.71,794.53,1015.16,1015.9,,4056.53,Thursday at three PM is available. Confirm this slot?,11
+T010,session-T010,dev-pause-01,S1-005,livekit,screen,browser,B2,1,1,-338.36,,979.71,1385.08,1583.35,1583.48,,,,11
+T010,session-T010,dev-pause-01,S1-005,livekit,screen,browser,B2,2,2,3.74,,708.37,793.48,1038.84,1039.07,,4281.33,Thursday at three PM is available. Shall I note it?,12
+T011,session-T011,dev-correction-01,S1-006,livekit,screen,browser,A,1,1,2.44,,695.27,717.7,912.0,912.14,,4341.4,Thursday at three PM is available. Shall I book it?,12
+T012,session-T012,dev-correction-01,S1-006,pipecat,screen,browser,A,1,1,0.46,,988.16,1063.81,1263.68,1264.0,,3979.73,Thursday at three PM is available. Shall I book it?,12
+T013,session-T013,dev-noise-01,S1-007,pipecat,screen,browser,B1,1,1,0.4,,822.72,1086.26,1346.99,1347.74,,2611.26,We open at nine AM daily.,7
+T014,session-T014,dev-noise-01,S1-007,livekit,screen,browser,B1,1,1,-28.19,,967.35,1101.83,1340.16,1340.32,,4053.36,"We open at nine AM, Monday through Friday.",10
+T015,session-T015,dev-noise-02,S1-008,livekit,screen,browser,C2,1,1,1.56,,922.84,1257.83,1462.01,1462.28,,3520.48,We close at five PM daily.,7
+T016,session-T016,dev-noise-02,S1-008,pipecat,screen,browser,C2,1,1,0.59,,1332.56,2170.48,2375.13,2376.41,,3778.91,We close at five PM daily.,7
+T017,session-T017,dev-simple-02,S1-009,pipecat,screen,browser,C1,1,1,0.71,,855.51,1000.01,1188.29,1189.05,,3126.46,Which day and time do you prefer for your appointment?,11
+T018,session-T018,dev-simple-02,S1-009,livekit,screen,browser,C1,1,1,2.56,,1210.73,1378.09,1569.58,1569.75,,4492.48,"We open at nine AM daily, Monday through Friday.",11
+T019,session-T019,dev-correction-01,S1-010,livekit,screen,browser,C1,1,1,1.71,,1043.74,1776.83,1983.55,1983.83,,,,8
+T019,session-T019,dev-correction-01,S1-010,livekit,screen,browser,C1,2,2,1.64,,903.91,999.76,1264.68,1264.87,,4538.51,Thursday at three PM is available. Shall I book it?,12
+T020,session-T020,dev-correction-01,S1-010,pipecat,screen,browser,C1,1,1,0.83,,771.17,795.17,989.73,990.48,,1142.44,Only,10
+T020,session-T020,dev-correction-01,S1-010,pipecat,screen,browser,C1,2,2,0.51,,856.42,874.04,1058.21,1058.99,,4145.98,Thursday at three PM is available. Confirm this appointment?,11
+T021,session-T021,dev-unclear-02,S1-011,pipecat,screen,browser,B1,1,1,-10.81,,848.11,854.52,1041.11,1041.42,,2934.59,Does Thursday at three PM work for you?,9
+T022,session-T022,dev-unclear-02,S1-011,livekit,screen,browser,B1,1,1,-1.26,,703.94,751.23,936.99,937.2,,3151.4,Which day do you mean for three PM?,9
+T023,session-T023,dev-short-02,S1-012,livekit,screen,browser,C2,1,1,1.16,,969.7,989.09,1178.72,1178.86,,4079.06,Appointment confirmed for Thursday at three PM.,8
+T024,session-T024,dev-short-02,S1-012,pipecat,screen,browser,C2,1,1,0.61,,901.67,936.3,1236.72,1237.48,,2976.92,Your appointment is Thursday at three PM.,8
+T025,session-T025,dev-correction-02,S1-013,pipecat,screen,browser,A,1,1,0.63,,,,,,,720.76,,0
+T025,session-T025,dev-correction-02,S1-013,pipecat,screen,browser,A,2,2,0.67,,1254.99,1266.49,1446.43,1447.02,,4417.6,Thursday at three PM is available. Confirm this appointment?,11
+T026,session-T026,dev-correction-02,S1-013,livekit,screen,browser,A,1,1,1.28,,988.73,1166.61,1359.05,1359.24,,4819.65,Thursday at three PM is available. Confirm your booking?,11
+T027,session-T027,dev-simple-02,S1-014,livekit,screen,browser,B1,1,1,-18.91,,1069.33,1198.94,1398.91,1399.17,,3706.18,We open at nine AM every weekday.,8
+T028,session-T028,dev-simple-02,S1-014,pipecat,screen,browser,B1,1,1,0.76,,928.85,1042.49,1237.52,1237.95,,2747.34,We open at nine AM every weekday.,8
+T029,session-T029,dev-noise-02,S1-015,pipecat,screen,browser,C1,1,1,0.43,,982.05,993.96,1302.49,1303.31,,2835.67,We close at five PM daily.,7
+T030,session-T030,dev-noise-02,S1-015,livekit,screen,browser,C1,1,1,2.02,,1176.97,1213.22,1501.67,1502.48,,3467.73,We close at five PM daily.,7
+T031,session-T031,dev-simple-02,S1-016,livekit,screen,browser,C2,1,1,1.23,,575.5,1306.26,1495.52,1495.79,,3710.05,We open at nine AM every weekday.,8
+T032,session-T032,dev-simple-02,S1-016,pipecat,screen,browser,C2,1,1,0.62,,698.2,778.67,1749.08,1749.58,,3350.93,We open at nine AM every weekday.,8
+T033,session-T033,dev-unclear-02,S1-017,pipecat,screen,browser,C1,1,1,0.53,,879.86,973.93,1200.48,1200.82,,3185.11,Does Thursday at three PM work for you?,9
+T034,session-T034,dev-unclear-02,S1-017,livekit,screen,browser,C1,1,1,1.71,,,,,,251.15,,,0
+T036,session-T036,dev-pause-02,S1-018,pipecat,screen,browser,C2,1,1,0.69,,879.61,1048.11,1247.42,1248.2,,3695.07,Thursday at three PM is available for your appointment.,10
+T037,session-T037,dev-correction-02,S1-019,pipecat,screen,browser,B2,1,1,-3040.62,,,,,,559.83,,,0
+T037,session-T037,dev-correction-02,S1-019,pipecat,screen,browser,B2,2,1,-399.23,,1200.72,1205.75,1408.91,1409.24,,4330.2,Thursday at three PM is available. Shall I book it?,12
+T038,session-T038,dev-correction-02,S1-019,livekit,screen,browser,B2,1,1,-2958.55,,,,,,158.56,,,0
+T038,session-T038,dev-correction-02,S1-019,livekit,screen,browser,B2,2,1,-2534.02,,,,,,215.08,,,0
+T038,session-T038,dev-correction-02,S1-019,livekit,screen,browser,B2,3,1,-399.83,,919.21,1015.81,1203.39,1203.58,,4446.59,Thursday at three PM is available. Shall I book it?,12
+T039,session-T039,dev-unclear-01,S1-020,livekit,screen,browser,C2,1,1,1.82,,1081.41,1525.96,1714.41,1714.57,,4053.94,"Which day or time do you mean by ""then""?",11
+T040,session-T040,dev-unclear-01,S1-020,pipecat,screen,browser,C2,1,1,0.8,,952.65,1186.66,1669.56,1670.32,,3397.33,"Which day or time do you mean by ""then""?",11
+T041,session-T041,dev-pause-02,S1-021,pipecat,screen,browser,B2,1,1,-367.12,,,,,,197.11,,,0
+T041,session-T041,dev-pause-02,S1-021,pipecat,screen,browser,B2,2,1,0.38,,1014.82,1070.38,,,,1071.26,,0
+T041,session-T041,dev-pause-02,S1-021,pipecat,screen,browser,B2,3,2,-80.42,,1017.55,1090.51,1278.07,1278.39,,4145.77,Thursday at three PM is available. Would you like it?,12
+T042,session-T042,dev-pause-02,S1-021,livekit,screen,browser,B2,1,1,-559.5,,810.75,849.24,1039.97,1040.13,,,,10
+T042,session-T042,dev-pause-02,S1-021,livekit,screen,browser,B2,2,2,2.92,,701.96,821.44,989.08,989.3,,3862.97,Appointment confirmed for Thursday at three PM.,8
+T043,session-T043,dev-short-01,S1-022,livekit,screen,browser,C2,1,1,1.67,,710.72,878.07,1069.85,1070.02,,3845.7,Appointment confirmed for Thursday at three PM.,8
+T044,session-T044,dev-short-01,S1-022,pipecat,screen,browser,C2,1,1,0.45,,827.37,972.52,1181.14,1181.57,,2956.8,Your appointment is Thursday at three PM.,8
+T045,session-T045,dev-pause-02,S1-023,pipecat,screen,browser,B1,1,1,-269.0,,1055.97,1182.83,,,,1226.08,,10
+T045,session-T045,dev-pause-02,S1-023,pipecat,screen,browser,B1,2,2,0.74,,646.96,728.59,951.82,952.6,,3830.55,Thursday at three PM is available. Shall I book it?,12
+T046,session-T046,dev-pause-02,S1-023,livekit,screen,browser,B1,1,1,-781.69,,1188.92,1297.09,1489.6,1489.73,,,,10
+T046,session-T046,dev-pause-02,S1-023,livekit,screen,browser,B1,2,2,3.26,,1161.22,1163.4,1328.18,1329.1,,4978.11,Thursday at three PM is available. Confirm this appointment?,11
+T047,session-T047,dev-simple-01,S1-024,livekit,screen,browser,B1,1,1,-29.66,,603.52,696.31,944.19,944.21,,2815.78,We close at five PM daily.,7
+T048,session-T048,dev-simple-01,S1-024,pipecat,screen,browser,B1,1,1,0.85,,739.75,860.04,1101.19,1101.83,,2551.47,We close at five PM daily.,7
+T049,session-T049,dev-correction-02,S1-025,pipecat,screen,browser,C1,1,1,0.49,,,,,,,1147.48,,0
+T049,session-T049,dev-correction-02,S1-025,pipecat,screen,browser,C1,2,2,0.66,,953.85,1002.42,1203.63,1203.95,,4001.57,Thursday at three PM is available. Shall I book it?,12
+T050,session-T050,dev-correction-02,S1-025,livekit,screen,browser,C1,1,1,1.76,,816.66,979.01,1178.57,1178.89,,,,8
+T050,session-T050,dev-correction-02,S1-025,livekit,screen,browser,C1,2,2,3.15,,517.05,614.82,793.8,793.95,,4129.46,Thursday at three PM is available. Shall I book it?,12
+T051,session-T051,dev-unclear-01,S1-026,livekit,screen,browser,B1,1,1,-1.2,,578.5,682.1,871.96,872.1,,3367.12,"Which day or time do you mean by ""then""?",11
+T052,session-T052,dev-unclear-01,S1-026,pipecat,screen,browser,B1,1,1,0.39,,635.02,805.8,1282.56,1282.92,,3162.31,"Which day or time do you mean by ""then""?",11
+T053,session-T053,dev-noise-02,S1-027,pipecat,screen,browser,A,1,1,0.46,,528.86,861.55,1085.52,1086.14,,2490.78,We close at five PM daily.,7
+T054,session-T054,dev-noise-02,S1-027,livekit,screen,browser,A,1,1,2.44,,559.61,871.37,1082.16,1082.39,,2953.83,We close at five PM daily.,7
+T055,session-T055,dev-unclear-02,S1-028,livekit,screen,browser,C2,1,1,1.43,,1017.38,1146.12,1626.28,1626.44,,3778.3,Which day do you mean for three PM?,9
+T056,session-T056,dev-unclear-02,S1-028,pipecat,screen,browser,C2,1,1,0.83,,912.14,1024.19,1219.4,1219.7,,2648.03,Which day do you mean for three PM?,9
+T057,session-T057,dev-noise-02,S1-029,pipecat,screen,browser,B2,1,1,0.45,,660.69,758.34,1224.23,1224.92,,2616.44,We close at five PM daily.,7
+T058,session-T058,dev-noise-02,S1-029,livekit,screen,browser,B2,1,1,-10.29,,1062.54,1332.11,1549.07,1549.1,,3483.2,We close at five PM daily.,7
+T059,session-T059,dev-noise-01,S1-030,livekit,screen,browser,C2,1,1,3.25,,614.25,855.95,1084.15,1084.47,,2924.07,We open at nine AM daily.,7
+T060,session-T060,dev-noise-01,S1-030,pipecat,screen,browser,C2,1,1,0.49,,1027.97,1051.7,1258.01,1258.65,,2522.71,We open at nine AM daily.,7
+T061,session-T061,dev-unclear-02,S1-031,pipecat,screen,browser,A,1,1,0.46,,1067.31,1176.35,1548.53,1549.31,,3138.32,Which day do you mean for three PM?,9
+T062,session-T062,dev-unclear-02,S1-031,livekit,screen,browser,A,1,1,1.88,,878.1,999.72,1219.38,1219.52,,3370.72,Which day do you mean for three PM?,9
+T063,session-T063,dev-noise-01,S1-032,livekit,screen,browser,B2,1,1,-163.76,,709.3,793.9,990.76,991.11,,2924.39,We open at nine AM daily.,7
+T064,session-T064,dev-noise-01,S1-032,pipecat,screen,browser,B2,1,1,-26.28,,1387.24,1462.71,1666.92,1667.62,,2966.23,We open at nine AM daily.,7
+T065,session-T065,dev-short-01,S1-033,pipecat,screen,browser,B2,1,1,-416.55,,691.65,850.31,1039.39,1039.73,,2734.23,Your appointment is Thursday at three PM.,8
+T066,session-T066,dev-short-01,S1-033,livekit,screen,browser,B2,1,1,-480.2,,810.71,865.58,1058.07,1058.26,,3553.11,Your appointment is Thursday at three PM.,8
+T067,session-T067,dev-correction-02,S1-034,livekit,screen,browser,C2,1,1,1.43,,1180.66,1469.17,1915.45,1915.6,,5158.7,Thursday at three PM is available. Shall I note it?,12
+T068,session-T068,dev-correction-02,S1-034,pipecat,screen,browser,C2,1,1,0.84,,1094.94,1160.86,1356.15,1356.46,,4281.45,Thursday at three PM is available. Shall I book it?,12
+T069,session-T069,dev-short-02,S1-035,pipecat,screen,browser,B1,1,1,-12.7,,784.6,945.1,1143.34,1143.76,,2965.79,Your appointment is Thursday at three PM.,8
+T070,session-T070,dev-short-02,S1-035,livekit,screen,browser,B1,1,1,-467.17,,718.69,965.2,1158.98,1159.14,,3591.19,Your appointment is Thursday at three PM.,8
+T071,session-T071,dev-simple-01,S1-036,livekit,screen,browser,A,1,1,3.57,,674.14,1015.47,1257.75,1257.79,,3192.22,We close at five PM daily.,7
+T072,session-T072,dev-simple-01,S1-036,pipecat,screen,browser,A,1,1,0.4,,939.82,1043.46,1236.38,1237.54,,2535.15,We close at five PM daily.,7
+T073,session-T073,dev-pause-02,S1-037,pipecat,screen,browser,C1,1,1,0.66,,984.02,1194.46,,,,1480.1,,10
+T073,session-T073,dev-pause-02,S1-037,pipecat,screen,browser,C1,2,2,0.38,,791.73,849.37,1016.2,1016.52,,4000.47,Thursday at three PM is available. Would you like it?,12
+T074,session-T074,dev-pause-02,S1-037,livekit,screen,browser,C1,1,1,1.77,,929.18,1135.36,1316.82,1316.94,,,,10
+T075,session-T075,dev-noise-02,S1-038,livekit,screen,browser,B1,1,1,-15.19,,582.14,672.99,936.52,936.79,,2963.97,We close at five PM daily.,7
+T076,session-T076,dev-noise-02,S1-038,pipecat,screen,browser,B1,1,1,0.39,,662.74,777.13,1007.98,1008.61,,2365.26,We close at five PM daily.,7
+T077,session-T077,dev-simple-02,S1-039,pipecat,screen,browser,B2,1,1,-22.15,,1323.92,1437.68,1630.59,1631.39,,3569.96,"We open at nine AM, Monday through Friday.",10
+T078,session-T078,dev-simple-02,S1-039,livekit,screen,browser,B2,1,1,-245.97,,,,,,158.28,,,0
+T078,session-T078,dev-simple-02,S1-039,livekit,screen,browser,B2,2,1,-7.03,,939.05,1038.44,1480.37,1480.64,,3787.98,We open at nine AM every weekday.,8
+T079,session-T079,dev-short-02,S1-040,livekit,screen,browser,A,1,1,1.79,,898.21,1060.29,1266.08,1266.22,,3979.22,Appointment confirmed for Thursday at three PM.,8
+T080,session-T080,dev-short-02,S1-040,pipecat,screen,browser,A,1,1,0.38,,912.59,1006.96,1200.19,1200.54,,2988.49,Your appointment is Thursday at three PM.,8
+T081,session-T081,dev-unclear-01,S1-041,pipecat,screen,browser,C1,1,1,0.6,,795.02,929.02,1110.72,1111.48,,2747.3,"Which day or time do you mean by ""then""?",11
+T082,session-T082,dev-unclear-01,S1-041,livekit,screen,browser,C1,1,1,2.28,,832.01,906.4,1362.98,1363.12,,3140.83,"Which day do you mean by ""then""?",9
+T083,session-T083,dev-short-02,S1-042,livekit,screen,browser,B2,1,1,-178.23,,1111.37,1244.87,1459.67,1459.9,,3892.09,Your appointment is Thursday at three PM.,8
+T084,session-T084,dev-short-02,S1-042,pipecat,screen,browser,B2,1,1,-320.22,,841.99,1072.68,1257.93,1258.32,,3532.79,Appointment confirmed for Thursday at three PM.,8
+T085,session-T085,dev-correction-01,S1-043,pipecat,screen,browser,C2,1,1,0.79,,860.54,980.42,1170.06,1170.84,,3990.03,Thursday at three PM is available. Shall I book it?,12
+T086,session-T086,dev-correction-01,S1-043,livekit,screen,browser,C2,1,1,1.79,,985.92,1088.93,1286.1,1286.34,,4373.4,Thursday at three PM is available. Shall I book it?,12
+T087,session-T087,dev-correction-01,S1-044,livekit,screen,browser,B2,1,1,-3585.13,,,,,,843.18,,,0
+T087,session-T087,dev-correction-01,S1-044,livekit,screen,browser,B2,2,1,-464.8,,607.33,712.96,904.18,904.43,,4147.22,Thursday at three PM is available. Shall I book it?,12
+T088,session-T088,dev-correction-01,S1-044,pipecat,screen,browser,B2,1,1,-3339.78,,,,,,99.08,,,0
+T088,session-T088,dev-correction-01,S1-044,pipecat,screen,browser,B2,2,1,-3201.28,,,,,,640.73,,,0
+T088,session-T088,dev-correction-01,S1-044,pipecat,screen,browser,B2,3,1,-200.21,,1774.99,1883.47,2087.04,2087.81,,4862.34,Thursday at three PM is available. Shall I book it?,12
+T089,session-T089,dev-noise-01,S1-045,pipecat,screen,browser,C1,1,1,0.63,,1853.76,2021.28,2219.63,2220.38,,4692.13,"We open at nine AM daily, Monday through Friday.",11
+T090,session-T090,dev-noise-01,S1-045,livekit,screen,browser,C1,1,1,1.93,,599.19,743.03,940.96,940.98,,2874.79,We open at nine AM daily.,7
+T091,session-T091,dev-correction-01,S1-046,livekit,screen,browser,B1,1,1,-3197.49,,815.19,,,,865.41,,,0
+T091,session-T091,dev-correction-01,S1-046,livekit,screen,browser,B1,2,1,-79.53,,656.55,784.13,987.81,987.96,,1546.05,Thursday at three PM is available. Shall I book it?,12
+T092,session-T092,dev-correction-01,S1-046,pipecat,screen,browser,B1,1,1,-3115.86,,,,,,635.18,,,0
+T092,session-T092,dev-correction-01,S1-046,pipecat,screen,browser,B1,2,1,-80.45,,686.42,758.8,968.88,969.67,,3731.62,Thursday at three PM is available. Shall I book it?,12
+T093,session-T093,dev-pause-01,S1-047,pipecat,screen,browser,C1,1,1,0.76,,,,,,,476.26,,0
+T093,session-T093,dev-pause-01,S1-047,pipecat,screen,browser,C1,2,2,0.62,,1025.61,1026.4,1491.38,1492.14,,4288.18,Thursday at three PM is available. Shall I note it?,12
+T094,session-T094,dev-pause-01,S1-047,livekit,screen,browser,C1,1,1,6.43,,657.63,789.52,990.91,991.09,,,,11
+T094,session-T094,dev-pause-01,S1-047,livekit,screen,browser,C1,2,2,2.74,,558.84,660.51,1104.46,1104.74,,4347.95,Thursday at three PM is available. Shall I note it?,12
+T095,session-T095,dev-simple-01,S1-048,livekit,screen,browser,C2,1,1,2.53,,925.04,1041.07,1314.41,1314.43,,3340.95,We close at five PM daily.,7
+T096,session-T096,dev-simple-01,S1-048,pipecat,screen,browser,C2,1,1,0.68,,1067.6,1158.2,1360.19,1361.19,,2706.69,We close at five PM daily.,7
+T097,session-T097,dev-noise-01,S1-049,pipecat,screen,browser,A,1,1,0.49,,966.59,1079.71,1408.31,1409.23,,2638.39,We open at nine AM daily.,7
+T098,session-T098,dev-noise-01,S1-049,livekit,screen,browser,A,1,1,2.55,,919.25,1010.54,1209.22,1209.49,,3049.66,We open at nine AM daily.,7
+T099,session-T099,dev-pause-01,S1-050,livekit,screen,browser,A,1,1,3.12,,647.51,787.36,972.21,972.58,,,,8
+T099,session-T099,dev-pause-01,S1-050,livekit,screen,browser,A,2,2,2.6,,901.69,1036.73,1211.71,1211.87,,4361.54,Thursday at three PM is available. Shall I note it?,12
+T100,session-T100,dev-pause-01,S1-050,pipecat,screen,browser,A,1,1,0.63,,599.59,876.53,,,,961.49,,8
+T100,session-T100,dev-pause-01,S1-050,pipecat,screen,browser,A,2,2,0.6,,726.92,854.75,1038.56,1039.07,,3964.03,Thursday at three PM is available. Shall I note it?,12
+T101,session-T101,dev-simple-01,S1-051,pipecat,screen,browser,B2,1,1,-28.75,,969.81,1111.96,1576.57,1577.96,,2945.45,We close at five PM daily.,7
+T102,session-T102,dev-simple-01,S1-051,livekit,screen,browser,B2,1,1,-25.49,,961.19,1040.6,1231.03,1231.28,,3196.24,We close at five PM daily.,7
+T103,session-T103,dev-unclear-02,S1-052,livekit,screen,browser,B2,1,1,-300.43,,763.14,876.14,1328.63,1328.78,,3646.85,Does Thursday at three PM work for you?,9
+T104,session-T104,dev-unclear-02,S1-052,pipecat,screen,browser,B2,1,1,-16.91,,691.35,780.72,988.9,989.75,,2927.31,Does Thursday at three PM work for you?,9
+T106,session-T106,dev-short-01,S1-053,livekit,screen,browser,B1,1,1,-80.1,,738.41,795.34,980.14,980.3,,3382.24,Your appointment is Thursday at three PM.,8
+T107,session-T107,dev-pause-01,S1-054,livekit,screen,browser,C2,1,1,1.95,,997.26,1118.86,1323.65,1323.83,,4411.49,Thursday at three PM is available for your appointment.,10
+T108,session-T108,dev-pause-01,S1-054,pipecat,screen,browser,C2,1,1,0.73,,1229.14,1275.33,1471.29,1471.7,,4213.06,Thursday at three PM is available. Shall I book it?,12
+T109,session-T109,dev-short-02,S1-055,pipecat,screen,browser,C1,1,1,0.96,,919.26,1139.39,1336.91,1337.52,,3147.55,Your appointment is Thursday at three PM.,8
+T110,session-T110,dev-short-02,S1-055,livekit,screen,browser,C1,1,1,2.97,,946.59,967.78,1210.79,1210.94,,4297.41,Your appointment is Thursday at three PM confirmed.,9
+T111,session-T111,dev-simple-01,S1-056,livekit,screen,browser,C1,1,1,2.4,,1172.51,1232.06,1694.88,1695.25,,3628.46,We close at five PM daily.,7
+T112,session-T112,dev-simple-01,S1-056,pipecat,screen,browser,C1,1,1,0.5,,919.29,1049.08,1247.74,1248.62,,2640.59,We close at five PM daily.,7
+T113,session-T113,dev-pause-02,S1-057,pipecat,screen,browser,A,1,1,0.89,,651.58,849.62,1055.05,1055.49,,1100.27,Which,10
+T113,session-T113,dev-pause-02,S1-057,pipecat,screen,browser,A,2,2,0.72,,579.84,692.35,868.27,868.76,,3178.29,Appointment confirmed for Thursday at three PM.,8
+T114,session-T114,dev-pause-02,S1-057,livekit,screen,browser,A,1,1,1.71,,1039.65,1431.42,1625.23,1625.39,,,,10
+T114,session-T114,dev-pause-02,S1-057,livekit,screen,browser,A,2,2,2.29,,,,,,138.68,,,0
+T115,session-T115,dev-pause-01,S1-058,livekit,screen,browser,B1,1,1,-402.05,,738.2,962.8,1148.34,1148.52,,,,11
+T115,session-T115,dev-pause-01,S1-058,livekit,screen,browser,B1,2,2,5.39,,647.54,941.82,1107.51,1107.69,,4381.43,Thursday at three PM is available. Shall I note it?,12
+T116,session-T116,dev-pause-01,S1-058,pipecat,screen,browser,B1,1,1,0.65,,,,,,,820.99,,0
+T116,session-T116,dev-pause-01,S1-058,pipecat,screen,browser,B1,2,2,-12.93,,757.34,1002.4,1191.78,1192.1,,4128.89,Thursday at three PM is available. Shall I book it?,12
+T117,session-T117,dev-correction-02,S1-059,pipecat,screen,browser,B1,1,1,-2630.16,,,,,,265.93,,,0
+T117,session-T117,dev-correction-02,S1-059,pipecat,screen,browser,B1,2,1,-167.75,,1360.31,1385.31,1601.78,1602.16,,4583.89,Thursday at three PM is available. Confirm this appointment?,11
+T118,session-T118,dev-correction-02,S1-059,livekit,screen,browser,B1,1,1,-362.78,,646.33,850.18,1025.2,1025.36,,4268.45,Thursday at three PM is available. Shall I note it?,12
+T119,session-T119,dev-simple-02,S1-060,livekit,screen,browser,A,1,1,2.34,,837.91,973.95,1174.65,1174.8,,4729.09,"We open nine AM to five PM, Monday through Friday.",12
+T120,session-T120,dev-simple-02,S1-060,pipecat,screen,browser,A,1,1,0.87,,929.97,1057.5,1246.87,1247.21,,2848.92,We open at nine AM every weekday.,8
+T121,session-T121,dev-noise-01,D1-dev-noise-01,livekit_realtime,realtime_control,browser,D,1,1,5.59,,,,1116.9,,,2718.66,We open at nine AM.,46
+T122,session-T122,dev-short-02,D1-dev-short-02,livekit_realtime,realtime_control,browser,D,1,1,5.6,,,,553.17,,,2905.07,Confirmed: Thursday at three PM.,64
+T123,session-T123,dev-noise-02,D1-dev-noise-02,livekit_realtime,realtime_control,browser,D,1,1,0.61,,,,259.75,,,2312.09,We close at five PM.,55
+T124,session-T124,dev-unclear-02,D1-dev-unclear-02,livekit_realtime,realtime_control,browser,D,1,1,17.93,,,,636.07,,,3787.28,Which day works best: Thursday or another day?,85
+T125,session-T125,dev-correction-01,D1-dev-correction-01,livekit_realtime,realtime_control,browser,D,1,1,0.46,,,,520.37,,,3122.51,Thursday at three is available. Confirm?,70
+T126,session-T126,dev-pause-01,D1-dev-pause-01,livekit_realtime,realtime_control,browser,D,1,1,10.83,,,,554.5,,,4155.47,"Yes, Thursday at three works. Confirming that now.",96
+T127,session-T127,dev-simple-01,D1-dev-simple-01,livekit_realtime,realtime_control,browser,D,1,1,4.65,,,,395.7,,,2447.38,We close at five PM.,55
+T128,session-T128,dev-simple-02,D1-dev-simple-02,livekit_realtime,realtime_control,browser,D,1,1,5.56,,,,398.25,,,1494.47,We open at nine AM.,46
+T129,session-T129,dev-short-01,D1-dev-short-01,livekit_realtime,realtime_control,browser,D,1,1,7.48,,,,456.4,,,2958.5,Thursday at three PM is booked for you.,69
+T130,session-T130,dev-unclear-01,D1-dev-unclear-01,livekit_realtime,realtime_control,browser,D,1,1,8.05,,,,352.75,,,2804.81,Which day or time works best for you?,68
+T131,session-T131,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,1,1,5.45,,,,,,,,,9
+T131,session-T131,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,2,2,7.16,,,,390.24,,,2992.86,Confirmed: Thursday at three PM.,69
+T132,session-T132,dev-correction-01,D1-dev-correction-01,livekit_realtime,realtime_control,browser,D,1,1,4.43,,,,,,,,,0
+T132,session-T132,dev-correction-01,D1-dev-correction-01,livekit_realtime,realtime_control,browser,D,2,2,4.23,,,,475.82,,,2678.09,"Thursday at three, confirmed.",58
+T133,session-T133,dev-pause-01,D1-dev-pause-01,livekit_realtime,realtime_control,browser,D,1,1,8.33,,,,480.91,,,3882.77,"Yes, Thursday at three PM is available.",89
+T134,session-T134,dev-short-02,D1-dev-short-02,livekit_realtime,realtime_control,browser,D,1,1,6.94,,,,356.12,,,2907.61,Confirmed: Thursday at three PM.,68
+T135,session-T135,dev-simple-02,D1-dev-simple-02,livekit_realtime,realtime_control,browser,D,1,1,5.95,,,,464.05,,,2215.12,We open at nine AM.,49
+T136,session-T136,dev-correction-01,D1-dev-correction-01,livekit_realtime,realtime_control,browser,D,1,1,0.9,,,,439.57,,,3741.11,Thursday at three PM works. Confirming now.,88
+T137,session-T137,dev-simple-02,D1-dev-simple-02,livekit_realtime,realtime_control,browser,D,1,1,5.44,,,,518.13,,,3521.21,"We open at nine AM, Monday through Friday.",82
+T139,session-T139,dev-noise-01,D1-dev-noise-01,livekit_realtime,realtime_control,browser,D,1,1,0.5,,,,566.77,,,2669.0,We open at nine AM.,56
+T140,session-T140,dev-short-01,D1-dev-short-01,livekit_realtime,realtime_control,browser,D,1,1,8.08,,,,621.75,,,3374.04,Confirmed: Thursday at three PM.,72
+T141,session-T141,dev-unclear-01,D1-dev-unclear-01,livekit_realtime,realtime_control,browser,D,1,1,12.14,,,,599.71,,,2902.57,Which day or time works best for you?,65
+T142,session-T142,dev-unclear-02,D1-dev-unclear-02,livekit_realtime,realtime_control,browser,D,1,1,7.35,,,,411.3,,,2562.47,Which day and time exactly?,59
+T143,session-T143,dev-pause-02,D1-dev-pause-02,livekit_realtime,realtime_control,browser,D,1,1,5.95,,,,472.17,,,3824.56,"Yes, is Thursday at three PM confirmed for you?",90
+T144,session-T144,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,1,1,5.01,,,,406.89,,,715.7,Which time on Wednesday works best?,65
+T144,session-T144,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,2,2,9.17,,,,242.63,,,2794.03,Confirmed: Thursday at three PM.,68
+T145,session-T145,dev-noise-02,D1-dev-noise-02,livekit_realtime,realtime_control,browser,D,1,1,0.76,,,,293.88,,,2247.63,We close at five PM.,53
+T146,session-T146,dev-pause-02,D1-dev-pause-02,livekit_realtime,realtime_control,browser,D,1,1,8.08,,,,,,,,,0
+T146,session-T146,dev-pause-02,D1-dev-pause-02,livekit_realtime,realtime_control,browser,D,2,2,0.57,,,,503.79,,,4455.36,"Yes, Thursday at three PM is available. Confirming that time?",105
+T147,session-T147,dev-noise-02,D1-dev-noise-02,livekit_realtime,realtime_control,browser,D,1,1,0.37,,,,500.12,,,2653.72,We close at five PM.,59
+T148,session-T148,dev-short-01,D1-dev-short-01,livekit_realtime,realtime_control,browser,D,1,1,3.55,,,,394.83,,,3896.96,Confirmed: Thursday at three PM. Anything else?,92
+T149,session-T149,dev-pause-02,D1-dev-pause-02,livekit_realtime,realtime_control,browser,D,1,1,1.48,,,,,,,,,28
+T149,session-T149,dev-pause-02,D1-dev-pause-02,livekit_realtime,realtime_control,browser,D,2,2,0.4,,,,351.95,,,3103.32,Confirmed: Thursday at three PM.,72
+T150,session-T150,dev-short-02,D1-dev-short-02,livekit_realtime,realtime_control,browser,D,1,1,0.32,,,,626.65,,,3479.86,Confirmed: Thursday at three PM.,74
+T151,session-T151,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,1,1,0.47,,,,,,,,,0
+T151,session-T151,dev-correction-02,D1-dev-correction-02,livekit_realtime,realtime_control,browser,D,2,2,6.75,,,,379.18,,,3281.36,Confirmed: Thursday at three PM.,77
+T152,session-T152,dev-unclear-01,D1-dev-unclear-01,livekit_realtime,realtime_control,browser,D,1,1,0.51,,,,267.19,,,2520.73,Which day and time would you prefer?,61
+T153,session-T153,dev-pause-01,D1-dev-pause-01,livekit_realtime,realtime_control,browser,D,1,1,5.46,,,,431.97,,,3284.16,"Yes, Thursday at three PM is confirmed.",76
+T154,session-T154,dev-noise-01,D1-dev-noise-01,livekit_realtime,realtime_control,browser,D,1,1,0.48,,,,500.03,,,2102.55,We open at nine AM.,46
+T155,session-T155,dev-simple-01,D1-dev-simple-01,livekit_realtime,realtime_control,browser,D,1,1,6.0,,,,522.96,,,2424.88,We close at five PM.,52
+T156,session-T156,dev-unclear-02,D1-dev-unclear-02,livekit_realtime,realtime_control,browser,D,1,1,10.09,,,,854.11,,,2707.72,Which day or time do you mean?,53
+G001,session-G001,dev-simple-01,G1-dev-simple-01,livekit,phone,impaired,B2,1,1,-16.51,,1118.87,1251.02,1543.48,1543.96,,3478.03,We close at five PM daily.,7
+G002,session-G002,dev-simple-01,G1-dev-simple-01,livekit,phone,pcmu,B2,1,1,-16.47,,715.25,844.01,1038.19,1038.53,,3067.26,We close at five PM daily.,7
+G003,session-G003,dev-simple-01,G1-dev-simple-01,livekit,phone,sip,B2,1,1,-19.45,,558.56,666.48,871.55,871.89,,2837.01,We close at five PM daily.,7
+G004,session-G004,dev-simple-01,G1-dev-simple-01,pipecat,phone,pcm,B1,1,1,-36.32,875.06,875.61,988.3,1274.5,1275.09,,2629.29,We close at five PM daily.,7
+G005,session-G005,dev-simple-01,G1-dev-simple-01,pipecat,phone,sip,B1,1,1,0.81,641.4,641.86,771.83,986.42,987.88,,2355.69,We close at five PM daily.,7
+G006,session-G006,dev-simple-01,G1-dev-simple-01,pipecat,phone,impaired,B1,1,1,-26.43,560.87,561.3,654.76,857.86,858.68,,2273.74,We close at five PM daily.,7
+G007,session-G007,dev-simple-01,G1-dev-simple-01,livekit,phone,pcm,B2,1,1,-2.64,,655.2,795.12,1060.77,1060.8,,2932.11,We close at five PM daily.,7
+G008,session-G008,dev-simple-01,G1-dev-simple-01,pipecat,phone,pcmu,B1,1,1,-27.11,606.61,607.06,728.81,931.91,932.57,,2301.7,We close at five PM daily.,7
+G009,session-G009,dev-noise-01,G1-dev-noise-01,livekit,phone,pcm,B2,1,1,-199.19,,791.82,939.39,1132.17,1132.5,,3440.17,We open at nine AM every weekday.,8
+G010,session-G010,dev-noise-01,G1-dev-noise-01,pipecat,phone,pcmu,B1,1,1,-28.66,764.12,764.57,870.31,1112.88,1114.12,,2367.62,We open at nine AM daily.,7
+G011,session-G011,dev-noise-01,G1-dev-noise-01,pipecat,phone,sip,B1,1,1,-27.05,817.84,818.43,950.21,1163.81,1165.23,,2474.16,We open at nine AM daily.,7
+G012,session-G012,dev-noise-01,G1-dev-noise-01,livekit,phone,impaired,B2,1,1,-36.15,,615.08,749.85,1007.35,1007.71,,2878.57,We open at nine AM daily.,7
+G013,session-G013,dev-noise-01,G1-dev-noise-01,livekit,phone,sip,B2,1,1,-9.03,,630.34,718.14,959.71,959.99,,2831.21,We open at nine AM daily.,7
+G014,session-G014,dev-noise-01,G1-dev-noise-01,pipecat,phone,pcm,B1,1,1,-24.55,905.44,905.83,1033.79,1225.05,1226.35,,2502.07,We open at nine AM daily.,7
+G015,session-G015,dev-noise-01,G1-dev-noise-01,livekit,phone,pcmu,B2,1,1,-9.87,,868.77,1075.72,1267.18,1267.35,,4073.58,"We open at nine AM daily, Monday through Friday.",11
+G016,session-G016,dev-noise-01,G1-dev-noise-01,pipecat,phone,impaired,B1,1,1,-35.15,1070.13,1070.57,1192.81,1431.7,1433.03,,2696.64,We open at nine AM daily.,7
+G017,session-G017,dev-pause-01,G1-dev-pause-01,pipecat,phone,pcmu,B1,1,1,-23.89,904.47,904.9,959.49,,,,961.23,,0
+G017,session-G017,dev-pause-01,G1-dev-pause-01,pipecat,phone,pcmu,B1,2,2,-48.73,1002.43,1002.89,1106.7,1272.89,1273.36,,4105.83,Thursday at three PM is available. Shall I note it?,12
+G018,session-G018,dev-pause-01,G1-dev-pause-01,pipecat,phone,pcm,B1,1,1,-78.93,620.96,621.29,735.31,,,,800.57,,8
+G018,session-G018,dev-pause-01,G1-dev-pause-01,pipecat,phone,pcm,B1,2,2,-165.16,855.98,856.33,938.02,1118.92,1119.68,,4090.45,Thursday at three PM is available. Shall I note it?,12
+G019,session-G019,dev-pause-01,G1-dev-pause-01,livekit,phone,impaired,B2,1,1,-119.32,,986.19,1266.71,1451.44,1451.63,,,,8
+G019,session-G019,dev-pause-01,G1-dev-pause-01,livekit,phone,impaired,B2,2,2,3.19,,672.01,815.94,990.62,990.79,,4140.51,Thursday at three PM is available. Shall I note it?,12
+G020,session-G020,dev-pause-01,G1-dev-pause-01,pipecat,phone,impaired,B1,1,1,-80.02,798.87,799.35,1041.61,,,,1043.63,,0
+G020,session-G020,dev-pause-01,G1-dev-pause-01,pipecat,phone,impaired,B1,2,2,-15.73,692.05,692.59,869.6,1045.37,1046.15,,3913.94,Thursday at three PM is available. Shall I note it?,12
+G021,session-G021,dev-pause-01,G1-dev-pause-01,livekit,phone,pcmu,B2,1,1,-28.98,,697.62,859.65,1111.62,1111.79,,,,8
+G021,session-G021,dev-pause-01,G1-dev-pause-01,livekit,phone,pcmu,B2,2,2,2.41,,645.56,777.6,953.11,953.27,,3946.95,Thursday at three PM is available. Shall I book it?,12
+G022,session-G022,dev-pause-01,G1-dev-pause-01,livekit,phone,pcm,B2,1,1,-10.66,,586.76,728.91,915.81,915.97,,,,11
+G022,session-G022,dev-pause-01,G1-dev-pause-01,livekit,phone,pcm,B2,2,2,2.67,,887.91,1068.84,1235.55,1235.72,,4478.01,Thursday at three PM is available. Shall I note it?,12
+G023,session-G023,dev-pause-01,G1-dev-pause-01,pipecat,phone,sip,B1,1,1,-6.21,709.65,710.04,824.67,1031.21,1031.59,,1201.7,Which,8
+G023,session-G023,dev-pause-01,G1-dev-pause-01,pipecat,phone,sip,B1,2,2,-4.41,,,,,,,402.51,,0
+G024,session-G024,dev-pause-01,G1-dev-pause-01,livekit,phone,sip,B2,1,1,-77.21,,648.6,800.88,987.08,987.21,,,,8
+G024,session-G024,dev-pause-01,G1-dev-pause-01,livekit,phone,sip,B2,2,2,2.48,,631.58,741.59,907.4,907.54,,4181.24,Thursday at three PM is available. Shall I note it?,12
+G025,session-G025,dev-correction-01,G1-dev-correction-01,pipecat,phone,impaired,B1,1,1,-195.44,,,,,,79.65,,,0
+G025,session-G025,dev-correction-01,G1-dev-correction-01,pipecat,phone,impaired,B1,2,1,-32.98,720.84,721.17,936.1,,,,958.37,,8
+G025,session-G025,dev-correction-01,G1-dev-correction-01,pipecat,phone,impaired,B1,3,2,-80.92,877.21,877.41,979.84,1150.67,1151.46,,4052.44,Thursday at three PM is available. Shall I book it?,12
+G026,session-G026,dev-correction-01,G1-dev-correction-01,livekit,phone,pcm,B2,1,1,-3358.07,,671.95,,,,,,,8
+G026,session-G026,dev-correction-01,G1-dev-correction-01,livekit,phone,pcm,B2,2,1,-395.57,,658.94,797.66,1025.87,1026.09,,4206.41,Thursday at three PM is available. Shall I book it?,12
+G027,session-G027,dev-correction-01,G1-dev-correction-01,livekit,phone,sip,B2,1,1,-3358.55,,895.42,,,,,,,8
+G027,session-G027,dev-correction-01,G1-dev-correction-01,livekit,phone,sip,B2,2,1,-394.73,,618.52,751.08,944.94,945.09,,4188.56,Thursday at three PM is available. Shall I book it?,12
+G028,session-G028,dev-correction-01,G1-dev-correction-01,pipecat,phone,pcm,B1,1,1,-30.46,644.51,644.86,766.71,968.1,968.86,,3823.7,Thursday at three PM is available. Shall I book it?,12
+G029,session-G029,dev-correction-01,G1-dev-correction-01,livekit,phone,pcmu,B2,1,1,-323.95,,543.95,673.09,854.32,854.45,,1281.61,Which time on Tuesday would you prefer?,8
+G029,session-G029,dev-correction-01,G1-dev-correction-01,livekit,phone,pcmu,B2,2,2,5.24,,895.04,1107.81,1262.3,1262.6,,1675.76,Please specify a day and time for your appointment.,10
+G029,session-G029,dev-correction-01,G1-dev-correction-01,livekit,phone,pcmu,B2,3,3,6.27,,669.05,799.43,958.87,959.0,,3173.79,Which day would you like for three PM?,9
+G030,session-G030,dev-correction-01,G1-dev-correction-01,pipecat,phone,sip,B1,1,1,-3189.81,,,,,,872.27,,,0
+G030,session-G030,dev-correction-01,G1-dev-correction-01,pipecat,phone,sip,B1,2,1,-158.97,701.01,701.35,809.49,1004.28,1005.05,,3825.51,Thursday at three PM is available. Shall I book it?,12
+G031,session-G031,dev-correction-01,G1-dev-correction-01,livekit,phone,impaired,B2,1,1,-136.99,,986.86,1131.07,1312.74,1313.03,,,,8
+G031,session-G031,dev-correction-01,G1-dev-correction-01,livekit,phone,impaired,B2,2,2,3.05,,712.42,797.12,970.54,970.72,,4213.1,Thursday at three PM is available. Shall I book it?,12
+G032,session-G032,dev-correction-01,G1-dev-correction-01,pipecat,phone,pcmu,B1,1,1,-3119.82,,,,,,570.36,,,0
+G032,session-G032,dev-correction-01,G1-dev-correction-01,pipecat,phone,pcmu,B1,2,1,-79.49,581.31,581.51,708.34,951.45,952.21,,3807.0,Thursday at three PM is available. Shall I book it?,12
+G033,session-G033,dev-simple-01,G2-dev-simple-01,livekit,phone,impaired,B2,1,1,-114.94,,633.6,732.73,931.05,931.44,,2897.65,We close at five PM daily.,7
+G034,session-G034,dev-simple-01,G2-dev-simple-01,livekit,phone,sip,B2,1,1,-16.44,,943.35,1454.58,1712.3,1712.6,,3773.1,We close at five PM daily.,7
+G035,session-G035,dev-simple-01,G2-dev-simple-01,livekit,phone,pcmu,B2,1,1,-9.8,,950.29,1091.68,1283.3,1283.71,,3154.41,We close at five PM daily.,7
+G036,session-G036,dev-simple-01,G2-dev-simple-01,pipecat,phone,pcm,B1,1,1,-23.67,636.71,637.05,845.48,1045.4,1046.82,,2426.45,We close at five PM daily.,7
+G037,session-G037,dev-simple-01,G2-dev-simple-01,livekit,phone,pcm,B2,1,1,-6.22,,695.71,826.56,1024.31,1025.0,,2960.0,We close at five PM daily.,7
+G038,session-G038,dev-simple-01,G2-dev-simple-01,pipecat,phone,impaired,B1,1,1,-33.61,1141.18,1141.61,1238.64,1439.69,1441.12,,2843.67,We close at five PM daily.,7
+G039,session-G039,dev-simple-01,G2-dev-simple-01,pipecat,phone,pcmu,B1,1,1,-31.53,811.63,811.95,1128.37,1371.31,1372.77,,2799.5,We close at five PM daily.,7
+G040,session-G040,dev-simple-01,G2-dev-simple-01,pipecat,phone,sip,B1,1,1,-20.71,919.84,920.42,1012.48,1476.83,1478.26,,2868.77,We close at five PM daily.,7
+G041,session-G041,dev-noise-01,G2-dev-noise-01,livekit,phone,pcmu,B2,1,1,-2.24,,645.16,705.71,1001.36,1001.41,,2843.31,We open at nine AM daily.,7
+G042,session-G042,dev-noise-01,G2-dev-noise-01,livekit,phone,pcm,B2,1,1,-2.42,,965.4,1068.79,1560.06,1560.46,,3401.45,We open at nine AM daily.,7
+G043,session-G043,dev-noise-01,G2-dev-noise-01,pipecat,phone,impaired,B1,1,1,0.65,720.67,721.4,792.9,1783.6,1784.38,,4280.11,"We open at nine AM daily, Monday through Friday.",11
+G044,session-G044,dev-noise-01,G2-dev-noise-01,livekit,phone,impaired,B2,1,1,-422.85,,743.51,1107.12,1304.57,1304.97,,3550.98,We open at nine AM every weekday.,8
+G045,session-G045,dev-noise-01,G2-dev-noise-01,pipecat,phone,pcmu,B1,1,1,-2.22,1070.89,1071.27,1225.55,1423.98,1425.39,,2737.44,We open at nine AM daily.,7
+G046,session-G046,dev-noise-01,G2-dev-noise-01,pipecat,phone,sip,B1,1,1,-30.32,899.76,900.05,1004.51,1960.9,1962.22,,3214.14,We open at nine AM daily.,7
+G047,session-G047,dev-noise-01,G2-dev-noise-01,livekit,phone,sip,B2,1,1,-2.98,,724.73,822.32,1102.86,1103.23,,2975.96,We open at nine AM daily.,7
+G048,session-G048,dev-noise-01,G2-dev-noise-01,pipecat,phone,pcm,B1,1,1,-19.38,618.34,618.69,1396.8,1584.86,1585.61,,3196.98,We open at nine AM every weekday.,8
+G049,session-G049,dev-pause-01,G2-dev-pause-01,livekit,phone,pcm,B2,1,1,-17.43,,665.63,808.28,1031.75,1031.88,,,,10
+G049,session-G049,dev-pause-01,G2-dev-pause-01,livekit,phone,pcm,B2,2,2,6.15,,713.65,914.49,1089.42,1089.59,,4271.34,Thursday at three PM is available. Shall I note it?,12
+G050,session-G050,dev-pause-01,G2-dev-pause-01,pipecat,phone,pcmu,B1,1,1,-38.75,,,,,,,962.19,,0
+G050,session-G050,dev-pause-01,G2-dev-pause-01,pipecat,phone,pcmu,B1,2,2,-80.33,678.8,679.14,751.9,951.6,951.98,,3865.35,Thursday at three PM is available. Shall I note it?,12
+G051,session-G051,dev-pause-01,G2-dev-pause-01,livekit,phone,pcmu,B2,1,1,-2464.66,,593.16,,,,703.6,,,0
+G051,session-G051,dev-pause-01,G2-dev-pause-01,livekit,phone,pcmu,B2,2,1,-802.51,,992.86,1093.47,1319.75,1319.79,,4501.32,Thursday at three PM is available. Shall I book it?,12
+G052,session-G052,dev-pause-01,G2-dev-pause-01,pipecat,phone,impaired,B1,1,1,-37.4,,,,,,,958.42,,0
+G052,session-G052,dev-pause-01,G2-dev-pause-01,pipecat,phone,impaired,B1,2,2,-30.76,1113.77,1114.14,1194.92,1388.45,1389.21,,4325.61,Thursday at three PM is available. Shall I note it?,12
+G053,session-G053,dev-pause-01,G2-dev-pause-01,livekit,phone,sip,B2,1,1,-40.0,,574.43,734.88,912.1,912.26,,,,10
+G053,session-G053,dev-pause-01,G2-dev-pause-01,livekit,phone,sip,B2,2,2,3.01,,746.59,992.57,1179.12,1179.31,,4328.09,Thursday at three PM is available. Shall I note it?,12
+G054,session-G054,dev-pause-01,G2-dev-pause-01,pipecat,phone,sip,B1,1,1,-19.6,611.08,611.42,720.91,,,,722.46,,0
+G054,session-G054,dev-pause-01,G2-dev-pause-01,pipecat,phone,sip,B1,2,2,-79.83,879.74,879.96,971.32,1147.22,1147.96,,4142.24,Thursday at three PM is available. Shall I note it?,12
+G055,session-G055,dev-pause-01,G2-dev-pause-01,pipecat,phone,pcm,B1,1,1,-24.28,803.0,803.92,852.86,,,,965.28,,10
+G055,session-G055,dev-pause-01,G2-dev-pause-01,pipecat,phone,pcm,B1,2,2,-21.04,552.58,552.9,627.75,806.68,807.44,,3767.66,Thursday at three PM is available. Shall I note it?,12
+G056,session-G056,dev-pause-01,G2-dev-pause-01,livekit,phone,impaired,B2,1,1,-251.28,,900.01,1082.3,1272.36,1272.52,,,,11
+G056,session-G056,dev-pause-01,G2-dev-pause-01,livekit,phone,impaired,B2,2,2,2.59,,598.24,707.35,870.76,870.91,,4206.83,Thursday at three PM is available. Shall I note it?,12
+G057,session-G057,dev-correction-01,G2-dev-correction-01,pipecat,phone,pcmu,B1,1,1,-3197.2,610.97,,,,,637.16,,,0
+G057,session-G057,dev-correction-01,G2-dev-correction-01,pipecat,phone,pcmu,B1,2,1,-80.04,719.21,719.57,890.24,1072.5,1073.26,,3846.84,Thursday at three PM is available. Shall I book it?,12
+G058,session-G058,dev-correction-01,G2-dev-correction-01,livekit,phone,sip,B2,1,1,-3199.72,,612.02,,,,,,,8
+G058,session-G058,dev-correction-01,G2-dev-correction-01,livekit,phone,sip,B2,2,1,-1999.84,,,,,,322.79,,,0
+G058,session-G058,dev-correction-01,G2-dev-correction-01,livekit,phone,sip,B2,3,1,-479.45,,836.68,960.05,1157.07,1157.23,,4245.29,Thursday at three PM is available. Shall I book it?,12
+G059,session-G059,dev-correction-01,G2-dev-correction-01,pipecat,phone,impaired,B1,1,1,-3199.64,,,,,,478.74,,,0
+G059,session-G059,dev-correction-01,G2-dev-correction-01,pipecat,phone,impaired,B1,2,1,-159.28,960.72,961.05,1042.88,1226.43,1227.19,,4139.98,Thursday at three PM is available. Shall I book it?,12
+G060,session-G060,dev-correction-01,G2-dev-correction-01,livekit,phone,pcm,B2,1,1,-3279.26,,882.52,,,,,,,8
+G060,session-G060,dev-correction-01,G2-dev-correction-01,livekit,phone,pcm,B2,2,1,-277.97,,637.17,757.96,949.75,949.93,,4224.7,Thursday at three PM is available. Shall I book it?,12
+G061,session-G061,dev-correction-01,G2-dev-correction-01,livekit,phone,pcmu,B2,1,1,-3512.61,,771.67,,,,,,,8
+G061,session-G061,dev-correction-01,G2-dev-correction-01,livekit,phone,pcmu,B2,2,1,-637.0,,,,,,239.01,,,0
+G061,session-G061,dev-correction-01,G2-dev-correction-01,livekit,phone,pcmu,B2,3,1,-317.57,,1964.72,2759.66,2974.67,2974.86,,6156.73,Thursday at three PM is available. Shall I book it?,12
+G062,session-G062,dev-correction-01,G2-dev-correction-01,livekit,phone,impaired,B2,1,1,-436.22,,1041.5,1185.6,1387.85,1388.0,,,,8
+G062,session-G062,dev-correction-01,G2-dev-correction-01,livekit,phone,impaired,B2,2,2,2.49,,618.43,707.38,888.77,888.92,,4070.09,Thursday at three PM is available. Shall I book it?,12
+G063,session-G063,dev-correction-01,G2-dev-correction-01,pipecat,phone,sip,B1,1,1,-3120.4,,,,,,319.54,,,0
+G063,session-G063,dev-correction-01,G2-dev-correction-01,pipecat,phone,sip,B1,2,1,-239.93,903.34,903.69,967.09,1181.77,1182.09,,4072.11,Thursday at three PM is available. Shall I book it?,12
+G064,session-G064,dev-correction-01,G2-dev-correction-01,pipecat,phone,pcm,B1,1,1,-24.13,995.44,995.8,1016.43,1205.52,1206.29,,4037.61,Thursday at three PM is available. Shall I book it?,12
+G065,session-G065,dev-simple-01,G3-dev-simple-01,pipecat,phone,pcm,B1,1,1,-26.69,694.8,695.13,789.29,994.53,996.02,,2409.34,We close at five PM daily.,7
+G066,session-G066,dev-simple-01,G3-dev-simple-01,livekit,phone,impaired,B2,1,1,-26.27,,835.44,918.51,1193.2,1193.25,,3127.73,We close at five PM daily.,7
+G067,session-G067,dev-simple-01,G3-dev-simple-01,livekit,phone,pcmu,B2,1,1,-75.95,,540.39,654.31,921.58,921.94,,2857.0,We close at five PM daily.,7
+G068,session-G068,dev-simple-01,G3-dev-simple-01,livekit,phone,pcm,B2,1,1,-15.74,,1200.6,1339.19,1559.7,1560.18,,3493.65,We close at five PM daily.,7
+G069,session-G069,dev-simple-01,G3-dev-simple-01,pipecat,phone,impaired,B1,1,1,-29.6,1166.18,1166.53,1281.67,1542.64,1544.08,,2969.25,We close at five PM daily.,7
+G070,session-G070,dev-simple-01,G3-dev-simple-01,pipecat,phone,sip,B1,1,1,-17.61,1084.27,1084.71,1174.2,1377.78,1379.2,,2827.39,We close at five PM daily.,7
+G071,session-G071,dev-simple-01,G3-dev-simple-01,pipecat,phone,pcmu,B1,1,1,-25.18,618.72,619.05,728.86,948.15,948.8,,2330.17,We close at five PM daily.,7
+G072,session-G072,dev-simple-01,G3-dev-simple-01,livekit,phone,sip,B2,1,1,-35.37,,854.85,940.45,1144.81,1144.85,,3109.85,We close at five PM daily.,7
+G073,session-G073,dev-noise-01,G3-dev-noise-01,livekit,phone,impaired,B2,1,1,-2.37,,579.69,682.12,922.83,923.21,,2795.76,We open at nine AM daily.,7
+G074,session-G074,dev-noise-01,G3-dev-noise-01,livekit,phone,pcm,B2,1,1,-15.76,,729.56,834.93,1030.18,1030.22,,2870.51,We open at nine AM daily.,7
+G075,session-G075,dev-noise-01,G3-dev-noise-01,livekit,phone,pcmu,B2,1,1,-2.57,,552.73,905.19,1105.18,1105.22,,,,7
+G076,session-G076,dev-noise-01,G3-dev-noise-01,pipecat,phone,pcm,B1,1,1,-24.31,812.88,813.19,935.04,1130.85,1132.18,,2336.51,We open at nine AM daily.,7
+G077,session-G077,dev-noise-01,G3-dev-noise-01,pipecat,phone,pcmu,B1,1,1,-30.38,684.95,685.43,788.66,1019.11,1020.57,,2249.46,We open at nine AM daily.,7
+G078,session-G078,dev-noise-01,G3-dev-noise-01,pipecat,phone,sip,B1,1,1,-14.19,962.13,962.62,1068.51,1265.77,1267.17,,2554.32,We open at nine AM daily.,7
+G079,session-G079,dev-noise-01,G3-dev-noise-01,pipecat,phone,impaired,B1,1,1,-30.31,583.45,583.95,696.0,911.04,912.34,,2116.96,We open at nine AM daily.,7
+G080,session-G080,dev-noise-01,G3-dev-noise-01,livekit,phone,sip,B2,1,1,-36.49,,678.43,800.3,1031.79,1031.97,,4026.97,"We open at nine AM daily, Monday through Friday.",11
+G081,session-G081,dev-pause-01,G3-dev-pause-01,pipecat,phone,sip,B1,1,1,-80.0,,,,,,,801.54,,0
+G081,session-G081,dev-pause-01,G3-dev-pause-01,pipecat,phone,sip,B1,2,2,-16.89,691.18,691.48,763.45,942.92,943.69,,3670.5,Thursday at three PM is available. Shall I note it?,12
+G082,session-G082,dev-pause-01,G3-dev-pause-01,pipecat,phone,pcmu,B1,1,1,-8.19,612.46,612.81,698.38,903.84,904.6,,1199.24,Which,8
+G082,session-G082,dev-pause-01,G3-dev-pause-01,pipecat,phone,pcmu,B1,2,2,-37.08,708.42,708.8,788.75,961.73,962.51,,3805.82,Thursday at three PM is available. Shall I book it?,12
+G083,session-G083,dev-pause-01,G3-dev-pause-01,pipecat,phone,impaired,B1,1,1,-33.9,905.63,905.96,961.29,,,,963.09,,0
+G083,session-G083,dev-pause-01,G3-dev-pause-01,pipecat,phone,impaired,B1,2,2,-77.66,866.16,866.56,985.85,1162.54,1163.3,,4088.86,Thursday at three PM is available. Shall I note it?,12
+G084,session-G084,dev-pause-01,G3-dev-pause-01,livekit,phone,sip,B2,1,1,-24.18,,748.92,840.04,1054.54,1056.34,,,,8
+G084,session-G084,dev-pause-01,G3-dev-pause-01,livekit,phone,sip,B2,2,2,3.41,,589.9,733.47,895.48,895.66,,4139.96,Thursday at three PM is available. Shall I note it?,12
+G085,session-G085,dev-pause-01,G3-dev-pause-01,pipecat,phone,pcm,B1,1,1,-19.38,,,,,,,716.68,,0
+G085,session-G085,dev-pause-01,G3-dev-pause-01,pipecat,phone,pcm,B1,2,2,-93.16,773.35,773.79,879.71,1057.84,1058.59,,3948.94,Thursday at three PM is available. Would you like it?,12
+G086,session-G086,dev-pause-01,G3-dev-pause-01,livekit,phone,impaired,B2,1,1,-450.8,,873.15,1047.51,1235.58,1235.72,,,,11
+G086,session-G086,dev-pause-01,G3-dev-pause-01,livekit,phone,impaired,B2,2,2,2.75,,537.64,742.72,923.88,924.06,,4105.24,Thursday at three PM is available. Shall I note it?,12
+G087,session-G087,dev-pause-01,G3-dev-pause-01,livekit,phone,pcmu,B2,1,1,-5.63,,1209.88,1282.59,1461.24,1461.39,,,,8
+G087,session-G087,dev-pause-01,G3-dev-pause-01,livekit,phone,pcmu,B2,2,2,2.73,,727.58,864.69,1038.83,1038.99,,4314.93,Thursday at three PM is available. Shall I note it?,12
+G088,session-G088,dev-pause-01,G3-dev-pause-01,livekit,phone,pcm,B2,1,1,-235.37,,1026.98,1387.85,1577.94,1578.28,,,,11
+G088,session-G088,dev-pause-01,G3-dev-pause-01,livekit,phone,pcm,B2,2,2,2.99,,665.06,753.11,929.17,929.33,,4171.92,Thursday at three PM is available. Shall I book it?,12
+G089,session-G089,dev-correction-01,G3-dev-correction-01,pipecat,phone,pcmu,B1,1,1,-239.31,,,,,,78.91,,,0
+G089,session-G089,dev-correction-01,G3-dev-correction-01,pipecat,phone,pcmu,B1,2,1,-80.39,668.85,669.26,818.96,1009.05,1009.85,,1045.29,Which,8
+G089,session-G089,dev-correction-01,G3-dev-correction-01,pipecat,phone,pcmu,B1,3,2,-320.12,1102.93,1103.29,1172.39,1362.45,1363.29,,4170.42,Thursday at three PM is available. Shall I book it?,12
+G090,session-G090,dev-correction-01,G3-dev-correction-01,livekit,phone,sip,B2,1,1,-3358.4,,652.57,,,,,,,8
+G090,session-G090,dev-correction-01,G3-dev-correction-01,livekit,phone,sip,B2,2,1,-478.07,,561.29,666.16,855.44,855.59,,4004.39,Thursday at three PM is available. Shall I book it?,12
+G091,session-G091,dev-correction-01,G3-dev-correction-01,pipecat,phone,impaired,B1,1,1,-3360.32,,,,,,247.35,,,0
+G091,session-G091,dev-correction-01,G3-dev-correction-01,pipecat,phone,impaired,B1,2,1,-3040.82,,,,,,400.55,,,0
+G091,session-G091,dev-correction-01,G3-dev-correction-01,pipecat,phone,impaired,B1,3,1,-160.13,973.72,974.17,1037.08,1247.15,1247.99,,4138.03,Thursday at three PM is available. Shall I book it?,12
+G092,session-G092,dev-correction-01,G3-dev-correction-01,livekit,phone,pcmu,B2,1,1,-276.4,,777.98,861.85,1057.55,1057.68,,,,8
+G092,session-G092,dev-correction-01,G3-dev-correction-01,livekit,phone,pcmu,B2,2,2,2.61,,677.84,800.74,965.38,965.59,,4146.26,Thursday at three PM is available. Shall I book it?,12
+G093,session-G093,dev-correction-01,G3-dev-correction-01,livekit,phone,impaired,B2,1,1,-438.57,,620.87,715.55,914.83,915.18,,,,12
+G093,session-G093,dev-correction-01,G3-dev-correction-01,livekit,phone,impaired,B2,2,2,3.99,,575.05,682.15,864.47,864.7,,4107.33,Thursday at three PM is available. Shall I book it?,12
+G094,session-G094,dev-correction-01,G3-dev-correction-01,livekit,phone,pcm,B2,1,1,-3359.24,,,,,,719.48,,,0
+G094,session-G094,dev-correction-01,G3-dev-correction-01,livekit,phone,pcm,B2,2,1,-2158.05,,,,,,240.09,,,0
+G094,session-G094,dev-correction-01,G3-dev-correction-01,livekit,phone,pcm,B2,3,1,-558.77,,632.82,697.74,882.58,882.77,,4158.04,Thursday at three PM is available. Shall I book it?,12
+G095,session-G095,dev-correction-01,G3-dev-correction-01,pipecat,phone,pcm,B1,1,1,-80.88,706.21,706.67,851.07,,,,1041.86,,8
+G095,session-G095,dev-correction-01,G3-dev-correction-01,pipecat,phone,pcm,B1,2,2,-161.11,812.7,813.05,869.55,1040.0,1040.76,,3941.56,Thursday at three PM is available. Shall I book it?,12
+G096,session-G096,dev-correction-01,G3-dev-correction-01,pipecat,phone,sip,B1,1,1,-2879.4,,,,,,278.51,,,0
+G096,session-G096,dev-correction-01,G3-dev-correction-01,pipecat,phone,sip,B1,2,1,-239.91,627.37,627.7,713.59,907.66,908.48,,3716.03,Thursday at three PM is available. Shall I book it?,12
+G097,session-G097,dev-simple-01,G4-dev-simple-01,livekit,phone,impaired,B2,1,1,-277.24,,,,,,78.23,,,0
+G097,session-G097,dev-simple-01,G4-dev-simple-01,livekit,phone,impaired,B2,2,1,-36.48,,845.85,971.85,1222.14,1222.18,,3156.12,We close at five PM daily.,7
+G098,session-G098,dev-simple-01,G4-dev-simple-01,pipecat,phone,impaired,B1,1,1,-32.92,585.21,585.59,730.08,984.38,985.78,,2307.87,We close at five PM daily.,7
+G099,session-G099,dev-simple-01,G4-dev-simple-01,pipecat,phone,pcmu,B1,1,1,-29.49,643.16,643.51,784.12,989.06,990.46,,2335.82,We close at five PM daily.,7
+G100,session-G100,dev-simple-01,G4-dev-simple-01,pipecat,phone,sip,B1,1,1,-79.65,795.0,795.35,1104.04,1303.82,1305.27,,2777.38,We close at five PM daily.,7
+G101,session-G101,dev-simple-01,G4-dev-simple-01,livekit,phone,pcmu,B2,1,1,-3.78,,871.69,975.71,1229.62,1229.95,,3194.81,We close at five PM daily.,7
+G102,session-G102,dev-simple-01,G4-dev-simple-01,livekit,phone,pcm,B2,1,1,-248.39,,,,,,158.54,,,0
+G102,session-G102,dev-simple-01,G4-dev-simple-01,livekit,phone,pcm,B2,2,1,-8.76,,736.14,956.74,1158.0,1158.33,,3184.95,We close at five PM daily.,7
+G103,session-G103,dev-simple-01,G4-dev-simple-01,livekit,phone,sip,B2,1,1,-17.62,,900.43,997.1,1206.42,1206.77,,3235.26,We close at five PM daily.,7
+G104,session-G104,dev-simple-01,G4-dev-simple-01,pipecat,phone,pcm,B1,1,1,-28.6,966.77,967.3,1308.41,1531.14,1532.55,,2900.02,We close at five PM daily.,7
+G105,session-G105,dev-noise-01,G4-dev-noise-01,pipecat,phone,pcm,B1,1,1,-38.58,751.69,752.01,862.81,1060.92,1062.35,,2301.58,We open at nine AM daily.,7
+G106,session-G106,dev-noise-01,G4-dev-noise-01,pipecat,phone,sip,B1,1,1,-38.5,526.3,526.62,676.73,854.69,855.45,,2757.9,"We open at nine AM, Monday through Friday.",10
+G107,session-G107,dev-noise-01,G4-dev-noise-01,livekit,phone,pcmu,B2,1,1,-253.21,,,,,,160.86,,,0
+G107,session-G107,dev-noise-01,G4-dev-noise-01,livekit,phone,pcmu,B2,2,1,-7.38,,730.59,890.77,1087.49,1087.77,,4081.0,"We open at nine AM daily, Monday through Friday.",11
+G108,session-G108,dev-noise-01,G4-dev-noise-01,pipecat,phone,impaired,B1,1,1,-31.94,763.21,763.59,855.21,1086.64,1088.06,,2410.24,We open at nine AM daily.,7
+G109,session-G109,dev-noise-01,G4-dev-noise-01,livekit,phone,sip,B2,1,1,-16.54,,993.91,1121.52,1366.35,1366.57,,3144.35,We open at nine AM daily.,7
+G110,session-G110,dev-noise-01,G4-dev-noise-01,livekit,phone,pcm,B2,1,1,-3.12,,641.84,775.88,982.73,983.1,,2822.86,We open at nine AM daily.,7
+G111,session-G111,dev-noise-01,G4-dev-noise-01,pipecat,phone,pcmu,B1,1,1,-28.07,784.84,785.21,875.04,1065.76,1067.08,,2306.14,We open at nine AM daily.,7
+G112,session-G112,dev-noise-01,G4-dev-noise-01,livekit,phone,impaired,B2,1,1,-34.3,,556.93,684.36,890.41,890.68,,3135.53,We open at nine AM every weekday.,8
+G113,session-G113,dev-pause-01,G4-dev-pause-01,pipecat,phone,pcm,B1,1,1,-7.16,679.25,679.81,722.96,,,,724.91,,0
+G113,session-G113,dev-pause-01,G4-dev-pause-01,pipecat,phone,pcm,B1,2,2,-4.04,944.86,945.17,1041.49,1214.82,1215.6,,4117.23,Thursday at three PM is available. Shall I note it?,12
+G114,session-G114,dev-pause-01,G4-dev-pause-01,pipecat,phone,impaired,B1,1,1,-39.92,942.89,943.16,1001.96,,,,1004.67,,0
+G114,session-G114,dev-pause-01,G4-dev-pause-01,pipecat,phone,impaired,B1,2,2,-15.27,859.14,859.57,977.93,1157.65,1158.42,,4071.26,Thursday at three PM is available. Shall I note it?,12
+G115,session-G115,dev-pause-01,G4-dev-pause-01,livekit,phone,sip,B2,1,1,-5.51,,595.02,755.41,940.81,940.96,,,,11
+G115,session-G115,dev-pause-01,G4-dev-pause-01,livekit,phone,sip,B2,2,2,3.07,,968.73,1131.66,1291.56,1291.7,,4658.9,Thursday at three PM is available. Shall I note it?,12
+G116,session-G116,dev-pause-01,G4-dev-pause-01,livekit,phone,pcm,B2,1,1,-177.28,,762.93,894.67,1082.92,1083.07,,,,8
+G116,session-G116,dev-pause-01,G4-dev-pause-01,livekit,phone,pcm,B2,2,2,2.28,,972.07,1059.96,1228.69,1228.91,,4471.53,Thursday at three PM is available. Shall I note it?,12
+G117,session-G117,dev-pause-01,G4-dev-pause-01,livekit,phone,pcmu,B2,1,1,-23.79,,834.79,981.37,1192.06,1192.22,,,,11
+G117,session-G117,dev-pause-01,G4-dev-pause-01,livekit,phone,pcmu,B2,2,2,3.18,,637.05,745.48,913.97,914.13,,4095.96,Thursday at three PM is available. Shall I note it?,12
+G118,session-G118,dev-pause-01,G4-dev-pause-01,livekit,phone,impaired,B2,1,1,-118.92,,688.8,833.74,1027.64,1027.82,,,,11
+G118,session-G118,dev-pause-01,G4-dev-pause-01,livekit,phone,impaired,B2,2,2,2.09,,872.69,931.66,1101.09,1101.46,,4157.74,Thursday at three PM is available. Shall I note it?,12
+G119,session-G119,dev-pause-01,G4-dev-pause-01,pipecat,phone,sip,B1,1,1,-80.6,684.95,685.13,815.31,1017.21,1017.54,,1042.83,Which,8
+G119,session-G119,dev-pause-01,G4-dev-pause-01,pipecat,phone,sip,B1,2,2,-2.77,934.57,934.91,1024.93,1179.67,1180.42,,3988.82,Thursday at three PM is available. Shall I book it?,12
+G120,session-G120,dev-pause-01,G4-dev-pause-01,pipecat,phone,pcmu,B1,1,1,-37.36,867.62,868.01,961.27,,,,963.19,,8
+G120,session-G120,dev-pause-01,G4-dev-pause-01,pipecat,phone,pcmu,B1,2,2,-41.49,576.23,576.6,653.24,819.54,820.29,,3744.41,Thursday at three PM is available. Shall I note it?,12
+G121,session-G121,dev-correction-01,G4-dev-correction-01,pipecat,phone,impaired,B1,1,1,-241.47,,,,,,,962.07,,0
+G121,session-G121,dev-correction-01,G4-dev-correction-01,pipecat,phone,impaired,B1,2,2,-160.53,583.21,583.53,667.48,871.76,872.09,,3739.78,Thursday at three PM is available. Shall I book it?,12
+G122,session-G122,dev-correction-01,G4-dev-correction-01,pipecat,phone,pcm,B1,1,1,-3388.39,,,,,,79.16,,,0
+G122,session-G122,dev-correction-01,G4-dev-correction-01,pipecat,phone,pcm,B1,2,1,-3148.58,,,,,,559.64,,,0
+G122,session-G122,dev-correction-01,G4-dev-correction-01,pipecat,phone,pcm,B1,3,1,-27.47,703.47,703.88,807.96,997.04,997.78,,3910.65,Thursday at three PM is available. Shall I book it?,12
+G123,session-G123,dev-correction-01,G4-dev-correction-01,pipecat,phone,sip,B1,1,1,-3196.96,593.23,,,,,716.64,,,8
+G123,session-G123,dev-correction-01,G4-dev-correction-01,pipecat,phone,sip,B1,2,1,-159.71,636.52,636.83,676.09,888.9,889.68,,3744.43,Thursday at three PM is available. Shall I book it?,12
+G124,session-G124,dev-correction-01,G4-dev-correction-01,pipecat,phone,pcmu,B1,1,1,-320.58,,,,,,,802.04,,0
+G124,session-G124,dev-correction-01,G4-dev-correction-01,pipecat,phone,pcmu,B1,2,2,-238.37,935.35,935.7,1015.29,1218.62,1219.37,,4016.77,Thursday at three PM is available. Shall I book it?,12
+G125,session-G125,dev-correction-01,G4-dev-correction-01,livekit,phone,sip,B2,1,1,-3198.2,,599.9,,,,718.56,,,0
+G125,session-G125,dev-correction-01,G4-dev-correction-01,livekit,phone,sip,B2,2,1,-2155.82,,,,,,397.11,,,0
+G125,session-G125,dev-correction-01,G4-dev-correction-01,livekit,phone,sip,B2,3,1,-479.01,,699.84,805.73,988.24,988.4,,4168.61,Thursday at three PM is available. Shall I book it?,12
+G126,session-G126,dev-correction-01,G4-dev-correction-01,livekit,phone,impaired,B2,1,1,-358.58,,668.59,772.12,974.91,975.05,,,,11
+G126,session-G126,dev-correction-01,G4-dev-correction-01,livekit,phone,impaired,B2,2,2,3.07,,811.26,915.12,1094.84,1095.0,,4244.12,Thursday at three PM is available. Shall I book it?,12
+G127,session-G127,dev-correction-01,G4-dev-correction-01,livekit,phone,pcmu,B2,1,1,-382.18,,573.89,740.98,937.08,937.38,,,,12
+G127,session-G127,dev-correction-01,G4-dev-correction-01,livekit,phone,pcmu,B2,2,2,2.65,,612.49,707.58,864.22,864.36,,4013.47,Thursday at three PM is available. Shall I book it?,12
+G128,session-G128,dev-correction-01,G4-dev-correction-01,livekit,phone,pcm,B2,1,1,-3439.55,,,,,,802.28,,,0
+G128,session-G128,dev-correction-01,G4-dev-correction-01,livekit,phone,pcm,B2,2,1,-399.89,,,,,,168.68,,,0
+G128,session-G128,dev-correction-01,G4-dev-correction-01,livekit,phone,pcm,B2,3,1,-158.58,,559.45,671.71,854.27,854.43,,4098.07,Thursday at three PM is available. Shall I book it?,12
+G129,session-G129,dev-simple-01,G5-dev-simple-01,pipecat,phone,pcmu,B1,1,1,-24.5,539.12,539.51,621.45,864.09,865.49,,2210.21,We close at five PM daily.,7
+G130,session-G130,dev-simple-01,G5-dev-simple-01,pipecat,phone,sip,B1,1,1,-38.43,734.48,734.75,820.24,1340.66,1341.82,,2709.2,We close at five PM daily.,7
+G131,session-G131,dev-simple-01,G5-dev-simple-01,livekit,phone,pcmu,B2,1,1,-213.12,,832.2,964.61,1168.88,1169.22,,3196.28,We close at five PM daily.,7
+G132,session-G132,dev-simple-01,G5-dev-simple-01,pipecat,phone,impaired,B1,1,1,-2.86,610.01,610.34,729.28,928.35,929.75,,2309.77,We close at five PM daily.,7
+G133,session-G133,dev-simple-01,G5-dev-simple-01,livekit,phone,impaired,B2,1,1,-11.48,,708.29,802.47,1012.18,1012.55,,3041.07,We close at five PM daily.,7
+G134,session-G134,dev-simple-01,G5-dev-simple-01,livekit,phone,sip,B2,1,1,-9.98,,659.01,758.74,960.09,960.5,,2989.44,We close at five PM daily.,7
+G135,session-G135,dev-simple-01,G5-dev-simple-01,pipecat,phone,pcm,B1,1,1,-26.67,600.72,601.09,739.46,952.84,953.44,,2298.48,We close at five PM daily.,7
+G136,session-G136,dev-simple-01,G5-dev-simple-01,livekit,phone,pcm,B2,1,1,-2.55,,610.68,859.23,1061.11,1061.62,,3088.39,We close at five PM daily.,7
+G137,session-G137,dev-noise-01,G5-dev-noise-01,pipecat,phone,sip,B1,1,1,-27.03,849.72,850.17,1024.83,1215.14,1215.79,,3594.93,"We open at nine AM daily, Monday through Friday.",11
+G138,session-G138,dev-noise-01,G5-dev-noise-01,pipecat,phone,impaired,B1,1,1,-24.1,612.8,613.13,700.19,954.05,955.32,,2160.21,We open at nine AM daily.,7
+G139,session-G139,dev-noise-01,G5-dev-noise-01,pipecat,phone,pcmu,B1,1,1,-10.91,945.22,945.59,1007.24,1217.42,1218.79,,2470.99,We open at nine AM daily.,7
+G140,session-G140,dev-noise-01,G5-dev-noise-01,livekit,phone,sip,B2,1,1,-14.19,,831.67,981.07,1188.27,1188.32,,3589.57,We open at nine AM every weekday.,8
+G141,session-G141,dev-noise-01,G5-dev-noise-01,livekit,phone,pcmu,B2,1,1,-11.02,,601.93,763.04,956.41,956.56,,3764.42,"We open at nine AM, Monday through Friday.",10
+G142,session-G142,dev-noise-01,G5-dev-noise-01,pipecat,phone,pcm,B1,1,1,-27.38,869.64,869.94,965.43,1217.86,1219.19,,2494.47,We open at nine AM daily.,7
+G143,session-G143,dev-noise-01,G5-dev-noise-01,livekit,phone,impaired,B2,1,1,-4.55,,714.18,813.7,1004.78,1005.04,,2876.85,We open at nine AM daily.,7
+G144,session-G144,dev-noise-01,G5-dev-noise-01,livekit,phone,pcm,B2,1,1,-9.88,,716.72,788.72,982.7,982.97,,2824.52,We open at nine AM daily.,7
+G145,session-G145,dev-pause-01,G5-dev-pause-01,livekit,phone,sip,B2,1,1,-7.21,,623.01,732.02,913.1,913.43,,,,8
+G145,session-G145,dev-pause-01,G5-dev-pause-01,livekit,phone,sip,B2,2,2,3.27,,547.55,635.55,898.17,898.32,,4173.59,Thursday at three PM is available. Shall I note it?,12
+G146,session-G146,dev-pause-01,G5-dev-pause-01,pipecat,phone,pcm,B1,1,1,-31.07,706.68,707.07,723.09,,,,724.62,,0
+G146,session-G146,dev-pause-01,G5-dev-pause-01,pipecat,phone,pcm,B1,2,2,-30.87,633.53,633.86,785.74,949.43,950.19,,3852.15,Thursday at three PM is available. Shall I note it?,12
+G147,session-G147,dev-pause-01,G5-dev-pause-01,livekit,phone,pcmu,B2,1,1,-3.0,,615.62,755.88,935.03,935.17,,,,8
+G147,session-G147,dev-pause-01,G5-dev-pause-01,livekit,phone,pcmu,B2,2,2,2.65,,652.53,844.4,1013.92,1014.08,,4289.03,Thursday at three PM is available. Shall I note it?,12
+G148,session-G148,dev-pause-01,G5-dev-pause-01,livekit,phone,impaired,B2,1,1,-2012.03,,596.65,,,,,,,11
+G148,session-G148,dev-pause-01,G5-dev-pause-01,livekit,phone,impaired,B2,2,1,-327.73,,765.71,890.55,1070.58,1070.71,,4313.67,Thursday at three PM is available. Shall I book it?,12
+G149,session-G149,dev-pause-01,G5-dev-pause-01,pipecat,phone,impaired,B1,1,1,-22.65,882.76,883.19,970.95,,,,972.53,,0
+G149,session-G149,dev-pause-01,G5-dev-pause-01,pipecat,phone,impaired,B1,2,2,-26.2,656.25,656.66,704.9,870.1,870.88,,3806.32,Thursday at three PM is available. Shall I note it?,12
+G150,session-G150,dev-pause-01,G5-dev-pause-01,pipecat,phone,sip,B1,1,1,-5.27,578.74,579.08,677.65,856.86,857.61,,920.74,Which,8
+G150,session-G150,dev-pause-01,G5-dev-pause-01,pipecat,phone,sip,B1,2,2,-6.0,576.53,577.08,664.26,831.63,832.38,,3640.6,Thursday at three PM is available. Shall I book it?,12
+G151,session-G151,dev-pause-01,G5-dev-pause-01,livekit,phone,pcm,B2,1,1,-24.24,,1097.44,1266.91,1449.56,1449.71,,,,11
+G151,session-G151,dev-pause-01,G5-dev-pause-01,livekit,phone,pcm,B2,2,2,3.28,,659.54,780.7,946.36,946.51,,4220.11,Thursday at three PM is available. Shall I note it?,12
+G152,session-G152,dev-pause-01,G5-dev-pause-01,pipecat,phone,pcmu,B1,1,1,-38.4,,,,,,,955.86,,0
+G152,session-G152,dev-pause-01,G5-dev-pause-01,pipecat,phone,pcmu,B1,2,2,-164.88,891.16,891.42,954.22,1132.02,1132.81,,4138.95,Thursday at three PM is available. Shall I note it?,12
+G153,session-G153,dev-correction-01,G5-dev-correction-01,livekit,phone,pcm,B2,1,1,-3282.62,,564.37,,,,,,,8
+G153,session-G153,dev-correction-01,G5-dev-correction-01,livekit,phone,pcm,B2,2,1,-322.79,,811.68,913.8,1089.76,1090.02,,4177.94,Thursday at three PM is available. Shall I book it?,12
+G154,session-G154,dev-correction-01,G5-dev-correction-01,livekit,phone,impaired,B2,1,1,-400.03,,717.1,832.9,1024.13,1024.28,,,,12
+G154,session-G154,dev-correction-01,G5-dev-correction-01,livekit,phone,impaired,B2,2,2,2.6,,552.36,669.21,842.2,842.42,,3993.91,Thursday at three PM is available. Shall I book it?,12
+G155,session-G155,dev-correction-01,G5-dev-correction-01,pipecat,phone,pcmu,B1,1,1,-249.57,,,,,,158.75,,,0
+G155,session-G155,dev-correction-01,G5-dev-correction-01,pipecat,phone,pcmu,B1,2,1,-10.07,639.86,640.28,749.07,,,,960.87,,8
+G155,session-G155,dev-correction-01,G5-dev-correction-01,pipecat,phone,pcmu,B1,3,2,-161.12,615.46,615.81,706.67,885.86,886.19,,3734.47,Thursday at three PM is available. Shall I book it?,12
+G156,session-G156,dev-correction-01,G5-dev-correction-01,livekit,phone,pcmu,B2,1,1,-399.22,,1037.09,1190.21,1388.51,1388.67,,,,8
+G156,session-G156,dev-correction-01,G5-dev-correction-01,livekit,phone,pcmu,B2,2,2,2.59,,767.97,909.6,1083.76,1083.8,,4357.9,Thursday at three PM is available. Shall I book it?,12
+G157,session-G157,dev-correction-01,G5-dev-correction-01,livekit,phone,sip,B2,1,1,-3195.75,,998.45,,,,,,,8
+G157,session-G157,dev-correction-01,G5-dev-correction-01,livekit,phone,sip,B2,2,1,-401.83,,604.98,706.1,898.01,898.19,,4141.05,Thursday at three PM is available. Shall I book it?,12
+G158,session-G158,dev-correction-01,G5-dev-correction-01,pipecat,phone,sip,B1,1,1,-75.11,523.93,524.34,697.91,,,,796.54,,8
+G158,session-G158,dev-correction-01,G5-dev-correction-01,pipecat,phone,sip,B1,2,2,-159.68,781.8,782.14,895.27,1080.06,1080.43,,3971.32,Thursday at three PM is available. Shall I book it?,12
+G159,session-G159,dev-correction-01,G5-dev-correction-01,pipecat,phone,impaired,B1,1,1,-160.23,,,,,,,881.17,,0
+G159,session-G159,dev-correction-01,G5-dev-correction-01,pipecat,phone,impaired,B1,2,2,-319.4,663.05,663.46,746.88,936.31,937.07,,3816.17,Thursday at three PM is available. Shall I book it?,12
+G160,session-G160,dev-correction-01,G5-dev-correction-01,pipecat,phone,pcm,B1,1,1,-69.91,550.8,551.17,627.6,872.04,872.82,,3807.73,Thursday at three PM is available. Shall I book it?,12
+E001,session-E001,dev-unclear-01,Edev-unclear-01,livekit,preempt,browser,E,1,1,-237.53,,1997.57,2165.11,2377.28,2377.43,,4498.76,"Which day or time do you mean by ""then""?",11
+E002,session-E002,dev-unclear-01,Edev-unclear-01,livekit,preempt,browser,B2,1,1,-318.26,,586.86,731.03,918.03,918.29,,3413.75,"Which day or time do you mean by ""then""?",11
+E003,session-E003,dev-noise-01,Edev-noise-01,livekit,preempt,browser,B2,1,1,-23.64,,1286.76,1372.95,1621.69,1621.98,,3494.59,We open at nine AM daily.,7
+E004,session-E004,dev-noise-01,Edev-noise-01,livekit,preempt,browser,E,1,1,-32.88,,855.83,1060.86,1261.6,1261.77,,4410.76,"We open at nine AM daily, Monday through Friday.",11
+E005,session-E005,dev-pause-01,Edev-pause-01,livekit,preempt,browser,B2,1,1,-120.05,,654.47,780.22,971.64,971.75,,,,8
+E005,session-E005,dev-pause-01,Edev-pause-01,livekit,preempt,browser,B2,2,2,2.4,,655.37,1015.1,1180.5,1180.59,,4518.11,Thursday at three PM is available. Shall I note it?,12
+E006,session-E006,dev-pause-01,Edev-pause-01,livekit,preempt,browser,E,1,1,-19.35,,1000.78,1235.96,1420.75,1420.83,,,,11
+E006,session-E006,dev-pause-01,Edev-pause-01,livekit,preempt,browser,E,2,2,1.84,,647.38,806.39,975.89,976.01,,4313.34,Thursday at three PM is available. Shall I book it?,12
+E007,session-E007,dev-correction-02,Edev-correction-02,livekit,preempt,browser,B2,1,1,-558.19,,647.2,779.76,992.04,992.12,,,,8
+E007,session-E007,dev-correction-02,Edev-correction-02,livekit,preempt,browser,B2,2,2,1.8,,773.59,884.42,1059.45,1059.59,,4334.61,Thursday at three PM is available. Shall I book it?,12
+E008,session-E008,dev-correction-02,Edev-correction-02,livekit,preempt,browser,E,1,1,-2919.7,,,,,,600.71,,,0
+E008,session-E008,dev-correction-02,Edev-correction-02,livekit,preempt,browser,E,2,1,-388.32,,1002.58,1105.63,1301.36,1301.45,,4543.63,Thursday at three PM is available. Shall I book it?,12
+E009,session-E009,dev-noise-02,Edev-noise-02,livekit,preempt,browser,B2,1,1,-18.04,,924.02,1024.4,1236.32,1236.53,,3171.36,We close at five PM daily.,7
+E010,session-E010,dev-noise-02,Edev-noise-02,livekit,preempt,browser,E,1,1,-14.47,,823.51,941.29,1227.46,1227.73,,3100.17,We close at five PM daily.,7
+E011,session-E011,dev-short-02,Edev-short-02,livekit,preempt,browser,E,1,1,-2.43,,595.25,730.65,910.51,910.65,,3344.82,Your appointment is Thursday at three PM.,8
+E012,session-E012,dev-short-02,Edev-short-02,livekit,preempt,browser,B2,1,1,-81.12,,605.85,736.38,923.03,923.11,,3729.54,Appointment confirmed for Thursday at three PM.,8
+E013,session-E013,dev-short-01,Edev-short-01,livekit,preempt,browser,E,1,1,-11.41,,1015.47,1138.63,1345.48,1345.57,,3747.87,Your appointment is Thursday at three PM.,8
+E015,session-E015,dev-simple-01,Edev-simple-01,livekit,preempt,browser,B2,1,1,-24.56,,725.61,847.57,1109.54,1109.81,,3076.15,We close at five PM daily.,7
+E016,session-E016,dev-simple-01,Edev-simple-01,livekit,preempt,browser,E,1,1,-30.84,,971.44,1104.24,1377.81,1378.02,,3249.96,We close at five PM daily.,7
+E017,session-E017,dev-correction-01,Edev-correction-01,livekit,preempt,browser,B2,1,1,-3278.67,,880.14,,,,,,,8
+E017,session-E017,dev-correction-01,Edev-correction-01,livekit,preempt,browser,B2,2,1,-1996.27,,,,,,316.01,,,0
+E017,session-E017,dev-correction-01,Edev-correction-01,livekit,preempt,browser,B2,3,1,-320.25,,903.67,1006.05,1247.14,1247.24,,4521.53,Thursday at three PM is available. Shall I book it?,12
+E018,session-E018,dev-correction-01,Edev-correction-01,livekit,preempt,browser,E,1,1,-3205.84,,884.3,999.29,,,,,,8
+E018,session-E018,dev-correction-01,Edev-correction-01,livekit,preempt,browser,E,2,1,-324.34,,791.97,878.49,1045.03,1045.19,,4381.86,Thursday at three PM is available. Shall I book it?,12
+E019,session-E019,dev-pause-02,Edev-pause-02,livekit,preempt,browser,E,1,1,-238.94,,1094.67,1239.2,1443.53,1443.83,,,,10
+E019,session-E019,dev-pause-02,Edev-pause-02,livekit,preempt,browser,E,2,2,3.0,,633.69,765.77,938.39,938.54,,3900.56,Appointment confirmed for Thursday at three PM.,8
+E020,session-E020,dev-pause-02,Edev-pause-02,livekit,preempt,browser,B2,1,1,-357.85,,700.35,854.76,1050.03,1050.19,,,,10
+E020,session-E020,dev-pause-02,Edev-pause-02,livekit,preempt,browser,B2,2,2,3.65,,638.65,773.64,933.82,934.0,,4083.86,Thursday at three PM is available. Shall I book it?,12
+E021,session-E021,dev-unclear-02,Edev-unclear-02,livekit,preempt,browser,B2,1,1,-158.66,,727.95,824.24,1045.32,1045.48,,3167.61,Which day do you mean for three PM?,9
+E022,session-E022,dev-unclear-02,Edev-unclear-02,livekit,preempt,browser,E,1,1,-3.73,,968.79,1125.62,1354.16,1354.32,,3414.08,Which day do you mean for three PM?,9
+E023,session-E023,dev-simple-02,Edev-simple-02,livekit,preempt,browser,E,1,1,-32.12,,899.14,1005.35,1193.93,1194.3,,3501.91,We open at nine AM every weekday.,8
+E024,session-E024,dev-simple-02,Edev-simple-02,livekit,preempt,browser,B2,1,1,-33.49,,1000.69,1264.8,1461.69,1462.02,,4050.37,"We open at nine AM, Monday through Friday.",10
+X001,session-X001,extra-09,Xextra-09,pipecat,predict,browser,F,1,1,-128.97,823.74,824.18,861.7,,,,1040.91,,3
+X001,session-X001,extra-09,Xextra-09,pipecat,predict,browser,F,2,2,0.66,672.31,673.22,719.8,889.13,890.02,,1289.25,Nine AM.,3
+X002,session-X002,extra-09,Xextra-09,pipecat,predict,browser,N,1,1,0.34,912.8,912.96,945.29,,,,959.55,,3
+X002,session-X002,extra-09,Xextra-09,pipecat,predict,browser,N,2,2,0.33,653.57,653.74,697.63,879.12,879.41,,1297.41,Nine AM.,3
+X003,session-X003,extra-09,Xextra-09,livekit,predict,browser,F,1,1,-190.29,,987.61,1000.43,1189.1,1189.12,,,,3
+X003,session-X003,extra-09,Xextra-09,livekit,predict,browser,F,2,2,2.03,,1019.01,1027.85,1189.32,1189.51,,2156.61,Nine AM.,3
+X004,session-X004,extra-09,Xextra-09,livekit,predict,browser,N,1,1,1.34,,694.55,734.48,946.41,946.52,,,,3
+X004,session-X004,extra-09,Xextra-09,livekit,predict,browser,N,2,2,1.75,,591.43,635.22,822.55,822.66,,1789.77,Nine AM.,3
+X005,session-X005,extra-11,Xextra-11,livekit,predict,browser,N,1,1,1.61,,873.19,1040.09,1243.66,1243.87,,3832.82,"Which day do you mean by ""second akicherda""?",12
+X006,session-X006,extra-11,Xextra-11,livekit,predict,browser,F,1,1,3.26,,914.31,1137.83,1328.75,1329.12,,3856.12,"Which day do you mean by ""second akicherda""?",12
+X007,session-X007,extra-11,Xextra-11,pipecat,predict,browser,N,1,1,0.33,685.88,686.05,799.43,984.84,985.13,,2250.87,Which day do you want for the appointment?,9
+X008,session-X008,extra-11,Xextra-11,pipecat,predict,browser,F,1,1,0.32,636.17,636.33,793.74,984.65,984.97,,2251.08,Which day do you want for the appointment?,9
+X009,session-X009,extra-05,Xextra-05,pipecat,predict,browser,F,1,1,-2349.08,910.25,,,,,1919.39,,,3
+X009,session-X009,extra-05,Xextra-05,pipecat,predict,browser,F,2,1,0.33,661.07,661.24,706.57,889.09,889.38,,1272.22,Five PM.,3
+X010,session-X010,extra-05,Xextra-05,livekit,predict,browser,N,1,1,1.18,,843.08,878.31,1087.45,1087.52,,2150.65,Five PM.,3
+X011,session-X011,extra-05,Xextra-05,pipecat,predict,browser,N,1,1,0.35,869.95,870.31,903.48,1079.88,1080.17,,1485.87,Five PM.,3
+X012,session-X012,extra-05,Xextra-05,livekit,predict,browser,F,1,1,-2350.49,,,,,,478.71,,,0
+X012,session-X012,extra-05,Xextra-05,livekit,predict,browser,F,2,1,3.49,,1093.57,1127.09,1309.2,1309.35,,2309.73,Five PM.,3
+X013,session-X013,extra-08,Xextra-08,pipecat,predict,browser,N,1,1,0.32,575.32,575.56,616.36,779.92,780.2,,1176.38,Five PM.,3
+X014,session-X014,extra-08,Xextra-08,livekit,predict,browser,N,1,1,1.18,,856.48,897.06,1085.69,1085.72,,2085.59,Five PM.,3
+X015,session-X015,extra-08,Xextra-08,livekit,predict,browser,F,1,1,-3060.41,,,,,,239.97,,,0
+X015,session-X015,extra-08,Xextra-08,livekit,predict,browser,F,2,1,1.71,,639.09,686.58,856.66,856.69,,1856.63,Five PM.,3
+X016,session-X016,extra-08,Xextra-08,pipecat,predict,browser,F,1,1,-2993.03,723.49,2993.67,2994.17,3166.8,3167.26,,3549.51,Five PM.,3
+X017,session-X017,extra-12,Xextra-12,livekit,predict,browser,F,1,1,4.5,,879.15,1078.55,1359.84,1360.15,,4324.17,Thursday at three PM is available for your appointment.,10
+X018,session-X018,extra-12,Xextra-12,pipecat,predict,browser,F,1,1,1.16,1015.92,1016.15,1179.52,1374.85,1375.87,,3811.4,Thursday at three PM is available for your appointment.,10
+X019,session-X019,extra-12,Xextra-12,livekit,predict,browser,N,1,1,1.12,,741.82,869.36,1055.9,1056.01,,4299.08,Thursday at three PM is available for your appointment.,10
+X020,session-X020,extra-12,Xextra-12,pipecat,predict,browser,N,1,1,0.33,1014.93,1015.13,1172.37,1362.14,1362.44,,3892.76,Thursday at three PM is available for your appointment.,10
+X021,session-X021,extra-04,Xextra-04,pipecat,predict,browser,N,1,1,0.88,677.37,677.59,743.13,926.84,927.65,,1332.91,Nine AM.,3
+X022,session-X022,extra-04,Xextra-04,livekit,predict,browser,N,1,1,5.51,,1054.66,1096.04,1279.07,1279.26,,2277.53,Nine AM.,3
+X023,session-X023,extra-04,Xextra-04,pipecat,predict,browser,F,1,1,-2595.56,1041.56,,,,,1199.77,,,3
+X023,session-X023,extra-04,Xextra-04,pipecat,predict,browser,F,2,1,0.49,774.02,774.27,822.45,1001.49,1002.07,,1373.44,Nine AM.,3
+X024,session-X024,extra-04,Xextra-04,livekit,predict,browser,F,1,1,-2614.06,,668.14,706.87,881.36,881.57,,3584.48,Nine AM.,3
+X025,session-X025,extra-03,Xextra-03,pipecat,predict,browser,F,1,1,-2640.38,,,,,,480.76,,,0
+X025,session-X025,extra-03,Xextra-03,pipecat,predict,browser,F,2,1,0.34,1051.9,1052.08,1132.35,1336.29,1336.81,,2519.85,Nine AM to five PM.,6
+X026,session-X026,extra-03,Xextra-03,pipecat,predict,browser,N,1,1,0.38,609.7,609.87,703.93,891.45,891.96,,2005.98,Nine AM to five PM.,6
+X027,session-X027,extra-03,Xextra-03,livekit,predict,browser,N,1,1,9.21,,739.21,844.83,1101.66,1101.91,,2881.37,Nine AM to five PM.,6
+X028,session-X028,extra-03,Xextra-03,livekit,predict,browser,F,1,1,-2560.32,,1005.21,1030.58,1228.57,1228.7,,4309.7,Nine AM to five PM.,6
+X029,session-X029,extra-01,Xextra-01,livekit,predict,browser,F,1,1,-1846.25,,,,,,478.95,,,0
+X029,session-X029,extra-01,Xextra-01,livekit,predict,browser,F,2,1,1.84,,994.97,1030.67,1205.92,1206.21,,2175.06,Nine AM.,3
+X030,session-X030,extra-01,Xextra-01,livekit,predict,browser,N,1,1,1.43,,959.63,1054.84,1223.49,1223.6,,2192.39,Nine AM.,3
+X031,session-X031,extra-01,Xextra-01,pipecat,predict,browser,N,1,1,0.37,509.21,509.39,550.1,726.92,727.2,,1121.33,Nine AM.,3
+X032,session-X032,extra-01,Xextra-01,pipecat,predict,browser,F,1,1,-1994.49,598.94,1994.86,1995.16,2171.59,2171.87,,2577.75,Nine AM.,3
+X033,session-X033,extra-07,Xextra-07,pipecat,predict,browser,F,1,1,-2100.91,710.45,2102.0,2102.43,2276.8,2277.08,,2671.39,Nine AM.,3
+X034,session-X034,extra-07,Xextra-07,livekit,predict,browser,F,1,1,-1868.26,,532.42,575.59,760.07,760.3,,2868.13,Nine AM.,3
+X035,session-X035,extra-07,Xextra-07,pipecat,predict,browser,N,1,1,0.34,595.12,595.32,623.9,803.14,803.42,,1198.01,Nine AM.,3
+X036,session-X036,extra-07,Xextra-07,livekit,predict,browser,N,1,1,1.4,,856.59,894.55,1072.81,1072.99,,2072.04,Nine AM.,3
+X037,session-X037,extra-06,Xextra-06,pipecat,predict,browser,N,1,1,0.33,625.92,626.11,695.88,956.24,956.74,,2104.99,Nine AM to five PM.,6
+X038,session-X038,extra-06,Xextra-06,livekit,predict,browser,F,1,1,-2564.78,,668.16,783.81,978.81,979.2,,4595.98,Nine AM to five PM.,6
+X039,session-X039,extra-06,Xextra-06,livekit,predict,browser,N,1,1,2.5,,656.03,773.38,961.07,961.27,,2707.72,Nine AM to five PM.,6
+X040,session-X040,extra-06,Xextra-06,pipecat,predict,browser,F,1,1,-2081.99,982.56,2082.67,2083.07,2276.03,2276.6,,3459.67,Nine AM to five PM.,6
+X041,session-X041,extra-10,Xextra-10,pipecat,predict,browser,F,1,1,-167.08,879.67,879.84,910.28,1097.2,1097.48,,1120.09,Nine,3
+X041,session-X041,extra-10,Xextra-10,pipecat,predict,browser,F,2,2,0.33,698.16,698.35,731.83,892.57,892.83,,1288.61,Five PM,2
+X042,session-X042,extra-10,Xextra-10,livekit,predict,browser,F,1,1,-101.14,,662.06,714.33,900.88,901.04,,,,3
+X042,session-X042,extra-10,Xextra-10,livekit,predict,browser,F,2,2,2.04,,804.43,844.0,1003.88,1003.9,,2002.54,Five PM.,3
+X043,session-X043,extra-10,Xextra-10,pipecat,predict,browser,N,1,1,0.33,,,,,,,959.73,,0
+X043,session-X043,extra-10,Xextra-10,pipecat,predict,browser,N,2,2,0.33,899.86,900.05,944.3,1124.76,1125.04,,1519.88,Five PM.,3
+X044,session-X044,extra-10,Xextra-10,livekit,predict,browser,N,1,1,1.68,,693.81,733.63,906.62,906.75,,,,3
+X044,session-X044,extra-10,Xextra-10,livekit,predict,browser,N,2,2,2.21,,721.95,773.45,930.6,930.75,,1899.26,Five PM.,3
+X045,session-X045,extra-02,Xextra-02,livekit,predict,browser,F,1,1,-2258.13,,659.35,725.15,904.11,904.23,,,,3
+X045,session-X045,extra-02,Xextra-02,livekit,predict,browser,F,2,1,1.23,,635.65,677.24,833.67,833.69,,1801.63,Five PM.,3
+X046,session-X046,extra-02,Xextra-02,livekit,predict,browser,N,1,1,1.09,,940.28,984.64,1175.92,1176.15,,2174.15,Five PM.,3
+X047,session-X047,extra-02,Xextra-02,pipecat,predict,browser,N,1,1,0.49,848.17,848.79,878.69,1056.01,1056.71,,1461.72,Five PM.,3
+X048,session-X048,extra-02,Xextra-02,pipecat,predict,browser,F,1,1,-2197.78,679.67,,,,,1198.85,,,3
+X048,session-X048,extra-02,Xextra-02,pipecat,predict,browser,F,2,1,0.37,1129.26,1129.82,1153.15,1338.81,1339.25,,1756.39,Five PM.,3
+Q001,session-Q001,extra-09,Qextra-09,pipecat,endpoint,browser,G,1,1,-206.78,,,,,,,1122.71,,0
+Q001,session-Q001,extra-09,Qextra-09,pipecat,endpoint,browser,G,2,2,0.48,728.15,728.4,771.51,959.77,960.04,,1366.3,Nine AM.,3
+Q002,session-Q002,extra-09,Qextra-09,pipecat,endpoint,browser,F,1,1,-117.43,662.24,662.43,697.93,,,,801.55,,3
+Q002,session-Q002,extra-09,Qextra-09,pipecat,endpoint,browser,F,2,2,0.31,998.12,998.31,1085.81,1242.97,1243.23,,1637.89,Nine AM.,3
+Q003,session-Q003,extra-09,Qextra-09,livekit,endpoint,browser,G,1,1,-107.5,,652.76,693.14,864.11,864.29,,,,3
+Q003,session-Q003,extra-09,Qextra-09,livekit,endpoint,browser,G,2,2,3.25,,649.55,700.97,870.16,870.35,,1837.79,Nine AM.,3
+Q004,session-Q004,extra-09,Qextra-09,livekit,endpoint,browser,F,1,1,-101.55,,1019.5,1061.99,1251.19,1251.22,,,,3
+Q004,session-Q004,extra-09,Qextra-09,livekit,endpoint,browser,F,2,2,2.52,,683.9,739.13,899.81,899.94,,1868.47,Nine AM.,3
+Q005,session-Q005,extra-11,Qextra-11,livekit,endpoint,browser,F,1,1,1.3,,577.98,689.2,877.06,877.15,,3310.74,Is the second day Tuesday or another day?,9
+Q006,session-Q006,extra-11,Qextra-11,livekit,endpoint,browser,G,1,1,0.92,,658.9,784.08,977.8,977.89,,3316.17,Which day is the second Rakuchardha?,10
+Q007,session-Q007,extra-11,Qextra-11,pipecat,endpoint,browser,F,1,1,0.4,593.07,593.24,716.51,903.95,904.26,,2111.83,Which day do you want for the appointment?,9
+Q008,session-Q008,extra-11,Qextra-11,pipecat,endpoint,browser,G,1,1,0.41,1036.28,1036.47,1189.38,1372.18,1372.5,,2684.67,Which day do you want for the appointment?,9
+Q009,session-Q009,extra-05,Qextra-05,pipecat,endpoint,browser,G,1,1,-2293.05,564.99,2293.88,2294.29,2464.0,2464.3,,2871.2,Five PM.,3
+Q010,session-Q010,extra-05,Qextra-05,livekit,endpoint,browser,F,1,1,-2399.94,,,,,,239.72,,,0
+Q010,session-Q010,extra-05,Qextra-05,livekit,endpoint,browser,F,2,1,1.34,,899.91,1142.96,1322.15,1322.18,,2384.48,Five PM.,3
+Q011,session-Q011,extra-05,Qextra-05,pipecat,endpoint,browser,F,1,1,-2277.89,938.95,2278.43,2278.8,2470.61,2470.96,,2889.16,Five PM.,3
+Q012,session-Q012,extra-05,Qextra-05,livekit,endpoint,browser,G,1,1,-2257.68,,797.23,837.25,1007.19,1007.22,,3259.89,Five PM.,3
+Q013,session-Q013,extra-08,Qextra-08,pipecat,endpoint,browser,F,1,1,-3071.39,,,,,,239.41,,,0
+Q013,session-Q013,extra-08,Qextra-08,pipecat,endpoint,browser,F,2,1,0.42,1113.06,1113.43,1163.6,1336.84,1337.16,,1756.26,Five PM.,3
+Q014,session-Q014,extra-08,Qextra-08,livekit,endpoint,browser,F,1,1,-3056.56,,,,,,243.23,,,0
+Q014,session-Q014,extra-08,Qextra-08,livekit,endpoint,browser,F,2,1,1.45,,636.45,705.78,891.03,891.05,,1890.97,Five PM.,3
+Q015,session-Q015,extra-08,Qextra-08,livekit,endpoint,browser,G,1,1,-2965.5,,917.62,963.85,1140.2,1140.22,,3967.84,Five PM.,3
+Q016,session-Q016,extra-08,Qextra-08,pipecat,endpoint,browser,G,1,1,-3036.57,608.85,3036.95,3037.33,3204.97,3205.25,,3611.49,Five PM.,3
+Q017,session-Q017,extra-12,Qextra-12,livekit,endpoint,browser,G,1,1,1.15,,940.78,1096.57,1295.0,1295.17,,4445.12,Thursday at three PM is available for your appointment.,10
+Q018,session-Q018,extra-12,Qextra-12,pipecat,endpoint,browser,G,1,1,0.33,682.28,682.44,840.43,1032.71,1033.02,,3459.46,Thursday at three PM is available for your appointment.,10
+Q019,session-Q019,extra-12,Qextra-12,livekit,endpoint,browser,F,1,1,1.34,,727.49,861.69,1040.19,1040.28,,4220.08,Thursday at three PM is available for your appointment.,10
+Q020,session-Q020,extra-12,Qextra-12,pipecat,endpoint,browser,F,1,1,0.41,754.36,754.54,888.66,1125.93,1126.24,,3622.5,Thursday at three PM is available for your appointment.,10
+Q021,session-Q021,extra-04,Qextra-04,pipecat,endpoint,browser,F,1,1,-2581.53,604.38,,,,,1199.81,,,3
+Q021,session-Q021,extra-04,Qextra-04,pipecat,endpoint,browser,F,2,1,0.37,748.24,748.44,780.14,964.24,964.51,,1370.67,Nine AM.,3
+Q022,session-Q022,extra-04,Qextra-04,livekit,endpoint,browser,F,1,1,-2578.42,,1183.07,1288.62,1464.39,1464.53,,3549.2,Nine AM.,3
+Q023,session-Q023,extra-04,Qextra-04,pipecat,endpoint,browser,G,1,1,-2603.37,781.46,2604.19,2604.8,2788.99,2789.28,,3185.69,Nine AM.,3
+Q024,session-Q024,extra-04,Qextra-04,livekit,endpoint,browser,G,1,1,-2634.24,,650.21,697.5,873.23,873.33,,3635.6,Nine AM.,3
+Q025,session-Q025,extra-03,Qextra-03,pipecat,endpoint,browser,G,1,1,-2076.93,679.27,2077.3,2077.63,2272.58,2273.11,,3434.05,Nine AM to five PM.,6
+Q026,session-Q026,extra-03,Qextra-03,pipecat,endpoint,browser,F,1,1,-2640.24,,,,,,479.7,,,0
+Q026,session-Q026,extra-03,Qextra-03,pipecat,endpoint,browser,F,2,1,0.38,547.18,547.35,636.79,832.23,832.84,,2038.65,Nine AM to five PM.,6
+Q027,session-Q027,extra-03,Qextra-03,livekit,endpoint,browser,F,1,1,-2194.09,,756.32,866.44,1067.93,1068.08,,3848.91,Nine AM to five PM.,6
+Q028,session-Q028,extra-03,Qextra-03,livekit,endpoint,browser,G,1,1,-2077.17,,1139.83,1209.08,1481.96,1482.07,,3825.19,Nine AM to five PM.,6
+Q029,session-Q029,extra-01,Qextra-01,livekit,endpoint,browser,G,1,1,-2318.46,,685.77,731.0,976.85,976.87,,3288.95,Nine AM.,3
+Q030,session-Q030,extra-01,Qextra-01,livekit,endpoint,browser,F,1,1,-2757.96,,1222.17,1256.71,1427.55,1427.66,,3729.31,Nine AM.,3
+Q031,session-Q031,extra-01,Qextra-01,pipecat,endpoint,browser,F,1,1,-1957.32,653.78,1957.86,1958.26,2165.56,2166.03,,2549.27,Nine AM.,3
+Q032,session-Q032,extra-01,Qextra-01,pipecat,endpoint,browser,G,1,1,-2250.76,1123.6,2251.18,2251.48,2438.36,2438.96,,2856.58,Nine AM.,3
+Q033,session-Q033,extra-07,Qextra-07,pipecat,endpoint,browser,G,1,1,-1872.68,800.92,1873.44,1874.49,2045.04,2045.55,,2440.92,Nine AM.,3
+Q034,session-Q034,extra-07,Qextra-07,livekit,endpoint,browser,G,1,1,-1860.7,,996.81,1033.43,1226.47,1226.61,,2831.95,Nine AM.,3
+Q035,session-Q035,extra-07,Qextra-07,pipecat,endpoint,browser,F,1,1,-1761.61,1021.31,1761.98,1762.31,1942.7,1943.0,,2349.28,Nine AM.,3
+Q036,session-Q036,extra-07,Qextra-07,livekit,endpoint,browser,F,1,1,-1296.46,,656.44,702.89,875.81,875.84,,2266.44,Nine AM.,3
+Q037,session-Q037,extra-06,Qextra-06,pipecat,endpoint,browser,F,1,1,-2108.44,661.89,2108.91,2109.24,2301.64,2302.21,,3637.03,Nine AM to five PM.,6
+Q038,session-Q038,extra-06,Qextra-06,livekit,endpoint,browser,G,1,1,-2076.94,,922.41,1010.01,1249.46,1249.56,,4013.69,Nine AM to five PM.,6
+Q039,session-Q039,extra-06,Qextra-06,livekit,endpoint,browser,F,1,1,-2209.18,,644.81,718.84,904.66,904.83,,3990.5,Nine AM to five PM.,6
+Q040,session-Q040,extra-06,Qextra-06,pipecat,endpoint,browser,G,1,1,-1878.94,863.67,1879.62,1880.17,2075.15,2076.68,,3245.19,Nine AM to five PM.,6
+Q041,session-Q041,extra-10,Qextra-10,pipecat,endpoint,browser,G,1,1,-109.6,643.27,643.84,684.77,,,,803.5,,3
+Q041,session-Q041,extra-10,Qextra-10,pipecat,endpoint,browser,G,2,2,0.34,623.15,623.35,659.58,823.41,823.69,,1229.26,Five PM.,3
+Q042,session-Q042,extra-10,Qextra-10,livekit,endpoint,browser,G,1,1,-187.09,,952.86,992.16,1171.21,1171.34,,,,3
+Q042,session-Q042,extra-10,Qextra-10,livekit,endpoint,browser,G,2,2,1.58,,662.56,750.06,903.61,903.7,,1902.85,Five PM.,3
+Q043,session-Q043,extra-10,Qextra-10,pipecat,endpoint,browser,F,1,1,-104.33,798.58,798.75,800.01,,,,800.74,,0
+Q043,session-Q043,extra-10,Qextra-10,pipecat,endpoint,browser,F,2,2,0.33,649.52,649.7,688.24,844.96,845.23,,1228.55,Five PM.,3
+Q044,session-Q044,extra-10,Qextra-10,livekit,endpoint,browser,F,1,1,-105.06,,1061.51,1159.68,1336.64,1336.76,,,,3
+Q044,session-Q044,extra-10,Qextra-10,livekit,endpoint,browser,F,2,2,100.19,,615.34,662.57,828.02,828.05,,1827.08,Five PM.,3
+Q045,session-Q045,extra-02,Qextra-02,livekit,endpoint,browser,G,1,1,-2320.13,,622.16,659.0,843.63,843.74,,3323.96,Five PM.,3
+Q046,session-Q046,extra-02,Qextra-02,livekit,endpoint,browser,F,1,1,-2271.08,,820.39,869.15,1041.32,1041.35,,,,3
+Q046,session-Q046,extra-02,Qextra-02,livekit,endpoint,browser,F,2,1,2.27,,657.67,712.16,876.06,876.44,,1877.26,Five PM.,3
+Q047,session-Q047,extra-02,Qextra-02,pipecat,endpoint,browser,F,1,1,-2261.43,917.98,2262.08,2262.61,2435.6,2436.13,,2841.75,Five PM.,3
+Q048,session-Q048,extra-02,Qextra-02,pipecat,endpoint,browser,G,1,1,-2245.6,674.84,2246.04,2246.37,2423.42,2423.71,,2795.5,Five PM.,3
+V001,session-V001,fresh-09,Vfresh-09,pipecat,validation,browser,G,1,1,-123.81,625.97,626.17,671.09,,,,800.52,,3
+V001,session-V001,fresh-09,Vfresh-09,pipecat,validation,browser,G,2,2,0.33,631.34,631.54,664.51,831.08,831.37,,1212.48,Five PM.,3
+V002,session-V002,fresh-09,Vfresh-09,livekit,validation,browser,G,1,1,-54.81,,873.07,922.5,1085.07,1085.2,,,,3
+V002,session-V002,fresh-09,Vfresh-09,livekit,validation,browser,G,2,2,1.42,,597.03,636.44,789.98,790.0,,1788.87,Five PM.,3
+V003,session-V003,fresh-11,Vfresh-11,livekit,validation,browser,G,1,1,1.19,,597.98,782.95,983.81,983.89,,4164.63,Thursday at three PM is available for your appointment.,10
+V004,session-V004,fresh-11,Vfresh-11,pipecat,validation,browser,G,1,1,0.62,913.65,913.91,1052.46,1251.54,1252.0,,3665.53,Thursday at three PM is available for your appointment.,10
+V005,session-V005,fresh-05,Vfresh-05,livekit,validation,browser,G,1,1,-2017.43,,872.04,908.0,1114.05,1114.3,,3016.77,Five PM.,3
+V006,session-V006,fresh-05,Vfresh-05,pipecat,validation,browser,G,1,1,-1971.29,594.81,1971.74,1972.04,2146.89,2147.16,,2519.21,Five PM.,3
+V007,session-V007,fresh-08,Vfresh-08,livekit,validation,browser,G,1,1,-906.93,,684.87,720.34,945.91,946.06,,2039.42,Five PM.,3
+V008,session-V008,fresh-08,Vfresh-08,pipecat,validation,browser,G,1,1,-1048.75,806.97,1049.12,1049.44,1233.53,1233.81,,1616.42,Five PM.,3
+V008,session-V008,fresh-08,Vfresh-08,pipecat,validation,browser,G,2,2,0.33,608.34,608.5,742.66,910.05,910.35,,2024.03,Which day do you mean by today?,8
+V009,session-V009,fresh-12,Vfresh-12,livekit,validation,browser,G,1,1,1.23,,744.61,869.58,1055.4,1055.55,,3175.7,Which day do you mean for that appointment?,9
+V010,session-V010,fresh-12,Vfresh-12,pipecat,validation,browser,G,1,1,0.42,1006.17,1006.58,1250.07,1460.86,1461.9,,3455.6,"Which day and time do you mean by ""that one""?",12
+V011,session-V011,fresh-04,Vfresh-04,pipecat,validation,browser,G,1,1,-1520.21,824.63,1520.68,1521.05,1695.31,1695.97,,2078.86,Nine AM.,3
+V012,session-V012,fresh-04,Vfresh-04,livekit,validation,browser,G,1,1,-1632.63,,635.68,672.99,847.3,847.42,,2603.61,Nine AM.,3
+V013,session-V013,fresh-03,Vfresh-03,pipecat,validation,browser,G,1,1,-828.31,1373.87,1374.02,1427.1,1608.83,1609.31,,2759.33,Nine AM to five PM.,6
+V014,session-V014,fresh-03,Vfresh-03,livekit,validation,browser,G,1,1,-963.65,,656.52,772.24,969.54,969.74,,2748.81,Nine AM to five PM.,6
+V015,session-V015,fresh-01,Vfresh-01,livekit,validation,browser,G,1,1,-1439.33,,851.57,894.69,1079.34,1079.42,,2347.79,Nine AM.,3
+V016,session-V016,fresh-01,Vfresh-01,pipecat,validation,browser,G,1,1,-1712.98,912.66,1713.34,1713.62,1905.69,1905.97,,2324.89,Nine AM.,3
+V017,session-V017,fresh-07,Vfresh-07,livekit,validation,browser,G,1,1,-1620.27,,1014.98,1058.85,1246.08,1246.22,,2591.45,Nine AM.,3
+V018,session-V018,fresh-07,Vfresh-07,pipecat,validation,browser,G,1,1,-1455.52,879.75,1456.02,1456.44,1622.21,1622.49,,1995.06,Nine AM.,3
+V019,session-V019,fresh-06,Vfresh-06,pipecat,validation,browser,G,1,1,-878.52,918.43,918.64,988.75,1186.61,1187.25,,2393.37,Nine AM to five PM.,6
+V020,session-V020,fresh-06,Vfresh-06,livekit,validation,browser,G,1,1,-907.17,,676.87,782.58,978.01,978.14,,2849.13,Nine AM to five PM.,6
+V021,session-V021,fresh-10,Vfresh-10,livekit,validation,browser,G,1,1,-431.9,,860.67,903.17,1084.33,1084.45,,,,3
+V021,session-V021,fresh-10,Vfresh-10,livekit,validation,browser,G,2,2,1.87,,641.04,731.14,902.95,903.09,,,,6
+V021,session-V021,fresh-10,Vfresh-10,livekit,validation,browser,G,3,3,1.69,,754.03,808.37,976.22,976.34,,1943.49,Nine AM.,3
+V022,session-V022,fresh-10,Vfresh-10,pipecat,validation,browser,G,1,1,-571.14,953.38,953.56,1080.21,1263.02,1263.31,,1421.56,Five,3
+V022,session-V022,fresh-10,Vfresh-10,pipecat,validation,browser,G,2,2,0.36,595.88,596.09,710.9,,,,711.64,,0
+V022,session-V022,fresh-10,Vfresh-10,pipecat,validation,browser,G,3,3,-169.98,893.34,893.53,924.17,1086.53,1086.8,,1492.78,Nine AM,2
+V023,session-V023,fresh-02,Vfresh-02,pipecat,validation,browser,G,1,1,-2048.77,1030.69,2049.14,2049.46,2226.51,2226.79,,2657.76,Five PM.,3
+V024,session-V024,fresh-02,Vfresh-02,livekit,validation,browser,G,1,1,-1942.35,,698.04,730.27,929.63,929.92,,2943.27,Five PM.,3
+I01,session-I01,dev-simple-01,I1,pipecat,barge,browser,B1,1,1,-39.11,947.32,947.8,1055.64,1358.28,1358.88,,2401.74,We close at five PM,7
+I01,session-I01,dev-simple-01,I1,pipecat,barge,browser,B1,2,2,-38.16,561.84,562.18,679.6,871.54,872.49,,1776.96,We open at nine AM.,6
+I02,session-I02,dev-simple-01,I1,livekit,barge,browser,B2,1,1,-28.4,,948.91,1074.39,1338.75,1338.79,,3272.8,We close at five PM daily.,7
+I02,session-I02,dev-simple-01,I1,livekit,barge,browser,B2,2,2,-15.1,,639.31,737.42,938.68,939.1,,2810.03,We open at nine AM daily.,7
+I03,session-I03,dev-simple-01,I2,livekit,barge,browser,B2,1,1,-17.39,,809.5,920.92,1113.76,1114.2,,2986.0,We close at five PM daily.,7
+I03,session-I03,dev-simple-01,I2,livekit,barge,browser,B2,2,2,-163.07,,594.84,690.86,876.63,877.0,,2811.95,We open at nine AM daily.,7
+I04,session-I04,dev-simple-01,I2,pipecat,barge,browser,B1,1,1,-2.22,911.47,912.03,1008.06,1198.43,1199.82,,2162.01,We close at five,7
+I04,session-I04,dev-simple-01,I2,pipecat,barge,browser,B1,2,2,-2.09,683.21,683.47,753.77,925.59,926.63,,1842.01,We open at nine AM.,6
+I05,session-I05,dev-simple-01,I3,pipecat,barge,browser,B1,1,1,-30.79,1064.53,1064.92,1377.25,1616.23,1617.62,,2882.89,We close at five PM,7
+I05,session-I05,dev-simple-01,I3,pipecat,barge,browser,B1,2,2,-80.44,774.93,775.15,900.62,1081.0,1081.6,,2069.08,We open at nine AM.,6
+I06,session-I06,dev-simple-01,I3,livekit,barge,browser,B2,1,1,-400.02,,,,,,159.68,,,0
+I06,session-I06,dev-simple-01,I3,livekit,barge,browser,B2,2,1,-79.73,,954.81,1051.65,1256.07,1256.4,,3222.57,We close at five PM daily.,7
+I06,session-I06,dev-simple-01,I3,livekit,barge,browser,B2,3,2,-157.16,,660.31,813.09,999.19,999.39,,3026.54,We open at nine AM daily.,7
+I07,session-I07,dev-simple-01,I4,livekit,barge,browser,B2,1,1,-33.81,,571.14,684.2,976.98,977.39,,2911.98,We close at five PM daily.,7
+I07,session-I07,dev-simple-01,I4,livekit,barge,browser,B2,2,2,-33.05,,528.96,727.4,989.39,989.74,,2862.33,We open at nine AM daily.,7
+I08,session-I08,dev-simple-01,I4,pipecat,barge,browser,B1,1,1,-194.67,,,,,,78.09,,,0
+I08,session-I08,dev-simple-01,I4,pipecat,barge,browser,B1,2,1,-35.75,1202.82,1203.14,1366.76,1554.49,1555.26,,2640.57,We close at five PM,7
+I08,session-I08,dev-simple-01,I4,pipecat,barge,browser,B1,3,2,-39.64,771.89,772.23,876.9,1055.74,1056.19,,1971.4,We open at nine AM.,6
+I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,1,1,-3.88,571.68,571.92,680.31,875.44,876.31,,1920.41,We close at five PM,7
+I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,2,2,-119.94,651.83,652.12,752.67,977.68,978.78,,1941.79,We open at nine AM.,6
+I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,1,1,-18.39,,908.81,1192.92,1487.83,1488.18,,3422.17,We close at five PM daily.,7
+I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,2,2,-193.93,,711.18,854.59,1099.94,1100.2,,3065.23,We open at nine AM daily.,7

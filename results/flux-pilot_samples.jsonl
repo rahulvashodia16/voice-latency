@@ -1,0 +1,6 @@
+{"host": "api.in.deepgram.com", "frame_ms": 20, "clip": "dev-simple-01", "connection_ms": 549, "Connected": -1596, "Update": -1298, "StartOfTurn": -785, "EagerEndOfTurn": 227, "EndOfTurn": 227, "text": "What time do you close?"}
+{"host": "api.deepgram.com", "frame_ms": 20, "clip": "dev-simple-01", "connection_ms": 816, "Connected": -1596, "Update": -1065, "StartOfTurn": -585, "EagerEndOfTurn": 800, "EndOfTurn": 800, "text": "What time do you close?"}
+{"host": "api.deepgram.com", "frame_ms": 80, "clip": "dev-simple-01", "connection_ms": 846, "Connected": -1596, "Update": -1143, "StartOfTurn": -624, "EagerEndOfTurn": 695, "EndOfTurn": 695, "text": "What time do you close?"}
+{"host": "api.in.deepgram.com", "frame_ms": 80, "clip": "dev-simple-01", "connection_ms": 421, "Connected": -1596, "Update": -1032, "StartOfTurn": -889, "EagerEndOfTurn": 48, "EndOfTurn": 67, "text": "What time do you close?"}
+{"host": "api.in.deepgram.com", "frame_ms": 40, "clip": "dev-simple-01", "connection_ms": 374, "Connected": -1596, "Update": -985, "StartOfTurn": -845, "EagerEndOfTurn": 77, "EndOfTurn": 77, "text": "What time do you close?"}
+{"host": "api.deepgram.com", "frame_ms": 40, "clip": "dev-simple-01", "connection_ms": 819, "Connected": -1596, "Update": -1105, "StartOfTurn": -624, "EagerEndOfTurn": 255, "EndOfTurn": 303, "text": "What time do you close?"}

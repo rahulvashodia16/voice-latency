@@ -1,0 +1,212 @@
+1
+00:00:00,220 --> 00:00:03,118
+Can a voice agent answer in half a second?
+
+2
+00:00:03,118 --> 00:00:07,465
+Across two hundred and forty held-out turns, neither agent did.
+
+3
+00:00:08,178 --> 00:00:09,414
+Listen for the gap.
+
+4
+00:00:09,414 --> 00:00:11,494
+The orange line is the deadline.
+
+5
+00:00:11,494 --> 00:00:14,680
+The hour is right, but the desk never said daily.
+
+6
+00:00:15,731 --> 00:00:17,126
+Caller  ·  What time do you close?
+
+7
+00:00:18,584 --> 00:00:20,315
+Agent  ·  We close at five PM daily.
+
+8
+00:00:22,178 --> 00:00:26,772
+Both frameworks used the same caller, Deepgram, OpenAI, and ElevenLabs.
+
+9
+00:00:26,772 --> 00:00:29,748
+The browser recorded both voices on one clock.
+
+10
+00:00:30,470 --> 00:00:32,748
+The caller changes Wednesday to Thursday.
+
+11
+00:00:32,748 --> 00:00:33,581
+Here's LiveKit.
+
+12
+00:00:34,631 --> 00:00:38,397
+Caller  ·  Book it for Wednesday. Actually, Thursday at three.
+
+13
+00:00:40,180 --> 00:00:43,201
+Agent  ·  Thursday at three PM is available. Shall I book it?
+
+14
+00:00:45,053 --> 00:00:46,818
+Here's Pipecat on the same recording.
+
+15
+00:00:47,868 --> 00:00:51,634
+Caller  ·  Book it for Wednesday. Actually, Thursday at three.
+
+16
+00:00:53,629 --> 00:00:56,676
+Agent  ·  Thursday at three PM is available. Shall I book it?
+
+17
+00:00:58,470 --> 00:01:00,226
+Both agents discarded drafts.
+
+18
+00:01:00,226 --> 00:01:04,646
+Starting four hundred milliseconds early still left a long wait for text.
+
+19
+00:01:05,387 --> 00:01:08,405
+Listen to Pipecat start speaking before this correction ends.
+
+20
+00:01:09,456 --> 00:01:13,251
+Caller  ·  Can I come on Tuesday? Sorry, Thursday at three.
+[Agent starts to speak during the correction]
+
+21
+00:01:15,800 --> 00:01:19,404
+Agent  ·  Thursday at three PM is available. Confirm this appointment?
+
+22
+00:01:21,303 --> 00:01:25,762
+Pipecat's quickest setting gave only seven valid answers in twelve attempts.
+
+23
+00:01:26,470 --> 00:01:29,909
+OpenAI Realtime confirmed every eagerness setting.
+
+24
+00:01:29,909 --> 00:01:31,698
+High interrupted a caller.
+
+25
+00:01:31,698 --> 00:01:33,761
+Medium gave the lowest median.
+
+26
+00:01:34,470 --> 00:01:36,580
+Both medians were near two seconds.
+
+27
+00:01:36,580 --> 00:01:38,027
+LiveKit avoided cutoffs.
+
+28
+00:01:38,027 --> 00:01:40,739
+The paired speed difference was inconclusive.
+
+29
+00:01:41,470 --> 00:01:44,273
+The wait for text alone exceeded the target.
+
+30
+00:01:44,273 --> 00:01:46,439
+What if the model started earlier?
+
+31
+00:01:47,178 --> 00:01:49,600
+Early synthesis alone gave no passes.
+
+32
+00:01:49,600 --> 00:01:51,497
+Predictions arrived too late.
+
+33
+00:01:52,220 --> 00:01:56,542
+Longer questions gave us time to generate a fresh answer during speech, then
+
+34
+00:01:56,542 --> 00:01:57,793
+wait for confirmation.
+
+35
+00:01:58,512 --> 00:02:01,855
+Here's one correct answer in three hundred eighty-nine milliseconds.
+
+36
+00:02:02,906 --> 00:02:06,371
+Caller  ·  When do you open the office for appointments in the morning?
+
+37
+00:02:06,760 --> 00:02:07,578
+Agent  ·  Nine AM.
+
+38
+00:02:09,428 --> 00:02:11,287
+The pause check helped LiveKit.
+
+39
+00:02:11,287 --> 00:02:14,165
+It could prepare speech while Pipecat held text.
+
+40
+00:02:14,887 --> 00:02:19,741
+On new questions, LiveKit's valid median reached four hundred twenty-two
+
+41
+00:02:19,741 --> 00:02:20,618
+milliseconds.
+
+42
+00:02:20,618 --> 00:02:22,506
+Pipecat's was seven hundred.
+
+43
+00:02:22,506 --> 00:02:23,989
+Both interrupted once.
+
+44
+00:02:24,720 --> 00:02:27,785
+Listen to the closing-time question through a local SIP call.
+
+45
+00:02:28,986 --> 00:02:30,381
+Caller  ·  What time do you close?
+
+46
+00:02:31,852 --> 00:02:33,580
+Agent  ·  We close at five PM daily.
+
+47
+00:02:35,553 --> 00:02:38,028
+Forty SIP calls used no phone number.
+
+48
+00:02:38,028 --> 00:02:41,906
+The timed control detected the extra hundred milliseconds.
+
+49
+00:02:41,906 --> 00:02:43,913
+Carrier delay remains unknown.
+
+50
+00:02:44,637 --> 00:02:46,594
+Both recovered every correction.
+
+51
+00:02:46,594 --> 00:02:49,652
+Only Pipecat consistently stopped its first reply.
+
+52
+00:02:50,387 --> 00:02:55,024
+I'd pilot LiveKit with early text, limit early speech to office hours, and
+
+53
+00:02:55,024 --> 00:02:56,842
+verify facts before speaking.

@@ -1,0 +1,32 @@
+[
+  {
+    "worker": "livekit",
+    "run": 1,
+    "process_ms": 4999.17
+  },
+  {
+    "worker": "pipecat",
+    "run": 1,
+    "process_ms": 3187.9
+  },
+  {
+    "worker": "pipecat",
+    "run": 2,
+    "process_ms": 493.05
+  },
+  {
+    "worker": "livekit",
+    "run": 2,
+    "process_ms": 831.4
+  },
+  {
+    "worker": "livekit",
+    "run": 3,
+    "process_ms": 811.56
+  },
+  {
+    "worker": "pipecat",
+    "run": 3,
+    "process_ms": 510.95
+  }
+]

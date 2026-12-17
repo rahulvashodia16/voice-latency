@@ -1,0 +1,314 @@
+[
+  {
+    "clip": "dev-simple-01",
+    "route": "pcm",
+    "gap_ms": 207.0,
+    "timer_ms": 200,
+    "rate": 16000,
+    "inputEnd": 38336,
+    "offset": 12800,
+    "samples": 52814,
+    "network": {
+      "up": 165,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-linear16",
+        "sampleRate": 16000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-simple-01",
+    "route": "pcmu",
+    "gap_ms": 207.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 19168,
+    "offset": 6400,
+    "samples": 26401,
+    "network": {
+      "up": 165,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-simple-01",
+    "route": "impaired",
+    "gap_ms": 302.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 19168,
+    "offset": 6400,
+    "samples": 27329,
+    "network": {
+      "up": 168,
+      "down": 34,
+      "up_lost": 3,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 50,
+      "jitter_ms": 8,
+      "loss_probability": 0.01,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-noise-01",
+    "route": "pcm",
+    "gap_ms": 215.0,
+    "timer_ms": 200,
+    "rate": 16000,
+    "inputEnd": 38176,
+    "offset": 12800,
+    "samples": 52817,
+    "network": {
+      "up": 165,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-linear16",
+        "sampleRate": 16000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-noise-01",
+    "route": "pcmu",
+    "gap_ms": 217.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 19088,
+    "offset": 6400,
+    "samples": 26409,
+    "network": {
+      "up": 165,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-noise-01",
+    "route": "impaired",
+    "gap_ms": 327.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 19088,
+    "offset": 6400,
+    "samples": 27342,
+    "network": {
+      "up": 168,
+      "down": 34,
+      "up_lost": 1,
+      "down_lost": 2,
+      "marks": 1,
+      "one_way_ms": 50,
+      "jitter_ms": 8,
+      "loss_probability": 0.01,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-pause-01",
+    "route": "pcm",
+    "gap_ms": 215.0,
+    "timer_ms": 200,
+    "rate": 16000,
+    "inputEnd": 59008,
+    "offset": 12800,
+    "samples": 73618,
+    "network": {
+      "up": 230,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-linear16",
+        "sampleRate": 16000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-pause-01",
+    "route": "pcmu",
+    "gap_ms": 216.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 29504,
+    "offset": 6400,
+    "samples": 36809,
+    "network": {
+      "up": 230,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-pause-01",
+    "route": "impaired",
+    "gap_ms": 316.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 29504,
+    "offset": 6400,
+    "samples": 37723,
+    "network": {
+      "up": 233,
+      "down": 34,
+      "up_lost": 1,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 50,
+      "jitter_ms": 8,
+      "loss_probability": 0.01,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-correction-01",
+    "route": "pcm",
+    "gap_ms": 207.0,
+    "timer_ms": 200,
+    "rate": 16000,
+    "inputEnd": 76736,
+    "offset": 12800,
+    "samples": 91218,
+    "network": {
+      "up": 285,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-linear16",
+        "sampleRate": 16000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-correction-01",
+    "route": "pcmu",
+    "gap_ms": 207.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 38368,
+    "offset": 6400,
+    "samples": 45609,
+    "network": {
+      "up": 285,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 0,
+      "jitter_ms": 0,
+      "loss_probability": 0,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  },
+  {
+    "clip": "dev-correction-01",
+    "route": "impaired",
+    "gap_ms": 306.0,
+    "timer_ms": 200,
+    "rate": 8000,
+    "inputEnd": 38368,
+    "offset": 6400,
+    "samples": 46480,
+    "network": {
+      "up": 288,
+      "down": 34,
+      "up_lost": 0,
+      "down_lost": 0,
+      "marks": 1,
+      "one_way_ms": 50,
+      "jitter_ms": 8,
+      "loss_probability": 0.01,
+      "frame_ms": 20,
+      "format": {
+        "encoding": "audio/x-mulaw",
+        "sampleRate": 8000,
+        "channels": 1
+      }
+    }
+  }
+]

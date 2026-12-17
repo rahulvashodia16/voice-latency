@@ -1,0 +1,51 @@
+[
+  {
+    "scheduled_ms": -100,
+    "measured_ms": -100.0,
+    "render_ms": -79.91,
+    "strict_pass": false,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 100,
+    "measured_ms": 100.0,
+    "render_ms": 125.06,
+    "strict_pass": true,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 450,
+    "measured_ms": 450.0,
+    "render_ms": 473.0,
+    "strict_pass": true,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 499,
+    "measured_ms": 499.0,
+    "render_ms": 524.26,
+    "strict_pass": true,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 500,
+    "measured_ms": 500.0,
+    "render_ms": 524.86,
+    "strict_pass": false,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 501,
+    "measured_ms": 501.0,
+    "render_ms": 524.35,
+    "strict_pass": false,
+    "browser": "159.0.8154.6"
+  },
+  {
+    "scheduled_ms": 750,
+    "measured_ms": 750.0,
+    "render_ms": 773.39,
+    "strict_pass": false,
+    "browser": "159.0.8154.6"
+  }
+]

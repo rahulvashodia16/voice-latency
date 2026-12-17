@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-17T17:47:07.746457+00:00",
+  "locks": {
+    "requirements.lock": "66a022da010ef952aac4c9b1b6522f392f2805f0580a790b8819ea0528854b54",
+    "workers/livekit/requirements.lock": "c3ac79c7bb06138dc7dda19c2df19ae0dc1e9b848ba573df21ce019142c50cc4",
+    "workers/pipecat/requirements.lock": "4b04890bf9342048f61e1fb7a6a0e6428937ae7ee0428ae5695e29cbdf39f7f6",
+    "client/package-lock.json": "3721073e1cbceb0838695ead1cbec95e03d16e6cd82fd74bc3ea0c6b07319028"
+  },
+  "workers": {
+    "workers/common.py": "533090a94fbe357c34dc88bf3492540d43938667da1eaea4496f7befe30b8d31",
+    "workers/livekit/agent.py": "4c4a83f9655c42c888c4634b878172618cb76fa6a105db1bf6ae8871880f5330",
+    "workers/pipecat/agent.py": "91ce7cf29e4759b461f25227eac14546a212dac03ef81acc494c1b849586aeb0"
+  },
+  "cases": [
+    {
+      "trial_id": "T001",
+      "worker": "pipecat",
+      "clip_id": "dev-short-01",
+      "condition": "C1",
+      "transcript": "Yes.",
+      "answer": "Your appointment is Thursday at three PM.",
+      "status": "ok",
+      "requests": 1,
+      "first_content_ms": 1977.0,
+      "model_ms": 946.21,
+      "synthesis_ms": 189.49,
+      "clock_gaps": 0
+    },
+    {
+      "trial_id": "T002",
+      "worker": "livekit",
+      "clip_id": "dev-short-01",
+      "condition": "C1",
+      "transcript": "Yes.",
+      "answer": "Your appointment is Thursday at three PM.",
+      "status": "ok",
+      "requests": 1,
+      "first_content_ms": 5076.0,
+      "model_ms": 787.1,
+      "synthesis_ms": 200.79,
+      "clock_gaps": 0
+    }
+  ]
+}

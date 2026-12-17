@@ -1,0 +1,12 @@
+{"prompt": "When do you close?", "model": "gpt-4.1-mini", "text": "We close at five PM.", "first_ms": 1806, "cold": true, "status": 200, "tokens": 115, "total_ms": 1866}
+{"prompt": "When do you close?", "model": "gpt-4o-mini", "text": "We close at five PM.", "first_ms": 797, "cold": false, "status": 200, "tokens": 115, "total_ms": 1572}
+{"prompt": "When do you close?", "model": "gpt-5.4-nano", "text": "We close at five PM.", "first_ms": 679, "cold": false, "status": 200, "tokens": 117, "total_ms": 706}
+{"prompt": "When do you close?", "model": "gpt-5-nano", "text": "We close at five PM.", "first_ms": 1340, "cold": false, "status": 200, "tokens": 123, "total_ms": 1518}
+{"prompt": "Can I come then?", "model": "gpt-4o-mini", "text": "The only free appointment is Thursday at three PM.", "first_ms": 873, "cold": false, "status": 200, "tokens": 119, "total_ms": 1030}
+{"prompt": "Can I come then?", "model": "gpt-5.4-nano", "text": "Yes\u2014Thursday at three PM is available.", "first_ms": 565, "cold": false, "status": 200, "tokens": 120, "total_ms": 609}
+{"prompt": "Can I come then?", "model": "gpt-5-nano", "text": "Yes, Thursday at three PM works.", "first_ms": 812, "cold": false, "status": 200, "tokens": 125, "total_ms": 1130}
+{"prompt": "Can I come then?", "model": "gpt-4.1-mini", "text": "Thursday at three PM is available for your appointment.", "first_ms": 717, "cold": false, "status": 200, "tokens": 119, "total_ms": 1087}
+{"prompt": "Tuesday, sorry, Thursday at three.", "model": "gpt-5.4-nano", "text": "Confirmed: Thursday at three PM is your appointment.", "first_ms": 668, "cold": false, "status": 200, "tokens": 124, "total_ms": 1051}
+{"prompt": "Tuesday, sorry, Thursday at three.", "model": "gpt-5-nano", "text": "Thursday at three. One moment\u2014do you confirm Thursday at three?", "first_ms": 863, "cold": false, "status": 200, "tokens": 134, "total_ms": 898}
+{"prompt": "Tuesday, sorry, Thursday at three.", "model": "gpt-4.1-mini", "text": "Thursday at three PM is available for your appointment.", "first_ms": 574, "cold": false, "status": 200, "tokens": 122, "total_ms": 682}
+{"prompt": "Tuesday, sorry, Thursday at three.", "model": "gpt-4o-mini", "text": "Thursday at three PM is available.", "first_ms": 872, "cold": false, "status": 200, "tokens": 119, "total_ms": 916}
