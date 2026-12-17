@@ -1,0 +1,12 @@
+livekit==1.2.1
+livekit-api==2.0.1
+aiohttp
+websockets
+numpy
+scipy
+soundfile
+pytest
+pytest-asyncio
+pytest-xdist
+playwright
+ruff

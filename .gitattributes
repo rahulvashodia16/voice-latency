@@ -1,0 +1,6 @@
+bench/plan.csv -text
+*.wav binary
+*.gz binary
+*.png binary
+*.pdf binary
+*.mp4 binary

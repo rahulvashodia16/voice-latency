@@ -1,0 +1,3 @@
+livekit-agents[deepgram,openai,elevenlabs,silero]==1.9.4
+livekit==1.2.1
+openai==3.72.0
