@@ -7,6 +7,7 @@ import csv
 import json
 import math
 import os
+from functools import partial
 from html import escape
 from pathlib import Path
 
@@ -133,20 +134,23 @@ def read_exports():
     return families, trials, comparisons
 
 
+def slide(slides, topic, title, body, foot, theme="", audio=None):
+    html = (
+        f'<section class="slide {theme}"><header><div class="brand">{logo}Half Second</div>'
+        f'<div class="overline">{topic}</div></header><main>'
+        + (f"<h1>{title}</h1>" if title else "")
+        + body
+        + "</main>"
+        + f"<footer><span>{foot}</span><b>{len(slides) + 1:02d}</b></footer></section>"
+    )
+    slides.append(dict(html=html, audio=audio, topic=topic))
+
+
 def make_slides():
     data, trials, comparisons = read_exports()
     slides = []
 
-    def add(topic, title, body, foot, theme="", audio=None):
-        html = (
-            f'<section class="slide {theme}"><header><div class="brand">{logo}Half Second</div>'
-            f'<div class="overline">{topic}</div></header><main>'
-            + (f"<h1>{title}</h1>" if title else "")
-            + body
-            + "</main>"
-            + f"<footer><span>{foot}</span><b>{len(slides) + 1:02d}</b></footer></section>"
-        )
-        slides.append(dict(html=html, audio=audio, topic=topic))
+    add = partial(slide, slides)
 
     def replay(id, title, detail):
         r = trials[id]
@@ -458,15 +462,137 @@ def make_slides():
         "Evidence includes the trial recordings, caller timestamps, worker events, costs and a full offline rescore.",
         "mint",
     )
+    if "mixed" in data:
+        original = len(slides)
+        followup(add, data, comparisons)
+        for s in slides[original:]:
+            s["appendix"] = True
     return slides
 
 
-def render(slides):
+def followup(add, data, comparisons):
+    add(
+        "Follow-up &nbsp; / &nbsp; Text generation",
+        "How soon could the model start?",
+        '<p class="lead">Six settings, twelve prompts. Every setting ran first twice.</p>'
+        + '<div class="metrics">'
+        + metric("GPT-4.1 mini", "792 ms", "Short prompt, standard processing")
+        + metric("GPT-4.1 mini", "540 ms", "Same prompt, priority processing", "green")
+        + metric("GPT-5.4 nano", "610 ms", "One missed clarification", "violet")
+        + "</div>"
+        + line(
+            "Answer quality",
+            "Both GPT-4.1 mini settings passed all 12 content and extra-claim checks.",
+        )
+        + line(
+            "Larger replay",
+            "With 24 mixed prompts and five-word replies, priority took 618 ms versus 656 ms on automatic processing.",
+        ),
+        "First text is measured from the chat request. It excludes speech recognition, synthesis and telephone transport.",
+        "dark",
+    )
+    rows = []
+    for phase in ("confirm", "mixed"):
+        for r in data[phase]:
+            rows.append(
+                [
+                    NAMES[r["worker"]],
+                    r["setting"],
+                    ms(r["model_p50"]),
+                    ms(r["valid_p50"]),
+                    ms(r["valid_p95"]),
+                    f"{r['valid']}/{r['attempts']}",
+                    r["early"],
+                    r["passed"],
+                ]
+            )
+    add(
+        "Follow-up &nbsp; / &nbsp; Mixed questions",
+        "Does faster text reach the caller?",
+        '<p class="lead">H5 starts a short draft on sentence punctuation and discards it if the words change. Each agent heard the same 24 questions again with priority processing.</p>'
+        + table(
+            ["Agent", "Mode", "Text p50", "Valid p50", "Valid p95", "Valid", "Early", "Under 500"], rows
+        )
+        + '<p class="note">An earlier draft can overlap recognition. A correction can also throw that work away. A slower model request on H035 took over nine seconds.</p>',
+        "The first run had five blocks. H5 was a later exploratory run. Provider conditions and settings both changed.",
+    )
+    if "sip_fast" in data:
+        add(
+            "Follow-up &nbsp; / &nbsp; Local SIP",
+            "The fast path over the phone",
+            '<p class="lead">Twelve longer questions per agent. Eight ask about hours, two change direction and two need the ordinary response path.</p>'
+            + latency_rows(
+                [
+                    dict(r, label=NAMES[r["worker"]] + " · " + name)
+                    for phase, name in [("validation", "WebRTC"), ("sip_fast", "SIP")]
+                    for r in data[phase]
+                ]
+            )
+            + '<p class="note">Both SIP agents spoke too soon when the caller switched from closing to opening. Both also lost the meaning of a question when recognition split off its last word.</p>',
+            "Same recordings and G settings across routes. The runs took place at different times. SIP used an authenticated local connection.",
+        )
+    if "sip_priority" in data and "sip_mixed" in data:
+        add(
+            "Follow-up &nbsp; / &nbsp; Priority processing on SIP",
+            "Shorter replies on two workloads",
+            '<p class="lead">G5 repeats the twelve longer questions with the original pause check and a shorter prompt. H5 handles one example from each of the six mixed categories.</p>'
+            + latency_rows(
+                [
+                    dict(r, label=NAMES[r["worker"]] + " · " + r["setting"])
+                    for key in ("sip_priority", "sip_mixed")
+                    for r in data[key]
+                ]
+            )
+            + '<p class="note">G5 changed the number of sub-500 ms calls from three to four on LiveKit and from three to one on Pipecat. All twelve H5 calls returned valid replies, but none met the target.</p>',
+            "Both tests used live synthesis and fresh language model responses over a local SIP connection.",
+        )
+    if "sip_eagerness" in data:
+        pair = comparisons["sip_audio_high_low"]
+        add(
+            "Follow-up &nbsp; / &nbsp; Semantic eagerness",
+            "High eagerness did not always win",
+            '<p class="lead">The Realtime voice agent heard the same questions over SIP at three eagerness levels. The server acknowledged the requested value on every call.</p>'
+            + latency_rows(data["sip_eagerness"])
+            + '<div class="callout"><p>Within matched questions, high started '
+            + ms(abs(pair["median_ms"]))
+            + " sooner than low at the median. The direction changed across batches. Medium returned 24 valid replies in 24 calls.</p></div>",
+            "24 matched sets · Four blocks · The resampled range for high minus low runs from −231 to +175 ms.",
+        )
+    calls = [
+        d
+        for section in json.loads((DEST / "dashboard.json").read_text())
+        for d in section.get("dialogues", [])
+    ]
+    if calls:
+        rows = [
+            [NAMES[c["worker"]], f"{c['seconds']} s", *[ms(t["gap"]) for t in c["turns"]]] for c in calls
+        ]
+        add(
+            "Follow-up &nbsp; / &nbsp; AI-to-AI calls",
+            "The caller heard the answer",
+            '<p class="lead">A separate AI spoke to each agent over one continuous SIP call. It received only telephone audio from the agent and chose its own follow-ups.</p>'
+            + table(["Desk", "Duration", "First reply", "Second reply", "Third reply"], rows)
+            + '<div style="margin-top:36px">'
+            + line(
+                "Conversation",
+                "The caller asked about Friday on one call and Monday on the other. Both agents offered Thursday at three. The caller then asked whether that was the earliest option.",
+            )
+            + line(
+                "Replay",
+                "Open AI-Calls.mp4 or choose AI calls in Listen.html. Each gap starts at the end of the caller’s speech and stops at the first sound of the reply.",
+            )
+            + "</div>",
+            "Two synthetic conversations · No microphone, handset or carrier · Separate from the repeatable benchmark.",
+            "mint",
+        )
+
+
+def render(slides, *, offset=0):
     MEDIA.mkdir(exist_ok=True, parents=True)
     css = Path(__file__).with_name("theme.css").read_text()
     body = "".join(s["html"] for s in slides)
     page_html = f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Half Second · Voice latency</title><style>{css}</style><body>{body}</body></html>'
-    (MEDIA / "deck.html").write_text(page_html)
+    (MEDIA / ("calls.html" if offset else "deck.html")).write_text(page_html)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
             headless=True, executable_path=os.getenv("CHROMIUM_PATH"), env=child_env()
@@ -480,18 +606,22 @@ def render(slides):
         }).filter(r=>r[1]<6 || r[2]>0)""")
         if issues:
             raise ValueError(f"Slide overflow (page, space, overflow) {issues}")
-        page.pdf(path=str(DEST / "Findings.pdf"), prefer_css_page_size=True, print_background=True)
+        if not offset:
+            page.pdf(path=str(DEST / "Findings.pdf"), prefer_css_page_size=True, print_background=True)
         for i, frame in enumerate(page.locator(".slide").all()):
             if slides[i]["audio"]:
                 slides[i]["wave"] = frame.evaluate("""el=>{
                     const a=el.getBoundingClientRect(), b=el.querySelector('svg.wave-svg').getBoundingClientRect()
                     return [b.x-a.x,b.y-a.y,b.width,b.height].map(x=>Math.round(x*4/3))
                 }""")
-            frame.screenshot(path=str(MEDIA / f"{i + 1:02}.png"))
+            frame.screenshot(path=str(MEDIA / f"{i + offset + 1:02}.png"))
         browser.close()
+    if offset:
+        return
     save = [
         dict(page=i + 1, topic=s["topic"], audio=s["audio"], wave=s.get("wave"))
         for i, s in enumerate(slides)
+        if not s.get("appendix")
     ]
     (MEDIA / "sequence.json").write_text(json.dumps(save, indent=2))
     print("Rendered", len(slides), "slides.")

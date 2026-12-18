@@ -23,6 +23,7 @@ from pipecat.workers.runner import WorkerRunner
 
 from workers.anticipate import Prediction
 from workers.endpoint import QuietEnd
+from workers.quick import DRAFT_PROMPTS, GeneralDraft
 
 from workers.common import CHAT_MODEL, PROMPT, TTS_MODEL, VOICE, config, serve, STT_URL, PACKET_MS
 
@@ -77,10 +78,14 @@ class Tap(BaseObserver):
 
 
 async def run(spec, t, stop):
-    local_end = QuietEnd(t) if spec["condition"] == "G" else None
+    local_end = QuietEnd(t) if spec["condition"] in ("G", "G5") else None
     predictor = local_end or (
         Prediction(t, spec["condition"] == "F") if spec["condition"] in ("F", "N") else None
     )
+
+    general = spec["condition"] in DRAFT_PROMPTS
+    if general and not local_end:
+        predictor = GeneralDraft(t)
 
     class Flux(DeepgramFluxSTTService):
         """Publish the same 40 ms PCM batches as the LiveKit adapter."""
@@ -141,8 +146,13 @@ async def run(spec, t, stop):
             await super()._push_llm_text(text)
 
     class Speech(ElevenLabsTTSService):
+        async def _send_context_init(self, context_id):
+            t.charge_speech(" ")
+            await super()._send_context_init(context_id)
+
         async def _send_text(self, text, context_id):
             t.text(text)
+            t.charge_speech(text)
             t.log("synthesis_input", text=text)
             await super()._send_text(text, context_id)
 
@@ -170,6 +180,7 @@ async def run(spec, t, stop):
     )
     llm = Chat(
         api_key=os.environ["OPENAI_API_KEY"],
+        service_tier="priority" if general else None,
         settings=Chat.Settings(
             model=CHAT_MODEL, temperature=0, max_completion_tokens=32, extra={"store": False}
         ),
@@ -180,7 +191,7 @@ async def run(spec, t, stop):
         sample_rate=24000,
         settings=Speech.Settings(model=TTS_MODEL, voice=VOICE),
     )
-    messages = [{"role": "system", "content": PROMPT}]
+    messages = [{"role": "system", "content": DRAFT_PROMPTS.get(spec["condition"], PROMPT)}]
     if spec.get("history"):
         messages.append({"role": "assistant", "content": spec["history"]})
     agg = LLMContextAggregatorPair(LLMContext(messages))

@@ -1,0 +1,47 @@
+1
+00:00:01,280 --> 00:00:02,748
+Caller  ·  When can you fit me in?
+
+2
+00:00:04,198 --> 00:00:06,034
+LiveKit  ·  Which day and time do you prefer?
+
+3
+00:00:08,142 --> 00:00:10,557
+Caller  ·  Do you have anything open this Friday morning?
+
+4
+00:00:11,940 --> 00:00:15,005
+LiveKit  ·  No, only Thursday at three PM available.
+
+5
+00:00:17,920 --> 00:00:20,756
+Caller  ·  Is Thursday at 3 PM your earliest slot?
+
+6
+00:00:21,957 --> 00:00:24,289
+LiveKit  ·  Yes, Thursday at three PM is earliest.
+
+7
+00:00:26,121 --> 00:00:27,525
+Caller  ·  When can you fit me in?
+
+8
+00:00:29,509 --> 00:00:31,312
+Pipecat  ·  Which day and time do you prefer?
+
+9
+00:00:33,260 --> 00:00:35,531
+Caller  ·  Do you have Monday afternoon available?
+
+10
+00:00:36,641 --> 00:00:39,017
+Pipecat  ·  No, only Thursday at three PM available.
+
+11
+00:00:41,560 --> 00:00:44,800
+Caller  ·  Is Thursday at 3 p.m. my earliest option?
+
+12
+00:00:46,064 --> 00:00:48,405
+Pipecat  ·  Yes, Thursday at three PM is earliest.

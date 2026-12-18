@@ -149,7 +149,7 @@ def configure(site, lab=None):
 
 async def serve(port, paid):
     async with AsyncExitStack() as stack:
-        lab = await stack.enter_async_context(Lab(paid=True)) if paid else None
+        lab = await stack.enter_async_context(Lab(paid=True, meter_speech=True)) if paid else None
         site = Site(port)
         configure(site, lab)
         await stack.enter_async_context(site)

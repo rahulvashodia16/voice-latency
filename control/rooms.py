@@ -140,7 +140,8 @@ class Worker:
 
 
 class Lab:
-    def __init__(self, paid=False, redis=None):
+    def __init__(self, paid=False, redis=None, *, meter_speech=False):
+        self.meter_speech = meter_speech
         self.redis = redis
         self.caller_identity = "caller"
         self.paid = paid
@@ -257,7 +258,8 @@ class Lab:
             w = self.workers["livekit" if condition == "D" else worker]
             self.active_info = {}
             await w.boot()
-            reservation = self.budget.reserve(room, worker)
+            metered = self.meter_speech and condition != "D"
+            reservation = self.budget.reserve(room, "metered" if metered else worker)
             self.active = w
             self.active_info = dict(
                 session_id=room,
@@ -278,6 +280,7 @@ class Lab:
                         history=history,
                         caller_identity=self.caller_identity,
                         eagerness=eagerness,
+                        meter_speech=metered,
                     )
                 )
                 self.active_info["ready_ms"] = round((time.time() - self.active_info["started"]) * 1000)

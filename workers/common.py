@@ -8,9 +8,12 @@ import os
 import sys
 import time
 import traceback
-from contextlib import contextmanager
+from contextlib import aclosing, contextmanager, nullcontext
 from pathlib import Path
 from unittest.mock import patch
+
+from control.budget import Budget
+from workers.quick import DRAFT_PROMPTS
 
 PROMPT = """You run a fictional appointment desk. Give one direct spoken answer in ten words or less. Spell out numbers. Start with the answer. No greetings or filler.
 If a request refers to an unspecified time or day (then, that, that one) without a previous offer, ONLY ask which day or time. Never assume the free slot. If a previous offer exists, confirm a clear acceptance with its day and time. Honor the last correction. Never claim an actual booking.
@@ -31,6 +34,9 @@ SETTINGS = {
     "E": (0.70, 0.40),
     "F": (0.50, 0.40),
     "G": (0.50, 0.40),
+    "H": (0.70, 0.40),
+    "H5": (0.70, 0.40),
+    "G5": (0.50, 0.40),
     "N": (0.50, None),
 }
 MAX_CALLS = 5
@@ -60,6 +66,7 @@ class Trace:
         self.input_sizes = {}
         self.last_speech = 0
         self.ended = False
+        self.budget = None
 
     def log(self, event, **data):
         send(event, turn_id=self.turn, attempt_id=self.attempt, **data)
@@ -93,6 +100,11 @@ class Trace:
         if self.chars + len(s) > MAX_CHARS:
             raise RuntimeError("speech character cap reached")
         self.chars += len(s)
+
+    def charge_speech(self, text):
+        if text and self.budget:
+            self.budget.speech(len(text))
+            self.log("speech_reserved", chars=len(text))
 
     def audio(self, pcm):
         if not self.audio_seen:
@@ -143,6 +155,26 @@ def observe_output(trace):
         yield
 
 
+@contextmanager
+def observe_tier(trace):
+    """Record the tier the server actually returned, including any fallbacks."""
+    from openai import AsyncStream
+
+    original = AsyncStream.__aiter__
+
+    async def observe(stream):
+        seen = False
+        async with aclosing(original(stream)) as chunks:
+            async for chunk in chunks:
+                if not seen and getattr(chunk, "service_tier", None):
+                    seen = True
+                    trace.log("model_tier", tier=chunk.service_tier, model=chunk.model)
+                yield chunk
+
+    with patch.object(AsyncStream, "__aiter__", observe):
+        yield
+
+
 def config(spec):
     final, early = SETTINGS[spec["condition"]]
     params = dict(model=STT_MODEL, eot_threshold=final, eot_timeout_ms=5000)
@@ -174,6 +206,8 @@ async def serve(run):
 
         watcher = asyncio.create_task(monitor())
         try:
+            if spec.get("meter_speech"):
+                trace.budget = Budget(Path(__file__).resolve().parents[1] / ".local/spending.sqlite")
             rt = spec["worker"] == "livekit_realtime"
             trace.log(
                 "config",
@@ -185,7 +219,8 @@ async def serve(run):
                 settings={"eagerness": spec["eagerness"]} if rt else config(spec),
             )
             async with asyncio.timeout(RT_SECONDS if rt else MAX_SECONDS):
-                with observe_output(trace):
+                tier = observe_tier(trace) if spec["condition"] in DRAFT_PROMPTS else nullcontext()
+                with observe_output(trace), tier:
                     await run(spec, trace, stop)
         except Exception as exc:
             # Avoid provider responses and tokens in the published event stream.
@@ -200,4 +235,6 @@ async def serve(run):
             watcher.cancel()
             await asyncio.gather(watcher, return_exceptions=True)
             trace.end()
+            if trace.budget:
+                trace.budget.close()
             send("done")

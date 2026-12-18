@@ -11,11 +11,14 @@ import shutil
 import numpy as np
 import soundfile as sf
 
+from bench.dialogue import RATE, check
 from bench.fixtures import FIXTURES
+from bench.model_race import report as race_report
 from bench.run import OUT, ROOT, digest, save_json
 from bench.run import summarize as score
 from bench.scoring import wav_clock
 from bench.stats import group, paired, quantile, summarize
+from workers.quick import DRAFT_PROMPTS
 
 DEST = ROOT / "results"
 NAMES = {"pipecat": "Pipecat", "livekit": "LiveKit", "livekit_realtime": "Realtime"}
@@ -29,6 +32,9 @@ MODES = {
     "E": "Eager speech",
     "F": "Early hours draft",
     "G": "Draft + pause check",
+    "G5": "Pause check · priority",
+    "H": "General draft",
+    "H5": "General draft · brief",
     "N": "No preparation",
 }
 PHASES = {
@@ -64,7 +70,29 @@ PHASES = {
         "New questions",
         "The pause check heard 12 fresh questions per worker. Eight ask about hours, two change direction and two fall outside its scope.",
     ),
+    "sip_eagerness": (
+        "Eagerness on SIP",
+        "OpenAI Realtime via LiveKit heard identical audio at all three settings. Each group contains 24 calls over local SIP with 8 kHz telephone audio.",
+    ),
+    "sip_fast": (
+        "Fast path on SIP",
+        "G heard the same 12 questions as New questions. Both agents used authenticated local calls with 8 kHz telephone audio.",
+    ),
+    "mixed": (
+        "General draft",
+        "Both agents tried the 24 original test clips again. This exploratory rerun allows early drafts for any topic. Changed words cancel the draft.",
+    ),
+    "sip_mixed": (
+        "General draft on SIP",
+        "Six questions per framework, one from each category. These local calls use the general draft and the same questions as a subset of the browser rerun.",
+    ),
+    "sip_priority": (
+        "Faster drafts on SIP",
+        "The G5 trial repeated the G phone test in the same order with a shorter prompt, digits, final punctuation and priority processing.",
+    ),
 }
+FOLLOWUP = ("sip_eagerness", "sip_fast", "mixed", "sip_mixed", "sip_priority")
+ORDER = [p for p in PHASES if p not in FOLLOWUP] + ["barge", *FOLLOWUP]
 
 
 def write_csv(path, rows):
@@ -170,7 +198,14 @@ def extract(folder, archive, generations, turn_rows):
             "condition",
         )
     }
-    generations.extend(model_attempts(tags, events))
+    attempts = list(model_attempts(tags, events))
+    generations.extend(attempts)
+    selected = next((a for a in attempts if a["attempt_id"] == r["timed_attempt_id"]), {})
+    r["first_text_before_gate_ms"] = (
+        selected.get("model_token_before_gate_ms")
+        if r["worker"] == "pipecat"
+        else selected.get("first_token_ms")
+    )
     turn_rows.extend(turns(tags, events, r["status"]))
     for event in events:
         if event["trial_id"] != r["trial_id"] or event["session_id"] != session:
@@ -220,6 +255,9 @@ def extract(folder, archive, generations, turn_rows):
         accepted_eagerness=accepted.get("eagerness"),
         realtime_model=accepted.get("model"),
         stt_url=config.get("stt_url"),
+        language_model=(config.get("models") or [None, None])[0 if native else 1],
+        wire_chars=sum(e["chars"] for e in events if e["event"] == "speech_reserved"),
+        returned_tiers=" | ".join(e["tier"] for e in events if e["event"] == "model_tier"),
         stt_s=len(packets) * 0.04,
         packet_ms=40 if packets else None,
         wire_cadence_ms=quantile(np.diff([p[0] for p in packets]) / 1e6),
@@ -234,7 +272,7 @@ def extract(folder, archive, generations, turn_rows):
     )
     if clock.get("network"):
         r.update({k: v for k, v in clock["network"].items() if k != "format"})
-    if not native:
+    if not native and r["condition"] not in DRAFT_PROMPTS:
         r.update(
             estimated_stt_usd=round(r["stt_s"] * 0.0077 / 60, 8),
             estimated_tts_usd=round(r["tts_chars"] * 0.04 / 1000, 8),
@@ -256,8 +294,9 @@ def audio_preview(row, dest):
     return dict(
         id=row["trial_id"],
         worker=row["worker"],
-        setting=ROUTES.get(row["route"])
-        or (row["semantic_vad_eagerness"].capitalize() if row["condition"] == "D" else row["condition"]),
+        setting=row["semantic_vad_eagerness"].capitalize()
+        if row["condition"] == "D"
+        else ROUTES.get(row["route"]) or row["condition"],
         question=row["question"],
         answer=row["spoken_turns"] or row["answer"],
         gap=row["first_speech_ms"],
@@ -289,15 +328,47 @@ def representatives(rows):
     return selected
 
 
+def conversations(dest):
+    """Include complete, unedited calls separately from fixed-input scores."""
+    for path in sorted((OUT / "dialogue").glob("*/record.json")):
+        record = json.loads(path.read_text())
+        if not record["complete"]:
+            continue
+        pcm, sr = sf.read(path.with_name("call.wav"), dtype="int16")
+        if sr != RATE or digest(path.with_name("call.wav")) != record["recording_sha256"]:
+            raise ValueError("Conversation recording mismatch")
+        check(pcm, record)
+        key = "dialogue/" + path.parent.name
+        target = dest / "audio" / (key + ".wav")
+        target.parent.mkdir(exist_ok=True)
+        shutil.copyfile(path.with_name("call.wav"), target)
+        save_json(target.with_suffix(".json"), record)
+        turns = [
+            dict(
+                question=t["question"],
+                answer=a,
+                gap=t["first_audio_ms"],
+                start=t["start_frame"] / sr,
+                end=t["reply_end_frame"] / sr,
+            )
+            for t, a in zip(record["turns"], record["answers"], strict=True)
+        ]
+        yield dict(id=key, worker=record["worker"], seconds=round(len(pcm) / sr, 1), turns=turns)
+
+
 def dashboard(phase, rows, dest):
     title, description = PHASES[phase]
-    keys = {"realtime_control": "semantic_vad_eagerness", "phone": "route"}.get(phase, "condition")
+    keys = {
+        "realtime_control": "semantic_vad_eagerness",
+        "sip_eagerness": "semantic_vad_eagerness",
+        "phone": "route",
+    }.get(phase, "condition")
     sections = group(rows, "worker", keys)
     order = (
         list(ROUTES)
         if phase == "phone"
         else ["low", "medium", "high"]
-        if phase == "realtime_control"
+        if keys == "semantic_vad_eagerness"
         else list(MODES)
     )
 
@@ -310,7 +381,7 @@ def dashboard(phase, rows, dest):
         label = ROUTES.get(setting, MODES.get(setting, setting.capitalize()))
         metrics = summarize(part)
         estimated = round(sum(r.get("estimated_usd", 0) for r in part), 5)
-        if worker != "livekit_realtime":
+        if worker != "livekit_realtime" and setting not in DRAFT_PROMPTS:
             metrics.update(
                 estimated_usd=estimated,
                 estimated_per_valid_usd=round(estimated / metrics["valid"], 5)
@@ -326,6 +397,8 @@ def dashboard(phase, rows, dest):
         "endpoint": ("Q036",),
         "validation": ("V007", "V008", "V022"),
         "phone": ("G003", "G023"),
+        "sip_eagerness": ("R001", "R002", "R003"),
+        "sip_fast": ("S005", "S006", "S007"),
     }
     for key in featured.get(phase, ()):
         r = next((r for r in rows if r["trial_id"] == key), None)
@@ -341,6 +414,36 @@ def dashboard(phase, rows, dest):
         rows=result,
         trials=[audio_preview(r, dest) for r in examples],
     )
+
+
+def matched_clips(rows, phase, base):
+    """Compare each prompt to its earlier median. Runs happened at different times."""
+    by_clip = {}
+    for (part, worker, question), calls in group(rows, "phase", "worker", "clip_id").items():
+        if part in (phase, base):
+            by_clip.setdefault((worker, question), {})[part] = calls
+    result = {}
+    for worker in ("livekit", "pipecat"):
+        pairs = [v for (w, _), v in by_clip.items() if w == worker and phase in v and base in v]
+        if not pairs:
+            continue
+        changes = {}
+        for field in ("first_content_ms", "first_speech_ms", "model_ms"):
+            values = []
+            for pair in pairs:
+                before, after = [
+                    quantile(
+                        [c.get(field) for c in pair[p] if field != "first_content_ms" or c["valid"]]
+                    )
+                    for p in (base, phase)
+                ]
+                if before is not None and after is not None:
+                    values.append(round(after - before, 2))
+            changes[field] = dict(
+                pairs=len(values), median_change_ms=quantile(values), faster=sum(d < 0 for d in values)
+            )
+        result[worker] = dict(matched_clips=len(pairs), **changes)
+    return result
 
 
 def comparisons(rows):
@@ -362,12 +465,17 @@ def comparisons(rows):
                     ("sip", "pcm"),
                 ]:
                     stats[f"phone_{w}_{route}_{ref}"] = paired(items, "route", route, ref)
-        if phase in ("screen", "realtime_control", "predict", "preempt", "endpoint"):
+        if phase in ("screen", "realtime_control", "sip_eagerness", "predict", "preempt", "endpoint"):
             for (w,), items in group(part, "worker").items():
-                key = "semantic_vad_eagerness" if phase == "realtime_control" else "condition"
+                key = (
+                    "semantic_vad_eagerness"
+                    if phase in ("realtime_control", "sip_eagerness")
+                    else "condition"
+                )
                 ref = {
                     "screen": "A",
                     "realtime_control": "medium",
+                    "sip_eagerness": "medium",
                     "predict": "N",
                     "preempt": "B2",
                     "endpoint": "F",
@@ -376,10 +484,20 @@ def comparisons(rows):
                 tests = [(mode, ref) for mode in sorted({r[key] for r in items} - {ref})]
                 if phase == "screen":
                     tests.extend([("B2", "B1"), ("C2", "C1")])
-                if phase == "realtime_control":
+                if key == "semantic_vad_eagerness":
                     tests.append(("high", "low"))
                 for mode, base in tests:
                     stats[f"{phase}_{w}_{mode}_{base}"] = paired(aligned, key, mode, base)
+                    if phase == "sip_eagerness":
+                        audio = [
+                            dict(
+                                r,
+                                valid=r.get("first_speech_ms") is not None,
+                                first_content_ms=r.get("first_speech_ms"),
+                            )
+                            for r in aligned
+                        ]
+                        stats[f"sip_audio_{mode}_{base}"] = paired(audio, key, mode, base)
         if phase == "barge":
             for (w,), items in group(part, "worker").items():
                 stats["barge_" + w] = dict(
@@ -389,6 +507,15 @@ def comparisons(rows):
                     delay_p50=quantile([r.get("interrupt_delay_ms") for r in items]),
                     recovery_p50=quantile([r.get("recovery_ms") for r in items]),
                 )
+    for phase, base in (
+        ("mixed", "confirm"),
+        ("sip_fast", "validation"),
+        ("sip_mixed", "mixed"),
+        ("sip_priority", "sip_fast"),
+    ):
+        matches = matched_clips(rows, phase, base)
+        if matches:
+            stats[f"{phase}_vs_{base}"] = matches
     return stats
 
 
@@ -401,10 +528,10 @@ def export(partial=False, dest=DEST):
     generations = []
     turn_rows = []
     with gzip.open(dest / "events.jsonl.gz", "wt") as archive:
-        for phase in [*PHASES, "barge"]:
+        for phase in ORDER:
             source = OUT / phase
             if not (source / "manifest.json").exists():
-                if partial or phase in ("predict", "preempt", "endpoint", "validation"):
+                if partial or phase in (*FOLLOWUP, "predict", "preempt", "endpoint", "validation"):
                     continue
                 raise FileNotFoundError(f"Missing {phase}")
             manifest = json.loads((source / "manifest.json").read_text())
@@ -421,6 +548,8 @@ def export(partial=False, dest=DEST):
                     shutil.copyfile(folder / "call.wav", dest / "audio" / (folder.name + ".wav"))
             if part and phase != "barge":
                 views.append(dashboard(phase, part, dest))
+                if phase == "mixed":
+                    views[-1]["dialogues"] = list(conversations(dest))
             rows.extend(part)
             save_json(dest / "manifests" / (phase + ".json"), manifest)
             print(phase, len(part), flush=True)
@@ -442,6 +571,18 @@ def export(partial=False, dest=DEST):
         ],
     )
     write_csv(dest / "groups.csv", [dict(phase=g["phase"], **r) for g in views for r in g["rows"]])
+    samples = [
+        json.loads(x)
+        for name in ("model-race", "model-compact")
+        if (path := OUT / name / "samples.jsonl").exists()
+        for x in path.read_text().splitlines()
+    ]
+    if samples:
+        write_csv(dest / "model-race.csv", list(race_report(samples)))
+    paired_models = OUT / "model-paired/samples.jsonl"
+    if paired_models.exists():
+        trials = [json.loads(x) for x in paired_models.read_text().splitlines()]
+        write_csv(dest / "model-paired.csv", list(race_report(trials)))
     save_json(dest / "dashboard.json", views)
     save_json(dest / "comparisons.json", comparisons(rows))
     save_json(
@@ -452,6 +593,10 @@ def export(partial=False, dest=DEST):
                 ROOT / "bench/scoring.py",
                 ROOT / "bench/export.py",
                 ROOT / "bench/stats.py",
+                ROOT / "bench/dialogue.py",
+                ROOT / "bench/followup.py",
+                ROOT / "bench/model_race.py",
+                ROOT / "control/budget.py",
                 ROOT / "client/public/duplex.js",
             ]
         },
@@ -465,8 +610,12 @@ def export(partial=False, dest=DEST):
         "calibration_device/results.json",
         "phone_calibration/results.json",
         "sip_calibration/results.json",
+        "sip_followup_calibration/results.json",
         "flux-pilot/samples.jsonl",
         "model-pilot/samples.jsonl",
+        "model-race/samples.jsonl",
+        "model-compact/samples.jsonl",
+        "model-paired/samples.jsonl",
     ]:
         if (OUT / name).is_file():
             shutil.copyfile(OUT / name, dest / name.replace("/", "_"))

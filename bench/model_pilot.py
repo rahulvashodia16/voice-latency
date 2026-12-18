@@ -16,6 +16,35 @@ PROMPT = """You are a receptionist at a fictional appointment desk. Hours are ni
 CANDIDATES = ["gpt-4.1-mini", "gpt-4o-mini", "gpt-5.4-nano", "gpt-5-nano"]
 
 
+async def measure(s, spec, row):
+    start = time.monotonic()
+    try:
+        async with s.post(
+            "https://api.openai.com/v1/chat/completions", json=spec, allow_redirects=False
+        ) as r:
+            row["status"] = r.status
+            if r.status == 200:
+                async for line in r.content:
+                    if not line.startswith(b"data: ") or line.strip().endswith(b"[DONE]"):
+                        continue
+                    part = json.loads(line[6:])
+                    if part.get("model"):
+                        row["returned_model"] = part["model"]
+                    if part.get("service_tier"):
+                        row["returned_tier"] = part["service_tier"]
+                    if part.get("usage"):
+                        row["tokens"] = part["usage"].get("total_tokens")
+                    for choice in part["choices"]:
+                        text = choice["delta"].get("content")
+                        if text:
+                            if not row["text"]:
+                                row["first_ms"] = round((time.monotonic() - start) * 1000)
+                            row["text"] += text
+    except (TimeoutError, aiohttp.ClientError) as error:
+        row["error"] = type(error).__name__
+    row["total_ms"] = round((time.monotonic() - start) * 1000)
+
+
 async def main():
     import argparse
 
@@ -30,8 +59,8 @@ async def main():
         for i, query in enumerate(
             ["When do you close?", "Can I come then?", "Tuesday, sorry, Thursday at three."]
         ):
-            budget.reserve("pilot-" + secrets.token_hex(8), "chat")
             for model in CANDIDATES[i:] + CANDIDATES[:i]:
+                budget.reserve("pilot-" + secrets.token_hex(8), "chat")
                 spec = dict(
                     model=model,
                     stream=True,
@@ -53,28 +82,7 @@ async def main():
                     first_ms=None,
                     cold=i == 0 and model == CANDIDATES[0],
                 )
-                start = time.monotonic()
-                try:
-                    async with s.post(
-                        "https://api.openai.com/v1/chat/completions", json=spec, allow_redirects=False
-                    ) as r:
-                        row["status"] = r.status
-                        if r.status == 200:
-                            async for line in r.content:
-                                if not line.startswith(b"data: ") or line.strip().endswith(b"[DONE]"):
-                                    continue
-                                part = json.loads(line[6:])
-                                if part.get("usage"):
-                                    row["tokens"] = part["usage"].get("total_tokens")
-                                for choice in part["choices"]:
-                                    text = choice["delta"].get("content")
-                                    if text:
-                                        if not row["text"]:
-                                            row["first_ms"] = round((time.monotonic() - start) * 1000)
-                                        row["text"] += text
-                except (TimeoutError, aiohttp.ClientError) as error:
-                    row["error"] = type(error).__name__
-                row["total_ms"] = round((time.monotonic() - start) * 1000)
+                await measure(s, spec, row)
                 print(row, flush=True)
                 with (out / "samples.jsonl").open("a") as f:
                     print(json.dumps(row), file=f)

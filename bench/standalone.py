@@ -31,6 +31,10 @@ def build():
     report = json.loads((DEST / "dashboard.json").read_text())
     clips = {}
     for section in report:
+        for call in section.get("dialogues", []):
+            name = call["id"]
+            data = (DEST / "audio" / (name + ".wav")).read_bytes()
+            clips[name] = "data:audio/wav;base64," + b64encode(data).decode("ascii")
         for t in section["trials"]:
             name = t["id"]
             mp3 = subprocess.check_output(

@@ -50,6 +50,7 @@ async def test_stop_releases_capture_and_export_preserves_both_tracks(tmp_path):
                 executable_path=os.getenv("CHROMIUM_PATH"),
                 env=child_env(),
                 args=[
+                    "--mute-audio",
                     "--use-fake-device-for-media-stream",
                     "--autoplay-policy=no-user-gesture-required",
                 ],

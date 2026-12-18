@@ -27,6 +27,7 @@ from workers.common import (
     serve,
 )
 from workers.endpoint import QuietEnd
+from workers.quick import DRAFT_PROMPTS, GeneralDraft
 
 
 class Chat(openai.LLM):
@@ -39,10 +40,12 @@ class Desk(Agent):
         self.predict = local_end or (
             Prediction(trace, condition == "F") if condition in ("F", "N") else None
         )
+        if condition in DRAFT_PROMPTS and not local_end:
+            self.predict = GeneralDraft(trace)
         ctx = llm.ChatContext()
         if history:
             ctx.add_message(role="assistant", content=history)
-        super().__init__(instructions=PROMPT, chat_ctx=ctx)
+        super().__init__(instructions=DRAFT_PROMPTS.get(condition, PROMPT), chat_ctx=ctx)
         self.trace = trace
 
     async def stt_node(self, audio, model_settings):
@@ -207,7 +210,7 @@ async def run(spec, t, stop):
 
         trace.on_request_end.append(upgraded)
 
-        local_end = QuietEnd(t) if spec["condition"] == "G" else None
+        local_end = QuietEnd(t) if spec["condition"] in ("G", "G5") else None
 
         class Wire(aiohttp.ClientWebSocketResponse):
             async def receive(self, *args, **kwargs):
@@ -219,8 +222,10 @@ async def run(spec, t, stop):
                 return msg
 
             async def send_json(self, data, **kwargs):
-                if isinstance(data, dict) and data.get("text", "").strip():
-                    t.log("synthesis_input", text=data["text"])
+                if isinstance(data, dict) and data.get("text"):
+                    t.charge_speech(data["text"])
+                    if data["text"].strip():
+                        t.log("synthesis_input", text=data["text"])
                 return await super().send_json(data, **kwargs)
 
             async def send_bytes(self, data, *args, **kwargs):
@@ -245,7 +250,12 @@ async def run(spec, t, stop):
                 http_session=http,
             )
             model = Chat(
-                model=CHAT_MODEL, temperature=0, max_completion_tokens=32, max_retries=0, store=False
+                model=CHAT_MODEL,
+                temperature=0,
+                max_completion_tokens=32,
+                max_retries=0,
+                store=False,
+                **({"service_tier": "priority"} if spec["condition"] in DRAFT_PROMPTS else {}),
             )
             speech = elevenlabs.TTS(
                 model=TTS_MODEL,
@@ -266,7 +276,8 @@ async def run(spec, t, stop):
                     turn_detection="stt",
                     endpointing=dict(mode="fixed", min_delay=0.0, max_delay=3.0),
                     preemptive_generation=dict(
-                        enabled=early, preemptive_tts=spec["condition"] in ("E", "F", "G")
+                        enabled=early,
+                        preemptive_tts=spec["condition"] in ("E", "F", "G", *DRAFT_PROMPTS),
                     ),
                 ),
             )

@@ -1,6 +1,10 @@
 {
   "bench/scoring.py": "7decc099bbeaff68b828022edf8ffce79cd2706b9ea4075429599cb066ba9321",
-  "bench/export.py": "fa0d5caf6a337265256bc72240150d274cfb760001091fb5adc0728ae29d250b",
-  "bench/stats.py": "fa413147f20c52a37a5d76f42e1a4a51361e024febe5dde0eaca1846d7b59a27",
+  "bench/export.py": "fd61e86ec09bdbc557e7031db3e50ec98a498c7a43e3c0002c7a5d716f2f2462",
+  "bench/stats.py": "e6e837d37a1eba75ef402cdf4df1dda73ea23416cbc465975fc92c238dd9df25",
+  "bench/dialogue.py": "4b1b1e50e8c66d8637e9ee8b9e5b061f1557fdb2a1a98a53a318dcf16d8204d6",
+  "bench/followup.py": "1a613b92debcd64f57b1dd448c550552080070d3bd569549fbfe2ca1ac3f970c",
+  "bench/model_race.py": "d9a05ed52d80ff100ba81f262c718ddf56ec6cd7e4b1bb4f1cbf2ed3ed866d78",
+  "control/budget.py": "6e809124c5feb7731e467ce5a13a3f59b90a03faec5db445ec75c844a4d72006",
   "client/public/duplex.js": "cf0b9f3cdc13ea68c7fa468298f1538e4d3c2e33bdb09763ec6eed28aa4a0589"
 }

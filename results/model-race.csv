@@ -1,0 +1,8 @@
+model,prompt,tier,attempts,answered,clean,priority_returned,response_chars,p50_ms,p95_ms,complete_p50_ms
+gpt-4.1-nano,brief,auto,12,0,0,0,0,,,
+gpt-5.4-nano,brief,auto,12,12,11,0,322,610.0,869.5,712.5
+gpt-5.4-mini,brief,auto,12,12,10,0,290,764.5,947.9,817.5
+gpt-4.1-mini,brief,auto,12,12,12,0,340,792.0,973.3,916.0
+gpt-4.1-mini,original,auto,12,12,7,0,502,696.5,866.7,851.5
+gpt-4.1-mini,brief,priority,12,12,12,12,340,540.0,731.8,614.5
+gpt-4.1-mini,compact,priority,12,12,12,12,198,667.5,811.3,690.0

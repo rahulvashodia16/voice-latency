@@ -67,6 +67,7 @@ def summarize(rows):
         lead_p50=stat("proposal_lead_ms"),
         request_vs_end_p50=stat("request_vs_end_ms"),
         model_p50=stat("model_ms"),
+        first_text_before_gate_p50=stat("first_text_before_gate_ms"),
         tts_p50=stat("synthesis_ms"),
     )
 

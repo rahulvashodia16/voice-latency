@@ -1,6 +1,6 @@
 {
-  "recordings": 700,
-  "reviewed": 79,
+  "recordings": 880,
+  "reviewed": 102,
   "input_mismatch": [
     "T372",
     "X022"
@@ -11,11 +11,13 @@
     "Q047",
     "Q048",
     "V006",
-    "V012"
+    "V012",
+    "S020",
+    "K017"
   ],
   "sensitive": [
     "G089",
     "Q027"
   ],
-  "sensitivity_p95_ms": 33.0
+  "sensitivity_p95_ms": 26.15
 }

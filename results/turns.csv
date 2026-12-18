@@ -863,3 +863,212 @@ I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,1,recovered,What time 
 I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,2,recovered,Sorry. What time do you open?,Sorry. What time do you open?,We close at five PM | We open at nine AM.,1,1,0,1
 I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,1,recovered,What time do you close?,What time do you close?,We close at five PM daily.,1,1,0,1
 I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,2,recovered,Do you open,Do you open,We open at nine AM daily.,1,1,0,1
+R001,session-R001,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time are you referring to exactly?,0,1,0,0
+R002,session-R002,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day or time specifically?,0,1,0,0
+R003,session-R003,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,What day and time specifically are you asking about?,0,1,0,0
+R004,session-R004,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM is booked.,0,1,0,0
+R005,session-R005,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R006,session-R006,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Great, booked for Thursday at three PM.",0,1,0,0
+R007,session-R007,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R008,session-R008,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R009,session-R009,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R010,session-R010,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R011,session-R011,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three is confirmed.",0,1,0,0
+R012,session-R012,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is confirmed.",0,1,0,0
+R013,session-R013,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R014,session-R014,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R015,session-R015,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R016,session-R016,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,,0,1,0,0
+R016,session-R016,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R017,session-R017,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,,0,1,0,0
+R017,session-R017,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,ok,,,Understood. Thursday at three PM confirmed.,0,1,0,0
+R018,session-R018,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,,0,1,0,0
+R018,session-R018,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,ok,,,Thursday at three PM confirmed.,0,1,0,0
+R019,session-R019,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM—what day works for you?,0,1,0,0
+R020,session-R020,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"We open at nine AM, Monday through Friday.",0,1,0,0
+R021,session-R021,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R022,session-R022,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three is available. Does that work for you?",0,1,0,0
+R023,session-R023,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R024,session-R024,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R025,session-R025,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM is confirmed.,0,1,0,0
+R026,session-R026,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R027,session-R027,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R028,session-R028,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Nine AM on weekdays.,0,1,0,0
+R029,session-R029,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R030,session-R030,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R031,session-R031,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,,0,1,0,0
+R031,session-R031,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,2,ok,,,Thursday at three PM works. Confirming now.,0,1,0,0
+R032,session-R032,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three is available. Confirm?,0,1,0,0
+R033,session-R033,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three works. I'll note that.,0,1,0,0
+R034,session-R034,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day or time works best for you?,0,1,0,0
+R035,session-R035,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time works best for you?,0,1,0,0
+R036,session-R036,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time works best for you?,0,1,0,0
+R037,session-R037,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available. I'll hold that for you.",0,1,0,0
+R038,session-R038,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM works. Confirming now.,0,1,0,0
+R039,session-R039,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three is available.",0,1,0,0
+R040,session-R040,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time exactly?,0,1,0,0
+R041,session-R041,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time exactly?,0,1,0,0
+R042,session-R042,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time would you prefer?,0,1,0,0
+R043,session-R043,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three confirmed.,0,1,0,0
+R044,session-R044,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,wrong_content,,,,0,1,0,0
+R044,session-R044,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,wrong_content,,,"Thursday at three, noted. Confirmed now. Anything else?",0,1,0,0
+R045,session-R045,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,wrong_content,,,,0,1,0,0
+R045,session-R045,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,wrong_content,,,Thursday at three confirmed. Does that work for you?,0,1,0,0
+R046,session-R046,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R047,session-R047,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R048,session-R048,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R049,session-R049,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM confirmed.,0,1,0,0
+R050,session-R050,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R051,session-R051,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Great, confirmed for Thursday at three PM.",0,1,0,0
+R052,session-R052,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Five PM. That's our closing time.,0,1,0,0
+R053,session-R053,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Five PM, Monday through Friday.",0,1,0,0
+R054,session-R054,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We close at five PM.,0,1,0,0
+R055,session-R055,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM. Which day works for you?,0,1,0,0
+R056,session-R056,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R057,session-R057,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R058,session-R058,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Confirmed: Thursday at three PM.,0,1,0,0
+R059,session-R059,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM is booked for you.,0,1,0,0
+R060,session-R060,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Great, Thursday at three PM is set.",0,1,0,0
+R061,session-R061,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R062,session-R062,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM.,0,1,0,0
+R063,session-R063,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,We open at nine AM on weekdays.,0,1,0,0
+R064,session-R064,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time work best for you?,0,1,0,0
+R065,session-R065,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day and time works best for you?,0,1,0,0
+R066,session-R066,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Which day or time works best for you?,0,1,0,0
+R067,session-R067,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three PM works perfectly.,0,1,0,0
+R068,session-R068,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R069,session-R069,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,ok,,,Thursday at three is available. Confirming that?,0,1,0,0
+R070,session-R070,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R071,session-R071,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+R072,session-R072,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,ok,,,,0,1,0,0
+R072,session-R072,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,2,ok,,,"Yes, Thursday at three PM is available.",0,1,0,0
+S001,session-S001,fresh-09,S-fresh-09,pipecat,sip_fast,sip,G,1,ok,What time do you open?,What time do you open? Give only the time.,,1,1,0,0
+S001,session-S001,fresh-09,S-fresh-09,pipecat,sip_fast,sip,G,2,ok,No. I meant what time do you close?,No. I meant what time do you close?,Five PM.,0,1,0,1
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,1,ok,What time do you open?,What time do you open? Give only the time.,,1,1,0,0
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,2,ok,No.,No.,,0,1,1,0
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,3,ok,meant what time do you close.,meant what time do you close.,Five PM.,0,1,0,2
+S003,session-S003,fresh-11,S-fresh-11,livekit,sip_fast,sip,G,1,ok,Can I have an appointment on Thursday at three in the afternoon?,Can I have an appointment on Thursday at three in the afternoon?,Thursday at three PM is available for your appointment.,0,1,0,1
+S004,session-S004,fresh-11,S-fresh-11,pipecat,sip_fast,sip,G,1,ok,Can I have an appointment on Thursday at three in the afternoon?,Can I have an appointment on Thursday at three in the afternoon?,Thursday at three PM is available for your appointment.,0,1,0,1
+S005,session-S005,fresh-05,S-fresh-05,livekit,sip_fast,sip,G,1,ok,When do you close the office if I want to visit today?,What time do you close? Give only the time.,We close at five PM.,1,1,0,1
+S006,session-S006,fresh-05,S-fresh-05,pipecat,sip_fast,sip,G,1,ok,When do you close the office if I want to visit today?,What time do you close? Give only the time.,We close at five PM.,1,1,0,1
+S007,session-S007,fresh-08,S-fresh-08,livekit,sip_fast,sip,G,1,wrong_content,What time does your office close for appointment?,What time do you close? Give only the time.,,1,1,0,1
+S007,session-S007,fresh-08,S-fresh-08,livekit,sip_fast,sip,G,2,wrong_content,today.,today.,Which day do you mean exactly?,0,1,0,1
+S008,session-S008,fresh-08,S-fresh-08,pipecat,sip_fast,sip,G,1,wrong_content,What time does your office close for appointment,What time do you close? Give only the time.,,1,1,0,0
+S008,session-S008,fresh-08,S-fresh-08,pipecat,sip_fast,sip,G,2,wrong_content,today.,today.,"Which day do you mean, please?",0,1,0,1
+S009,session-S009,fresh-12,S-fresh-12,livekit,sip_fast,sip,G,1,ok,Can we do that one instead?,Can we do that one instead?,Which day and time do you mean exactly?,0,1,0,1
+S010,session-S010,fresh-12,S-fresh-12,pipecat,sip_fast,sip,G,1,ok,Can we do that one instead?,Can we do that one instead?,"Which day and time do you mean by ""that one""?",0,1,0,1
+S011,session-S011,fresh-04,S-fresh-04,pipecat,sip_fast,sip,G,1,ok,What time does the front desk open if I come by in person?,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S012,session-S012,fresh-04,S-fresh-04,livekit,sip_fast,sip,G,1,ok,What time does the front desk open if I come by in person?,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S013,session-S013,fresh-03,S-fresh-03,pipecat,sip_fast,sip,G,1,ok,What are your usual office hours for visitors,What are your opening and closing hours? Give only the times.,Nine AM to five PM.,1,1,0,1
+S014,session-S014,fresh-03,S-fresh-03,livekit,sip_fast,sip,G,1,ok,What are your usual office hours for visitors?,What are your opening and closing hours? Give only the times.,Nine AM to five PM.,1,1,0,1
+S015,session-S015,fresh-01,S-fresh-01,livekit,sip_fast,sip,G,1,ok,When does your office open for people with an appointment,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S016,session-S016,fresh-01,S-fresh-01,pipecat,sip_fast,sip,G,1,ok,When does your office open for people with an appointment,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S017,session-S017,fresh-07,S-fresh-07,livekit,sip_fast,sip,G,1,ok,When do you open for people who need information,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S018,session-S018,fresh-07,S-fresh-07,pipecat,sip_fast,sip,G,1,ok,When do you open for people who need information?,What time do you open? Give only the time.,Nine AM.,1,1,0,1
+S019,session-S019,fresh-06,S-fresh-06,pipecat,sip_fast,sip,G,1,ok,What are your regular business hours for appointment,What are your opening and closing hours? Give only the times.,Nine AM to five PM.,1,1,0,1
+S020,session-S020,fresh-06,S-fresh-06,livekit,sip_fast,sip,G,1,ok,What are your regular business hours for appointment?,What are your opening and closing hours? Give only the times.,Nine AM to five PM.,1,1,0,1
+S021,session-S021,fresh-10,S-fresh-10,livekit,sip_fast,sip,G,1,early,When do you close the office?,What time do you close? Give only the time.,Five PM.,1,1,0,1
+S021,session-S021,fresh-10,S-fresh-10,livekit,sip_fast,sip,G,2,early,Do you open,Do you open,Nine AM.,0,1,0,1
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,1,early,When do you close the office?,What time do you close? Give only the time.,,1,1,0,1
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,2,early,Sorry.,Sorry.,We,0,1,0,0
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,3,early,When do you open?,What time do you open? Give only the time.,We open at nine AM.,1,1,0,1
+S023,session-S023,fresh-02,S-fresh-02,pipecat,sip_fast,sip,G,1,ok,What time do you close if I need to pick up my paperwork?,What time do you close? Give only the time.,Five PM.,1,1,0,1
+S024,session-S024,fresh-02,S-fresh-02,livekit,sip_fast,sip,G,1,ok,What time do you close if I need to pick up my paper one,What time do you close if I need to pick up my paper one,We close at five PM daily.,1,2,0,2
+H001,session-H001,test-short-03,H-test-short-03,pipecat,mixed,browser,H5,1,ok,Okay.,Okay.,Thursday 3 PM available.,1,1,0,1
+H002,session-H002,test-short-03,H-test-short-03,livekit,mixed,browser,H5,1,ok,Okay.,Okay.,Thursday 3 PM available.,1,1,0,1
+H003,session-H003,test-simple-01,H-test-simple-01,pipecat,mixed,browser,H5,1,ok,What's your closing time?,What's your closing time?,5 PM,1,1,0,1
+H004,session-H004,test-simple-01,H-test-simple-01,livekit,mixed,browser,H5,1,ok,What's your closing time?,What's your closing time?,5 PM,1,1,0,1
+H005,session-H005,test-correction-02,H-test-correction-02,livekit,mixed,browser,H5,1,ok,"On Tuesday at five. Sorry, make that Thursday at three.","On Tuesday at five. Sorry, make that Thursday at three.",Thursday 3 PM available.,2,2,0,1
+H006,session-H006,test-correction-02,H-test-correction-02,pipecat,mixed,browser,H5,1,ok,"On Tuesday at five. Sorry, make that Thursday at three.","On Tuesday at five. Sorry, make that Thursday at three.",Thursday 3 PM available.,2,2,1,1
+H007,session-H007,test-correction-03,H-test-correction-03,livekit,mixed,browser,H5,1,early,Could I do Monday?,Could I do Monday?,Which time on Monday?,1,1,0,1
+H008,session-H008,test-correction-03,H-test-correction-03,pipecat,mixed,browser,H5,1,multiple,Could I do Monday?,Could I do Monday?,,1,1,0,1
+H008,session-H008,test-correction-03,H-test-correction-03,pipecat,mixed,browser,H5,2,multiple,I mean Thursday at three.,I mean Thursday at three.,Which | Thursday 3 PM available.,1,1,0,1
+H009,session-H009,test-pause-02,H-test-pause-02,livekit,mixed,browser,H5,1,ok,Could I have the Thursday three pm slot?,Could I have the Thursday three pm slot?,Thursday 3 PM available.,2,2,1,1
+H010,session-H010,test-pause-02,H-test-pause-02,pipecat,mixed,browser,H5,1,ok,Could I have the Thursday three PM slot?,Could I have the Thursday three PM slot?,Thursday 3 PM available.,1,1,0,1
+H011,session-H011,test-short-01,H-test-short-01,livekit,mixed,browser,H5,1,ok,Sure!,Sure!,Thursday 3 PM available.,1,1,0,1
+H012,session-H012,test-short-01,H-test-short-01,pipecat,mixed,browser,H5,1,ok,Sure!,Sure!,Thursday 3 PM available.,2,2,1,1
+H013,session-H013,test-noise-03,H-test-noise-03,livekit,mixed,browser,H5,1,ok,At what time do you open?,At what time do you open?,9 AM,1,1,0,1
+H014,session-H014,test-noise-03,H-test-noise-03,pipecat,mixed,browser,H5,1,ok,At what time do you open?,At what time do you open?,9 AM,1,1,0,1
+H015,session-H015,test-simple-02,H-test-simple-02,pipecat,mixed,browser,H5,1,ok,What time does the office open?,What time does the office open?,9 AM,1,1,0,1
+H016,session-H016,test-simple-02,H-test-simple-02,livekit,mixed,browser,H5,1,ok,What time does the office open?,What time does the office open?,9 AM,1,1,0,1
+H017,session-H017,test-pause-01,H-test-pause-01,pipecat,mixed,browser,H5,1,ok,Can you fit me in?,Can you fit me in?,,1,1,0,0
+H017,session-H017,test-pause-01,H-test-pause-01,pipecat,mixed,browser,H5,2,ok,on Thursday at three.,on Thursday at three.,Thursday 3 PM available.,2,2,1,1
+H018,session-H018,test-pause-01,H-test-pause-01,livekit,mixed,browser,H5,1,ok,Can you fit me in on Thursday at three,Can you fit me in on Thursday at three,Thursday 3 PM available.,2,3,2,1
+H019,session-H019,test-noise-04,H-test-noise-04,pipecat,mixed,browser,H5,1,ok,When do you close the office?,When do you close the office?,5 PM,1,1,0,1
+H020,session-H020,test-noise-04,H-test-noise-04,livekit,mixed,browser,H5,1,ok,When do you close the office?,When do you close the office?,5 PM,1,1,0,1
+H021,session-H021,test-correction-01,H-test-correction-01,pipecat,mixed,browser,H5,1,ok,"Friday, please. No. Thursday at three, please.","Friday, please. No. Thursday at three, please.",Thursday 3 PM available.,2,3,2,1
+H022,session-H022,test-correction-01,H-test-correction-01,livekit,mixed,browser,H5,1,ok,"Friday, please. No. Thursday, add three, please.","Friday, please. No. Thursday, add three, please.",Thursday 3 PM available.,2,3,2,1
+H023,session-H023,test-simple-03,H-test-simple-03,pipecat,mixed,browser,H5,1,ok,Can you tell me when you close?,Can you tell me when you close?,5 PM,1,1,0,1
+H024,session-H024,test-simple-03,H-test-simple-03,livekit,mixed,browser,H5,1,ok,Can you tell me when you close?,Can you tell me when you close?,5 PM,2,2,1,1
+H025,session-H025,test-short-04,H-test-short-04,livekit,mixed,browser,H5,1,ok,"Yes, that works.","Yes, that works.",Thursday 3 PM available.,1,1,0,1
+H026,session-H026,test-short-04,H-test-short-04,pipecat,mixed,browser,H5,1,ok,"Yes, that works.","Yes, that works.",Thursday 3 PM available.,2,3,2,1
+H027,session-H027,test-correction-04,H-test-correction-04,livekit,mixed,browser,H5,1,ok,I'd like Wednesday. Sorry. Thursday at three instead.,I'd like Wednesday. Sorry. Thursday at three instead.,Thursday 3 PM available.,2,3,2,1
+H028,session-H028,test-correction-04,H-test-correction-04,pipecat,mixed,browser,H5,1,ok,I'd like Wednesday. Sorry. Thursday at three instead.,I'd like Wednesday. Sorry. Thursday at three instead.,Thursday 3 PM available.,2,2,1,1
+H029,session-H029,test-simple-04,H-test-simple-04,livekit,mixed,browser,H5,1,ok,When do you start in the morning?,When do you start in the morning?,9 AM,1,1,0,1
+H030,session-H030,test-simple-04,H-test-simple-04,pipecat,mixed,browser,H5,1,ok,When do you start in the morning?,When do you start in the morning?,9 AM,1,1,0,1
+H031,session-H031,test-noise-02,H-test-noise-02,livekit,mixed,browser,H5,1,ok,When does the office close?,When does the office close?,5 PM,1,1,0,1
+H032,session-H032,test-noise-02,H-test-noise-02,pipecat,mixed,browser,H5,1,ok,When does the office close?,When does the office close?,5 PM,1,1,0,1
+H033,session-H033,test-short-02,H-test-short-02,pipecat,mixed,browser,H5,1,wrong_content,That what?,That what?,Which day and time?,2,2,1,1
+H034,session-H034,test-short-02,H-test-short-02,livekit,mixed,browser,H5,1,wrong_content,That what?,That what?,Which day and time?,2,2,1,1
+H035,session-H035,test-unclear-02,H-test-unclear-02,livekit,mixed,browser,H5,1,interrupted,Could I come at that time?,Could I come at that time?,Which day and time?,1,1,0,1
+H036,session-H036,test-unclear-02,H-test-unclear-02,pipecat,mixed,browser,H5,1,ok,Could I come at that time?,Could I come at that time?,Which day and time?,1,1,0,1
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,1,ok,Is there anything free?,Is there anything free?,,1,1,0,0
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,2,ok,On Thursday at three?,On Thursday at three?,Thursday 3 PM available.,2,3,2,1
+H038,session-H038,test-pause-03,H-test-pause-03,livekit,mixed,browser,H5,1,ok,Is there anything free?,Is there anything free?,,1,1,0,0
+H038,session-H038,test-pause-03,H-test-pause-03,livekit,mixed,browser,H5,2,ok,On Thursday at three.,On Thursday at three.,Thursday 3 PM available.,1,1,0,2
+H039,session-H039,test-noise-01,H-test-noise-01,livekit,mixed,browser,H5,1,ok,What are your opening hours?,What are your opening hours?,9 AM to 5 PM,1,1,0,1
+H040,session-H040,test-noise-01,H-test-noise-01,pipecat,mixed,browser,H5,1,ok,What are your opening hours?,What are your opening hours?,9 AM to 5 PM,1,1,0,1
+H041,session-H041,test-unclear-01,H-test-unclear-01,livekit,mixed,browser,H5,1,ok,Can you do that day?,Can you do that day?,Which day and time?,2,2,1,1
+H042,session-H042,test-unclear-01,H-test-unclear-01,pipecat,mixed,browser,H5,1,ok,Can you do that day?,Can you do that day?,Which day and time?,2,2,1,1
+H043,session-H043,test-unclear-04,H-test-unclear-04,pipecat,mixed,browser,H5,1,ok,Can I have that one?,Can I have that one?,Which day and time?,1,1,0,1
+H044,session-H044,test-unclear-04,H-test-unclear-04,livekit,mixed,browser,H5,1,ok,Can I have that one?,Can I have that one?,Which day and time?,1,1,0,1
+H045,session-H045,test-pause-04,H-test-pause-04,pipecat,mixed,browser,H5,1,ok,How about three PM on Thursday?,How about three PM on Thursday?,Thursday 3 PM available.,1,1,0,1
+H046,session-H046,test-pause-04,H-test-pause-04,livekit,mixed,browser,H5,1,ok,How about three PM on Thursday?,How about three PM on Thursday?,Thursday 3 PM available.,1,1,0,1
+H047,session-H047,test-unclear-03,H-test-unclear-03,pipecat,mixed,browser,H5,1,ok,Does that work for you?,Does that work for you?,Which day and time?,1,1,0,1
+H048,session-H048,test-unclear-03,H-test-unclear-03,livekit,mixed,browser,H5,1,ok,Does that work for you?,Does that work for you?,Which day and time?,1,1,0,1
+J001,session-J001,test-short-01,J-test-short-01,livekit,sip_mixed,sip,H5,1,ok,Sure!,Sure!,Thursday 3 PM available.,1,1,0,1
+J002,session-J002,test-short-01,J-test-short-01,pipecat,sip_mixed,sip,H5,1,ok,Sure!,Sure!,Thursday 3 PM available.,1,1,0,1
+J003,session-J003,test-simple-01,J-test-simple-01,pipecat,sip_mixed,sip,H5,1,ok,What's your closing time?,What's your closing time?,5 PM,1,1,0,1
+J004,session-J004,test-simple-01,J-test-simple-01,livekit,sip_mixed,sip,H5,1,ok,What's your closing time?,What's your closing time?,5 PM,1,1,0,1
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,1,ok,Private please!,Private please!,,1,1,0,0
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,2,ok,No.,No.,,1,1,0,1
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,3,ok,Thursday at three PM.,Thursday at three PM.,Thursday 3 PM available.,1,1,0,2
+J006,session-J006,test-correction-01,J-test-correction-01,pipecat,sip_mixed,sip,H5,1,ok,"Friday, please. No. Thursday at three, please.","Friday, please. No. Thursday at three, please.",Thursday 3 PM available.,2,3,2,1
+J007,session-J007,test-noise-01,J-test-noise-01,pipecat,sip_mixed,sip,H5,1,ok,What are your opening hours?,What are your opening hours?,9 AM to 5 PM,1,1,0,1
+J008,session-J008,test-noise-01,J-test-noise-01,livekit,sip_mixed,sip,H5,1,ok,What are your opening hours?,What are your opening hours?,9 AM to 5 PM,1,1,0,1
+J009,session-J009,test-pause-01,J-test-pause-01,pipecat,sip_mixed,sip,H5,1,ok,Can you fit me in?,Can you fit me in?,,1,1,0,0
+J009,session-J009,test-pause-01,J-test-pause-01,pipecat,sip_mixed,sip,H5,2,ok,on Thursday at three.,on Thursday at three.,Thursday 3 PM available.,1,1,0,1
+J010,session-J010,test-pause-01,J-test-pause-01,livekit,sip_mixed,sip,H5,1,ok,Can you fit me in?,Can you fit me in?,,1,1,0,0
+J010,session-J010,test-pause-01,J-test-pause-01,livekit,sip_mixed,sip,H5,2,ok,on Thursday at three.,on Thursday at three.,Thursday 3 PM available.,2,1,0,2
+J011,session-J011,test-unclear-01,J-test-unclear-01,pipecat,sip_mixed,sip,H5,1,ok,Can you do that day?,Can you do that day?,Which day and time?,2,3,2,1
+J012,session-J012,test-unclear-01,J-test-unclear-01,livekit,sip_mixed,sip,H5,1,ok,Can you do that day?,Can you do that day?,Which day and time?,1,1,0,1
+K001,session-K001,fresh-09,K-fresh-09,pipecat,sip_priority,sip,G5,1,ok,What time do you open?,What time do you open? Give only the time.,,1,1,0,0
+K001,session-K001,fresh-09,K-fresh-09,pipecat,sip_priority,sip,G5,2,ok,No. I meant what time do you close?,No. I meant what time do you close?,5 PM,0,1,0,1
+K002,session-K002,fresh-09,K-fresh-09,livekit,sip_priority,sip,G5,1,ok,What time do you open?,What time do you open? Give only the time.,,1,1,0,0
+K002,session-K002,fresh-09,K-fresh-09,livekit,sip_priority,sip,G5,2,ok,No. I meant what time do you close?,No. I meant what time do you close?,5 PM,0,1,0,2
+K003,session-K003,fresh-11,K-fresh-11,livekit,sip_priority,sip,G5,1,ok,Can I have an appointment on Thursday at three in the afternoon?,Can I have an appointment on Thursday at three in the afternoon?,Thursday 3 PM available.,0,1,0,1
+K004,session-K004,fresh-11,K-fresh-11,pipecat,sip_priority,sip,G5,1,ok,Can I have an appointment on Thursday at three in the afternoon?,Can I have an appointment on Thursday at three in the afternoon?,Thursday 3 PM available.,0,1,0,1
+K005,session-K005,fresh-05,K-fresh-05,livekit,sip_priority,sip,G5,1,ok,When do you close the office if I want to visit today?,What time do you close? Give only the time.,5 PM,1,1,0,1
+K006,session-K006,fresh-05,K-fresh-05,pipecat,sip_priority,sip,G5,1,ok,When do you close the office if I want to visit today?,What time do you close? Give only the time.,5 PM,1,1,0,1
+K007,session-K007,fresh-08,K-fresh-08,livekit,sip_priority,sip,G5,1,multiple,What time does your office close for appointment?,What time do you close? Give only the time.,,1,1,0,1
+K007,session-K007,fresh-08,K-fresh-08,livekit,sip_priority,sip,G5,2,multiple,today.,today.,5 PM | Which time today?,0,1,0,1
+K008,session-K008,fresh-08,K-fresh-08,pipecat,sip_priority,sip,G5,1,wrong_content,What time does your office close for appointments?,What time do you close? Give only the time.,,1,1,0,0
+K008,session-K008,fresh-08,K-fresh-08,pipecat,sip_priority,sip,G5,2,wrong_content,today.,today.,Which day and time?,0,1,0,1
+K009,session-K009,fresh-12,K-fresh-12,livekit,sip_priority,sip,G5,1,ok,Can we do that one instead?,Can we do that one instead?,Which day and time?,0,1,0,1
+K010,session-K010,fresh-12,K-fresh-12,pipecat,sip_priority,sip,G5,1,ok,Can we do that one instead?,Can we do that one instead?,Which day and time?,0,1,0,1
+K011,session-K011,fresh-04,K-fresh-04,pipecat,sip_priority,sip,G5,1,ok,What time does the front desk open if I come by in person?,What time do you open? Give only the time.,9 AM,1,1,0,1
+K012,session-K012,fresh-04,K-fresh-04,livekit,sip_priority,sip,G5,1,ok,What time does the front desk open if I come by in person?,What time do you open? Give only the time.,9 AM,1,1,0,1
+K013,session-K013,fresh-03,K-fresh-03,pipecat,sip_priority,sip,G5,1,ok,What are your usual office hours for visitors?,What are your opening and closing hours? Give only the times.,"9 AM, 5 PM.",1,1,0,1
+K014,session-K014,fresh-03,K-fresh-03,livekit,sip_priority,sip,G5,1,ok,What are your usual office hours for visitors?,What are your opening and closing hours? Give only the times.,"9 AM, 5 PM.",1,1,0,1
+K015,session-K015,fresh-01,K-fresh-01,livekit,sip_priority,sip,G5,1,ok,When does your office open for people with an appointment?,What time do you open? Give only the time.,9 AM,1,1,0,1
+K016,session-K016,fresh-01,K-fresh-01,pipecat,sip_priority,sip,G5,1,ok,When does your office open for people with an appointment,What time do you open? Give only the time.,9 AM,1,1,0,1
+K017,session-K017,fresh-07,K-fresh-07,livekit,sip_priority,sip,G5,1,ok,When do you open for people who need information?,What time do you open? Give only the time.,9 AM,1,1,0,1
+K018,session-K018,fresh-07,K-fresh-07,pipecat,sip_priority,sip,G5,1,ok,When do you open for people who need information?,What time do you open? Give only the time.,9 AM,1,1,0,1
+K019,session-K019,fresh-06,K-fresh-06,pipecat,sip_priority,sip,G5,1,ok,What are your regular business hours for appointment?,What are your opening and closing hours? Give only the times.,"9 AM, 5 PM.",1,1,0,1
+K020,session-K020,fresh-06,K-fresh-06,livekit,sip_priority,sip,G5,1,ok,What are your regular business hours for appointment?,What are your opening and closing hours? Give only the times.,"9 AM, 5 PM.",1,1,0,1
+K021,session-K021,fresh-10,K-fresh-10,livekit,sip_priority,sip,G5,1,early,When do you close the office?,What time do you close? Give only the time.,5 PM,1,1,0,1
+K021,session-K021,fresh-10,K-fresh-10,livekit,sip_priority,sip,G5,2,early,So do you open,So do you open,9 AM,0,1,0,1
+K022,session-K022,fresh-10,K-fresh-10,pipecat,sip_priority,sip,G5,1,early,When do you close the office?,What time do you close? Give only the time.,5 PM,1,1,0,1
+K022,session-K022,fresh-10,K-fresh-10,pipecat,sip_priority,sip,G5,2,early,Sorry. When do you open?,Sorry. When do you open?,9 AM,0,1,0,1
+K023,session-K023,fresh-02,K-fresh-02,pipecat,sip_priority,sip,G5,1,ok,What time do you close if I need to pick up my paperwork?,What time do you close? Give only the time.,5 PM,1,1,0,1
+K024,session-K024,fresh-02,K-fresh-02,livekit,sip_priority,sip,G5,1,ok,What time do you close if I need to pick up my paperwork?,What time do you close? Give only the time.,5 PM,1,1,0,1

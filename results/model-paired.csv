@@ -1,0 +1,4 @@
+model,prompt,tier,attempts,answered,clean,priority_returned,response_chars,p50_ms,p95_ms,complete_p50_ms
+gpt-4.1-mini,compact,auto,24,24,24,0,404,656.0,993.9,819.5
+gpt-4.1-mini,compact,priority,24,24,24,24,404,618.0,746.35,683.5
+gpt-4.1-mini,original,auto,24,24,13,0,1041,655.0,772.95,756.5

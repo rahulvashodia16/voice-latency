@@ -1,16 +1,17 @@
 {
   "currency": "USD",
   "units": "cents",
-  "reservations": 773,
+  "reservations": 1162,
   "reserved": {
-    "deepgram": 1428,
-    "elevenlabs": 2952,
-    "openai": 2391
+    "deepgram": 1652,
+    "elevenlabs": 2997,
+    "openai": 4827
   },
   "limits_exclusive": {
     "deepgram": 3000,
     "elevenlabs": 3000,
     "openai": 5000
   },
-  "scope": "All reservations in this lab, including preliminary runs, connection checks and synthetic narration. These are local risk limits, not the amounts billed by providers."
+  "scope": "Cumulative local reservations through the final SIP comparison. This includes pilots, timed-out calls, canceled drafts, both parties in AI calls, setup and narration. The ledger holds unused allowances. Provider invoices were unavailable.",
+  "metered_chars": 2668
 }

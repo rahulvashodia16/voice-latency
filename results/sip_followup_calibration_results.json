@@ -1,0 +1,20 @@
+{
+  "rate": 8000,
+  "offset": 8000,
+  "inputEnd": 12944,
+  "samples": 32316,
+  "network": {
+    "codec": "PCMU",
+    "sample_rate": 8000,
+    "frame_ms": 20,
+    "auth": true,
+    "up": 201,
+    "down": 201,
+    "missing_sequences": 0,
+    "bye_ok": true,
+    "received_sizes": {
+      "160": 201
+    },
+    "setup_ms": 183.8
+  }
+}

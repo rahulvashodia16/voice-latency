@@ -1,0 +1,133 @@
+{
+  "utc": "2026-12-18T04:24:20.473301+00:00",
+  "synthetic": true,
+  "worker": "pipecat",
+  "condition": "H",
+  "route": "sip",
+  "goal": "You are a patient, calling a fictional clinic to plan your own visit. I am the receptionist.\nYour goal is to find a free appointment for yourself and see how it fits my office hours.\nAsk one short English question, at most seven words. Stay in character as the patient.\nNo greetings, filler, personal details, actual bookings or invented facts. ",
+  "opening_objective": "Start by asking me when I can fit you in.",
+  "followup_objective": "Use a specific detail you heard in my last answer to ask a new, relevant follow-up.",
+  "turns": [
+    {
+      "question": "When can you fit me in?",
+      "caller_usage": {
+        "total_tokens": 133,
+        "input_tokens": 82,
+        "output_tokens": 51,
+        "input_token_details": {
+          "text_tokens": 82,
+          "audio_tokens": 0,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          }
+        },
+        "output_token_details": {
+          "text_tokens": 15,
+          "audio_tokens": 36
+        }
+      },
+      "start_frame": 8965,
+      "end_frame": 20197,
+      "first_frame": 36069,
+      "first_audio_ms": 1984.0,
+      "reply_end_frame": 50493,
+      "sent_frames": [
+        19397,
+        52016
+      ],
+      "sent_pcmu_sha256": "bb8aeff1fbe2fbaa5a8a65ba25c45b61c33787407a83de097859a6c0c7fda64d"
+    },
+    {
+      "question": "Do you have Monday afternoon available?",
+      "caller_usage": {
+        "total_tokens": 263,
+        "input_tokens": 191,
+        "output_tokens": 72,
+        "input_token_details": {
+          "text_tokens": 115,
+          "audio_tokens": 76,
+          "image_tokens": 0,
+          "cached_tokens": 0,
+          "cached_tokens_details": {
+            "text_tokens": 0,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          }
+        },
+        "output_token_details": {
+          "text_tokens": 17,
+          "audio_tokens": 55
+        }
+      },
+      "start_frame": 66082,
+      "end_frame": 84250,
+      "first_frame": 93130,
+      "first_audio_ms": 1110.0,
+      "reply_end_frame": 112138,
+      "sent_frames": [
+        83450,
+        113631
+      ],
+      "sent_pcmu_sha256": "e924719b05e98c19e44958f69db20232686c56e0be7fa6e5cb4d955612f52e5a"
+    },
+    {
+      "question": "Is Thursday at 3 p.m. my earliest option?",
+      "caller_usage": {
+        "total_tokens": 360,
+        "input_tokens": 268,
+        "output_tokens": 92,
+        "input_token_details": {
+          "text_tokens": 136,
+          "audio_tokens": 132,
+          "image_tokens": 0,
+          "cached_tokens": 64,
+          "cached_tokens_details": {
+            "text_tokens": 64,
+            "audio_tokens": 0,
+            "image_tokens": 0
+          }
+        },
+        "output_token_details": {
+          "text_tokens": 24,
+          "audio_tokens": 68
+        }
+      },
+      "start_frame": 132482,
+      "end_frame": 158402,
+      "first_frame": 168514,
+      "first_audio_ms": 1264.0,
+      "reply_end_frame": 187242
+    }
+  ],
+  "caller": {
+    "model": "gpt-realtime",
+    "voice": "coral",
+    "codec": "PCMU"
+  },
+  "network": {
+    "codec": "PCMU",
+    "sample_rate": 8000,
+    "frame_ms": 20,
+    "auth": true,
+    "up": 1206,
+    "down": 1205,
+    "missing_sequences": 0,
+    "bye_ok": true,
+    "received_sizes": {
+      "160": 1205
+    },
+    "setup_ms": 24.51
+  },
+  "recording_sha256": "cabeb1726ba23ba58b37c7a1f166413cdd17595c8ce2c929d0e07009df021cbe",
+  "samples": 192991,
+  "answers": [
+    "Which day and time do you prefer?",
+    "No, only Thursday at three PM available.",
+    "Yes, Thursday at three PM is earliest."
+  ],
+  "complete": true
+}

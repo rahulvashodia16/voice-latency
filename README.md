@@ -2,16 +2,24 @@
 
 A reproducible voice-agent comparison. One caller reaches either LiveKit Agents or Pipecat through the same local LiveKit room server. Both agents answer questions about a fictional appointment desk. A separate OpenAI Realtime experiment tests the provider's own eagerness control.
 
-[Watch the demo](results/Demo.mp4) · [Open the slides](results/Findings.pdf) · [Read the findings](REPORT.md) · [Listen to the trials](results/Listen.html)
+[Watch the 49-second AI calls](results/AI-Calls.mp4) · [Download captions](results/AI-Calls.srt) · [Watch the original study](results/Demo.mp4) · [Open the slides](results/Findings.pdf) · [Read the findings](REPORT.md) · [Listen to the trials](results/Listen.html)
+
+**Hear the conversation.** A voice model called each agent over local SIP. It asked for an appointment and heard the actual telephone audio before deciding what to ask next. [LiveKit](results/audio/dialogue/livekit.wav) and [Pipecat](results/audio/dialogue/pipecat.wav) each handled three questions in a continuous call. These synthetic conversations are separate from the scored trials.
 
 ## What worked
 
 | Test | LiveKit median | Pipecat median | Correct under 500 ms |
 | --- | ---: | ---: | ---: |
 | Mixed questions, settings chosen in advance | 1,871 ms | 1,928 ms | 0/240 |
-| New questions after optimizing office hours | **422 ms** | 700 ms | LiveKit 6/12 · Pipecat 3/12 |
+| Same questions after tuning, one replay each | **1,483 ms** | **1,571.5 ms** | 0/48 |
+| Longer questions, original G fast path on WebRTC | **422 ms** | 700 ms | LiveKit 6/12 · Pipecat 3/12 |
+| Same questions, G on local SIP | 704.5 ms | 550.5 ms | LiveKit 3/12 · Pipecat 3/12 |
+| Same questions, shorter prompt and priority processing on SIP (G5) | 631.5 ms | 900.5 ms | LiveKit 4/12 · Pipecat 1/12 |
+| Six mixed questions, general draft on SIP (H5) | 1,410.5 ms | 1,857.5 ms | 0/12 |
 
-Medians use valid replies. The follow-up let the model prepare a fresh answer while the caller was still speaking. All nine fast replies were to office-hours questions. Both agents spoke too soon once during this follow-up. The [report](REPORT.md) explains why a fast example can coexist with long waits and unreliable corrections.
+Medians use valid replies. The pass count includes every attempt. The model could prepare a fresh answer while the caller was still speaking. All nine fast WebRTC validation replies were to office-hours questions. Both agents spoke too soon once in that test. The [report](REPORT.md) explains the failures and how the recordings were scored.
+
+**Eagerness on SIP.** In 72 separate calls with OpenAI Realtime through LiveKit, median time to first audio was 1,941 ms on low, 1,915 ms on medium and 1,970 ms on high. Medium returned 24 valid answers in 24 calls. High did not consistently reduce the wait.
 
 ## Review it in a minute
 
@@ -21,7 +29,9 @@ Download **[Listen.html](results/Listen.html)** and open the file locally. Every
 2. In **Turn detection**, select **T038** and **T037** for the same correction, then **T020** to hear a premature reply. **T071** demonstrates a simple closing-time question.
 3. In **Longer questions**, play **X024** for a LiveKit reply in 389 ms and **X040** for a Pipecat reply in 422 ms. In **New questions**, compare **V024** (60 ms) with **V007** (137 ms early) and **V008** (two replies).
 4. Try **Realtime eagerness** for the low, medium and high settings. In **Telephony lab**, compare **G003** (a complete SIP answer) with **G023** (a fragment after a pause).
-5. Listen to [I01](results/audio/I01.wav) and [I02](results/audio/I02.wav) to hear how each agent handled a deliberate interruption.
+5. In **Eagerness on SIP**, compare R001, R002 and R003. In **Fast path on SIP**, compare S005 with S006. In **Faster drafts on SIP**, listen to K024 (138 ms) and K021 (1,327 ms early). **General draft** covers all six kinds of question.
+6. Choose **AI calls** for the two continuous conversations. Select a turn to jump to its recording.
+7. Listen to [I01](results/audio/I01.wav) and [I02](results/audio/I02.wav) to hear how each agent handled a deliberate interruption.
 
 The primary measure is the gap from the last voiced caller sample to the first voiced sample of a relevant reply in the caller's audio graph. Both channels use the same clock. The threshold is strict. A correct answer at 499 ms passes. A 500 ms answer, overlap, timeout or duplicate fails. Physical speaker and mobile carrier delay are outside this measurement.
 
@@ -81,7 +91,7 @@ make interrupt
 
 `bench/plan.csv` is the original seeded 396-turn schedule. The freeze step reads screening results alone. It will reject a changed winner if a decision already exists. Repeat the same command to continue an interrupted run. Existing attempts, including failures, remain in place. A changed recorded configuration or three consecutive silent or failed attempts stops the run. The matched short runs use fresh rooms and reset history. Each worker process stays loaded between its turns.
 
-**Spend controls.** `control/budget.py` reserves funds in `.local/spending.sqlite` before each paid session, including failed attempts. A three-stage session reserves 2¢ for recognition, 2¢ for the language model and 4¢ for synthesis. Realtime reserves 25¢ for OpenAI. Narration reserves 6¢ per new segment. Reservations are never released. New reservations stop before reaching $30 Deepgram, $30 ElevenLabs or $50 OpenAI. The cascade caps each session at 35 seconds, five generation starts and 240 synthesized characters. The Realtime limit is 25 seconds. These are conservative local controls. Invoices, activity from other machines and account-specific rates are outside this ledger. Keep the ledger when rerunning a study with the same budget.
+**Spend controls.** `control/budget.py` reserves funds in `.local/spending.sqlite` before each paid session, including failed attempts. The original three-stage runner reserves 2¢ for recognition, 2¢ for the language model and 4¢ for synthesis. Realtime reserves 25¢ for OpenAI. Narration reserves 6¢ per new segment. Reservations are never released. New reservations stop before reaching $30 Deepgram, $30 ElevenLabs or $50 OpenAI. The cascade caps each session at 35 seconds, five generation starts and 240 synthesized characters. The Realtime limit is 25 seconds. These are conservative local controls. Invoices, activity from other machines and account-specific rates are outside this ledger. Keep the ledger when rerunning a study with the same budget.
 
 ### Test telephony without a number
 
@@ -95,6 +105,24 @@ make sip-phone    # paid, 160 trials including the three WebSocket controls
 
 For the WebSocket-only study use `make phone` instead. It runs 120 trials. The free timed control is `.venv/bin/python -m bench.phone`. The simulation uses the media format and framing of a bidirectional phone stream. No Twilio account is contacted and no external number is dialed.
 
+### Reproduce the follow-up
+
+These commands spend credits. Run each independently from the project root. The SIP commands and the AI caller require the local bridge above. The AI caller has no microphone or speaker input, and both sides use paid models. It sends the receptionist’s received PCMU audio to OpenAI. The local SIP client can only dial the test bridge.
+
+```sh
+.venv/bin/python -m bench.model_race --paid
+.venv/bin/python -m bench.model_race --stage compact --paid
+.venv/bin/python -m bench.model_race --stage paired --paid
+.venv/bin/python -m bench.followup mixed --paid
+.venv/bin/python -m bench.followup sip_mixed --paid
+.venv/bin/python -m bench.followup sip_eagerness --paid
+.venv/bin/python -m bench.followup sip_fast --paid
+.venv/bin/python -m bench.followup sip_priority --paid
+.venv/bin/python -m bench.dialogue --paid
+```
+
+The follow-up trials, conversations and interactive app reserve speech in 60-character blocks at 1¢ per block, pooled across metered calls. The ledger checks each outbound text payload before sending, including canceled work and initialization spaces. The single-turn chat comparisons reserve 2¢ per request. A separate 25¢ reservation covers each AI caller. The caller closes its model connection within 25 seconds. The desk can finish speaking over SIP after it closes.
+
 ### Experiment key
 
 | Mode | Change |
@@ -106,6 +134,8 @@ For the WebSocket-only study use `make phone` instead. It runs 120 trials. The f
 | E | LiveKit B2 with early voice synthesis enabled |
 | N / F | Normalize office-hours questions on both sides. F prepares a new answer when the intent is clear in partial speech. Both wait for a final transcript. |
 | G | Add a pause check and tolerate temporary recognition errors. When the rule detects a pause it can ask Flux to finalize early. |
+| G5 | Keep G’s turn logic, request priority processing and ask for brief answers with digits and terminal punctuation. |
+| H / H5 | Draft a reply when partial speech ends in sentence punctuation. Require the same final words before using it. Both request priority processing and keep final confidence at 0.70. H allows seven words for conversations. H5 asks for five words and digits in the replay. |
 
 Use **G** with a longer recording such as `fresh-01`. The G experiment never looks at clip identifiers, expected answers or the recorded speech boundary. The rule is [implemented here](workers/endpoint.py). Do not use it to authorize a real-world action.
 
@@ -117,13 +147,16 @@ The **source archive** includes the app, fixed input WAVs, review samples, measu
 make export
 .venv/bin/python -m playwright install chromium --only-shell  # if needed
 make slides
+.venv/bin/python -m presentation.calls  # requires the two exported conversations
 ```
 
-The published MP4 already includes narration and English captions. To record a **new paid voice-over** after rendering slides, set `ELEVENLABS_API_KEY` and run `make video`. The narration script is specific to this study. Update it and the example commentary in `presentation/deck.py` if you collect new results.
+The original `Demo.mp4` narrates the first 20 slides. Pages 21–26 cover the follow-up. `AI-Calls.mp4` plays the two continuous conversations with English captions and waveforms. To record a **new paid voice-over** for the original study after rendering slides, set `ELEVENLABS_API_KEY` and run `make video`. The narration script is specific to this study. Update it and the example commentary in `presentation/deck.py` if you collect new results.
 
 | Evidence | What to inspect |
 | --- | --- |
 | [Attempts](results/attempts.csv) | One row per planned attempt with caller frames, times, text, flags, usage and file hashes |
+| [Model trials](results/model-race.csv) and [paired chat replay](results/model-paired.csv) | Time to first text, quality checks, character counts and the returned service tier |
+| [LiveKit call](results/audio/dialogue/livekit.json) and [Pipecat call](results/audio/dialogue/pipecat.json) | Caller instructions, stereo timing, audio hashes, token usage, transcripts and SIP packet counts |
 | [Turns](results/turns.csv) and [generations](results/generations.csv) | Split turns, withdrawn drafts and each model request. Request-relative times are in milliseconds. |
 | [Groups](results/groups.csv), [categories](results/categories.csv) and [pairs](results/comparisons.json) | Counts, percentiles and paired differences by block. Interruptions have their own recovery metrics. |
 | [Waveform review](results/Review.html) and [detector sensitivity](results/detector.csv) | The range of timings when thresholds vary. Q027 spans 500 ms. The `stable_passed` count in groups.csv omits it. |
@@ -131,4 +164,4 @@ The published MP4 already includes narration and English captions. To record a *
 | [Manifests](results/manifests/), [decision](results/freeze.json) and [events](results/events.jsonl.gz) | Settings, version hashes, one record per worker event and anonymous session IDs |
 | [Baseline revisions](results/revisions/) | Source snapshots matching the original worker hashes and earlier browser recording logic. Remove the final `.txt` when comparing files. |
 
-Trace a row by `phase` and `trial_id`. For example, `runs/screen/T071/call.wav` contains the measurement audio, `record.json` contains the caller clock and `events.jsonl` contains the worker timeline. Use the WAV for timing. The standalone page uses compressed previews. Rebuilding summaries checks hashes and rescans audio. No API is called during export.
+Trace a row by `phase` and `trial_id`. For example, `runs/screen/T071/call.wav` contains the measurement audio, `record.json` contains the caller clock and `events.jsonl` contains the worker timeline. Use the WAV for timing. The standalone page embeds full WAVs for the AI conversations and compressed previews for the scored trials. Rebuilding summaries checks hashes and rescans audio. No API is called during export.

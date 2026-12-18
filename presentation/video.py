@@ -195,14 +195,18 @@ def play(scripts, sequence, preview=False):
         print(num, round(elapsed, 2), round(frames / FPS, 2), flush=True)
         videos.append(encode_clip(num, frames, slide["wave"], begin, duration))
         elapsed += frames / FPS
+    mux(voices, videos, subtitles, elapsed, "Demo", preview)
+
+
+def mux(voices, videos, subtitles, elapsed, name, preview=False):
     sf.write(MEDIA / "mix.wav", np.concatenate(voices), RATE)
     (MEDIA / "list.txt").write_text("".join(f"file '{v}'\n" for v in videos))
     if subtitles:
         subs = "\n\n".join(f"{i + 1}\n{item}" for i, item in enumerate(subtitles))
         (MEDIA / "notes.srt").write_text(subs + "\n")
         if not preview:
-            (DEST / "Demo.srt").write_text(subs + "\n")
-    target = MEDIA / "preview.mp4" if preview else DEST / "Demo.mp4"
+            (DEST / (name + ".srt")).write_text(subs + "\n")
+    target = MEDIA / "preview.mp4" if preview else DEST / (name + ".mp4")
     cmd = [
         "ffmpeg",
         "-y",
@@ -231,7 +235,7 @@ def play(scripts, sequence, preview=False):
         "-metadata",
         "title=Half Second | Voice agent evaluation",
         "-metadata",
-        "comment=Synthetic narration and test callers. Recorded agent responses at original speed.",
+        "comment=Synthetic voices. Recorded agent responses at original speed.",
         str(target),
     ]
     subprocess.run(cmd, cwd=MEDIA, check=True)

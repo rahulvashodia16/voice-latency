@@ -5,7 +5,8 @@ type Trial={id:string,worker:string,setting:string,question:string,answer:string
   end:number,first:number|null,seconds:number,peaks:number[][],history:string}
 type Summary={worker:string,label:string,attempts:number,valid:number,passed:number,early:number,inconclusive:number,stable_passed:number,
   speech_p50:number|null,valid_p50:number|null,valid_p95:number|null,model_p50:number|null,tts_p50:number|null}
-type Section={title:string,description:string,rows:Summary[],trials:Trial[]}
+type Dialogue={id:string,worker:string,seconds:number,turns:{question:string,answer:string,gap:number,start:number,end:number}[]}
+type Section={title:string,description:string,rows:Summary[],trials:Trial[],dialogues?:Dialogue[]}
 type Settings={paid:boolean,clips:Record<string,{text:string,end:number,history:string}>}
 type Trace={event:string,state?:string,text?:string,kind?:string}
 const el=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T
@@ -22,7 +23,7 @@ el('app').innerHTML=`
   <div class="wordmark"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
   <rect width="36" height="36" rx="11" fill="currentColor"/>
   <path d="M8 16v4m5-9v14m5-18v22m5-16v10m5-7v4" stroke="#c3f77d" stroke-width="2.8" stroke-linecap="round"/></svg>Half Second</div>
-  <nav aria-label="View"><button id="review" aria-pressed="true">Results</button><button id="live" aria-pressed="false">Test a call</button></nav>
+  <nav aria-label="View"><button id="review" aria-pressed="true">Results</button><button id="calls" aria-pressed="false" hidden>AI calls</button><button id="live" aria-pressed="false">Test a call</button></nav>
   <span id="mode" class="mode">Connecting</span>
 </div></header>
 <div class="wrap content">
@@ -66,6 +67,13 @@ el('app').innerHTML=`
       </article>
     </div>
   </section>
+  <section id="recordings" hidden>
+    <div class="eyebrow">Local SIP &nbsp; / &nbsp; 8 kHz telephone audio</div>
+    <h1>AI-to-AI calls</h1>
+    <p class="sub">An AI caller tries to find an appointment that fits the office hours. It hears the agent’s voice and decides what to ask next. Both voices are synthetic. Each recording is one continuous call.</p>
+    <div class="grid" id="dialogs"></div>
+    <p class="sub">Select any turn to jump to it. The gap runs from the last sound of the question to the first sound of the reply. The caller’s own thinking time is separate. These conversations stay outside the scored trials.</p>
+  </section>
   <section id="test" hidden>
     <div class="eyebrow">Fictional appointment desk</div><h1>Test a call</h1>
     <p class="sub">Ask when the office opens, try a correction, or replay the same question on both agents.</p>
@@ -100,17 +108,46 @@ const experiment=select('experiment'), trial=select('trial')
 let current:Trial|undefined
 let data:Section[]=[]
 let settings:Settings
-const show=(live:boolean)=>{
-  el('results').hidden=live
-  el('test').hidden=!live
-  button('review').setAttribute('aria-pressed',String(!live))
-  button('live').setAttribute('aria-pressed',String(live))
-  sound.pause()
-  el<HTMLAudioElement>('take').pause()
-  if(!live)draw()
+const views={review:'results',calls:'recordings',live:'test'}
+function show(id:string){
+  document.querySelectorAll('audio').forEach(a=>a.pause())
+  for(const [tab,panel] of Object.entries(views)){
+    button(tab).setAttribute('aria-pressed',String(id===tab))
+    el(panel).hidden=tab!==id
+  }
+  if(id==='review')draw()
 }
-button('review').onclick=()=>show(false)
-button('live').onclick=()=>show(true)
+for(const tab of Object.keys(views))button(tab).onclick=()=>show(tab)
+
+function dialogue(call:Dialogue){
+  const card=document.createElement('article')
+  card.className='card'
+  card.innerHTML='<div class="cap"><h2></h2><small></small></div><audio controls preload="metadata"></audio>'
+  const label=agent(call.worker)
+  card.querySelector('h2')!.textContent=label
+  card.querySelector('small')!.textContent=call.seconds+' s · '+call.turns.length+' turns'
+  const audio=card.querySelector('audio')!
+  audio.setAttribute('aria-label','AI caller and '+label)
+  audio.src=offline?sounds[call.id]:'/audio/'+call.id+'.wav'
+  audio.onplay=()=>document.querySelectorAll('#dialogs audio').forEach(a=>{
+    if(a!==audio)(a as HTMLAudioElement).pause()
+  })
+  const turns=call.turns.map((turn,i)=>{
+    const b=document.createElement('button')
+    b.innerHTML='<small></small><span></span><strong></strong>'
+    b.querySelector('small')!.textContent='Turn '+(i+1)+' · '+ms(turn.gap)+' gap'
+    b.querySelector('span')!.textContent='Caller · '+turn.question
+    b.querySelector('strong')!.textContent=label+' · '+turn.answer
+    b.onclick=()=>{audio.currentTime=turn.start;void audio.play()}
+    card.append(b)
+    return b
+  })
+  audio.ontimeupdate=()=>turns.forEach((b,i)=>{
+    const t=call.turns[i]
+    b.classList.toggle('active',audio.currentTime>=t.start&&audio.currentTime<=t.end)
+  })
+  el('dialogs').append(card)
+}
 
 function draw(){
   const canvas=el<HTMLCanvasElement>('waves'),t=current
@@ -223,7 +260,7 @@ const rt=()=>worker.value==='livekit_realtime'
 function choices(){
   const modes=rt()?['low','medium','high']:['A · Baseline','B1 · Prepare early at 0.60','B2 · Prepare early at 0.40','C1 · End at 0.50','C2 · End at 0.90']
   if(worker.value==='livekit')modes.push('E · Prepare speech early')
-  if(!rt())modes.push('F · Draft office hours while listening','G · Draft and check for a pause','N · Office hours control')
+  if(!rt())modes.push('F · Draft office hours while listening','G · Draft and check for a pause','G5 · Pause check with priority processing','H · General draft with priority processing','H5 · General draft with short replies','N · Office hours control')
   setting.replaceChildren(...modes.map(m=>option(m,m.split(' ')[0])))
   if(rt())setting.value='medium'
 }
@@ -291,7 +328,7 @@ async function start(){
     el('download').hidden=true
     el('timing').hidden=true
     el<HTMLAudioElement>('take').pause()
-    config.disabled=button('review').disabled=true
+    config.disabled=button('review').disabled=button('calls').disabled=true
     set('call','End call')
     const endpoint:Endpoint=await post('start',{worker:worker.value,condition:rt()?'D':setting.value,
       eagerness:rt()?setting.value:'medium',clip:clip.value})
@@ -328,7 +365,7 @@ async function start(){
     }
     if(caller?.ctx.state!=='closed')await caller?.close()
     caller=undefined
-    config.disabled=button('review').disabled=button('call').disabled=false
+    config.disabled=button('review').disabled=button('calls').disabled=button('call').disabled=false
     set('call','Start call')
     el<HTMLMeterElement>('in').value=el<HTMLMeterElement>('out').value=0
   }
@@ -345,7 +382,14 @@ async function boot(){
   settings=env
   data=report
   set('mode',settings.paid?'Live enabled':'Replay only')
-  if(offline)document.querySelector('nav')!.hidden=true
+  const calls=data.flatMap(section=>section.dialogues||[])
+  button('calls').hidden=!calls.length
+  calls.forEach(dialogue)
+  if(offline){
+    button('live').hidden=true
+    document.querySelector('nav')!.hidden=!calls.length
+  }
+  if(calls.length&&location.hash==='#calls')show('calls')
   button('call').disabled=!settings.paid
   set('policy',settings.paid?'Calls use paid providers and send them audio or text. For recorded questions, the local server times the agent track in memory. Save your WAV before starting another call.':'Start the server with --paid and provider keys to enable calls. Saved trials need no keys.')
   clip.replaceChildren(...Object.entries(settings.clips).map(([k,v])=>option(k+' · '+v.text,k)),option('Use microphone','mic'))

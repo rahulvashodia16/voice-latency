@@ -74,6 +74,7 @@
         "lead_p50": 31.97,
         "request_vs_end_p50": -31.74,
         "model_p50": 928.95,
+        "first_text_before_gate_p50": null,
         "tts_p50": 197.76
       },
       "livekit": {
@@ -118,6 +119,7 @@
         "lead_p50": 213.6,
         "request_vs_end_p50": -172.63,
         "model_p50": 904.8,
+        "first_text_before_gate_p50": 904.8,
         "tts_p50": 201.6
       }
     },
@@ -164,6 +166,7 @@
         "lead_p50": 59.3,
         "request_vs_end_p50": -58.8,
         "model_p50": 889.75,
+        "first_text_before_gate_p50": null,
         "tts_p50": 195.31
       },
       "livekit": {
@@ -209,6 +212,7 @@
         "lead_p50": 127.33,
         "request_vs_end_p50": -86.25,
         "model_p50": 821.37,
+        "first_text_before_gate_p50": 821.37,
         "tts_p50": 191.33
       }
     },
@@ -255,6 +259,7 @@
         "lead_p50": 138.66,
         "request_vs_end_p50": -119.43,
         "model_p50": 860.74,
+        "first_text_before_gate_p50": 860.74,
         "tts_p50": 189.81
       },
       "pipecat": {
@@ -300,6 +305,7 @@
         "lead_p50": 61.45,
         "request_vs_end_p50": -61.14,
         "model_p50": 890.63,
+        "first_text_before_gate_p50": null,
         "tts_p50": 198.68
       }
     },
@@ -346,6 +352,7 @@
         "lead_p50": 200.84,
         "request_vs_end_p50": -96.83,
         "model_p50": 738.06,
+        "first_text_before_gate_p50": 738.06,
         "tts_p50": 191.87
       },
       "pipecat": {
@@ -391,6 +398,7 @@
         "lead_p50": 69.31,
         "request_vs_end_p50": -68.88,
         "model_p50": 866.9,
+        "first_text_before_gate_p50": null,
         "tts_p50": 193.95
       }
     },
@@ -439,6 +447,7 @@
         "lead_p50": 35.27,
         "request_vs_end_p50": -34.97,
         "model_p50": 880.2,
+        "first_text_before_gate_p50": null,
         "tts_p50": 196.37
       },
       "livekit": {
@@ -483,6 +492,7 @@
         "lead_p50": 125.54,
         "request_vs_end_p50": -77.64,
         "model_p50": 771.63,
+        "first_text_before_gate_p50": 771.63,
         "tts_p50": 195.67
       }
     }
@@ -1050,5 +1060,319 @@
     "stop_p50": 1411.42,
     "delay_p50": 309.52,
     "recovery_p50": 1472.46
+  },
+  "sip_eagerness_livekit_realtime_high_medium": {
+    "difference": "high minus medium",
+    "pairs": 23,
+    "median_ms": -59.0,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": 33.5
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": -105.0
+      },
+      "R3": {
+        "pairs": 5,
+        "median_ms": 95.0
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 6.0
+      }
+    },
+    "bootstrap_95_ms": [
+      -104.0,
+      95.0
+    ]
+  },
+  "sip_audio_high_medium": {
+    "difference": "high minus medium",
+    "pairs": 24,
+    "median_ms": -29.5,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": 33.5
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": -105.0
+      },
+      "R3": {
+        "pairs": 6,
+        "median_ms": 89.0
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 6.0
+      }
+    },
+    "bootstrap_95_ms": [
+      -104.0,
+      89.0
+    ]
+  },
+  "sip_eagerness_livekit_realtime_low_medium": {
+    "difference": "low minus medium",
+    "pairs": 23,
+    "median_ms": 26.0,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": -217.0
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": 150.5
+      },
+      "R3": {
+        "pairs": 5,
+        "median_ms": -235.0
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 38.0
+      }
+    },
+    "bootstrap_95_ms": [
+      -235.0,
+      129.0
+    ]
+  },
+  "sip_audio_low_medium": {
+    "difference": "low minus medium",
+    "pairs": 24,
+    "median_ms": 4.5,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": -217.0
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": 150.5
+      },
+      "R3": {
+        "pairs": 6,
+        "median_ms": -149.5
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 38.0
+      }
+    },
+    "bootstrap_95_ms": [
+      -190.5,
+      129.0
+    ]
+  },
+  "sip_eagerness_livekit_realtime_high_low": {
+    "difference": "high minus low",
+    "pairs": 23,
+    "median_ms": -71.0,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": 80.0
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": -363.0
+      },
+      "R3": {
+        "pairs": 5,
+        "median_ms": -29.0
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 174.5
+      }
+    },
+    "bootstrap_95_ms": [
+      -231.0,
+      174.5
+    ]
+  },
+  "sip_audio_high_low": {
+    "difference": "high minus low",
+    "pairs": 24,
+    "median_ms": -62.5,
+    "blocks": {
+      "R1": {
+        "pairs": 6,
+        "median_ms": 80.0
+      },
+      "R2": {
+        "pairs": 6,
+        "median_ms": -363.0
+      },
+      "R3": {
+        "pairs": 6,
+        "median_ms": 33.5
+      },
+      "R4": {
+        "pairs": 6,
+        "median_ms": 174.5
+      }
+    },
+    "bootstrap_95_ms": [
+      -231.0,
+      174.5
+    ]
+  },
+  "mixed_vs_confirm": {
+    "livekit": {
+      "matched_clips": 24,
+      "first_content_ms": {
+        "pairs": 20,
+        "median_change_ms": -242.0,
+        "faster": 16
+      },
+      "first_speech_ms": {
+        "pairs": 24,
+        "median_change_ms": -214.5,
+        "faster": 17
+      },
+      "model_ms": {
+        "pairs": 24,
+        "median_change_ms": 26.34,
+        "faster": 9
+      }
+    },
+    "pipecat": {
+      "matched_clips": 24,
+      "first_content_ms": {
+        "pairs": 22,
+        "median_change_ms": -389.0,
+        "faster": 19
+      },
+      "first_speech_ms": {
+        "pairs": 24,
+        "median_change_ms": -356.0,
+        "faster": 19
+      },
+      "model_ms": {
+        "pairs": 24,
+        "median_change_ms": -60.52,
+        "faster": 14
+      }
+    }
+  },
+  "sip_fast_vs_validation": {
+    "livekit": {
+      "matched_clips": 12,
+      "first_content_ms": {
+        "pairs": 10,
+        "median_change_ms": 60.5,
+        "faster": 5
+      },
+      "first_speech_ms": {
+        "pairs": 12,
+        "median_change_ms": 60.5,
+        "faster": 6
+      },
+      "model_ms": {
+        "pairs": 12,
+        "median_change_ms": 58.44,
+        "faster": 3
+      }
+    },
+    "pipecat": {
+      "matched_clips": 12,
+      "first_content_ms": {
+        "pairs": 10,
+        "median_change_ms": -164.0,
+        "faster": 8
+      },
+      "first_speech_ms": {
+        "pairs": 12,
+        "median_change_ms": -127.0,
+        "faster": 9
+      },
+      "model_ms": {
+        "pairs": 12,
+        "median_change_ms": -57.58,
+        "faster": 6
+      }
+    }
+  },
+  "sip_mixed_vs_mixed": {
+    "livekit": {
+      "matched_clips": 6,
+      "first_content_ms": {
+        "pairs": 6,
+        "median_change_ms": -89.5,
+        "faster": 4
+      },
+      "first_speech_ms": {
+        "pairs": 6,
+        "median_change_ms": -89.5,
+        "faster": 4
+      },
+      "model_ms": {
+        "pairs": 6,
+        "median_change_ms": 117.39,
+        "faster": 2
+      }
+    },
+    "pipecat": {
+      "matched_clips": 6,
+      "first_content_ms": {
+        "pairs": 6,
+        "median_change_ms": 151.5,
+        "faster": 2
+      },
+      "first_speech_ms": {
+        "pairs": 6,
+        "median_change_ms": 151.5,
+        "faster": 2
+      },
+      "model_ms": {
+        "pairs": 6,
+        "median_change_ms": 180.13,
+        "faster": 2
+      }
+    }
+  },
+  "sip_priority_vs_sip_fast": {
+    "livekit": {
+      "matched_clips": 12,
+      "first_content_ms": {
+        "pairs": 10,
+        "median_change_ms": 6.5,
+        "faster": 4
+      },
+      "first_speech_ms": {
+        "pairs": 12,
+        "median_change_ms": 6.5,
+        "faster": 5
+      },
+      "model_ms": {
+        "pairs": 12,
+        "median_change_ms": 40.45,
+        "faster": 5
+      }
+    },
+    "pipecat": {
+      "matched_clips": 12,
+      "first_content_ms": {
+        "pairs": 10,
+        "median_change_ms": 63.5,
+        "faster": 3
+      },
+      "first_speech_ms": {
+        "pairs": 12,
+        "median_change_ms": 63.5,
+        "faster": 4
+      },
+      "model_ms": {
+        "pairs": 12,
+        "median_change_ms": 59.86,
+        "faster": 5
+      }
+    }
   }
 }

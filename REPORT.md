@@ -4,13 +4,15 @@
 
 **Where half a second was possible.** Longer office-hours questions let the model prepare a fresh reply while the caller was still speaking. Playback waited for the final transcript. On 12 new questions including corrections and unrelated requests, LiveKit achieved a **422 ms** valid median, with **6/12** correct and under 500. Pipecat reached **700 ms** and **3/12**. Both cut in once. All nine fast answers involved office hours.
 
-**What I would use.** I would pilot LiveKit with early text generation for mixed requests. It avoided talking over callers on the fixed test. Pipecat stopped its own speech sooner when interrupted. The speed difference between frameworks was inconclusive. For either one, the next priorities are faster model responses and preventing invented schedule details.
+**What improved on mixed questions.** The later general draft cut the median wait for valid answers to **1,483 ms on LiveKit** and **1,571.5 ms on Pipecat**. The same 24 questions ran once per framework. The rerun had 43 valid replies, one early reply and zero qualifying replies under 500 ms. The first-text delay inside the two frameworks stayed near 800–900 ms. [See the model comparison and failure cases](#faster-replies-on-mixed-questions).
 
-**What happened on a call.** All 40 local SIP calls connected and ended cleanly. LiveKit gave 20 valid replies out of 20 with a median wait of 1,897 ms. Pipecat gave 17 out of 20 at 2,009 ms. A further 120 turns tested the audio format and the effect of added network delay. These tests required no number. A public carrier and handset would add parts of the path that remain unmeasured.
+**What I would use.** For a pilot I would keep the compact prompt, require a confirmed turn before speaking and measure interruptions. LiveKit B2 avoided speaking over anyone in the larger fixed test. Pipecat stopped its own speech sooner when interrupted. The framework ranking remains uncertain.
 
-[Demo](results/Demo.mp4) · [Presentation](results/Findings.pdf) · [Interactive recordings](results/Listen.html) · [Reproduction steps](README.md)
+**What happened on a call.** Across 72 calls, high eagerness gave inconsistent gains over low. On longer questions both agents beat 500 ms on three of twelve calls with the original G fast path. With a shorter prompt and priority processing, LiveKit passed four and Pipecat passed one. A separate AI caller held three exchanges with each agent. [Watch both calls](results/AI-Calls.mp4). The local bridge used real SIP signaling and telephone audio. Carrier and handset latency remain unmeasured.
 
-[Method](#what-ran) · [Eagerness](#eagerness-and-time-to-first-audio) · [Fresh questions](#repeat-on-12-fresh-questions) · [Phone paths](#telephony-without-a-phone-number) · [Engineering notes](#engineering-lessons)
+[Original demo](results/Demo.mp4) · [Presentation](results/Findings.pdf) · [Interactive recordings](results/Listen.html) · [Reproduction steps](README.md)
+
+[Method](#what-ran) · [Eagerness](#eagerness-and-time-to-first-audio) · [Fresh questions](#repeat-on-12-fresh-questions) · [Phone paths](#telephony-without-a-phone-number) · [SIP tests](#what-changed-on-sip) · [AI conversations](#two-conversations-driven-by-voice) · [Engineering notes](#engineering-lessons)
 
 ## Held-out results
 
@@ -246,11 +248,119 @@ The timed control picked up the extra round trip cleanly. The full agent test ga
 
 **One ambiguous overlap.** In G089 the return track has a brief burst while the caller corrects the day. The standard detector found 10 ms of activity starting 813 ms before the caller stopped. At twice the threshold it missed the burst and detected the main reply 2,780 ms after the caller stopped. The trace also contains an interrupted draft. The overlap label depends on the detector, and either measurement fails the half-second test.
 
+## Faster replies on mixed questions
+
+I tested three ways to shorten the wait. Ask for a shorter answer, start the language model sooner, and request priority processing. The first test measured the model in isolation. The next measured everything the caller heard.
+
+### When the first text arrived
+
+I sent the same 12 development prompts to six configurations over a warm connection. I used the same history for each version of a question and rotated their order. I timed the first nonempty text delta. The [full table](results/model-race.csv) and [raw streams summary](results/model-race_samples.jsonl) retain failed requests. A clean reply passed both the existing content rule and the separate check for unsupported claims.
+
+| Model | Prompt and processing | First text p50 | p95 | Clean |
+| --- | --- | ---: | ---: | ---: |
+| GPT-4.1 mini | Original, automatic | 696.5 | 866.7 | 7/12 |
+| GPT-4.1 mini | Seven words, automatic | 792 | 973.3 | 12/12 |
+| GPT-4.1 mini | Seven words, priority | **540** | 731.8 | **12/12** |
+| GPT-5.4 nano | Seven words, automatic | 610 | 869.5 | 11/12 |
+| GPT-5.4 mini | Seven words, automatic | 764.5 | 947.9 | 10/12 |
+| GPT-4.1 nano | Seven words, automatic | No text | — | 0/12 |
+
+GPT-4.1 nano returned HTTP 404 on all twelve requests in this environment. The five-word prompt with digits was a separate [12-question check](results/model-compact_samples.jsonl). It produced 198 response characters versus 340 for the seven-word priority prompt and passed all 12 checks. Its median time to first text was 667.5 ms.
+
+I repeated the comparison with [three configurations](results/model-paired.csv) on the 24 original test questions. Within each group of three I changed only the prompt or the requested processing tier. Each configuration held each position eight times. Every priority stream reported the requested tier.
+
+| GPT-4.1 mini | First text p50 | First text p95 | Whole response p50 | Clean | Characters |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original prompt, automatic | 655 | 773 | 756.5 | 13/24 | 1,041 |
+| Five words, automatic | 656 | 994 | 819.5 | 24/24 | 404 |
+| Five words, priority | 618 | 746.4 | 683.5 | 24/24 | 404 |
+
+The [paired requests](results/model-paired_samples.jsonl) show why I would measure again before paying for priority in production. It beat automatic processing for 17 of the 24 identical five-word prompts. The median within-question saving was 105.5 ms, down from 259.5 ms across 12 development pairs with the seven-word prompt. The difference between the two group medians was 38 ms. Those numbers answer different questions. A faster text stream can still arrive too late to meet the 500 ms goal.
+
+### What the caller heard
+
+The [general draft](workers/quick.py) can begin on any topic when speech recognition returns a sentence ending. It permits two private starts per turn and discards changed text. Only the provider’s final transcript can authorize playback. LiveKit can prepare audio early. Pipecat can hold text until the final decision. Both use a 0.70 final threshold, priority processing and the shorter five-word prompt for the replay, called H5. Neither worker reads the benchmark labels or uses cached answers.
+
+| Worker and run | Valid | First audio p50 | Valid p50 | Valid p95 | First exposed text p50 | Early | Under 500 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| LiveKit B2, original | 110/120 | 1,854 | 1,871 | 2,704 | 807 | 0 | 0 |
+| LiveKit H5, replay | 21/24 | 1,492 | 1,483 | 2,146 | 832 | 1 | 0 |
+| Pipecat B1, original | 107/120 | 1,924 | 1,928 | 2,805 | 895 | 3 | 0 |
+| Pipecat H5, replay | 22/24 | 1,571.5 | 1,571.5 | 2,445.5 | 852 | 0 | 0 |
+
+For each question I compared the new valid reply with the median of that question’s earlier valid replies. LiveKit was faster on 16 of 20 comparable questions, with a median saving of 242 ms. Pipecat was faster on 19 of 22, saving 389 ms. The [pair table](results/comparisons.json) also includes first speech across all 24 questions. The runs took place at different times. This was a replay of known questions with several settings changed together, so it cannot isolate the effect of priority processing.
+
+A shorter answer and more overlap helped the caller even when first text was slow. LiveKit's median request started 208 ms before the final decision, compared with 104 ms in the original run. Pipecat's started 177 ms before, compared with 39 ms. Pipecat observed its first text internally after 801 ms and released it after 852 ms at the median. The two clocks measure different stages. There were 75 model starts in 48 calls, and 23 draft rejections. All 55 streams that supplied tier metadata reported priority. No H5 reply triggered the extra-claim rule.
+
+**Why the mixed replay still missed 500 ms.** On all 43 valid H5 browser turns the model took at least 500 ms from request to first text internally. Just six had any text ready when the recognizer confirmed the turn. On 25, the first text arrived at least 500 ms *after* confirmation. Starting a draft early helped only if enough of the request overlapped the caller’s speech. To reproduce this timing, filter [attempts.csv](results/attempts.csv) to valid rows in `mixed` and add `request_vs_end_ms` to `first_text_before_gate_ms` for each row. A negative sum means the first text arrived before confirmation.
+
+Three failures illustrate the remaining risk.
+
+* On H007 and H008 the caller changed Monday to Thursday. LiveKit began 1,007 ms too early. Pipecat produced multiple replies.
+* On H033 and H034 both recognizers first heard “That works.” The final transcript was “That what?” Both agents asked for clarification and failed the original acceptance task.
+* H035 waited 9,244 ms for text. Audio began 9,847 ms after the caller stopped and the return was interrupted. This attempt stays in the denominator. A valid-only p95 misses that experience.
+
+## What changed on SIP
+
+### Eagerness on telephone audio
+
+I used OpenAI Realtime through LiveKit to change semantic eagerness directly. The three-stage agents use Deepgram thresholds instead. The [SIP schedule](results/manifests/sip_eagerness.json) covers the same 12 development recordings twice per setting over four blocks. Within each matched set the caller sent identical audio at low, medium and high eagerness. Each level occupied each position eight times. The server acknowledged the requested level on all 72 calls. The bridge authenticated and closed all 72 and received 29,605 packets with no missing sequence numbers.
+
+| Eagerness | First audio p50 | First audio p95 | Valid p50 | Valid | Valid without extra-claim flag | Under 500 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Low | 1,941 | 2,603.1 | 1,942 | 23/24 | 20/24 | 0 |
+| Medium | 1,915 | 2,708.7 | 1,915 | 24/24 | 24/24 | 0 |
+| High | 1,970 | 2,468 | 1,950 | 23/24 | 19/24 | 0 |
+
+**The effect changed direction.** On all 24 matched first-audio pairs, high minus low had a median of −62.5 ms. The four block medians were +80, −363, +33.5 and +174.5 ms. Resampling whole blocks gave a descriptive 95% range of −231 to +174.5 ms. On the 23 jointly valid pairs, the median difference was −71 ms. High minus medium was −29.5 ms for first audio and low minus medium was +4.5 ms. The small sample gives no dependable speed ranking. I would keep medium as the default here and test longer pauses before changing it.
+
+In **Eagerness on SIP** in [Listen.html](results/Listen.html), compare R001, R002 and R003. The same vague question got a response after 2,221 ms at low, 2,011 ms at high and 1,567 ms at medium. Even a passing transcript can be risky. R037 promised to hold a slot without a booking tool. The simple extra-claim filter missed it.
+
+### Fast and general replies on SIP
+
+The [G phone replay](results/manifests/sip_fast.json) used the same 12 longer recordings in the same order as browser validation. [G5](results/manifests/sip_priority.json) repeated the SIP test with the same pause rule, a shorter prompt asking for digits and punctuation, and priority processing. The [H5 phone check](results/manifests/sip_mixed.json) used the first numbered question in each of the six mixed categories. Times are in milliseconds.
+
+| Worker | Route and setting | Valid | Valid p50 | Valid p95 | Under 500 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| LiveKit | WebRTC G | 11/12 | 422 | 1,540 | 6/12 |
+| LiveKit | SIP G | 10/12 | 704.5 | 1,613 | 3/12 |
+| LiveKit | SIP G5 | 10/12 | 631.5 | 1,726.7 | 4/12 |
+| Pipecat | WebRTC G | 10/12 | 700 | 1,955 | 3/12 |
+| Pipecat | SIP G | 10/12 | 550.5 | 1,997 | 3/12 |
+| Pipecat | SIP G5 | 10/12 | 900.5 | 2,525.4 | 1/12 |
+| LiveKit | SIP H5 | 6/6 | 1,410.5 | 2,175 | 0/6 |
+| Pipecat | SIP H5 | 6/6 | 1,857.5 | 2,162 | 0/6 |
+
+G returned the correct closing time in 333 ms on S005 and 537 ms on S006. All six passing SIP G results stayed below the threshold when the detector settings varied. On S007 and S008 the recognizer split “today” into a separate turn and both agents asked which day. On S021 and S022 both answered the first half of a correction, starting 1,494 and 1,047 ms early. A locally complete sentence can still be followed by a correction.
+
+**Did G5 help?** LiveKit’s fastest valid response was [138 ms on K024](results/audio/K024.wav). Its median time to first audio across all attempts was 533 ms. Pipecat’s was 900.5 ms. All five qualifying G5 replies stayed below 500 ms when the detector threshold varied. Both agents again struggled when the recognizer split off “today” (K007 and K008). Both interrupted a correction (K021 and K022).
+
+**When fast answers happened.** In the SIP G test, five of six passing replies had text ready before turn confirmation. In G5, all five did. This pattern depended on the question. The 12 valid H5 phone replies covered a broader range of questions. None had text ready at confirmation.
+
+Compare G5 with G on the ten questions where both modes gave valid replies for each worker. LiveKit sped up on four, with a median change of +6.5 ms across all ten. Pipecat sped up on three, with a median change of +63.5 ms. A few large gains can move a group median even when most individual questions get slower. The [matched results](results/comparisons.json) give little reason to pay for priority on this path. The prompt also changed, so this test cannot isolate the tier effect.
+
+On the ten jointly valid G prompts per worker, the median SIP gap relative to WebRTC was +60.5 ms on LiveKit and −164 ms on Pipecat. On the six matched H5 questions the differences were −89.5 and +151.5 ms. The runs used different sessions with variable cloud latency. A mobile carrier would introduce an additional, unmeasured path.
+
+## Two conversations driven by voice
+
+[Watch both continuous calls](results/AI-Calls.mp4) or select **AI calls** in [Listen.html](results/Listen.html). A separate GPT Realtime caller played a patient looking for an appointment. I told it to open by asking when it could be seen, then to ask two short follow-ups based on what it heard. Its only feedback from the desk was 8 kHz telephone audio. The caller had no access to the desk’s prompt, event logs, expected answers or transcripts. The receptionist used the seven-word general draft, H. The gaps below are in milliseconds.
+
+| Recording | Duration | First gap | Second gap | Third gap |
+| --- | ---: | ---: | ---: | ---: |
+| [LiveKit](results/audio/dialogue/livekit.wav) | 25.0 s | 1,450 | 1,383 | 1,201 |
+| [Pipecat](results/audio/dialogue/pipecat.wav) | 24.1 s | 1,984 | 1,110 | 1,264 |
+
+Each agent asked which day the caller preferred. The caller tried Friday morning with LiveKit and Monday afternoon with Pipecat. Both offered Thursday at three. The caller then asked if that was the earliest appointment. The two final questions refer to a time the caller learned over the phone.
+
+The [caller code](bench/dialogue.py) buffers one synthetic question at a time and sends it in 20 ms packets. It waits for 700 ms of return silence before generating a follow-up. That pause and the caller’s generation time appear in the recordings and fall outside each receptionist response gap. Each call kept one SIP dialog and one continuous audio timeline. The [LiveKit](results/audio/dialogue/livekit.json) and [Pipecat](results/audio/dialogue/pipecat.json) records include hashes of the audio sent to the model, which the offline export checks against the recorded agent track.
+
+I kept two earlier caller pilots separate. The smaller caller model briefly played the wrong role on one. The other reached its 25-second deadline during the last reply. The revised caller has an explicit patient role and closes its model connection after generating its final question so the desk can finish. The calls demonstrate conversation and transport. They cannot measure how a human speaker would interrupt or hesitate.
+
 ## Checks on the evidence
 
-The [trial table](results/attempts.csv) keeps all **710 attempts**. The original 396 include 120 development turns, 36 Realtime turns and 240 held-out turns. Four follow-ups added 144 turns. There were 10 deliberate interruptions and 160 phone trials. The setup probes, clean-install pair, calibration and interface checks have separate records.
+The [trial table](results/attempts.csv) keeps all **890 scheduled attempts**. The original 710 cover 120 development turns, 36 Realtime turns, 240 held-out turns, 144 optimization turns, 10 deliberate interruptions and 160 phone trials. The next 180 cover 48 mixed browser turns and 132 SIP calls. The latter include 72 eagerness tests, 24 G, 24 G5 and 12 H5 trials. All 172 fixed-input SIP calls authenticated, closed cleanly and showed zero missing return packet sequence numbers. The AI conversations, model comparisons, setup probes, clean-install pair, calibration and interface checks have separate records.
 
-The [second pass](results/audit.json) rescanned 700 stereo files. I reviewed 79 pairs of waveform markers, including all 6 within 30 ms of the target. Changing the energy threshold on the return track moved onset by 33 ms at p95. Two ranges crossed 500 ms. G089 fails with either marker. Q027 is the only nominal pass that could change. It affects the second F test only. The two caller-track mismatches, T372 and X022, already failed clock checks.
+The [second pass](results/audit.json) rescanned 880 stereo recordings. Ten failed attempts had no WAV. The [waveform review](results/Review.html) shows 102 pairs of markers, including all eight within 30 ms of the target. Changing the energy threshold on the return track moved onset by 26.15 ms at p95. Two ranges crossed 500 ms. G089 fails with either marker. Q027 is the only nominal pass that could change. It affects the second F test only. The two caller-track mismatches, T372 and X022, already failed clock checks.
 
 After the trials, I added a timestamp when the worker first submits voiced audio to LiveKit’s audio source and the source accepts it. This helps narrow down a silent return such as G075. It cannot recover the missing timestamp for earlier trials or tell us exactly when a network packet left the process.
 
@@ -263,27 +373,27 @@ For the [two interface checks](results/live-check.json), I chose the same record
 
 Each row is one diagnostic call. The first three intervals come from the worker. The last uses the caller’s own recording. Their time origins differ. Compare the [LiveKit screen](results/interface/livekit.png) with [its WAV](results/interface/livekit.wav) and the [Pipecat screen](results/interface/pipecat.png) with [its WAV](results/interface/pipecat.wav). An earlier LiveKit check displayed 413 ms. The test expected a lowercase label and stopped before downloading the audio, so it could not independently verify that reading. The check now ignores capitalization.
 
-All 81 distinct automated tests passed. I ran 76 independent tests with five workers. The five tests requiring media services ran separately with the local room server, Chromium and SIP bridge. The offline player loaded all 76 embedded examples without a network request.
+All 91 distinct automated tests passed. I ran 86 independent tests with ten workers. The other five required the local room server, Chromium or the SIP bridge and ran serially. The offline player loaded all 106 embedded trial previews and both continuous AI conversations without a network request. The decoded video audio matched the source recordings with a correlation above 0.999 for each call.
 
 ## Usage and spending
 
-Across 674 three-stage attempts the logs show 99.69 minutes of recognizer audio, 28,567 characters submitted for speech, and 107,069 input plus 6,758 output tokens reported by the model. The observed usage adds up to **$1.96** at the illustrative rates below. Some canceled work may be missing.
+The original 710 attempts included 674 three-stage trials and 36 direct Realtime trials. The 674 three-stage records show 99.69 minutes of recognizer audio, 28,567 characters submitted for speech and 107,069 input plus 6,758 output tokens reported by the model. This portion alone adds up to **$1.96** at the illustrative rates below. Some canceled work may be missing. The estimate excludes Realtime, the later experiments and the conversations.
 
-| Service | Estimated three-stage usage | Reserved across all runs | Strict project limit |
+| Service | Estimate for original 674 trials | Reserved across all runs | Strict project limit |
 | --- | ---: | ---: | ---: |
-| Deepgram | $0.768 | $14.28 | < $30.00 |
-| ElevenLabs | $1.143 | $29.52 | < $30.00 |
-| OpenAI | $0.054 | $23.91 | < $50.00 |
+| Deepgram | $0.768 | $16.52 | < $30.00 |
+| ElevenLabs | $1.143 | $29.97 | < $30.00 |
+| OpenAI | $0.054 | $48.27 | < $50.00 |
 
 On the held-out set the estimate per valid answer, including the cost of failed attempts, was $0.0035 for LiveKit and $0.0033 for Pipecat. The [group table](results/groups.csv) gives the corresponding estimates by worker, setting and route.
 
 The calculation in [export.py](bench/export.py) uses $0.0077 per minute for [Deepgram](https://deepgram.com/pricing), $0.04 per 1,000 characters for [ElevenLabs](https://elevenlabs.io/pricing/api) and $0.40 / $1.60 per million input / output tokens for [GPT-4.1 mini](https://developers.openai.com/api/docs/pricing). Account-specific discounts, subscription credits, retries and minimum billing increments can change the bill.
 
-The [reservation totals](results/reservations.json) cover the full study, setup probes, repeat runs, live interface checks and narration. Each paid operation reserves a conservative amount before starting. The ledger retains unused amounts. Direct Realtime used a separate allowance. Its traces lack complete audio-token usage, so the three-stage estimate excludes it. There was no number rental, hosted room or carrier charge. The provider invoices were outside this test.
+The [reservation ledger](results/reservations.json) includes 1,162 entries covering the full study, pilots, canceled work, both sides of the AI calls, interface checks and narration. It retains unused allowances. The later speech meter counted 2,668 characters in prepaid blocks of 60, leaving room for 152 more characters under the local limit. The export omits cost estimates for priority requests and direct Realtime. Provider invoices were unavailable. No phone number, hosted room or carrier subscription was required.
 
 ## Which version I would pilot
 
-**For mixed questions, start with LiveKit B2.** Keep prediction at 0.40 and final confidence at 0.70. This decision rests on the zero early replies and the ability to prepare speech for the narrow follow-up. The paired interval leaves open whether either framework is faster in general. If callers regularly interrupt, Pipecat's behavior in the interruption test is a reason to choose it or to revisit how LiveKit stops playback.
+**For mixed questions, compare the compact draft with LiveKit B2.** B2 had no early replies in 120 held-out turns at a prediction threshold of 0.40 and final confidence of 0.70. Keep that setting as a fallback. Run H5 silently on the same calls first and check corrections, unsupported facts and discarded drafts. H5 saved time on most comparable questions but interrupted a correction. If callers regularly interrupt, Pipecat’s faster stop in the interruption test is a reason to consider it. For direct Realtime over SIP, keep semantic eagerness at medium pending a larger trial.
 
 **For read-only hours, compare G with B2 on real callers.** LiveKit G reached a valid median below 500 ms on two separate sets dominated by long, predictable questions. It still interrupted a caller and only half of its fresh attempts met the strict goal. I would keep it experimental. Before any deployment, give the model an explicit list of allowed facts, reject unsupported schedule details and require an actual booking result before confirming a reservation.
 

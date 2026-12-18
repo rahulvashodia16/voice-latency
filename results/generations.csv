@@ -946,3 +946,240 @@ I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,1,1,-3.88,571.68,571.9
 I09,session-I09,dev-simple-01,I5,pipecat,barge,browser,B1,2,2,-119.94,651.83,652.12,752.67,977.68,978.78,,1941.79,We open at nine AM.,6
 I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,1,1,-18.39,,908.81,1192.92,1487.83,1488.18,,3422.17,We close at five PM daily.,7
 I10,session-I10,dev-simple-01,I5,livekit,barge,browser,B2,2,2,-193.93,,711.18,854.59,1099.94,1100.2,,3065.23,We open at nine AM daily.,7
+R001,session-R001,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.29,,,,539.89,,,3391.61,Which day and time are you referring to exactly?,79
+R002,session-R002,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,0.29,,,,617.33,,,2718.86,Which day or time specifically?,56
+R003,session-R003,dev-unclear-02,R1-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,6.48,,,,384.54,,,3735.82,What day and time specifically are you asking about?,89
+R004,session-R004,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.78,,,,477.9,,,2779.28,Thursday at three PM is booked.,63
+R005,session-R005,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.45,,,,682.15,,,3083.91,Confirmed: Thursday at three PM.,65
+R006,session-R006,dev-short-01,R1-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,9.4,,,,473.13,,,3125.04,"Great, booked for Thursday at three PM.",74
+R007,session-R007,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.23,,,,760.87,,,2261.86,We close at five PM.,44
+R008,session-R008,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.95,,,,406.07,,,2107.8,We close at five PM.,48
+R009,session-R009,dev-noise-02,R1-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,0.3,,,,1333.78,,,3135.55,We close at five PM.,50
+R010,session-R010,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.21,,,,1368.22,,,3969.94,"Yes, Thursday at three PM is available.",71
+R011,session-R011,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.03,,,,645.22,,,3346.95,"Yes, Thursday at three is confirmed.",72
+R012,session-R012,dev-pause-01,R1-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.51,,,,762.6,,,3563.76,"Yes, Thursday at three PM is confirmed.",77
+R013,session-R013,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,10.46,,,,564.51,,,2716.26,We close at five PM.,57
+R014,session-R014,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,0.39,,,,474.88,,,2325.96,We close at five PM.,51
+R015,session-R015,dev-simple-01,R1-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,3.51,,,,417.79,,,2369.54,We close at five PM.,53
+R016,session-R016,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,429.68,,,,,,,,,0
+R016,session-R016,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,2,517.89,,,,497.96,,,3260.53,Confirmed: Thursday at three PM.,66
+R017,session-R017,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.76,,,,,,,,,0
+R017,session-R017,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,2,5.46,,,,597.2,,,4098.55,Understood. Thursday at three PM confirmed.,91
+R018,session-R018,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,0.38,,,,,,,,,0
+R018,session-R018,dev-correction-02,R1-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,2,7.22,,,,587.51,,,3138.77,Thursday at three PM confirmed.,67
+R019,session-R019,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,22.08,,,,617.57,,,3369.46,We open at nine AM—what day works for you?,77
+R020,session-R020,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,8.65,,,,448.12,,,3699.53,"We open at nine AM, Monday through Friday.",87
+R021,session-R021,dev-simple-02,R2-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.69,,,,478.03,,,2379.84,We open at nine AM.,52
+R022,session-R022,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.75,,,,452.46,,,3854.22,"Yes, Thursday at three is available. Does that work for you?",94
+R023,session-R023,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,6.95,,,,448.23,,,3500.02,"Yes, Thursday at three PM is available.",82
+R024,session-R024,dev-pause-02,R2-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.74,,,,617.56,,,3369.51,"Yes, Thursday at three PM is available.",76
+R025,session-R025,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.92,,,,548.7,,,3150.73,Thursday at three PM is confirmed.,69
+R026,session-R026,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,9.88,,,,666.46,,,3117.8,Confirmed: Thursday at three PM.,66
+R027,session-R027,dev-short-02,R2-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,6.48,,,,464.78,,,2750.74,Confirmed: Thursday at three PM.,62
+R028,session-R028,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,5.55,,,,559.69,,,2411.31,Nine AM on weekdays.,50
+R029,session-R029,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.9,,,,514.81,,,2167.24,We open at nine AM.,47
+R030,session-R030,dev-noise-01,R2-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,7.28,,,,531.37,,,2832.29,We open at nine AM.,60
+R031,session-R031,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,0.3,,,,,,,,,0
+R031,session-R031,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,2,2,321.02,,,,412.57,,,3883.05,Thursday at three PM works. Confirming now.,88
+R032,session-R032,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.46,,,,1057.77,,,3509.06,Thursday at three is available. Confirm?,69
+R033,session-R033,dev-correction-01,R2-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,568.44,,,,533.71,,,3638.05,Thursday at three works. I'll note that.,83
+R034,session-R034,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.26,,,,574.43,,,2976.89,Which day or time works best for you?,67
+R035,session-R035,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.59,,,,984.6,,,3738.29,Which day and time works best for you?,74
+R036,session-R036,dev-unclear-01,R2-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.61,,,,467.04,,,2770.35,Which day and time works best for you?,65
+R037,session-R037,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.71,,,,659.83,,,4713.03,"Yes, Thursday at three PM is available. I'll hold that for you.",108
+R038,session-R038,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,349.25,,,,327.33,,,3380.2,Thursday at three PM works. Confirming now.,83
+R039,session-R039,dev-pause-01,R3-dev-pause-01,livekit_realtime,sip_eagerness,sip,D,1,1,478.37,,,,478.85,,,2931.32,"Yes, Thursday at three is available.",67
+R040,session-R040,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,6.35,,,,513.91,,,2617.07,Which day and time exactly?,56
+R041,session-R041,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,1.03,,,,539.47,,,2491.79,Which day and time exactly?,53
+R042,session-R042,dev-unclear-02,R3-dev-unclear-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.82,,,,1275.77,,,3478.13,Which day and time would you prefer?,60
+R043,session-R043,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,3.07,,,,539.4,,,2642.67,Thursday at three confirmed.,55
+R044,session-R044,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.66,,,,,,,,,0
+R044,session-R044,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,2,5.77,,,,765.53,,,4718.74,"Thursday at three, noted. Confirmed now. Anything else?",104
+R045,session-R045,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,1,1,1.34,,,,,,,,,0
+R045,session-R045,dev-correction-02,R3-dev-correction-02,livekit_realtime,sip_eagerness,sip,D,2,2,7.79,,,,575.74,,,3480.15,Thursday at three confirmed. Does that work for you?,81
+R046,session-R046,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.1,,,,663.87,,,2216.24,We close at five PM.,45
+R047,session-R047,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,8.34,,,,639.0,,,2591.73,We close at five PM.,53
+R048,session-R048,dev-simple-01,R3-dev-simple-01,livekit_realtime,sip_eagerness,sip,D,1,1,5.12,,,,555.95,,,2409.38,We close at five PM.,51
+R049,session-R049,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.92,,,,548.67,,,3551.07,Thursday at three PM confirmed.,76
+R050,session-R050,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,212.58,,,,734.42,,,3288.54,Confirmed: Thursday at three PM.,68
+R051,session-R051,dev-short-01,R3-dev-short-01,livekit_realtime,sip_eagerness,sip,D,1,1,5.18,,,,491.85,,,3445.88,"Great, confirmed for Thursday at three PM.",80
+R052,session-R052,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,3.92,,,,531.11,,,2985.41,Five PM. That's our closing time.,67
+R053,session-R053,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.46,,,,739.58,,,2893.83,"Five PM, Monday through Friday.",60
+R054,session-R054,dev-noise-02,R3-dev-noise-02,livekit_realtime,sip_eagerness,sip,D,1,1,0.97,,,,313.89,,,2268.39,We close at five PM.,53
+R055,session-R055,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.59,,,,586.49,,,3589.43,We open at nine AM. Which day works for you?,84
+R056,session-R056,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,233.74,,,,800.15,,,2805.06,We open at nine AM.,54
+R057,session-R057,dev-simple-02,R4-dev-simple-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.95,,,,389.0,,,1843.22,We open at nine AM.,43
+R058,session-R058,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.42,,,,563.11,,,3166.28,Confirmed: Thursday at three PM.,69
+R059,session-R059,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.31,,,,560.47,,,3014.84,Thursday at three PM is booked for you.,68
+R060,session-R060,dev-short-02,R4-dev-short-02,livekit_realtime,sip_eagerness,sip,D,1,1,4.58,,,,528.82,,,3431.31,"Great, Thursday at three PM is set.",77
+R061,session-R061,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,4.85,,,,459.05,,,2362.62,We open at nine AM.,52
+R062,session-R062,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,2.17,,,,522.58,,,2225.5,We open at nine AM.,48
+R063,session-R063,dev-noise-01,R4-dev-noise-01,livekit_realtime,sip_eagerness,sip,D,1,1,349.63,,,,348.94,,,3224.46,We open at nine AM on weekdays.,63
+R064,session-R064,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,576.96,,,,210.25,,,2663.41,Which day and time work best for you?,68
+R065,session-R065,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,5.5,,,,537.42,,,2790.76,Which day and time works best for you?,64
+R066,session-R066,dev-unclear-01,R4-dev-unclear-01,livekit_realtime,sip_eagerness,sip,D,1,1,297.01,,,,480.36,,,2584.31,Which day or time works best for you?,61
+R067,session-R067,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,6.3,,,,658.72,,,3311.94,Thursday at three PM works perfectly.,70
+R068,session-R068,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,3.03,,,,366.08,,,3069.33,"Yes, Thursday at three PM is available.",75
+R069,session-R069,dev-correction-01,R4-dev-correction-01,livekit_realtime,sip_eagerness,sip,D,1,1,661.04,,,,644.2,,,4304.7,Thursday at three is available. Confirming that?,85
+R070,session-R070,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.26,,,,475.35,,,2978.93,"Yes, Thursday at three PM is available.",71
+R071,session-R071,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,0.87,,,,353.11,,,3506.55,"Yes, Thursday at three PM is available.",84
+R072,session-R072,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,1,1,5.22,,,,,,,,,0
+R072,session-R072,dev-pause-02,R4-dev-pause-02,livekit_realtime,sip_eagerness,sip,D,2,2,1.06,,,,702.14,,,3755.75,"Yes, Thursday at three PM is available.",82
+S001,session-S001,fresh-09,S-fresh-09,pipecat,sip_fast,sip,G,1,1,-111.46,,,,,,,795.02,,0
+S001,session-S001,fresh-09,S-fresh-09,pipecat,sip_fast,sip,G,2,2,1.78,792.88,793.05,1661.97,1836.68,1837.5,,2212.05,Five PM.,3
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,1,1,-98.11,,,,,,881.83,,,0
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,2,2,7.45,,609.67,648.43,870.2,870.56,,,,3
+S002,session-S002,fresh-09,S-fresh-09,livekit,sip_fast,sip,G,3,3,7.72,,670.21,726.5,908.99,909.44,,1878.63,Five PM.,3
+S003,session-S003,fresh-11,S-fresh-11,livekit,sip_fast,sip,G,1,1,3.7,,673.77,825.04,1009.04,1009.27,,4376.74,Thursday at three PM is available for your appointment.,10
+S004,session-S004,fresh-11,S-fresh-11,pipecat,sip_fast,sip,G,1,1,1.03,718.41,719.04,919.89,1107.49,1108.56,,3647.79,Thursday at three PM is available for your appointment.,10
+S005,session-S005,fresh-05,S-fresh-05,livekit,sip_fast,sip,G,1,1,-1857.19,,937.61,1076.78,1261.34,1261.41,,3456.42,We close at five PM.,6
+S006,session-S006,fresh-05,S-fresh-05,pipecat,sip_fast,sip,G,1,1,-2030.56,978.17,2031.91,2037.53,2222.08,2223.55,,3196.14,We close at five PM.,6
+S007,session-S007,fresh-08,S-fresh-08,livekit,sip_fast,sip,G,1,1,-917.36,,840.52,916.95,1124.98,1126.21,,,,6
+S007,session-S007,fresh-08,S-fresh-08,livekit,sip_fast,sip,G,2,2,7.71,,653.79,722.96,908.86,909.81,,2844.64,Which day do you mean exactly?,7
+S008,session-S008,fresh-08,S-fresh-08,pipecat,sip_fast,sip,G,1,1,-984.91,1380.35,1381.54,1409.2,,,,1443.55,,6
+S008,session-S008,fresh-08,S-fresh-08,pipecat,sip_fast,sip,G,2,2,1.83,1373.32,1374.44,2343.38,2522.34,2523.94,,3566.88,"Which day do you mean, please?",8
+S009,session-S009,fresh-12,S-fresh-12,livekit,sip_fast,sip,G,1,1,5.1,,787.84,1068.56,1248.47,1248.73,,3400.12,Which day and time do you mean exactly?,9
+S010,session-S010,fresh-12,S-fresh-12,pipecat,sip_fast,sip,G,1,1,1.21,863.64,864.23,1035.26,1257.07,1258.13,,3159.42,"Which day and time do you mean by ""that one""?",12
+S011,session-S011,fresh-04,S-fresh-04,pipecat,sip_fast,sip,G,1,1,-1546.36,807.73,1547.87,1553.0,1737.52,1738.53,,2142.89,Nine AM.,3
+S012,session-S012,fresh-04,S-fresh-04,livekit,sip_fast,sip,G,1,1,-1595.49,,849.4,1692.97,1887.92,1888.41,,2888.17,Nine AM.,3
+S013,session-S013,fresh-03,S-fresh-03,pipecat,sip_fast,sip,G,1,1,-902.85,942.43,943.99,974.77,1225.17,1226.81,,2302.37,Nine AM to five PM.,6
+S014,session-S014,fresh-03,S-fresh-03,livekit,sip_fast,sip,G,1,1,-1113.65,,953.56,1041.06,1297.34,1297.72,,3231.88,Nine AM to five PM.,6
+S015,session-S015,fresh-01,S-fresh-01,livekit,sip_fast,sip,G,1,1,-1382.89,,902.88,935.77,1120.73,1121.83,,2391.25,Nine AM.,3
+S016,session-S016,fresh-01,S-fresh-01,pipecat,sip_fast,sip,G,1,1,-1306.43,858.03,1308.34,1311.47,1489.05,1489.73,,1860.42,Nine AM.,3
+S017,session-S017,fresh-07,S-fresh-07,livekit,sip_fast,sip,G,1,1,-1556.67,,704.4,738.09,913.83,914.15,,2533.22,Nine AM.,3
+S018,session-S018,fresh-07,S-fresh-07,pipecat,sip_fast,sip,G,1,1,-1687.8,995.83,1689.31,1694.46,1879.14,1879.41,,2274.83,Nine AM.,3
+S019,session-S019,fresh-06,S-fresh-06,pipecat,sip_fast,sip,G,1,1,-583.52,616.16,616.73,714.88,927.55,929.35,,2122.41,Nine AM to five PM.,6
+S020,session-S020,fresh-06,S-fresh-06,livekit,sip_fast,sip,G,1,1,-668.76,,847.16,916.23,1114.5,1114.83,,3050.26,Nine AM to five PM.,6
+S021,session-S021,fresh-10,S-fresh-10,livekit,sip_fast,sip,G,1,1,-673.2,,624.33,661.87,845.36,845.71,,1813.56,Five PM.,3
+S021,session-S021,fresh-10,S-fresh-10,livekit,sip_fast,sip,G,2,2,4.34,,656.1,694.8,844.05,844.49,,1813.63,Nine AM.,3
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,1,1,-667.85,984.77,985.8,1058.42,1247.12,1248.57,,1362.48,We,6
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,2,2,1.57,582.26,582.87,661.56,,,,694.7,,7
+S022,session-S022,fresh-10,S-fresh-10,pipecat,sip_fast,sip,G,3,3,-184.85,989.56,990.5,1100.92,1295.56,1296.96,,2223.69,We open at nine AM.,6
+S023,session-S023,fresh-02,S-fresh-02,pipecat,sip_fast,sip,G,1,1,-1302.24,852.89,1303.25,1307.5,1485.8,1486.85,,1902.67,Five PM.,3
+S024,session-S024,fresh-02,S-fresh-02,livekit,sip_fast,sip,G,1,1,-1544.96,,899.97,966.82,1160.97,1161.51,,,,6
+S024,session-S024,fresh-02,S-fresh-02,livekit,sip_fast,sip,G,2,1,5.5,,730.82,776.51,947.95,948.14,,2883.79,We close at five PM daily.,7
+H001,session-H001,test-short-03,H-test-short-03,pipecat,mixed,browser,H5,1,1,-1239.25,806.14,1240.68,1245.39,1490.35,1492.35,,2852.01,Thursday 3 PM available.,6
+H002,session-H002,test-short-03,H-test-short-03,livekit,mixed,browser,H5,1,1,-1116.63,,691.22,697.41,904.58,904.77,,3241.4,Thursday 3 PM available.,6
+H003,session-H003,test-simple-01,H-test-simple-01,pipecat,mixed,browser,H5,1,1,-223.84,962.36,962.85,972.55,1430.58,1430.87,,1825.91,5 PM,2
+H004,session-H004,test-simple-01,H-test-simple-01,livekit,mixed,browser,H5,1,1,-686.84,,911.33,923.32,1136.73,1137.25,,1918.98,5 PM,2
+H005,session-H005,test-correction-02,H-test-correction-02,livekit,mixed,browser,H5,1,1,-4313.4,,614.93,680.85,,,,,,6
+H005,session-H005,test-correction-02,H-test-correction-02,livekit,mixed,browser,H5,2,1,-1713.92,,517.2,576.59,765.9,766.29,,3684.44,Thursday 3 PM available.,6
+H006,session-H006,test-correction-02,H-test-correction-02,pipecat,mixed,browser,H5,1,1,-3157.68,,,,,,199.33,,,0
+H006,session-H006,test-correction-02,H-test-correction-02,pipecat,mixed,browser,H5,2,1,-1274.96,1307.01,1309.19,1313.21,1550.19,1551.2,,2931.12,Thursday 3 PM available.,6
+H007,session-H007,test-correction-03,H-test-correction-03,livekit,mixed,browser,H5,1,1,-86.15,,574.66,620.02,810.49,810.86,,2277.28,Which time on Monday?,5
+H008,session-H008,test-correction-03,H-test-correction-03,pipecat,mixed,browser,H5,1,1,-32.04,942.26,942.71,991.3,1180.8,1182.16,,1188.96,Which,5
+H008,session-H008,test-correction-03,H-test-correction-03,pipecat,mixed,browser,H5,2,2,-658.28,699.59,700.1,765.35,953.61,955.11,,2125.36,Thursday 3 PM available.,6
+H009,session-H009,test-pause-02,H-test-pause-02,livekit,mixed,browser,H5,1,1,-2959.64,,667.29,,,,947.21,,,0
+H009,session-H009,test-pause-02,H-test-pause-02,livekit,mixed,browser,H5,2,1,-1038.44,,1086.45,1088.75,1621.23,1621.62,,3743.96,Thursday 3 PM available.,6
+H010,session-H010,test-pause-02,H-test-pause-02,pipecat,mixed,browser,H5,1,1,-438.82,1671.14,1672.89,1676.17,2167.91,2169.92,,3581.65,Thursday 3 PM available.,6
+H011,session-H011,test-short-01,H-test-short-01,livekit,mixed,browser,H5,1,1,-541.61,,997.06,1184.58,1394.7,1395.47,,3610.89,Thursday 3 PM available.,6
+H012,session-H012,test-short-01,H-test-short-01,pipecat,mixed,browser,H5,1,1,-559.57,,,,,,379.02,,,0
+H012,session-H012,test-short-01,H-test-short-01,pipecat,mixed,browser,H5,2,1,-161.34,520.89,521.08,588.32,802.64,803.2,,2056.41,Thursday 3 PM available.,6
+H013,session-H013,test-noise-03,H-test-noise-03,livekit,mixed,browser,H5,1,1,-34.68,,1579.54,1581.88,1759.13,1759.81,,2479.22,9 AM,2
+H014,session-H014,test-noise-03,H-test-noise-03,pipecat,mixed,browser,H5,1,1,-192.28,1235.06,1235.89,1281.22,1717.08,1718.07,,2110.69,9 AM,2
+H015,session-H015,test-simple-02,H-test-simple-02,pipecat,mixed,browser,H5,1,1,-162.61,699.37,699.85,731.64,1166.45,1167.03,,1560.74,9 AM,2
+H016,session-H016,test-simple-02,H-test-simple-02,livekit,mixed,browser,H5,1,1,-219.62,,911.01,940.18,1110.78,1110.83,,1986.04,9 AM,2
+H017,session-H017,test-pause-01,H-test-pause-01,pipecat,mixed,browser,H5,1,1,-79.82,610.27,610.56,671.59,,,,801.92,,5
+H017,session-H017,test-pause-01,H-test-pause-01,pipecat,mixed,browser,H5,2,2,-1146.05,,,,,,39.12,,,0
+H017,session-H017,test-pause-01,H-test-pause-01,pipecat,mixed,browser,H5,3,2,-946.8,627.55,947.44,948.97,1487.79,1489.39,,2832.88,Thursday 3 PM available.,6
+H018,session-H018,test-pause-01,H-test-pause-01,livekit,mixed,browser,H5,1,1,-1991.15,,,,,,76.64,,,0
+H018,session-H018,test-pause-01,H-test-pause-01,livekit,mixed,browser,H5,2,1,-1690.03,,,,,,18.78,,,0
+H018,session-H018,test-pause-01,H-test-pause-01,livekit,mixed,browser,H5,3,1,1.64,,1564.53,1574.74,1779.5,1779.85,,3807.63,Thursday 3 PM available.,6
+H019,session-H019,test-noise-04,H-test-noise-04,pipecat,mixed,browser,H5,1,1,0.58,775.12,775.44,798.83,1246.58,1247.55,,1570.61,5 PM,2
+H020,session-H020,test-noise-04,H-test-noise-04,livekit,mixed,browser,H5,1,1,-155.2,,842.57,881.95,1058.97,1059.33,,1872.16,5 PM,2
+H021,session-H021,test-correction-01,H-test-correction-01,pipecat,mixed,browser,H5,1,1,-3117.14,528.08,,,,,730.56,,,5
+H021,session-H021,test-correction-01,H-test-correction-01,pipecat,mixed,browser,H5,2,1,-2077.16,,,,,,450.22,,,0
+H021,session-H021,test-correction-01,H-test-correction-01,pipecat,mixed,browser,H5,3,1,0.33,691.22,691.41,755.84,974.78,975.64,,2217.6,Thursday 3 PM available.,6
+H022,session-H022,test-correction-01,H-test-correction-01,livekit,mixed,browser,H5,1,1,-2734.64,,,,,,254.49,,,0
+H022,session-H022,test-correction-01,H-test-correction-01,livekit,mixed,browser,H5,2,1,-2199.69,,,,,,519.15,,,0
+H022,session-H022,test-correction-01,H-test-correction-01,livekit,mixed,browser,H5,3,1,3.89,,619.06,671.97,908.63,908.77,,2843.05,Thursday 3 PM available.,6
+H023,session-H023,test-simple-03,H-test-simple-03,pipecat,mixed,browser,H5,1,1,-21.39,515.49,516.06,554.39,728.75,729.47,,1029.45,5 PM,2
+H024,session-H024,test-simple-03,H-test-simple-03,livekit,mixed,browser,H5,1,1,-356.71,,,,,,,,,0
+H024,session-H024,test-simple-03,H-test-simple-03,livekit,mixed,browser,H5,2,1,-138.52,,767.67,812.2,1220.1,1221.24,3.87,2033.18,5 PM,2
+H025,session-H025,test-short-04,H-test-short-04,livekit,mixed,browser,H5,1,1,-945.59,,558.43,626.1,841.35,841.55,,3083.13,Thursday 3 PM available.,6
+H026,session-H026,test-short-04,H-test-short-04,pipecat,mixed,browser,H5,1,1,-1680.64,,,,,,319.37,,,0
+H026,session-H026,test-short-04,H-test-short-04,pipecat,mixed,browser,H5,2,1,-661.68,,,,,,449.32,,,0
+H026,session-H026,test-short-04,H-test-short-04,pipecat,mixed,browser,H5,3,1,0.78,832.65,833.02,859.84,1068.05,1068.72,,2321.77,Thursday 3 PM available.,6
+H027,session-H027,test-correction-04,H-test-correction-04,livekit,mixed,browser,H5,1,1,-3359.81,,,,,,480.18,,,0
+H027,session-H027,test-correction-04,H-test-correction-04,livekit,mixed,browser,H5,2,1,-2639.98,,,,,,281.8,,,0
+H027,session-H027,test-correction-04,H-test-correction-04,livekit,mixed,browser,H5,3,1,1.02,,782.91,843.71,1052.6,1052.77,,3111.4,Thursday 3 PM available.,6
+H028,session-H028,test-correction-04,H-test-correction-04,pipecat,mixed,browser,H5,1,1,-2490.59,,,,,,487.32,,,0
+H028,session-H028,test-correction-04,H-test-correction-04,pipecat,mixed,browser,H5,2,1,-997.87,993.92,998.27,1225.71,1710.39,1710.96,,2987.49,Thursday 3 PM available.,6
+H029,session-H029,test-simple-04,H-test-simple-04,livekit,mixed,browser,H5,1,1,-242.63,,893.61,895.73,1067.34,1067.38,,1942.08,9 AM,2
+H030,session-H030,test-simple-04,H-test-simple-04,pipecat,mixed,browser,H5,1,1,-287.56,870.78,871.56,903.87,1087.75,1087.99,,1459.05,9 AM,2
+H031,session-H031,test-noise-02,H-test-noise-02,livekit,mixed,browser,H5,1,1,-383.96,,835.51,891.26,1060.84,1060.86,,1871.99,5 PM,2
+H032,session-H032,test-noise-02,H-test-noise-02,pipecat,mixed,browser,H5,1,1,-160.16,967.4,967.82,969.03,1152.65,1152.88,,1500.62,5 PM,2
+H033,session-H033,test-short-02,H-test-short-02,pipecat,mixed,browser,H5,1,1,-803.35,,,,,,298.18,,,0
+H033,session-H033,test-short-02,H-test-short-02,pipecat,mixed,browser,H5,2,1,-504.53,4217.73,4218.27,4219.79,4410.93,4411.35,,5282.17,Which day and time?,5
+H034,session-H034,test-short-02,H-test-short-02,livekit,mixed,browser,H5,1,1,-807.84,,,,,,635.95,,,0
+H034,session-H034,test-short-02,H-test-short-02,livekit,mixed,browser,H5,2,1,-2.24,,1588.12,1597.01,1787.65,1787.84,,3160.88,Which day and time?,5
+H035,session-H035,test-unclear-02,H-test-unclear-02,livekit,mixed,browser,H5,1,1,-573.89,,9244.28,9286.89,9558.69,9559.21,,10195.98,Which day and time?,5
+H036,session-H036,test-unclear-02,H-test-unclear-02,pipecat,mixed,browser,H5,1,1,-32.46,636.2,636.35,709.16,1137.51,1138.09,,1834.65,Which day and time?,5
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,1,1,-559.69,1090.37,1090.69,1290.11,,,,1294.06,,0
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,2,2,-825.78,,,,,,221.51,,,0
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,3,2,-603.66,,,,,,18.82,,,0
+H037,session-H037,test-pause-03,H-test-pause-03,pipecat,mixed,browser,H5,4,2,1.83,687.59,687.97,1063.89,1247.71,1249.19,,2465.67,Thursday 3 PM available.,6
+H038,session-H038,test-pause-03,H-test-pause-03,livekit,mixed,browser,H5,1,1,-559.06,,2027.01,2032.04,2324.56,2324.83,,,,6
+H038,session-H038,test-pause-03,H-test-pause-03,livekit,mixed,browser,H5,2,2,1.7,,827.9,949.28,1137.53,1137.78,,3290.06,Thursday 3 PM available.,6
+H039,session-H039,test-noise-01,H-test-noise-01,livekit,mixed,browser,H5,1,1,-178.44,,876.39,951.64,1405.12,1405.58,,2903.65,9 AM to 5 PM,6
+H040,session-H040,test-noise-01,H-test-noise-01,pipecat,mixed,browser,H5,1,1,-111.59,689.76,690.09,997.25,1188.39,1190.52,,2243.92,9 AM to 5 PM,6
+H041,session-H041,test-unclear-01,H-test-unclear-01,livekit,mixed,browser,H5,1,1,-955.34,,,,,,240.27,,,0
+H041,session-H041,test-unclear-01,H-test-unclear-01,livekit,mixed,browser,H5,2,1,-495.2,,682.79,741.14,1195.31,1195.68,,2475.72,Which day and time?,5
+H042,session-H042,test-unclear-01,H-test-unclear-01,pipecat,mixed,browser,H5,1,1,-434.21,,,,,,53.98,,,0
+H042,session-H042,test-unclear-01,H-test-unclear-01,pipecat,mixed,browser,H5,2,1,-300.48,769.33,770.49,797.33,998.84,999.6,,1834.0,Which day and time?,5
+H043,session-H043,test-unclear-04,H-test-unclear-04,pipecat,mixed,browser,H5,1,1,-259.86,945.08,945.83,998.81,1192.39,1193.62,,1875.52,Which day and time?,5
+H044,session-H044,test-unclear-04,H-test-unclear-04,livekit,mixed,browser,H5,1,1,-196.29,,818.99,1092.76,1282.22,1282.59,,2561.44,Which day and time?,5
+H045,session-H045,test-pause-04,H-test-pause-04,pipecat,mixed,browser,H5,1,1,-318.48,647.71,648.31,735.79,942.47,943.6,,2218.87,Thursday 3 PM available.,6
+H046,session-H046,test-pause-04,H-test-pause-04,livekit,mixed,browser,H5,1,1,-529.81,,799.34,1063.97,1281.02,1281.17,,3122.08,Thursday 3 PM available.,6
+H047,session-H047,test-unclear-03,H-test-unclear-03,pipecat,mixed,browser,H5,1,1,-116.51,795.38,796.87,838.27,1019.57,1019.99,,1692.09,Which day and time?,5
+H048,session-H048,test-unclear-03,H-test-unclear-03,livekit,mixed,browser,H5,1,1,-112.37,,528.78,587.63,1028.9,1029.18,,2402.03,Which day and time?,5
+J001,session-J001,test-short-01,J-test-short-01,livekit,sip_mixed,sip,H5,1,1,-529.11,,687.99,754.85,957.49,957.94,,3079.93,Thursday 3 PM available.,6
+J002,session-J002,test-short-01,J-test-short-01,pipecat,sip_mixed,sip,H5,1,1,-643.54,947.91,949.09,959.45,1215.39,1217.13,,2487.37,Thursday 3 PM available.,6
+J003,session-J003,test-simple-01,J-test-simple-01,pipecat,sip_mixed,sip,H5,1,1,-648.06,827.83,828.0,858.54,1027.88,1028.14,,1340.42,5 PM,2
+J004,session-J004,test-simple-01,J-test-simple-01,livekit,sip_mixed,sip,H5,1,1,-19.98,,1134.1,1138.02,1302.78,1302.81,,2083.69,5 PM,2
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,1,1,-136.87,,533.2,613.65,803.86,804.19,,,,5
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,2,2,7.56,,629.35,709.83,892.47,892.8,,,,5
+J005,session-J005,test-correction-01,J-test-correction-01,livekit,sip_mixed,sip,H5,3,3,5.77,,790.37,871.23,1048.5,1048.74,,3109.47,Thursday 3 PM available.,6
+J006,session-J006,test-correction-01,J-test-correction-01,pipecat,sip_mixed,sip,H5,1,1,-2799.71,557.01,,,,,558.63,,,0
+J006,session-J006,test-correction-01,J-test-correction-01,pipecat,sip_mixed,sip,H5,2,1,-2159.69,,,,,,479.95,,,0
+J006,session-J006,test-correction-01,J-test-correction-01,pipecat,sip_mixed,sip,H5,3,1,0.47,614.43,614.73,922.87,1126.56,1128.45,,2307.76,Thursday 3 PM available.,6
+J007,session-J007,test-noise-01,J-test-noise-01,pipecat,sip_mixed,sip,H5,1,1,-124.84,1538.14,1539.95,1727.62,2018.33,2019.65,,3074.43,9 AM to 5 PM,6
+J008,session-J008,test-noise-01,J-test-noise-01,livekit,sip_mixed,sip,H5,1,1,-639.92,,939.85,1011.14,1192.81,1192.92,,2660.66,9 AM to 5 PM,6
+J009,session-J009,test-pause-01,J-test-pause-01,pipecat,sip_mixed,sip,H5,1,1,-319.83,,,,,,,1039.7,,0
+J009,session-J009,test-pause-01,J-test-pause-01,pipecat,sip_mixed,sip,H5,2,2,-872.66,984.98,985.27,1047.5,1578.3,1580.39,,3004.4,Thursday 3 PM available.,6
+J010,session-J010,test-pause-01,J-test-pause-01,livekit,sip_mixed,sip,H5,1,1,-103.26,,1124.63,1214.08,1447.57,1447.71,,,,5
+J010,session-J010,test-pause-01,J-test-pause-01,livekit,sip_mixed,sip,H5,2,2,5.53,,856.48,864.31,1045.52,1045.72,,3166.88,Thursday 3 PM available.,6
+J011,session-J011,test-unclear-01,J-test-unclear-01,pipecat,sip_mixed,sip,H5,1,1,-718.44,,,,,,36.6,,,0
+J011,session-J011,test-unclear-01,J-test-unclear-01,pipecat,sip_mixed,sip,H5,2,1,-640.72,,,,,,79.92,,,0
+J011,session-J011,test-unclear-01,J-test-unclear-01,pipecat,sip_mixed,sip,H5,3,1,1.33,1092.33,1092.92,1144.55,1358.54,1359.82,,2064.87,Which day and time?,5
+J012,session-J012,test-unclear-01,J-test-unclear-01,livekit,sip_mixed,sip,H5,1,1,-58.92,,998.5,1013.64,1195.32,1196.13,,2570.56,Which day and time?,5
+K001,session-K001,fresh-09,K-fresh-09,pipecat,sip_priority,sip,G5,1,1,-341.12,,,,,,,562.26,,0
+K001,session-K001,fresh-09,K-fresh-09,pipecat,sip_priority,sip,G5,2,2,0.93,856.29,858.2,867.89,1041.39,1042.24,,1524.3,5 PM,2
+K002,session-K002,fresh-09,K-fresh-09,livekit,sip_priority,sip,G5,1,1,-100.55,,835.98,1115.35,1299.36,1299.46,,,,2
+K002,session-K002,fresh-09,K-fresh-09,livekit,sip_priority,sip,G5,2,2,5.01,,490.64,528.94,689.92,690.04,,1503.08,5 PM,2
+K003,session-K003,fresh-11,K-fresh-11,livekit,sip_priority,sip,G5,1,1,1.35,,1476.34,1484.34,1694.77,1694.98,,3722.42,Thursday 3 PM available.,6
+K004,session-K004,fresh-11,K-fresh-11,pipecat,sip_priority,sip,G5,1,1,0.34,2250.71,2252.66,2256.19,2718.56,2719.15,,3972.69,Thursday 3 PM available.,6
+K005,session-K005,fresh-05,K-fresh-05,livekit,sip_priority,sip,G5,1,1,-1625.9,,573.74,624.7,795.79,795.84,,2412.72,5 PM,2
+K006,session-K006,fresh-05,K-fresh-05,pipecat,sip_priority,sip,G5,1,1,-1967.36,533.81,1967.81,1969.48,2136.11,2136.35,,2484.56,5 PM,2
+K007,session-K007,fresh-08,K-fresh-08,livekit,sip_priority,sip,G5,1,1,-814.77,,831.42,869.42,1037.94,1037.97,,1621.03,5 PM,2
+K007,session-K007,fresh-08,K-fresh-08,livekit,sip_priority,sip,G5,2,2,8.13,,565.03,622.86,795.4,795.65,,1980.77,Which time today?,4
+K008,session-K008,fresh-08,K-fresh-08,pipecat,sip_priority,sip,G5,1,1,-1346.52,1029.64,1348.23,1352.9,,,,1523.25,,2
+K008,session-K008,fresh-08,K-fresh-08,pipecat,sip_priority,sip,G5,2,2,1.69,2558.72,2559.85,2562.51,2743.51,2743.96,,3417.07,Which day and time?,5
+K009,session-K009,fresh-12,K-fresh-12,livekit,sip_priority,sip,G5,1,1,5.04,,839.78,860.08,1061.85,1062.25,,2530.05,Which day and time?,5
+K010,session-K010,fresh-12,K-fresh-12,pipecat,sip_priority,sip,G5,1,1,1.38,641.59,642.25,691.49,886.6,887.79,,1559.32,Which day and time?,5
+K011,session-K011,fresh-04,K-fresh-04,pipecat,sip_priority,sip,G5,1,1,-1600.77,580.18,1602.43,1606.73,1779.79,1780.57,,2209.19,9 AM,2
+K012,session-K012,fresh-04,K-fresh-04,livekit,sip_priority,sip,G5,1,1,-1595.96,,540.26,570.26,739.98,740.02,,2418.33,9 AM,2
+K013,session-K013,fresh-03,K-fresh-03,pipecat,sip_priority,sip,G5,1,1,-734.88,939.8,940.23,1027.04,1268.02,1268.52,,2255.01,"9 AM, 5 PM.",7
+K014,session-K014,fresh-03,K-fresh-03,livekit,sip_priority,sip,G5,1,1,-836.33,,911.71,929.43,1129.06,1129.43,,2720.83,"9 AM, 5 PM.",7
+K015,session-K015,fresh-01,K-fresh-01,livekit,sip_priority,sip,G5,1,1,-1234.93,,509.32,545.2,721.78,721.82,,2111.81,9 AM,2
+K016,session-K016,fresh-01,K-fresh-01,pipecat,sip_priority,sip,G5,1,1,-1401.79,1152.88,1402.14,1403.22,1594.33,1594.65,,2315.1,9 AM,2
+K017,session-K017,fresh-07,K-fresh-07,livekit,sip_priority,sip,G5,1,1,-1585.6,,1082.6,1087.37,1262.44,1262.51,,2467.72,9 AM,2
+K018,session-K018,fresh-07,K-fresh-07,pipecat,sip_priority,sip,G5,1,1,-1436.62,831.9,1437.82,1442.29,1620.61,1621.52,,2016.13,9 AM,2
+K019,session-K019,fresh-06,K-fresh-06,pipecat,sip_priority,sip,G5,1,1,-917.02,1456.1,1456.29,2078.8,2279.73,2281.38,,3346.52,"9 AM, 5 PM.",7
+K020,session-K020,fresh-06,K-fresh-06,livekit,sip_priority,sip,G5,1,1,-449.62,,971.75,1040.58,1235.51,1235.57,,2795.53,"9 AM, 5 PM.",7
+K021,session-K021,fresh-10,K-fresh-10,livekit,sip_priority,sip,G5,1,1,-758.49,,834.54,874.68,1052.05,1052.07,,1863.98,5 PM,2
+K021,session-K021,fresh-10,K-fresh-10,livekit,sip_priority,sip,G5,2,2,5.02,,551.9,593.32,754.15,754.94,,1630.21,9 AM,2
+K022,session-K022,fresh-10,K-fresh-10,pipecat,sip_priority,sip,G5,1,1,-663.8,593.64,664.26,666.62,847.07,847.5,,1160.23,5 PM,2
+K022,session-K022,fresh-10,K-fresh-10,pipecat,sip_priority,sip,G5,2,2,0.48,615.66,616.66,660.75,850.51,851.7,,1418.66,9 AM,2
+K023,session-K023,fresh-02,K-fresh-02,pipecat,sip_priority,sip,G5,1,1,-1578.21,2157.39,2159.05,2163.52,2340.64,2340.91,,2654.92,5 PM,2
+K024,session-K024,fresh-02,K-fresh-02,livekit,sip_priority,sip,G5,1,1,-1357.78,,759.78,803.13,973.69,973.71,,2174.26,5 PM,2

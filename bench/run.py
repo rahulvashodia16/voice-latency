@@ -23,6 +23,7 @@ from bench.fixtures import FIXTURES, voiced_bounds
 from bench.scoring import analyze, speech_regions, stages, wav_clock
 from control.rooms import ROOT, Lab
 from workers.common import CHAT_MODEL, PROMPT, RT_MODEL, SETTINGS, STT_MODEL, STT_URL, TTS_MODEL, VOICE
+from workers.quick import DRAFT_PROMPTS
 
 PLAN = ROOT / "bench/plan.csv"
 OUT = ROOT / "runs"
@@ -208,10 +209,15 @@ async def one(lab, caller, root, row, index, *, route="browser", interrupt=None)
 
 def manifest(browser, plan):
     realtime = all(r["condition"] == "D" for r in plan)
+    general = all(r["condition"] in DRAFT_PROMPTS for r in plan)
+    if general and len({r["condition"] for r in plan}) != 1:
+        raise ValueError("One general draft prompt per run")
     code = ["workers/common.py", "workers/livekit/agent.py", "workers/pipecat/agent.py"]
-    if any(r["condition"] in ("N", "F", "G") for r in plan):
+    if general:
+        code.append("workers/quick.py")
+    if any(r["condition"] in ("N", "F", "G", "G5") for r in plan):
         code.append("workers/anticipate.py")
-    if any(r["condition"] == "G" for r in plan):
+    if any(r["condition"] in ("G", "G5") for r in plan):
         code.append("workers/endpoint.py")
     caller_files = (
         ["client/public/duplex.js", "client/src/audio.ts", "bench/browser.py"]
@@ -237,7 +243,8 @@ def manifest(browser, plan):
                 "client/package-lock.json",
             ]
         },
-        prompt=PROMPT,
+        prompt=DRAFT_PROMPTS[plan[0]["condition"]] if general else PROMPT,
+        **({"requested_tier": "priority"} if general else {}),
         stt=None if realtime else STT_MODEL,
         llm=RT_MODEL if realtime else CHAT_MODEL,
         tts=None if realtime else TTS_MODEL,

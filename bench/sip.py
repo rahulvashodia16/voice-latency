@@ -226,6 +226,16 @@ class Call:
         end = offset + round(end / 6)
         pcm = np.zeros((end + 12 * rate, 2), "<i2")
         pcm[offset : offset + len(audio), 0] = audio
+
+        def finished(elapsed, last):
+            return (last > end and elapsed - last > rate * 1.12) or elapsed - end > rate * 10.2
+
+        data = await self.stream(pcm, finished)
+        return dict(rate=rate, offset=offset, inputEnd=end, samples=len(data), network=self.stats), data
+
+    async def stream(self, pcm, finished):
+        """One RTP sequence and one stereo clock through the entire conversation."""
+        rate = 8000
         start = time.monotonic()
         play = last = 0
         loop = asyncio.get_running_loop()
@@ -269,13 +279,12 @@ class Call:
                 elapsed = round((time.monotonic() - start) * rate)
                 if rx.done():
                     rx.result()
-                if (last > end and elapsed - last > rate * 1.12) or elapsed - end > rate * 10.2:
+                if finished(elapsed, last):
                     break
         finally:
             rx.cancel()
             await asyncio.gather(rx, return_exceptions=True)
-        data = pcm[: max(play, elapsed)]
-        return dict(rate=rate, offset=offset, inputEnd=end, samples=len(data), network=self.stats), data
+        return pcm[: max(play, elapsed)]
 
 
 class Bridge:
@@ -347,6 +356,11 @@ class Bridge:
             return await Phone(self.route).capture(info, clip, end, interrupt=interrupt)
         if interrupt:
             raise ValueError("No interruption on this route")
+        async with self.connect(info) as call:
+            return await call.exchange(clip, end)
+
+    @asynccontextmanager
+    async def connect(self, info):
         rule = await self.api.sip.create_dispatch_rule(
             api.CreateSIPDispatchRuleRequest(
                 dispatch_rule=api.SIPDispatchRuleInfo(
@@ -360,8 +374,7 @@ class Bridge:
         )
         try:
             async with Call(self) as call:
-                response = await call.exchange(clip, end)
-            return response
+                yield call
         finally:
             await self.api.sip.delete_dispatch_rule(
                 api.DeleteSIPDispatchRuleRequest(sip_dispatch_rule_id=rule.sip_dispatch_rule_id)

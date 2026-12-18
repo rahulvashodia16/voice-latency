@@ -11,7 +11,7 @@ import random
 import numpy as np
 import soundfile as sf
 
-from bench.export import DEST, PHASES, write_csv
+from bench.export import DEST, ORDER, write_csv
 from bench.phone import read_clip
 from bench.run import OUT, boundary_check, save_json
 from bench.scoring import wav_clock
@@ -84,7 +84,7 @@ def audit():
     entries = []
     wave = {}
     rng = random.Random(20261217)
-    for phase in (*PHASES, "barge"):
+    for phase in ORDER:
         folders = sorted(
             f.parent for f in (OUT / phase).glob("*/call.wav") if (f.parent / "record.json").exists()
         )

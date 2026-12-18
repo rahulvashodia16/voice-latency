@@ -7,6 +7,7 @@ from collections import Counter
 import pytest
 import soundfile as sf
 
+from bench.dialogue import check
 from bench.export import DEST
 from bench.fixtures import FIXTURES
 from bench.run import ROOT, digest
@@ -43,6 +44,25 @@ def test_public_tables_keep_every_trial_including_failures():
         delay = float(row["first_content_ms"]) if row["first_content_ms"] else None
         assert (row["passed"] == "True") == on_time(delay, row["valid"] == "True")
         assert row["session_id"] in ("", "session-" + row["trial_id"])
+
+
+def test_telephone_evidence_and_dynamic_conversations():
+    attempts = table("attempts.csv")
+    calls = [r for r in attempts if r["phase"] == "sip_eagerness"]
+    if calls:
+        assert all(r["accepted_eagerness"] == r["semantic_vad_eagerness"] for r in calls)
+        assert all(r["auth"] == r["bye_ok"] == "True" and r["codec"] == "PCMU" for r in calls)
+    for view in json.loads((DEST / "dashboard.json").read_text()):
+        for call in view.get("dialogues", []):
+            path = DEST / "audio" / (call["id"] + ".wav")
+            record = json.loads(path.with_suffix(".json").read_text())
+            assert (
+                record["synthetic"] and record["complete"] and record["recording_sha256"] == digest(path)
+            )
+            pcm, rate = sf.read(path, dtype="int16")
+            assert rate == 8000 and len(pcm) == record["samples"]
+            check(pcm, record)
+            assert [t["gap"] for t in call["turns"]] == [t["first_audio_ms"] for t in record["turns"]]
 
 
 def test_every_preview_matches_its_measurement():
