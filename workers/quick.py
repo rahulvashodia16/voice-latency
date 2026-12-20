@@ -1,4 +1,4 @@
-"""Low-latency, read-only receptionist. Takes real partial text and actual corrections."""
+"""Private drafts for partial transcripts. The receptionist prompts are benchmark-only."""
 
 BRIEF = """Fictional desk. Give a direct spoken answer in at most seven words. No lead-in.
 Use only these facts. Hours are nine AM to five PM. No days specified. Say just the time requested.
@@ -22,8 +22,12 @@ class GeneralDraft:
         self.pending = None
         self.started = 0
 
-    def update(self, text):
+    def update(self, text, *, eager=None):
         text = text.strip()
+        # Live callers often give background before asking their question.
+        # Only recorded trials speculate on a period without a provider hint.
+        if eager is None:
+            eager = text.endswith(("!", "."))
         if self.pending:
             if text == self.pending:
                 return "hold", None
@@ -32,7 +36,7 @@ class GeneralDraft:
             return "cancel", text
         if (
             self.started < 2
-            and text.endswith(("?", "!", "."))
+            and (eager or text.endswith("?"))
             and text[:-1].strip()
             and not text.endswith("...")
         ):

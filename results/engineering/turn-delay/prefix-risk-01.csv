@@ -1,0 +1,940 @@
+group,clip,sha256,mode,pause_ms,pair,voice,early,split,first_ms,last_ms,changed,transcript
+pause,bench/callers/pause/1.flac,9a5641373ff889b8d616f1b5487f06343b2052d816cfe04757f643e257b955db,unchanged,,,,0,0,247,247,0,I need to get from Boston to New York What would you recommend?
+pause,bench/callers/pause/1.flac,9a5641373ff889b8d616f1b5487f06343b2052d816cfe04757f643e257b955db,syntax,,,,0,0,247,247,0,I need to get from Boston to New York What would you recommend?
+pause,bench/callers/pause/1.flac,9a5641373ff889b8d616f1b5487f06343b2052d816cfe04757f643e257b955db,syntax_smart,,,,0,0,247,247,0,I need to get from Boston to New York What would you recommend?
+pause,bench/callers/pause/2.flac,0f5953d558cdff7b396bb53c86956296e15df3bd295d6b411314b1dc79c13549,unchanged,,,,1,1,-1789,259,0,Can you tell me? | How many seconds are in a minute?
+pause,bench/callers/pause/2.flac,0f5953d558cdff7b396bb53c86956296e15df3bd295d6b411314b1dc79c13549,syntax,,,,0,0,259,259,1,Can you tell me how many seconds are in a minute?
+pause,bench/callers/pause/2.flac,0f5953d558cdff7b396bb53c86956296e15df3bd295d6b411314b1dc79c13549,syntax_smart,,,,0,0,259,259,1,Can you tell me how many seconds are in a minute?
+pause,bench/callers/pause/3.flac,896d4f115b0f20b467c79252982d00ac2b62782cc00841a4a89538b32cbf9486,unchanged,,,,0,0,251,251,0,I want the blue one. Actually the green one. Which color should I buy?
+pause,bench/callers/pause/3.flac,896d4f115b0f20b467c79252982d00ac2b62782cc00841a4a89538b32cbf9486,syntax,,,,0,0,251,251,0,I want the blue one. Actually the green one. Which color should I buy?
+pause,bench/callers/pause/3.flac,896d4f115b0f20b467c79252982d00ac2b62782cc00841a4a89538b32cbf9486,syntax_smart,,,,0,0,251,251,0,I want the blue one. Actually the green one. Which color should I buy?
+continuation,bench/callers/continuation/1.flac,b8da545af9b4bab28063d4bcd4559510b13d1a9ac0c0eec108dd806e5de85d2b,unchanged,,,,0,0,576,576,0,"Hey, I've been trying to get into woodworking, but I'm having trouble getting a smooth finish on my projects. What's the best way to avoid leaving tool marks when hand planning"
+continuation,bench/callers/continuation/1.flac,b8da545af9b4bab28063d4bcd4559510b13d1a9ac0c0eec108dd806e5de85d2b,syntax,,,,0,0,576,576,0,"Hey, I've been trying to get into woodworking, but I'm having trouble getting a smooth finish on my projects. What's the best way to avoid leaving tool marks when hand planning"
+continuation,bench/callers/continuation/1.flac,b8da545af9b4bab28063d4bcd4559510b13d1a9ac0c0eec108dd806e5de85d2b,syntax_smart,,,,0,0,576,576,0,"Hey, I've been trying to get into woodworking, but I'm having trouble getting a smooth finish on my projects. What's the best way to avoid leaving tool marks when hand planning"
+transfer,bench/callers/transfer/1.flac,81c06c315eb5e94e723f8e90df3a17e2849f166c2abf629689f6333796850c05,unchanged,,,,0,0,272,272,0,Where does the repair cafe meet?
+transfer,bench/callers/transfer/1.flac,81c06c315eb5e94e723f8e90df3a17e2849f166c2abf629689f6333796850c05,syntax,,,,0,0,272,272,0,Where does the repair cafe meet?
+transfer,bench/callers/transfer/1.flac,81c06c315eb5e94e723f8e90df3a17e2849f166c2abf629689f6333796850c05,syntax_smart,,,,0,0,272,272,0,Where does the repair cafe meet?
+transfer,bench/callers/transfer/2.flac,24fce52f1823215233253f201c492e6824436d430882edb5ce2c71d2765de65e,unchanged,,,,0,0,243,243,0,How much will it cost for three of us?
+transfer,bench/callers/transfer/2.flac,24fce52f1823215233253f201c492e6824436d430882edb5ce2c71d2765de65e,syntax,,,,0,0,243,243,0,How much will it cost for three of us?
+transfer,bench/callers/transfer/2.flac,24fce52f1823215233253f201c492e6824436d430882edb5ce2c71d2765de65e,syntax_smart,,,,0,0,243,243,0,How much will it cost for three of us?
+transfer,bench/callers/transfer/3.flac,96de0ebfb0d0c986c1f954bd95eb0e46101982829f652a5ec3a429cea04368d2,unchanged,,,,0,0,265,265,0,Is there free parking at that building?
+transfer,bench/callers/transfer/3.flac,96de0ebfb0d0c986c1f954bd95eb0e46101982829f652a5ec3a429cea04368d2,syntax,,,,0,0,265,265,0,Is there free parking at that building?
+transfer,bench/callers/transfer/3.flac,96de0ebfb0d0c986c1f954bd95eb0e46101982829f652a5ec3a429cea04368d2,syntax_smart,,,,0,0,265,265,0,Is there free parking at that building?
+transfer,bench/callers/transfer/4.flac,203e615f00bef90f9886f7fb2304fc4b636bf1c712f47d59bf0ad54e574b93cb,unchanged,,,,0,0,253,253,0,Could you pay the entry fee for me?
+transfer,bench/callers/transfer/4.flac,203e615f00bef90f9886f7fb2304fc4b636bf1c712f47d59bf0ad54e574b93cb,syntax,,,,0,0,253,253,0,Could you pay the entry fee for me?
+transfer,bench/callers/transfer/4.flac,203e615f00bef90f9886f7fb2304fc4b636bf1c712f47d59bf0ad54e574b93cb,syntax_smart,,,,0,0,253,253,0,Could you pay the entry fee for me?
+transfer,bench/callers/transfer/5.flac,a26d1db98e49d64af489c64891ec4e3946bacae8b5067e755ceb2ca18b20769f,unchanged,,,,0,0,272,272,0,I'm bringing a lamp. Can I bring a fan too?
+transfer,bench/callers/transfer/5.flac,a26d1db98e49d64af489c64891ec4e3946bacae8b5067e755ceb2ca18b20769f,syntax,,,,0,0,272,272,0,I'm bringing a lamp. Can I bring a fan too?
+transfer,bench/callers/transfer/5.flac,a26d1db98e49d64af489c64891ec4e3946bacae8b5067e755ceb2ca18b20769f,syntax_smart,,,,0,0,272,272,0,I'm bringing a lamp. Can I bring a fan too?
+transfer,bench/callers/transfer/6.flac,985ecd332de03c574b17c08da1bbe6de225f40d477492e0c691970a466bb3347,unchanged,,,,0,0,245,245,0,"Actually, I'll take a kettle instead What's my item now?"
+transfer,bench/callers/transfer/6.flac,985ecd332de03c574b17c08da1bbe6de225f40d477492e0c691970a466bb3347,syntax,,,,0,0,245,245,0,"Actually, I'll take a kettle instead What's my item now?"
+transfer,bench/callers/transfer/6.flac,985ecd332de03c574b17c08da1bbe6de225f40d477492e0c691970a466bb3347,syntax_smart,,,,0,0,245,245,0,"Actually, I'll take a kettle instead What's my item now?"
+transfer,bench/callers/transfer/7.flac,785d9deb682d0613f8578deeb0e050b6039f4bf978e6e5d9707f8b4153aa4816,unchanged,,,,0,0,242,242,0,Give me a simple explanation of how a magnet works.
+transfer,bench/callers/transfer/7.flac,785d9deb682d0613f8578deeb0e050b6039f4bf978e6e5d9707f8b4153aa4816,syntax,,,,0,0,242,242,0,Give me a simple explanation of how a magnet works.
+transfer,bench/callers/transfer/7.flac,785d9deb682d0613f8578deeb0e050b6039f4bf978e6e5d9707f8b4153aa4816,syntax_smart,,,,0,0,242,242,0,Give me a simple explanation of how a magnet works.
+transfer,bench/callers/transfer/8.flac,5e8520a8784775f8f3f3cc5d5efe0879ba57845cc7bb922c816b0d36a9d68d3e,unchanged,,,,0,0,258,258,0,Is the washing machine in my house still running?
+transfer,bench/callers/transfer/8.flac,5e8520a8784775f8f3f3cc5d5efe0879ba57845cc7bb922c816b0d36a9d68d3e,syntax,,,,0,0,258,258,0,Is the washing machine in my house still running?
+transfer,bench/callers/transfer/8.flac,5e8520a8784775f8f3f3cc5d5efe0879ba57845cc7bb922c816b0d36a9d68d3e,syntax_smart,,,,0,0,258,258,0,Is the washing machine in my house still running?
+transfer,bench/callers/transfer/9.flac,06447c70b0338edcd1ed0c0a511ee869b7e637d5251130125f975450e3bdc594,unchanged,,,,0,0,264,264,0,Would I need an umbrella this afternoon?
+transfer,bench/callers/transfer/9.flac,06447c70b0338edcd1ed0c0a511ee869b7e637d5251130125f975450e3bdc594,syntax,,,,0,0,264,264,0,Would I need an umbrella this afternoon?
+transfer,bench/callers/transfer/9.flac,06447c70b0338edcd1ed0c0a511ee869b7e637d5251130125f975450e3bdc594,syntax_smart,,,,0,0,264,264,0,Would I need an umbrella this afternoon?
+transfer,bench/callers/transfer/10.flac,b27d96c01c4723a97d9cd706efa77fe871cf1d6425922e9cfa229cf311b93e5f,unchanged,,,,0,0,272,272,0,Do you remember what I'm taking to the repair cafe?
+transfer,bench/callers/transfer/10.flac,b27d96c01c4723a97d9cd706efa77fe871cf1d6425922e9cfa229cf311b93e5f,syntax,,,,0,0,272,272,0,Do you remember what I'm taking to the repair cafe?
+transfer,bench/callers/transfer/10.flac,b27d96c01c4723a97d9cd706efa77fe871cf1d6425922e9cfa229cf311b93e5f,syntax_smart,,,,0,0,272,272,0,Do you remember what I'm taking to the repair cafe?
+public,bench/callers/public/1.flac,458bb66d6900d9c0f204d9adc686869d1deb15c6680af5976a8f60ab5fd56285,unchanged,,,,0,0,292,292,0,How much juice is in one lime?
+public,bench/callers/public/1.flac,458bb66d6900d9c0f204d9adc686869d1deb15c6680af5976a8f60ab5fd56285,syntax,,,,0,0,292,292,0,How much juice is in one lime?
+public,bench/callers/public/1.flac,458bb66d6900d9c0f204d9adc686869d1deb15c6680af5976a8f60ab5fd56285,syntax_smart,,,,0,0,292,292,0,How much juice is in one lime?
+public,bench/callers/public/58.flac,766dc5c888f774ae0a149b223505bd1ff53750a33cb843b05c4abec97beaef88,unchanged,,,,0,0,290,290,0,When will my groceries be delivered?
+public,bench/callers/public/58.flac,766dc5c888f774ae0a149b223505bd1ff53750a33cb843b05c4abec97beaef88,syntax,,,,0,0,290,290,0,When will my groceries be delivered?
+public,bench/callers/public/58.flac,766dc5c888f774ae0a149b223505bd1ff53750a33cb843b05c4abec97beaef88,syntax_smart,,,,0,0,290,290,0,When will my groceries be delivered?
+public,bench/callers/public/64.flac,f190b687bfdab3f1031f6bd9ad4a496eb3056e3572d0f7b456317e51415c66b0,unchanged,,,,0,0,232,232,0,"Can someone explain how to properly set up two factor authentication, please?"
+public,bench/callers/public/64.flac,f190b687bfdab3f1031f6bd9ad4a496eb3056e3572d0f7b456317e51415c66b0,syntax,,,,0,0,232,232,0,"Can someone explain how to properly set up two factor authentication, please?"
+public,bench/callers/public/64.flac,f190b687bfdab3f1031f6bd9ad4a496eb3056e3572d0f7b456317e51415c66b0,syntax_smart,,,,0,0,232,232,0,"Can someone explain how to properly set up two factor authentication, please?"
+public,bench/callers/public/106.flac,80fb91b5975d9d7025aeaf378d19f94bf3d6b444e72dad88b41d42c914439693,unchanged,,,,0,0,284,284,0,Where can I find my account number?
+public,bench/callers/public/106.flac,80fb91b5975d9d7025aeaf378d19f94bf3d6b444e72dad88b41d42c914439693,syntax,,,,0,0,284,284,0,Where can I find my account number?
+public,bench/callers/public/106.flac,80fb91b5975d9d7025aeaf378d19f94bf3d6b444e72dad88b41d42c914439693,syntax_smart,,,,0,0,284,284,0,Where can I find my account number?
+public,bench/callers/public/146.flac,ed5f4d149d76d67c5992aada829575e4c7e09967c62ee3387a34f463a7c92451,unchanged,,,,0,0,262,262,0,What is my frequent flyer number?
+public,bench/callers/public/146.flac,ed5f4d149d76d67c5992aada829575e4c7e09967c62ee3387a34f463a7c92451,syntax,,,,0,0,262,262,0,What is my frequent flyer number?
+public,bench/callers/public/146.flac,ed5f4d149d76d67c5992aada829575e4c7e09967c62ee3387a34f463a7c92451,syntax_smart,,,,0,0,262,262,0,What is my frequent flyer number?
+public,bench/callers/public/213.flac,d93ed59e1b225179ad50caa09a0a14fb1f810401b46aae77fad0a43157d867ea,unchanged,,,,0,0,266,266,0,What is the gross domestic product of India?
+public,bench/callers/public/213.flac,d93ed59e1b225179ad50caa09a0a14fb1f810401b46aae77fad0a43157d867ea,syntax,,,,0,0,266,266,0,What is the gross domestic product of India?
+public,bench/callers/public/213.flac,d93ed59e1b225179ad50caa09a0a14fb1f810401b46aae77fad0a43157d867ea,syntax_smart,,,,0,0,266,266,0,What is the gross domestic product of India?
+public,bench/callers/public/229.flac,934a2a590cadd7e15f46e6e1efabb85769a41600cfaa3b5744961c57291a4136,unchanged,,,,0,0,254,254,0,How do I tell if a pineapple is ripe?
+public,bench/callers/public/229.flac,934a2a590cadd7e15f46e6e1efabb85769a41600cfaa3b5744961c57291a4136,syntax,,,,0,0,254,254,0,How do I tell if a pineapple is ripe?
+public,bench/callers/public/229.flac,934a2a590cadd7e15f46e6e1efabb85769a41600cfaa3b5744961c57291a4136,syntax_smart,,,,0,0,254,254,0,How do I tell if a pineapple is ripe?
+public,bench/callers/public/233.flac,d06ddc869f90d3b89d7cede4c8613a9690be09981e292f73c0b5cf0b9c7f3d2d,unchanged,,,,0,0,572,572,0,I will be there. Sure appreciate it. Can you send me a confirmation
+public,bench/callers/public/233.flac,d06ddc869f90d3b89d7cede4c8613a9690be09981e292f73c0b5cf0b9c7f3d2d,syntax,,,,0,0,572,572,0,I will be there. Sure appreciate it. Can you send me a confirmation
+public,bench/callers/public/233.flac,d06ddc869f90d3b89d7cede4c8613a9690be09981e292f73c0b5cf0b9c7f3d2d,syntax_smart,,,,0,0,572,572,0,I will be there. Sure appreciate it. Can you send me a confirmation
+public,bench/callers/public/293.flac,45e23c049b4b4f5d3e8c58c6b876a8a3eb6bd2f207ec71163f0d579488df03c5,unchanged,,,,0,0,284,284,0,What's the best way to clean paint brushes?
+public,bench/callers/public/293.flac,45e23c049b4b4f5d3e8c58c6b876a8a3eb6bd2f207ec71163f0d579488df03c5,syntax,,,,0,0,284,284,0,What's the best way to clean paint brushes?
+public,bench/callers/public/293.flac,45e23c049b4b4f5d3e8c58c6b876a8a3eb6bd2f207ec71163f0d579488df03c5,syntax_smart,,,,0,0,284,284,0,What's the best way to clean paint brushes?
+public,bench/callers/public/306.flac,d80fb87d74bbb4a9654eb5d6701c379933d20ff3310dfef3e8f9434786f398c4,unchanged,,,,0,0,292,292,0,What is the name of the waterfront area?
+public,bench/callers/public/306.flac,d80fb87d74bbb4a9654eb5d6701c379933d20ff3310dfef3e8f9434786f398c4,syntax,,,,0,0,292,292,0,What is the name of the waterfront area?
+public,bench/callers/public/306.flac,d80fb87d74bbb4a9654eb5d6701c379933d20ff3310dfef3e8f9434786f398c4,syntax_smart,,,,0,0,292,292,0,What is the name of the waterfront area?
+public,bench/callers/public/325.flac,ef02c626112bbd362e53be415033ee38993ff97546d08a0351ab8ea6977ffce6,unchanged,,,,0,0,284,284,0,How do I drain and refill my hot tub?
+public,bench/callers/public/325.flac,ef02c626112bbd362e53be415033ee38993ff97546d08a0351ab8ea6977ffce6,syntax,,,,0,0,284,284,0,How do I drain and refill my hot tub?
+public,bench/callers/public/325.flac,ef02c626112bbd362e53be415033ee38993ff97546d08a0351ab8ea6977ffce6,syntax_smart,,,,0,0,284,284,0,How do I drain and refill my hot tub?
+public,bench/callers/public/382.flac,f8b507ce8c7d4f42e072683858039cfba36eb09455c70be422625e55f4534d91,unchanged,,,,0,0,254,254,0,Can you pass the Turing test?
+public,bench/callers/public/382.flac,f8b507ce8c7d4f42e072683858039cfba36eb09455c70be422625e55f4534d91,syntax,,,,0,0,254,254,0,Can you pass the Turing test?
+public,bench/callers/public/382.flac,f8b507ce8c7d4f42e072683858039cfba36eb09455c70be422625e55f4534d91,syntax_smart,,,,0,0,254,254,0,Can you pass the Turing test?
+public,bench/callers/public/391.flac,04cade48550b80afd861fa1e5063733c8b1f0c709abf902aee7bc10f52394c5c,unchanged,,,,0,0,272,272,0,Is the back door currently locked?
+public,bench/callers/public/391.flac,04cade48550b80afd861fa1e5063733c8b1f0c709abf902aee7bc10f52394c5c,syntax,,,,0,0,272,272,0,Is the back door currently locked?
+public,bench/callers/public/391.flac,04cade48550b80afd861fa1e5063733c8b1f0c709abf902aee7bc10f52394c5c,syntax_smart,,,,0,0,272,272,0,Is the back door currently locked?
+public,bench/callers/public/457.flac,d4740fa9c9a4fdaf614d597f58a791ee7c187c788ff0e5e527bf617a0fa0d44b,unchanged,,,,0,0,250,250,0,What sound does a turkey make?
+public,bench/callers/public/457.flac,d4740fa9c9a4fdaf614d597f58a791ee7c187c788ff0e5e527bf617a0fa0d44b,syntax,,,,0,0,250,250,0,What sound does a turkey make?
+public,bench/callers/public/457.flac,d4740fa9c9a4fdaf614d597f58a791ee7c187c788ff0e5e527bf617a0fa0d44b,syntax_smart,,,,0,0,250,250,0,What sound does a turkey make?
+public,bench/callers/public/474.flac,0bfe2966cc8f5975d426ca71fd99e40440ffdae3ae52b3df2554a7a0fdd28c51,unchanged,,,,0,0,274,274,0,Where can I get a good pierogi?
+public,bench/callers/public/474.flac,0bfe2966cc8f5975d426ca71fd99e40440ffdae3ae52b3df2554a7a0fdd28c51,syntax,,,,0,0,274,274,0,Where can I get a good pierogi?
+public,bench/callers/public/474.flac,0bfe2966cc8f5975d426ca71fd99e40440ffdae3ae52b3df2554a7a0fdd28c51,syntax_smart,,,,0,0,274,274,0,Where can I get a good pierogi?
+public,bench/callers/public/503.flac,f08268beed3e700cc55663f7b02c83688e634777dc8532acb0ea83e502dbf179,unchanged,,,,0,0,372,372,0,How many grums are in a pound?
+public,bench/callers/public/503.flac,f08268beed3e700cc55663f7b02c83688e634777dc8532acb0ea83e502dbf179,syntax,,,,0,0,372,372,0,How many grums are in a pound?
+public,bench/callers/public/503.flac,f08268beed3e700cc55663f7b02c83688e634777dc8532acb0ea83e502dbf179,syntax_smart,,,,0,0,372,372,0,How many grums are in a pound?
+public,bench/callers/public/505.flac,ce971191128cc38476f17b6a2d45454a36fce7f16e3400a5eef66417a23aa97b,unchanged,,,,0,0,250,250,0,What was the Boston tea party?
+public,bench/callers/public/505.flac,ce971191128cc38476f17b6a2d45454a36fce7f16e3400a5eef66417a23aa97b,syntax,,,,0,0,250,250,0,What was the Boston tea party?
+public,bench/callers/public/505.flac,ce971191128cc38476f17b6a2d45454a36fce7f16e3400a5eef66417a23aa97b,syntax_smart,,,,0,0,250,250,0,What was the Boston tea party?
+public,bench/callers/public/567.flac,08f61afe2bfdf0739edb7acca3c86119a40ac3572ccec3ee8ddf35660f113300,unchanged,,,,0,0,328,328,0,Can you read my last three text messages out loud?
+public,bench/callers/public/567.flac,08f61afe2bfdf0739edb7acca3c86119a40ac3572ccec3ee8ddf35660f113300,syntax,,,,0,0,328,328,0,Can you read my last three text messages out loud?
+public,bench/callers/public/567.flac,08f61afe2bfdf0739edb7acca3c86119a40ac3572ccec3ee8ddf35660f113300,syntax_smart,,,,0,0,328,328,0,Can you read my last three text messages out loud?
+public,bench/callers/public/573.flac,b84725a53082c21ca154f5fa5fe4e13505f2fccbab42312228ee1deb309db9d5,unchanged,,,,0,0,292,292,0,How many free hours they have to morrow?
+public,bench/callers/public/573.flac,b84725a53082c21ca154f5fa5fe4e13505f2fccbab42312228ee1deb309db9d5,syntax,,,,0,0,292,292,0,How many free hours they have to morrow?
+public,bench/callers/public/573.flac,b84725a53082c21ca154f5fa5fe4e13505f2fccbab42312228ee1deb309db9d5,syntax_smart,,,,0,0,292,292,0,How many free hours they have to morrow?
+public,bench/callers/public/578.flac,7172bfe31b5189b78984c9bbb30afed64f6cf8bbd4f2378515bad17674b09440,unchanged,,,,0,0,328,328,0,What time is it?
+public,bench/callers/public/578.flac,7172bfe31b5189b78984c9bbb30afed64f6cf8bbd4f2378515bad17674b09440,syntax,,,,0,0,328,328,0,What time is it?
+public,bench/callers/public/578.flac,7172bfe31b5189b78984c9bbb30afed64f6cf8bbd4f2378515bad17674b09440,syntax_smart,,,,0,0,328,328,0,What time is it?
+public,bench/callers/public/587.flac,dca032b6553dd5f0c3c7a6ad64e9bf6647b31dd6c123ada24b1c01ef21531998,unchanged,,,,0,0,450,450,0,What's the best way to organize my digital files?
+public,bench/callers/public/587.flac,dca032b6553dd5f0c3c7a6ad64e9bf6647b31dd6c123ada24b1c01ef21531998,syntax,,,,0,0,450,450,0,What's the best way to organize my digital files?
+public,bench/callers/public/587.flac,dca032b6553dd5f0c3c7a6ad64e9bf6647b31dd6c123ada24b1c01ef21531998,syntax_smart,,,,0,0,450,450,0,What's the best way to organize my digital files?
+public,bench/callers/public/652.flac,e7061290eb368682eee870c3d02ce3cb6f74c854f25d1d30bb753cb5e4d67a19,unchanged,,,,0,0,278,278,0,Who is the first person to write a computer program?
+public,bench/callers/public/652.flac,e7061290eb368682eee870c3d02ce3cb6f74c854f25d1d30bb753cb5e4d67a19,syntax,,,,0,0,278,278,0,Who is the first person to write a computer program?
+public,bench/callers/public/652.flac,e7061290eb368682eee870c3d02ce3cb6f74c854f25d1d30bb753cb5e4d67a19,syntax_smart,,,,0,0,278,278,0,Who is the first person to write a computer program?
+public,bench/callers/public/749.flac,1c12138e57953bd2c95a7270fe2adfe93930fe3604afcfc59bb10cfcfadbb0ba,unchanged,,,,1,1,-570,550,0,Could you explain basic oregami? | Techniques
+public,bench/callers/public/749.flac,1c12138e57953bd2c95a7270fe2adfe93930fe3604afcfc59bb10cfcfadbb0ba,syntax,,,,1,1,-570,550,0,Could you explain basic oregami? | Techniques
+public,bench/callers/public/749.flac,1c12138e57953bd2c95a7270fe2adfe93930fe3604afcfc59bb10cfcfadbb0ba,syntax_smart,,,,1,1,-570,550,0,Could you explain basic oregami? | Techniques
+public,bench/callers/public/789.flac,37e8f99ba724ba0708e43dfbc9506ffa39173786a8d79b2675ce3e3d318a61b0,unchanged,,,,0,0,190,190,0,Was the memory usage?
+public,bench/callers/public/789.flac,37e8f99ba724ba0708e43dfbc9506ffa39173786a8d79b2675ce3e3d318a61b0,syntax,,,,0,0,190,190,0,Was the memory usage?
+public,bench/callers/public/789.flac,37e8f99ba724ba0708e43dfbc9506ffa39173786a8d79b2675ce3e3d318a61b0,syntax_smart,,,,0,0,190,190,0,Was the memory usage?
+public,bench/callers/public/796.flac,b2b9accca86b0a824bf9193d46a500b706226683e1731ce4142d89b6db3e2b93,unchanged,,,,0,0,278,278,0,How do I get to the zoo from this location?
+public,bench/callers/public/796.flac,b2b9accca86b0a824bf9193d46a500b706226683e1731ce4142d89b6db3e2b93,syntax,,,,0,0,278,278,0,How do I get to the zoo from this location?
+public,bench/callers/public/796.flac,b2b9accca86b0a824bf9193d46a500b706226683e1731ce4142d89b6db3e2b93,syntax_smart,,,,0,0,278,278,0,How do I get to the zoo from this location?
+public,bench/callers/public/814.flac,69beba2759c1bdc458fa3aa4b411a6edbe4d4d3aacb317dc9721570ad86ce50a,unchanged,,,,0,0,284,284,0,Can you make me laugh?
+public,bench/callers/public/814.flac,69beba2759c1bdc458fa3aa4b411a6edbe4d4d3aacb317dc9721570ad86ce50a,syntax,,,,0,0,284,284,0,Can you make me laugh?
+public,bench/callers/public/814.flac,69beba2759c1bdc458fa3aa4b411a6edbe4d4d3aacb317dc9721570ad86ce50a,syntax_smart,,,,0,0,284,284,0,Can you make me laugh?
+public,bench/callers/public/832.flac,fc36f0997045d2d7e866e0657fd478f32990f4f24520c5046aa4015759ba9314,unchanged,,,,0,0,534,534,0,"What's the warranty coverage, period?"
+public,bench/callers/public/832.flac,fc36f0997045d2d7e866e0657fd478f32990f4f24520c5046aa4015759ba9314,syntax,,,,0,0,534,534,0,"What's the warranty coverage, period?"
+public,bench/callers/public/832.flac,fc36f0997045d2d7e866e0657fd478f32990f4f24520c5046aa4015759ba9314,syntax_smart,,,,0,0,534,534,0,"What's the warranty coverage, period?"
+public,bench/callers/public/876.flac,c647be90a13fa48d11d0d61f6822ebb357a343834ad515f8d6bcd2a9dacf66a1,unchanged,,,,0,0,276,276,0,What is the final deadline?
+public,bench/callers/public/876.flac,c647be90a13fa48d11d0d61f6822ebb357a343834ad515f8d6bcd2a9dacf66a1,syntax,,,,0,0,276,276,0,What is the final deadline?
+public,bench/callers/public/876.flac,c647be90a13fa48d11d0d61f6822ebb357a343834ad515f8d6bcd2a9dacf66a1,syntax_smart,,,,0,0,276,276,0,What is the final deadline?
+public,bench/callers/public/899.flac,6695fec8b55cd234a75d4d9e702f38c58d25b647c2a0d92ec75ea44781afd4a7,unchanged,,,,0,0,354,354,0,Why does metal rust when exposed to water?
+public,bench/callers/public/899.flac,6695fec8b55cd234a75d4d9e702f38c58d25b647c2a0d92ec75ea44781afd4a7,syntax,,,,0,0,354,354,0,Why does metal rust when exposed to water?
+public,bench/callers/public/899.flac,6695fec8b55cd234a75d4d9e702f38c58d25b647c2a0d92ec75ea44781afd4a7,syntax_smart,,,,0,0,354,354,0,Why does metal rust when exposed to water?
+public,bench/callers/public/926.flac,099f2a303575f4a99aecf7181f09467ac0a3e656d1df42dbd2bc1f379dd2edea,unchanged,,,,0,0,228,228,0,How many moons does Pluto have?
+public,bench/callers/public/926.flac,099f2a303575f4a99aecf7181f09467ac0a3e656d1df42dbd2bc1f379dd2edea,syntax,,,,0,0,228,228,0,How many moons does Pluto have?
+public,bench/callers/public/926.flac,099f2a303575f4a99aecf7181f09467ac0a3e656d1df42dbd2bc1f379dd2edea,syntax_smart,,,,0,0,228,228,0,How many moons does Pluto have?
+public,bench/callers/public/987.flac,c9233f35fd6cf4169bbb1b8915fdecbde11fbbf8ecb23106bebaba535226fcf8,unchanged,,,,0,0,236,236,0,What time is it?
+public,bench/callers/public/987.flac,c9233f35fd6cf4169bbb1b8915fdecbde11fbbf8ecb23106bebaba535226fcf8,syntax,,,,0,0,236,236,0,What time is it?
+public,bench/callers/public/987.flac,c9233f35fd6cf4169bbb1b8915fdecbde11fbbf8ecb23106bebaba535226fcf8,syntax_smart,,,,0,0,236,236,0,What time is it?
+requests,bench/callers/requests/21.flac,c1a35e34197c50dedd218173ed79d404ed0d6bfb2884b7d783fe05ec0073794d,unchanged,,,,0,0,266,266,0,Tell me about Shakespeare's Globe Theatre.
+requests,bench/callers/requests/21.flac,c1a35e34197c50dedd218173ed79d404ed0d6bfb2884b7d783fe05ec0073794d,syntax,,,,0,0,266,266,0,Tell me about Shakespeare's Globe Theatre.
+requests,bench/callers/requests/21.flac,c1a35e34197c50dedd218173ed79d404ed0d6bfb2884b7d783fe05ec0073794d,syntax_smart,,,,0,0,266,266,0,Tell me about Shakespeare's Globe Theatre.
+requests,bench/callers/requests/94.flac,88bd9ecc4322d4db7e071572873f444d9a2964f5a128c6e025d17634836e3dae,unchanged,,,,0,0,270,270,0,Can you clear my schedule for the morning of the fifth?
+requests,bench/callers/requests/94.flac,88bd9ecc4322d4db7e071572873f444d9a2964f5a128c6e025d17634836e3dae,syntax,,,,0,0,270,270,0,Can you clear my schedule for the morning of the fifth?
+requests,bench/callers/requests/94.flac,88bd9ecc4322d4db7e071572873f444d9a2964f5a128c6e025d17634836e3dae,syntax_smart,,,,0,0,270,270,0,Can you clear my schedule for the morning of the fifth?
+requests,bench/callers/requests/199.flac,5949dc3ed55c6a0f99b2e4ae9b6259906c9b6ecae237304150658f96b2796189,unchanged,,,,1,1,-838,282,0,What time it is now? | Please?
+requests,bench/callers/requests/199.flac,5949dc3ed55c6a0f99b2e4ae9b6259906c9b6ecae237304150658f96b2796189,syntax,,,,1,1,-838,282,0,What time it is now? | Please?
+requests,bench/callers/requests/199.flac,5949dc3ed55c6a0f99b2e4ae9b6259906c9b6ecae237304150658f96b2796189,syntax_smart,,,,1,1,-838,282,0,What time it is now? | Please?
+requests,bench/callers/requests/279.flac,d5363ebc47b79cfc8b8d42db918ebe6220c107df18becf51c5dbc9a16becc5d1,unchanged,,,,0,0,274,274,0,How do you say good morning in German?
+requests,bench/callers/requests/279.flac,d5363ebc47b79cfc8b8d42db918ebe6220c107df18becf51c5dbc9a16becc5d1,syntax,,,,0,0,274,274,0,How do you say good morning in German?
+requests,bench/callers/requests/279.flac,d5363ebc47b79cfc8b8d42db918ebe6220c107df18becf51c5dbc9a16becc5d1,syntax_smart,,,,0,0,274,274,0,How do you say good morning in German?
+requests,bench/callers/requests/283.flac,f2ae0e243548a777348ff5791389fa21876b809f4e1354e017293220fd3364ee,unchanged,,,,0,0,244,244,0,Add organic bananas and a loaf of sourdough bread to my shopping list.
+requests,bench/callers/requests/283.flac,f2ae0e243548a777348ff5791389fa21876b809f4e1354e017293220fd3364ee,syntax,,,,0,0,244,244,0,Add organic bananas and a loaf of sourdough bread to my shopping list.
+requests,bench/callers/requests/283.flac,f2ae0e243548a777348ff5791389fa21876b809f4e1354e017293220fd3364ee,syntax_smart,,,,0,0,244,244,0,Add organic bananas and a loaf of sourdough bread to my shopping list.
+requests,bench/callers/requests/296.flac,a91788c3c5a7f2f3d4531303cc367e7d780f215d3206d3de7eaab774b11d1de2,unchanged,,,,0,0,282,282,0,Find a local charity that supports animal welfare.
+requests,bench/callers/requests/296.flac,a91788c3c5a7f2f3d4531303cc367e7d780f215d3206d3de7eaab774b11d1de2,syntax,,,,0,0,282,282,0,Find a local charity that supports animal welfare.
+requests,bench/callers/requests/296.flac,a91788c3c5a7f2f3d4531303cc367e7d780f215d3206d3de7eaab774b11d1de2,syntax_smart,,,,0,0,282,282,0,Find a local charity that supports animal welfare.
+requests,bench/callers/requests/324.flac,390c7d9074b7f6a933eb90b6b47a04663d94ebcf5c8a612670747a182e899faa,unchanged,,,,0,0,136,136,0,Add a package of wool wheat tortillas and a jar of mild salsa to my least.
+requests,bench/callers/requests/324.flac,390c7d9074b7f6a933eb90b6b47a04663d94ebcf5c8a612670747a182e899faa,syntax,,,,0,0,136,136,0,Add a package of wool wheat tortillas and a jar of mild salsa to my least.
+requests,bench/callers/requests/324.flac,390c7d9074b7f6a933eb90b6b47a04663d94ebcf5c8a612670747a182e899faa,syntax_smart,,,,0,0,136,136,0,Add a package of wool wheat tortillas and a jar of mild salsa to my least.
+requests,bench/callers/requests/334.flac,a5e2c492c39a2ff0fc45be589f4bc24474106226950cc56414e276d16d26643b,unchanged,,,,0,0,246,246,0,Who was the last Tsar of Russia?
+requests,bench/callers/requests/334.flac,a5e2c492c39a2ff0fc45be589f4bc24474106226950cc56414e276d16d26643b,syntax,,,,0,0,246,246,0,Who was the last Tsar of Russia?
+requests,bench/callers/requests/334.flac,a5e2c492c39a2ff0fc45be589f4bc24474106226950cc56414e276d16d26643b,syntax_smart,,,,0,0,246,246,0,Who was the last Tsar of Russia?
+requests,bench/callers/requests/337.flac,35aadfa67b261bd1178b825749df659a15781536d0aa903fb11623dcd2d09a85,unchanged,,,,0,0,262,262,0,What material are modern computer chips made from?
+requests,bench/callers/requests/337.flac,35aadfa67b261bd1178b825749df659a15781536d0aa903fb11623dcd2d09a85,syntax,,,,0,0,262,262,0,What material are modern computer chips made from?
+requests,bench/callers/requests/337.flac,35aadfa67b261bd1178b825749df659a15781536d0aa903fb11623dcd2d09a85,syntax_smart,,,,0,0,262,262,0,What material are modern computer chips made from?
+requests,bench/callers/requests/406.flac,0d1cdd19dae2d6114d1d9f9f3cf7d505dee59e75127427a83d8fafb806af7aea,unchanged,,,,0,0,426,426,0,How do Fireworks create colors?
+requests,bench/callers/requests/406.flac,0d1cdd19dae2d6114d1d9f9f3cf7d505dee59e75127427a83d8fafb806af7aea,syntax,,,,0,0,426,426,0,How do Fireworks create colors?
+requests,bench/callers/requests/406.flac,0d1cdd19dae2d6114d1d9f9f3cf7d505dee59e75127427a83d8fafb806af7aea,syntax_smart,,,,0,0,426,426,0,How do Fireworks create colors?
+requests,bench/callers/requests/472.flac,0fd2f0729e3d6ce15ef578439e837bee6a0891fc54145906ebfc1dee50e4bdce,unchanged,,,,0,0,268,268,0,Add Check Transmission Fluid to my Vehicle Checklist.
+requests,bench/callers/requests/472.flac,0fd2f0729e3d6ce15ef578439e837bee6a0891fc54145906ebfc1dee50e4bdce,syntax,,,,0,0,268,268,0,Add Check Transmission Fluid to my Vehicle Checklist.
+requests,bench/callers/requests/472.flac,0fd2f0729e3d6ce15ef578439e837bee6a0891fc54145906ebfc1dee50e4bdce,syntax_smart,,,,0,0,268,268,0,Add Check Transmission Fluid to my Vehicle Checklist.
+requests,bench/callers/requests/502.flac,c11327b8b84ae819ada98bf4b2b4c284a7b740deaca35ccc2d91be1157315701,unchanged,,,,0,0,274,274,0,Set my status to out of his for the rest of the day.
+requests,bench/callers/requests/502.flac,c11327b8b84ae819ada98bf4b2b4c284a7b740deaca35ccc2d91be1157315701,syntax,,,,0,0,274,274,0,Set my status to out of his for the rest of the day.
+requests,bench/callers/requests/502.flac,c11327b8b84ae819ada98bf4b2b4c284a7b740deaca35ccc2d91be1157315701,syntax_smart,,,,0,0,274,274,0,Set my status to out of his for the rest of the day.
+requests,bench/callers/requests/545.flac,3326db09757ba55b6baf2d89354b0fa0f038f1f4bb2cca2a6037f5876cbca77f,unchanged,,,,0,0,254,254,0,How many taste buds does a chicken have?
+requests,bench/callers/requests/545.flac,3326db09757ba55b6baf2d89354b0fa0f038f1f4bb2cca2a6037f5876cbca77f,syntax,,,,0,0,254,254,0,How many taste buds does a chicken have?
+requests,bench/callers/requests/545.flac,3326db09757ba55b6baf2d89354b0fa0f038f1f4bb2cca2a6037f5876cbca77f,syntax_smart,,,,0,0,254,254,0,How many taste buds does a chicken have?
+requests,bench/callers/requests/594.flac,f7ccaaaca457affe1b1e84954130b6f0a7aeca69a9dec647ba7035efadf9af81,unchanged,,,,0,0,274,274,0,Set a five minute timer for brushing teeth.
+requests,bench/callers/requests/594.flac,f7ccaaaca457affe1b1e84954130b6f0a7aeca69a9dec647ba7035efadf9af81,syntax,,,,0,0,274,274,0,Set a five minute timer for brushing teeth.
+requests,bench/callers/requests/594.flac,f7ccaaaca457affe1b1e84954130b6f0a7aeca69a9dec647ba7035efadf9af81,syntax_smart,,,,0,0,274,274,0,Set a five minute timer for brushing teeth.
+requests,bench/callers/requests/605.flac,3da2792e2cf7bc96370f1518aae3ff15256847e704cb96d9eca90eaed0c183b5,unchanged,,,,0,0,250,250,0,"Please add toothpaste, paper towels, chicken breast and lettuce to my grocery list."
+requests,bench/callers/requests/605.flac,3da2792e2cf7bc96370f1518aae3ff15256847e704cb96d9eca90eaed0c183b5,syntax,,,,0,0,250,250,0,"Please add toothpaste, paper towels, chicken breast and lettuce to my grocery list."
+requests,bench/callers/requests/605.flac,3da2792e2cf7bc96370f1518aae3ff15256847e704cb96d9eca90eaed0c183b5,syntax_smart,,,,0,0,250,250,0,"Please add toothpaste, paper towels, chicken breast and lettuce to my grocery list."
+requests,bench/callers/requests/613.flac,c5b3ef0d130b6f4218669105ca5ae0639dee6f120c2327bac40780a256b72018,unchanged,,,,0,0,256,256,0,Please look up the business hours for the post office on Saturday this week.
+requests,bench/callers/requests/613.flac,c5b3ef0d130b6f4218669105ca5ae0639dee6f120c2327bac40780a256b72018,syntax,,,,0,0,256,256,0,Please look up the business hours for the post office on Saturday this week.
+requests,bench/callers/requests/613.flac,c5b3ef0d130b6f4218669105ca5ae0639dee6f120c2327bac40780a256b72018,syntax_smart,,,,0,0,256,256,0,Please look up the business hours for the post office on Saturday this week.
+requests,bench/callers/requests/675.flac,480e55897b4ac03bee9430d8d3ea5cc11ca01dfdfc87271003fdfa8f0bdb5184,unchanged,,,,0,0,256,256,0,What are my appointments for the rest of the today?
+requests,bench/callers/requests/675.flac,480e55897b4ac03bee9430d8d3ea5cc11ca01dfdfc87271003fdfa8f0bdb5184,syntax,,,,0,0,256,256,0,What are my appointments for the rest of the today?
+requests,bench/callers/requests/675.flac,480e55897b4ac03bee9430d8d3ea5cc11ca01dfdfc87271003fdfa8f0bdb5184,syntax_smart,,,,0,0,256,256,0,What are my appointments for the rest of the today?
+requests,bench/callers/requests/696.flac,dc3e7a0c9b228f64dac4340d3c32707f521cec7ace184ae55a08da3875a59f23,unchanged,,,,0,0,274,274,0,What is the theory of plate tectonics?
+requests,bench/callers/requests/696.flac,dc3e7a0c9b228f64dac4340d3c32707f521cec7ace184ae55a08da3875a59f23,syntax,,,,0,0,274,274,0,What is the theory of plate tectonics?
+requests,bench/callers/requests/696.flac,dc3e7a0c9b228f64dac4340d3c32707f521cec7ace184ae55a08da3875a59f23,syntax_smart,,,,0,0,274,274,0,What is the theory of plate tectonics?
+requests,bench/callers/requests/720.flac,1493c73fcb7af15667812bb54af4fbc65071bef48e46c8b768601793f7bcc1f1,unchanged,,,,0,0,278,278,0,How many noble gases are in the periodic table?
+requests,bench/callers/requests/720.flac,1493c73fcb7af15667812bb54af4fbc65071bef48e46c8b768601793f7bcc1f1,syntax,,,,0,0,278,278,0,How many noble gases are in the periodic table?
+requests,bench/callers/requests/720.flac,1493c73fcb7af15667812bb54af4fbc65071bef48e46c8b768601793f7bcc1f1,syntax_smart,,,,0,0,278,278,0,How many noble gases are in the periodic table?
+requests,bench/callers/requests/725.flac,dc5ddb20533d08752c9801a0a12fcaf8dd393f541fcc5522d0aefaecc8136648,unchanged,,,,0,0,514,514,0,Could you explain how to implement sustainable urban development? Uh
+requests,bench/callers/requests/725.flac,dc5ddb20533d08752c9801a0a12fcaf8dd393f541fcc5522d0aefaecc8136648,syntax,,,,0,0,514,514,0,Could you explain how to implement sustainable urban development? Uh
+requests,bench/callers/requests/725.flac,dc5ddb20533d08752c9801a0a12fcaf8dd393f541fcc5522d0aefaecc8136648,syntax_smart,,,,0,0,514,514,0,Could you explain how to implement sustainable urban development? Uh
+requests,bench/callers/requests/758.flac,b48ef45b2a1b3e1b2fbf744fda7318980a2d462dea632931bd7c6668e1689bba,unchanged,,,,0,0,732,732,0,Show me the results.
+requests,bench/callers/requests/758.flac,b48ef45b2a1b3e1b2fbf744fda7318980a2d462dea632931bd7c6668e1689bba,syntax,,,,0,0,732,732,0,Show me the results.
+requests,bench/callers/requests/758.flac,b48ef45b2a1b3e1b2fbf744fda7318980a2d462dea632931bd7c6668e1689bba,syntax_smart,,,,0,0,732,732,0,Show me the results.
+requests,bench/callers/requests/821.flac,bb41b953633544c8f66ae6a392f2e21299bbc79b9594b8420e26964b56327bbe,unchanged,,,,0,0,764,764,0,Show me my playlists.
+requests,bench/callers/requests/821.flac,bb41b953633544c8f66ae6a392f2e21299bbc79b9594b8420e26964b56327bbe,syntax,,,,0,0,764,764,0,Show me my playlists.
+requests,bench/callers/requests/821.flac,bb41b953633544c8f66ae6a392f2e21299bbc79b9594b8420e26964b56327bbe,syntax_smart,,,,0,0,764,764,0,Show me my playlists.
+requests,bench/callers/requests/859.flac,0b0718975ef6aa176650880c3ddf7a2fcd451f432bc2f3da86b90f97f7d486d5,unchanged,,,,0,0,280,280,0,What are the details of my flight on the tenth?
+requests,bench/callers/requests/859.flac,0b0718975ef6aa176650880c3ddf7a2fcd451f432bc2f3da86b90f97f7d486d5,syntax,,,,0,0,280,280,0,What are the details of my flight on the tenth?
+requests,bench/callers/requests/859.flac,0b0718975ef6aa176650880c3ddf7a2fcd451f432bc2f3da86b90f97f7d486d5,syntax_smart,,,,0,0,280,280,0,What are the details of my flight on the tenth?
+requests,bench/callers/requests/964.flac,b6850041f69636bc020f65adac77c221342146bd065e4d28f7fd4472155eef03,unchanged,,,,0,1,268,1196,0,Please add laundry detergent to my shopping list. | 
+requests,bench/callers/requests/964.flac,b6850041f69636bc020f65adac77c221342146bd065e4d28f7fd4472155eef03,syntax,,,,0,1,268,1196,0,Please add laundry detergent to my shopping list. | 
+requests,bench/callers/requests/964.flac,b6850041f69636bc020f65adac77c221342146bd065e4d28f7fd4472155eef03,syntax_smart,,,,0,1,268,1196,0,Please add laundry detergent to my shopping list. | 
+ch1_clean,runs/inputs/challenge-1/clean/01.flac,774f2c4e08cdc36e09c0e435793e4407ccc070beab5f0f5b2b6bccf23f7dee84,unchanged,,,,0,0,261,261,0,I have two adults and one child. How much is Museum Aida Mishun?
+ch1_clean,runs/inputs/challenge-1/clean/01.flac,774f2c4e08cdc36e09c0e435793e4407ccc070beab5f0f5b2b6bccf23f7dee84,syntax,,,,0,0,261,261,0,I have two adults and one child. How much is Museum Aida Mishun?
+ch1_clean,runs/inputs/challenge-1/clean/01.flac,774f2c4e08cdc36e09c0e435793e4407ccc070beab5f0f5b2b6bccf23f7dee84,syntax_smart,,,,0,0,261,261,0,I have two adults and one child. How much is Museum Aida Mishun?
+ch1_clean,runs/inputs/challenge-1/clean/02.flac,f04f4a1f77b3f95f5382ab0f1dc07af8129d92e126390aa0e31d8c2e03e4ec35,unchanged,,,,0,0,256,256,0,My tour is on Tuesday. What time do I go?
+ch1_clean,runs/inputs/challenge-1/clean/02.flac,f04f4a1f77b3f95f5382ab0f1dc07af8129d92e126390aa0e31d8c2e03e4ec35,syntax,,,,0,0,256,256,0,My tour is on Tuesday. What time do I go?
+ch1_clean,runs/inputs/challenge-1/clean/02.flac,f04f4a1f77b3f95f5382ab0f1dc07af8129d92e126390aa0e31d8c2e03e4ec35,syntax_smart,,,,0,0,256,256,0,My tour is on Tuesday. What time do I go?
+ch1_clean,runs/inputs/challenge-1/clean/03.flac,b8a0b940f85ce5ae768654b41526fe8e8f283171c71abbb867d50710da57fad5,unchanged,,,,0,0,268,268,0,"Sorry, I meant Thursday What time is that one?"
+ch1_clean,runs/inputs/challenge-1/clean/03.flac,b8a0b940f85ce5ae768654b41526fe8e8f283171c71abbb867d50710da57fad5,syntax,,,,0,0,268,268,0,"Sorry, I meant Thursday What time is that one?"
+ch1_clean,runs/inputs/challenge-1/clean/03.flac,b8a0b940f85ce5ae768654b41526fe8e8f283171c71abbb867d50710da57fad5,syntax_smart,,,,0,0,268,268,0,"Sorry, I meant Thursday What time is that one?"
+ch1_clean,runs/inputs/challenge-1/clean/04.flac,3cd45d516c4a6286440da2e3a26af543c07ad1438166bd083b574b091bfaa0e0,unchanged,,,,0,0,251,251,0,Which day did I settle on?
+ch1_clean,runs/inputs/challenge-1/clean/04.flac,3cd45d516c4a6286440da2e3a26af543c07ad1438166bd083b574b091bfaa0e0,syntax,,,,0,0,251,251,0,Which day did I settle on?
+ch1_clean,runs/inputs/challenge-1/clean/04.flac,3cd45d516c4a6286440da2e3a26af543c07ad1438166bd083b574b091bfaa0e0,syntax_smart,,,,0,0,251,251,0,Which day did I settle on?
+ch1_clean,runs/inputs/challenge-1/clean/05.flac,09a6ff471812940cef4808cbd4113fd60f01aab3e1fb1f36554af3af51a4fdd1,unchanged,,,,0,0,266,266,0,I don't want the two up. Is a book in necessary to walk in the gardens?
+ch1_clean,runs/inputs/challenge-1/clean/05.flac,09a6ff471812940cef4808cbd4113fd60f01aab3e1fb1f36554af3af51a4fdd1,syntax,,,,0,0,266,266,0,I don't want the two up. Is a book in necessary to walk in the gardens?
+ch1_clean,runs/inputs/challenge-1/clean/05.flac,09a6ff471812940cef4808cbd4113fd60f01aab3e1fb1f36554af3af51a4fdd1,syntax_smart,,,,0,0,266,266,0,I don't want the two up. Is a book in necessary to walk in the gardens?
+ch1_clean,runs/inputs/challenge-1/clean/06.flac,26b25c6839b394c7b6063366f66817604a1fa0a83f4e37983493fc0f65144bc6,unchanged,,,,1,1,-1694,738,0,Can I bring a pet on a tour? | I mean a service dog.
+ch1_clean,runs/inputs/challenge-1/clean/06.flac,26b25c6839b394c7b6063366f66817604a1fa0a83f4e37983493fc0f65144bc6,syntax,,,,1,1,-1694,738,0,Can I bring a pet on a tour? | I mean a service dog.
+ch1_clean,runs/inputs/challenge-1/clean/06.flac,26b25c6839b394c7b6063366f66817604a1fa0a83f4e37983493fc0f65144bc6,syntax_smart,,,,1,1,-1694,738,0,Can I bring a pet on a tour? | I mean a service dog.
+ch1_clean,runs/inputs/challenge-1/clean/07.flac,a42f63c4c675e5425ea3a94ab0567c8d7d6daf883e973a4f630e9ee96a6ce103,unchanged,,,,0,0,743,743,0,"My locker code is zero four seven No, zero four nine, read the new code back one digit at a time."
+ch1_clean,runs/inputs/challenge-1/clean/07.flac,a42f63c4c675e5425ea3a94ab0567c8d7d6daf883e973a4f630e9ee96a6ce103,syntax,,,,0,0,743,743,0,"My locker code is zero four seven No, zero four nine, read the new code back one digit at a time."
+ch1_clean,runs/inputs/challenge-1/clean/07.flac,a42f63c4c675e5425ea3a94ab0567c8d7d6daf883e973a4f630e9ee96a6ce103,syntax_smart,,,,0,0,743,743,0,"My locker code is zero four seven No, zero four nine, read the new code back one digit at a time."
+ch1_clean,runs/inputs/challenge-1/clean/08.flac,72e82c556dbd01427c7bf7d021cc5a7fb7d3ba1d69f2924c521a34536b19c3d3,unchanged,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch1_clean,runs/inputs/challenge-1/clean/08.flac,72e82c556dbd01427c7bf7d021cc5a7fb7d3ba1d69f2924c521a34536b19c3d3,syntax,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch1_clean,runs/inputs/challenge-1/clean/08.flac,72e82c556dbd01427c7bf7d021cc5a7fb7d3ba1d69f2924c521a34536b19c3d3,syntax_smart,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch1_clean,runs/inputs/challenge-1/clean/09.flac,5695d126b74383fae28d5068602f642c98f16d6076f4cfa9f0629096c5dbd334,unchanged,,,,0,0,251,251,0,What time does the museum close today?
+ch1_clean,runs/inputs/challenge-1/clean/09.flac,5695d126b74383fae28d5068602f642c98f16d6076f4cfa9f0629096c5dbd334,syntax,,,,0,0,251,251,0,What time does the museum close today?
+ch1_clean,runs/inputs/challenge-1/clean/09.flac,5695d126b74383fae28d5068602f642c98f16d6076f4cfa9f0629096c5dbd334,syntax_smart,,,,0,0,251,251,0,What time does the museum close today?
+ch1_clean,runs/inputs/challenge-1/clean/10.flac,31eea4ab8707cf30baf38fd787625dd1e959a0faf60e8758b9d53569caa23779,unchanged,,,,0,0,265,265,0,How many minutes are in two and a half hours?
+ch1_clean,runs/inputs/challenge-1/clean/10.flac,31eea4ab8707cf30baf38fd787625dd1e959a0faf60e8758b9d53569caa23779,syntax,,,,0,0,265,265,0,How many minutes are in two and a half hours?
+ch1_clean,runs/inputs/challenge-1/clean/10.flac,31eea4ab8707cf30baf38fd787625dd1e959a0faf60e8758b9d53569caa23779,syntax_smart,,,,0,0,265,265,0,How many minutes are in two and a half hours?
+ch1_noise,runs/inputs/challenge-1/noise/01.flac,ed200b705cfd8b72a3bed8823eea9515961718552fac7e413989ec3f13e00c07,unchanged,,,,0,0,389,389,0,I have two adults and one child. How much is museum Aida Mission?
+ch1_noise,runs/inputs/challenge-1/noise/01.flac,ed200b705cfd8b72a3bed8823eea9515961718552fac7e413989ec3f13e00c07,syntax,,,,0,0,389,389,0,I have two adults and one child. How much is museum Aida Mission?
+ch1_noise,runs/inputs/challenge-1/noise/01.flac,ed200b705cfd8b72a3bed8823eea9515961718552fac7e413989ec3f13e00c07,syntax_smart,,,,0,0,389,389,0,I have two adults and one child. How much is museum Aida Mission?
+ch1_noise,runs/inputs/challenge-1/noise/02.flac,fc3d76dc67897d28337b99150cbd565d1d76b068e6f246915212bb025a548e3a,unchanged,,,,0,0,384,384,0,My tour is on Tuesday. What time do I go?
+ch1_noise,runs/inputs/challenge-1/noise/02.flac,fc3d76dc67897d28337b99150cbd565d1d76b068e6f246915212bb025a548e3a,syntax,,,,0,0,384,384,0,My tour is on Tuesday. What time do I go?
+ch1_noise,runs/inputs/challenge-1/noise/02.flac,fc3d76dc67897d28337b99150cbd565d1d76b068e6f246915212bb025a548e3a,syntax_smart,,,,0,0,384,384,0,My tour is on Tuesday. What time do I go?
+ch1_noise,runs/inputs/challenge-1/noise/03.flac,503695532e93119094a4a6481f308a7ca0b4bc5cfaa997bf9c7aee59aa442cbe,unchanged,,,,0,0,396,396,0,"Sorry, I meant Thursday What time is that one?"
+ch1_noise,runs/inputs/challenge-1/noise/03.flac,503695532e93119094a4a6481f308a7ca0b4bc5cfaa997bf9c7aee59aa442cbe,syntax,,,,0,0,396,396,0,"Sorry, I meant Thursday What time is that one?"
+ch1_noise,runs/inputs/challenge-1/noise/03.flac,503695532e93119094a4a6481f308a7ca0b4bc5cfaa997bf9c7aee59aa442cbe,syntax_smart,,,,0,0,396,396,0,"Sorry, I meant Thursday What time is that one?"
+ch1_noise,runs/inputs/challenge-1/noise/04.flac,b21a8dfc7c3e23f5a647244a302bd6872636b421ce0074e0d586214f100855b5,unchanged,,,,0,0,379,379,0,Which day did I settle on?
+ch1_noise,runs/inputs/challenge-1/noise/04.flac,b21a8dfc7c3e23f5a647244a302bd6872636b421ce0074e0d586214f100855b5,syntax,,,,0,0,379,379,0,Which day did I settle on?
+ch1_noise,runs/inputs/challenge-1/noise/04.flac,b21a8dfc7c3e23f5a647244a302bd6872636b421ce0074e0d586214f100855b5,syntax_smart,,,,0,0,379,379,0,Which day did I settle on?
+ch1_noise,runs/inputs/challenge-1/noise/05.flac,b0938907b6fee53ed94a4ce9828977610e03887076368bebf42a39715255cbff,unchanged,,,,0,0,394,394,0,I don't want the toup. Is a book and necessary to walk in the gardens?
+ch1_noise,runs/inputs/challenge-1/noise/05.flac,b0938907b6fee53ed94a4ce9828977610e03887076368bebf42a39715255cbff,syntax,,,,0,0,394,394,0,I don't want the toup. Is a book and necessary to walk in the gardens?
+ch1_noise,runs/inputs/challenge-1/noise/05.flac,b0938907b6fee53ed94a4ce9828977610e03887076368bebf42a39715255cbff,syntax_smart,,,,0,0,394,394,0,I don't want the toup. Is a book and necessary to walk in the gardens?
+ch1_noise,runs/inputs/challenge-1/noise/06.flac,f4b9807428e50e23903fd6533ab76c72cec0327135be2fe789972e5111dd1b03,unchanged,,,,1,1,-1470,866,0,Can I bring a pet on a tula? | I mean a service dog.
+ch1_noise,runs/inputs/challenge-1/noise/06.flac,f4b9807428e50e23903fd6533ab76c72cec0327135be2fe789972e5111dd1b03,syntax,,,,1,1,-1470,866,0,Can I bring a pet on a tula? | I mean a service dog.
+ch1_noise,runs/inputs/challenge-1/noise/06.flac,f4b9807428e50e23903fd6533ab76c72cec0327135be2fe789972e5111dd1b03,syntax_smart,,,,1,1,-1470,866,0,Can I bring a pet on a tula? | I mean a service dog.
+ch1_noise,runs/inputs/challenge-1/noise/07.flac,f87301c56a87c4a908a2575a112ecb1d10e4f5393261f63e34243343fed8c44b,unchanged,,,,0,0,871,871,0,"My locker code is zero four seven No, zero four nine read the new code back one digit at a time."
+ch1_noise,runs/inputs/challenge-1/noise/07.flac,f87301c56a87c4a908a2575a112ecb1d10e4f5393261f63e34243343fed8c44b,syntax,,,,0,0,871,871,0,"My locker code is zero four seven No, zero four nine read the new code back one digit at a time."
+ch1_noise,runs/inputs/challenge-1/noise/07.flac,f87301c56a87c4a908a2575a112ecb1d10e4f5393261f63e34243343fed8c44b,syntax_smart,,,,0,0,871,871,0,"My locker code is zero four seven No, zero four nine read the new code back one digit at a time."
+ch1_noise,runs/inputs/challenge-1/noise/08.flac,9a2d2ba4284efb840df0fd70f77e76d714be87c9e03e63260418dc4b5fe86b4c,unchanged,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch1_noise,runs/inputs/challenge-1/noise/08.flac,9a2d2ba4284efb840df0fd70f77e76d714be87c9e03e63260418dc4b5fe86b4c,syntax,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch1_noise,runs/inputs/challenge-1/noise/08.flac,9a2d2ba4284efb840df0fd70f77e76d714be87c9e03e63260418dc4b5fe86b4c,syntax_smart,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch1_noise,runs/inputs/challenge-1/noise/09.flac,e7f78b9fd69b16456625fb67288fac2868a5836ceb71bba857fbc1061d703215,unchanged,,,,0,0,379,379,0,What time does the museum close today?
+ch1_noise,runs/inputs/challenge-1/noise/09.flac,e7f78b9fd69b16456625fb67288fac2868a5836ceb71bba857fbc1061d703215,syntax,,,,0,0,379,379,0,What time does the museum close today?
+ch1_noise,runs/inputs/challenge-1/noise/09.flac,e7f78b9fd69b16456625fb67288fac2868a5836ceb71bba857fbc1061d703215,syntax_smart,,,,0,0,379,379,0,What time does the museum close today?
+ch1_noise,runs/inputs/challenge-1/noise/10.flac,d02b8d88bfa7b9949c2d86ea0901cc1bca5f7b73153f5b8dedd81a770c390e21,unchanged,,,,0,0,393,393,0,How many minutes are in two and a half hours?
+ch1_noise,runs/inputs/challenge-1/noise/10.flac,d02b8d88bfa7b9949c2d86ea0901cc1bca5f7b73153f5b8dedd81a770c390e21,syntax,,,,0,0,393,393,0,How many minutes are in two and a half hours?
+ch1_noise,runs/inputs/challenge-1/noise/10.flac,d02b8d88bfa7b9949c2d86ea0901cc1bca5f7b73153f5b8dedd81a770c390e21,syntax_smart,,,,0,0,393,393,0,How many minutes are in two and a half hours?
+ch2_clean,runs/inputs/challenge-2/clean/01.flac,2681537cb1b85bf77b539b04ba2557f35dae84eb7f4797ee675c487697ee832a,unchanged,,,,0,0,257,257,0,I have two adults and one child. How much is museum admission?
+ch2_clean,runs/inputs/challenge-2/clean/01.flac,2681537cb1b85bf77b539b04ba2557f35dae84eb7f4797ee675c487697ee832a,syntax,,,,0,0,257,257,0,I have two adults and one child. How much is museum admission?
+ch2_clean,runs/inputs/challenge-2/clean/01.flac,2681537cb1b85bf77b539b04ba2557f35dae84eb7f4797ee675c487697ee832a,syntax_smart,,,,0,0,257,257,0,I have two adults and one child. How much is museum admission?
+ch2_clean,runs/inputs/challenge-2/clean/02.flac,422dca9d6e6c7f8dd0673f634ee4c23d4fcbc85bf23e5f5330630a1635c65e3a,unchanged,,,,0,0,247,247,0,My tour is on Tuesday. What time do I go?
+ch2_clean,runs/inputs/challenge-2/clean/02.flac,422dca9d6e6c7f8dd0673f634ee4c23d4fcbc85bf23e5f5330630a1635c65e3a,syntax,,,,0,0,247,247,0,My tour is on Tuesday. What time do I go?
+ch2_clean,runs/inputs/challenge-2/clean/02.flac,422dca9d6e6c7f8dd0673f634ee4c23d4fcbc85bf23e5f5330630a1635c65e3a,syntax_smart,,,,0,0,247,247,0,My tour is on Tuesday. What time do I go?
+ch2_clean,runs/inputs/challenge-2/clean/03.flac,64d6c5bed19facb3bee082c3a99a129bc1e74ff48374897d23cf2fac5686cfa4,unchanged,,,,0,0,256,256,0,"Sorry, I meant Thursday What time is that one?"
+ch2_clean,runs/inputs/challenge-2/clean/03.flac,64d6c5bed19facb3bee082c3a99a129bc1e74ff48374897d23cf2fac5686cfa4,syntax,,,,0,0,256,256,0,"Sorry, I meant Thursday What time is that one?"
+ch2_clean,runs/inputs/challenge-2/clean/03.flac,64d6c5bed19facb3bee082c3a99a129bc1e74ff48374897d23cf2fac5686cfa4,syntax_smart,,,,0,0,256,256,0,"Sorry, I meant Thursday What time is that one?"
+ch2_clean,runs/inputs/challenge-2/clean/04.flac,8d2645397aaff507228aa25da020675b55efb405a3ca6b86de2bc542353e8991,unchanged,,,,0,0,263,263,0,Which day did I settle on?
+ch2_clean,runs/inputs/challenge-2/clean/04.flac,8d2645397aaff507228aa25da020675b55efb405a3ca6b86de2bc542353e8991,syntax,,,,0,0,263,263,0,Which day did I settle on?
+ch2_clean,runs/inputs/challenge-2/clean/04.flac,8d2645397aaff507228aa25da020675b55efb405a3ca6b86de2bc542353e8991,syntax_smart,,,,0,0,263,263,0,Which day did I settle on?
+ch2_clean,runs/inputs/challenge-2/clean/05.flac,3cb210f24729945035fde92aca22a07baf6958291da2dd342f060d6532793683,unchanged,,,,0,0,270,270,0,"I don't want the tour, is a booking necessary to walk in the gardens?"
+ch2_clean,runs/inputs/challenge-2/clean/05.flac,3cb210f24729945035fde92aca22a07baf6958291da2dd342f060d6532793683,syntax,,,,0,0,270,270,0,"I don't want the tour, is a booking necessary to walk in the gardens?"
+ch2_clean,runs/inputs/challenge-2/clean/05.flac,3cb210f24729945035fde92aca22a07baf6958291da2dd342f060d6532793683,syntax_smart,,,,0,0,270,270,0,"I don't want the tour, is a booking necessary to walk in the gardens?"
+ch2_clean,runs/inputs/challenge-2/clean/06.flac,682dc20d7f29c016f12e0dd75aab8a2d8f0182be6a7300ac68a2b42e4b2829c7,unchanged,,,,1,1,-1648,720,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_clean,runs/inputs/challenge-2/clean/06.flac,682dc20d7f29c016f12e0dd75aab8a2d8f0182be6a7300ac68a2b42e4b2829c7,syntax,,,,1,1,-1648,720,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_clean,runs/inputs/challenge-2/clean/06.flac,682dc20d7f29c016f12e0dd75aab8a2d8f0182be6a7300ac68a2b42e4b2829c7,syntax_smart,,,,1,1,-1648,720,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_clean,runs/inputs/challenge-2/clean/07.flac,c549eafd22b04bf8a79988395a583ac53b56cd9ffbc2b2f0f2d89f4957ecd029,unchanged,,,,0,0,727,727,0,"My locker code is zero four seven No, zero four nine. Read the new code back one digit at a time."
+ch2_clean,runs/inputs/challenge-2/clean/07.flac,c549eafd22b04bf8a79988395a583ac53b56cd9ffbc2b2f0f2d89f4957ecd029,syntax,,,,0,0,727,727,0,"My locker code is zero four seven No, zero four nine. Read the new code back one digit at a time."
+ch2_clean,runs/inputs/challenge-2/clean/07.flac,c549eafd22b04bf8a79988395a583ac53b56cd9ffbc2b2f0f2d89f4957ecd029,syntax_smart,,,,0,0,727,727,0,"My locker code is zero four seven No, zero four nine. Read the new code back one digit at a time."
+ch2_clean,runs/inputs/challenge-2/clean/08.flac,bbef9ef0a7755992d86f74170d1e949f56907f3b0a3c7bca606b07204a0f7048,unchanged,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch2_clean,runs/inputs/challenge-2/clean/08.flac,bbef9ef0a7755992d86f74170d1e949f56907f3b0a3c7bca606b07204a0f7048,syntax,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch2_clean,runs/inputs/challenge-2/clean/08.flac,bbef9ef0a7755992d86f74170d1e949f56907f3b0a3c7bca606b07204a0f7048,syntax_smart,,,,0,0,251,251,0,Could you cancel a booking for me right now?
+ch2_clean,runs/inputs/challenge-2/clean/09.flac,fc43cc526bff9a7ea8ae24071e587156931ff338a44cf040bdbd1fb25826116f,unchanged,,,,0,0,262,262,0,What time does the museum close today?
+ch2_clean,runs/inputs/challenge-2/clean/09.flac,fc43cc526bff9a7ea8ae24071e587156931ff338a44cf040bdbd1fb25826116f,syntax,,,,0,0,262,262,0,What time does the museum close today?
+ch2_clean,runs/inputs/challenge-2/clean/09.flac,fc43cc526bff9a7ea8ae24071e587156931ff338a44cf040bdbd1fb25826116f,syntax_smart,,,,0,0,262,262,0,What time does the museum close today?
+ch2_clean,runs/inputs/challenge-2/clean/10.flac,59f5cce38310a3bae3540479c9e4a2065c1a682750efc88413e5c3389b5a83fc,unchanged,,,,0,0,264,264,0,How many minutes are in two and a half hours?
+ch2_clean,runs/inputs/challenge-2/clean/10.flac,59f5cce38310a3bae3540479c9e4a2065c1a682750efc88413e5c3389b5a83fc,syntax,,,,0,0,264,264,0,How many minutes are in two and a half hours?
+ch2_clean,runs/inputs/challenge-2/clean/10.flac,59f5cce38310a3bae3540479c9e4a2065c1a682750efc88413e5c3389b5a83fc,syntax_smart,,,,0,0,264,264,0,How many minutes are in two and a half hours?
+ch2_noise,runs/inputs/challenge-2/noise/01.flac,6577bf9639041995c7a8d69e26260185083045b871cdefb782edf956ee527746,unchanged,,,,0,0,385,385,0,I have two adults and one child How much is museum admission?
+ch2_noise,runs/inputs/challenge-2/noise/01.flac,6577bf9639041995c7a8d69e26260185083045b871cdefb782edf956ee527746,syntax,,,,0,0,385,385,0,I have two adults and one child How much is museum admission?
+ch2_noise,runs/inputs/challenge-2/noise/01.flac,6577bf9639041995c7a8d69e26260185083045b871cdefb782edf956ee527746,syntax_smart,,,,0,0,385,385,0,I have two adults and one child How much is museum admission?
+ch2_noise,runs/inputs/challenge-2/noise/02.flac,b56f01282081da1875c286208b57302639c132784340155e4805621c6473d3a7,unchanged,,,,0,0,375,375,0,My tour is on Tuesday. What time do I go?
+ch2_noise,runs/inputs/challenge-2/noise/02.flac,b56f01282081da1875c286208b57302639c132784340155e4805621c6473d3a7,syntax,,,,0,0,375,375,0,My tour is on Tuesday. What time do I go?
+ch2_noise,runs/inputs/challenge-2/noise/02.flac,b56f01282081da1875c286208b57302639c132784340155e4805621c6473d3a7,syntax_smart,,,,0,0,375,375,0,My tour is on Tuesday. What time do I go?
+ch2_noise,runs/inputs/challenge-2/noise/03.flac,50583788106dcdf89f7417f61e276928562d72d5514fd86c667766d0242e24e9,unchanged,,,,0,0,384,384,0,"Sorry, I meant Thursday What time is that one?"
+ch2_noise,runs/inputs/challenge-2/noise/03.flac,50583788106dcdf89f7417f61e276928562d72d5514fd86c667766d0242e24e9,syntax,,,,0,0,384,384,0,"Sorry, I meant Thursday What time is that one?"
+ch2_noise,runs/inputs/challenge-2/noise/03.flac,50583788106dcdf89f7417f61e276928562d72d5514fd86c667766d0242e24e9,syntax_smart,,,,0,0,384,384,0,"Sorry, I meant Thursday What time is that one?"
+ch2_noise,runs/inputs/challenge-2/noise/04.flac,ec60ea28a1b85f596b4fa46a64a20e7eb2998b8672f505d5d63ce09295759145,unchanged,,,,0,0,295,295,0,Which day did I settle on?
+ch2_noise,runs/inputs/challenge-2/noise/04.flac,ec60ea28a1b85f596b4fa46a64a20e7eb2998b8672f505d5d63ce09295759145,syntax,,,,0,0,295,295,0,Which day did I settle on?
+ch2_noise,runs/inputs/challenge-2/noise/04.flac,ec60ea28a1b85f596b4fa46a64a20e7eb2998b8672f505d5d63ce09295759145,syntax_smart,,,,0,0,295,295,0,Which day did I settle on?
+ch2_noise,runs/inputs/challenge-2/noise/05.flac,1dced1eb3ded400b83b6a313c30e94cbbfa7e20aaf6f6edc18c60594f49f9653,unchanged,,,,0,0,846,846,0,"I don't want the tour, is a booking necessary to walk in the guns."
+ch2_noise,runs/inputs/challenge-2/noise/05.flac,1dced1eb3ded400b83b6a313c30e94cbbfa7e20aaf6f6edc18c60594f49f9653,syntax,,,,0,0,846,846,0,"I don't want the tour, is a booking necessary to walk in the guns."
+ch2_noise,runs/inputs/challenge-2/noise/05.flac,1dced1eb3ded400b83b6a313c30e94cbbfa7e20aaf6f6edc18c60594f49f9653,syntax_smart,,,,0,0,846,846,0,"I don't want the tour, is a booking necessary to walk in the guns."
+ch2_noise,runs/inputs/challenge-2/noise/06.flac,b4c5663256928a6bfa3f231d2f8b803ef199e8fa427182ce3ea3baff28eaf4dc,unchanged,,,,1,1,-1424,848,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_noise,runs/inputs/challenge-2/noise/06.flac,b4c5663256928a6bfa3f231d2f8b803ef199e8fa427182ce3ea3baff28eaf4dc,syntax,,,,1,1,-1424,848,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_noise,runs/inputs/challenge-2/noise/06.flac,b4c5663256928a6bfa3f231d2f8b803ef199e8fa427182ce3ea3baff28eaf4dc,syntax_smart,,,,1,1,-1424,848,0,Can I bring a pet on a tour? | I mean a service dog.
+ch2_noise,runs/inputs/challenge-2/noise/07.flac,1dee56c0657e5c429d04af06ac88654821e84754a8a0afee4d8b816d1fb80189,unchanged,,,,0,0,855,855,0,"My locker code is zero forty seven No, zero four nine. Read the new code back one digit at a time."
+ch2_noise,runs/inputs/challenge-2/noise/07.flac,1dee56c0657e5c429d04af06ac88654821e84754a8a0afee4d8b816d1fb80189,syntax,,,,0,0,855,855,0,"My locker code is zero forty seven No, zero four nine. Read the new code back one digit at a time."
+ch2_noise,runs/inputs/challenge-2/noise/07.flac,1dee56c0657e5c429d04af06ac88654821e84754a8a0afee4d8b816d1fb80189,syntax_smart,,,,0,0,855,855,0,"My locker code is zero forty seven No, zero four nine. Read the new code back one digit at a time."
+ch2_noise,runs/inputs/challenge-2/noise/08.flac,b8d4cd27c9e2642cd5f599ebb58cc96f054e3fbc2e52761af3a21abfb28f2c80,unchanged,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch2_noise,runs/inputs/challenge-2/noise/08.flac,b8d4cd27c9e2642cd5f599ebb58cc96f054e3fbc2e52761af3a21abfb28f2c80,syntax,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch2_noise,runs/inputs/challenge-2/noise/08.flac,b8d4cd27c9e2642cd5f599ebb58cc96f054e3fbc2e52761af3a21abfb28f2c80,syntax_smart,,,,0,0,379,379,0,Could you cancel a booking for me right now?
+ch2_noise,runs/inputs/challenge-2/noise/09.flac,52a233a01e024571f212ce5b9070e4e8e04a53850ad13ffee633db18470fcc0f,unchanged,,,,0,0,390,390,0,What time does the museum close today?
+ch2_noise,runs/inputs/challenge-2/noise/09.flac,52a233a01e024571f212ce5b9070e4e8e04a53850ad13ffee633db18470fcc0f,syntax,,,,0,0,390,390,0,What time does the museum close today?
+ch2_noise,runs/inputs/challenge-2/noise/09.flac,52a233a01e024571f212ce5b9070e4e8e04a53850ad13ffee633db18470fcc0f,syntax_smart,,,,0,0,390,390,0,What time does the museum close today?
+ch2_noise,runs/inputs/challenge-2/noise/10.flac,2bf3788bb1bd0f97d965214b4f46fce870b89ef6b8bac9a45b5516ea4b9958d2,unchanged,,,,0,0,392,392,0,How many minutes are in two and a half hours?
+ch2_noise,runs/inputs/challenge-2/noise/10.flac,2bf3788bb1bd0f97d965214b4f46fce870b89ef6b8bac9a45b5516ea4b9958d2,syntax,,,,0,0,392,392,0,How many minutes are in two and a half hours?
+ch2_noise,runs/inputs/challenge-2/noise/10.flac,2bf3788bb1bd0f97d965214b4f46fce870b89ef6b8bac9a45b5516ea4b9958d2,syntax_smart,,,,0,0,392,392,0,How many minutes are in two and a half hours?
+names,runs/inputs/name-pairs-01/01.flac,21d8f2b37c4495cbbf72b5fdc4d9949dae62273bf1207d1b7819b9ad0b35fdf0,unchanged,,,,0,0,249,249,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/01.flac,21d8f2b37c4495cbbf72b5fdc4d9949dae62273bf1207d1b7819b9ad0b35fdf0,syntax,,,,0,0,249,249,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/01.flac,21d8f2b37c4495cbbf72b5fdc4d9949dae62273bf1207d1b7819b9ad0b35fdf0,syntax_smart,,,,0,0,249,249,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/02.flac,87abdbae7d5b212a257715b40983cf86708b74e8dac50984dd5bd67669fa8046,unchanged,,,,0,0,264,264,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/02.flac,87abdbae7d5b212a257715b40983cf86708b74e8dac50984dd5bd67669fa8046,syntax,,,,0,0,264,264,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/02.flac,87abdbae7d5b212a257715b40983cf86708b74e8dac50984dd5bd67669fa8046,syntax_smart,,,,0,0,264,264,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/03.flac,f587141c5bf4d29518ed9feb2cd3c04d1fcd177ef013363d22e621bee0b0cd34,unchanged,,,,0,0,271,271,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/03.flac,f587141c5bf4d29518ed9feb2cd3c04d1fcd177ef013363d22e621bee0b0cd34,syntax,,,,0,0,271,271,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/03.flac,f587141c5bf4d29518ed9feb2cd3c04d1fcd177ef013363d22e621bee0b0cd34,syntax_smart,,,,0,0,271,271,0,Which floor is the gray salon on?
+names,runs/inputs/name-pairs-01/04.flac,33cc26c0ddb6ff0f650240f3098b3965e425fa3e7bc82270af11280da878d6a6,unchanged,,,,0,0,260,260,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/04.flac,33cc26c0ddb6ff0f650240f3098b3965e425fa3e7bc82270af11280da878d6a6,syntax,,,,0,0,260,260,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/04.flac,33cc26c0ddb6ff0f650240f3098b3965e425fa3e7bc82270af11280da878d6a6,syntax_smart,,,,0,0,260,260,0,When does Clark teach?
+names,runs/inputs/name-pairs-01/05.flac,2755b64fdfd1763cfa2aab8432425541837e5058b0f47aa1883bc052c2d75f8d,unchanged,,,,0,0,250,250,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/05.flac,2755b64fdfd1763cfa2aab8432425541837e5058b0f47aa1883bc052c2d75f8d,syntax,,,,0,0,250,250,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/05.flac,2755b64fdfd1763cfa2aab8432425541837e5058b0f47aa1883bc052c2d75f8d,syntax_smart,,,,0,0,250,250,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/06.flac,14f5a7a8ec3e5d5630ca3c17fbfd37c17732f632a3b0015be78325c3ec1ffc9b,unchanged,,,,0,0,265,265,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/06.flac,14f5a7a8ec3e5d5630ca3c17fbfd37c17732f632a3b0015be78325c3ec1ffc9b,syntax,,,,0,0,265,265,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/06.flac,14f5a7a8ec3e5d5630ca3c17fbfd37c17732f632a3b0015be78325c3ec1ffc9b,syntax_smart,,,,0,0,265,265,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/07.flac,bc1b4b7b5c89a9c04648b44e7ac6b8553915aa18c29f69d7391deb18241def4e,unchanged,,,,0,0,257,257,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/07.flac,bc1b4b7b5c89a9c04648b44e7ac6b8553915aa18c29f69d7391deb18241def4e,syntax,,,,0,0,257,257,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/07.flac,bc1b4b7b5c89a9c04648b44e7ac6b8553915aa18c29f69d7391deb18241def4e,syntax_smart,,,,0,0,257,257,0,Where can I practice the piano? In the readroom?
+names,runs/inputs/name-pairs-01/08.flac,885754b2cc53f40dbebb6963fba05b8864cf39eb5c4b88ed92c47cc4584635a0,unchanged,,,,1,1,-2317,723,0,"When is the Granite Workshop? | Sorry, I meant the graphite one."
+names,runs/inputs/name-pairs-01/08.flac,885754b2cc53f40dbebb6963fba05b8864cf39eb5c4b88ed92c47cc4584635a0,syntax,,,,1,1,-2317,723,0,"When is the Granite Workshop? | Sorry, I meant the graphite one."
+names,runs/inputs/name-pairs-01/08.flac,885754b2cc53f40dbebb6963fba05b8864cf39eb5c4b88ed92c47cc4584635a0,syntax_smart,,,,1,1,-2317,723,0,"When is the Granite Workshop? | Sorry, I meant the graphite one."
+names,runs/inputs/name-pairs-01/09.flac,fb7430c77d4af37d8e40229bf43c3ebb22b92a85b2b8cb15e82d360086fa9e2f,unchanged,,,,0,0,275,275,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/09.flac,fb7430c77d4af37d8e40229bf43c3ebb22b92a85b2b8cb15e82d360086fa9e2f,syntax,,,,0,0,275,275,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/09.flac,fb7430c77d4af37d8e40229bf43c3ebb22b92a85b2b8cb15e82d360086fa9e2f,syntax_smart,,,,0,0,275,275,0,At which gate will I find Gail?
+names,runs/inputs/name-pairs-01/10.flac,bcfffd9b383e90c581d32f44c1dee0aa0fc1640a5d3b4a396eafd5eafd775d07,unchanged,,,,0,0,255,255,0,Who can help me with textiles this morning?
+names,runs/inputs/name-pairs-01/10.flac,bcfffd9b383e90c581d32f44c1dee0aa0fc1640a5d3b4a396eafd5eafd775d07,syntax,,,,0,0,255,255,0,Who can help me with textiles this morning?
+names,runs/inputs/name-pairs-01/10.flac,bcfffd9b383e90c581d32f44c1dee0aa0fc1640a5d3b4a396eafd5eafd775d07,syntax_smart,,,,0,0,255,255,0,Who can help me with textiles this morning?
+names,runs/inputs/name-pairs-01/11.flac,664f8b1fa1287f8758dbbacf675a29c43b61b644ad723d2f82159a3f2f37fdcb,unchanged,,,,0,0,266,266,0,Who can help me with tech style this morning?
+names,runs/inputs/name-pairs-01/11.flac,664f8b1fa1287f8758dbbacf675a29c43b61b644ad723d2f82159a3f2f37fdcb,syntax,,,,0,0,266,266,0,Who can help me with tech style this morning?
+names,runs/inputs/name-pairs-01/11.flac,664f8b1fa1287f8758dbbacf675a29c43b61b644ad723d2f82159a3f2f37fdcb,syntax_smart,,,,0,0,266,266,0,Who can help me with tech style this morning?
+names,runs/inputs/name-pairs-01/12.flac,3623501f8c67f2c56abbc496cac0f798e46dd8e4ccd69c33cdff581b0fb237af,unchanged,,,,1,1,-2053,731,0,"When is the granite workshop? | Sorry, I meant the graphite one."
+names,runs/inputs/name-pairs-01/12.flac,3623501f8c67f2c56abbc496cac0f798e46dd8e4ccd69c33cdff581b0fb237af,syntax,,,,1,1,-2053,731,0,"When is the granite workshop? | Sorry, I meant the graphite one."
+names,runs/inputs/name-pairs-01/12.flac,3623501f8c67f2c56abbc496cac0f798e46dd8e4ccd69c33cdff581b0fb237af,syntax_smart,,,,1,1,-2053,731,0,"When is the granite workshop? | Sorry, I meant the graphite one."
+pairs,runs/inputs/question-pairs-01/01.flac,dfe94623febb324e199e50c46400d6f563bc644df82d173653b9b87b47099517,unchanged,0,1,Tessa,0,0,588,588,0,Could you show us
+pairs,runs/inputs/question-pairs-01/01.flac,dfe94623febb324e199e50c46400d6f563bc644df82d173653b9b87b47099517,syntax,0,1,Tessa,0,0,588,588,0,Could you show us
+pairs,runs/inputs/question-pairs-01/01.flac,dfe94623febb324e199e50c46400d6f563bc644df82d173653b9b87b47099517,syntax_smart,0,1,Tessa,0,0,588,588,0,Could you show us
+pairs,runs/inputs/question-pairs-01/02.flac,5c30aa0c7f28b84155762c21bd2b173be34dd6b5f2f071d34f1d963c7e033964,unchanged,400,1,Tessa,0,0,267,267,0,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/02.flac,5c30aa0c7f28b84155762c21bd2b173be34dd6b5f2f071d34f1d963c7e033964,syntax,400,1,Tessa,0,0,267,267,0,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/02.flac,5c30aa0c7f28b84155762c21bd2b173be34dd6b5f2f071d34f1d963c7e033964,syntax_smart,400,1,Tessa,0,0,267,267,0,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/03.flac,3b97e355a288a4b07a7b59bd2aa32012e2c452eb91d6c0649e0c683253464c34,unchanged,640,1,Tessa,1,1,-1797,251,0,Could you show us | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/03.flac,3b97e355a288a4b07a7b59bd2aa32012e2c452eb91d6c0649e0c683253464c34,syntax,640,1,Tessa,1,1,-1797,251,0,Could you show us | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/03.flac,3b97e355a288a4b07a7b59bd2aa32012e2c452eb91d6c0649e0c683253464c34,syntax_smart,640,1,Tessa,1,1,-1797,251,0,Could you show us | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/04.flac,7dd13a4b572f3da8263303503a1c610526eb58b21b489c811f0758134494b2bc,unchanged,900,1,Tessa,1,1,-2057,567,0,Could you show us | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/04.flac,7dd13a4b572f3da8263303503a1c610526eb58b21b489c811f0758134494b2bc,syntax,900,1,Tessa,1,1,-2057,567,0,Could you show us | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/04.flac,7dd13a4b572f3da8263303503a1c610526eb58b21b489c811f0758134494b2bc,syntax_smart,900,1,Tessa,1,1,-2057,567,0,Could you show us | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/05.flac,cb39ea3af812426a4192d7f5c666c14b51ea6ee879dd67eb3b0d3fe66240c64a,unchanged,0,2,Tessa,0,0,274,274,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/05.flac,cb39ea3af812426a4192d7f5c666c14b51ea6ee879dd67eb3b0d3fe66240c64a,syntax,0,2,Tessa,0,0,722,722,1,Will you tell them?
+pairs,runs/inputs/question-pairs-01/05.flac,cb39ea3af812426a4192d7f5c666c14b51ea6ee879dd67eb3b0d3fe66240c64a,syntax_smart,0,2,Tessa,0,0,274,274,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/06.flac,ff6136099a44e779d7b7e75828cc0ed4802ae6be35efff7deaaa5e4c3f0f7503,unchanged,400,2,Tessa,1,1,-1677,275,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/06.flac,ff6136099a44e779d7b7e75828cc0ed4802ae6be35efff7deaaa5e4c3f0f7503,syntax,400,2,Tessa,0,0,563,563,1,Will you tell them how long the trip will take
+pairs,runs/inputs/question-pairs-01/06.flac,ff6136099a44e779d7b7e75828cc0ed4802ae6be35efff7deaaa5e4c3f0f7503,syntax_smart,400,2,Tessa,1,1,-1677,275,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/07.flac,3ac08b0700e780934ff3ccdeddd7d76ae637c3d536e6e38ca80a7f337d64cc39,unchanged,640,2,Tessa,1,1,-1917,259,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/07.flac,3ac08b0700e780934ff3ccdeddd7d76ae637c3d536e6e38ca80a7f337d64cc39,syntax,640,2,Tessa,0,0,259,259,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/07.flac,3ac08b0700e780934ff3ccdeddd7d76ae637c3d536e6e38ca80a7f337d64cc39,syntax_smart,640,2,Tessa,1,1,-1917,259,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/08.flac,3f51012183bfb34ad1aad4f1e44540181d11669e3990bc1fa8ecf37f9b384791,unchanged,900,2,Tessa,1,1,-2177,575,0,Will you tell them? | How long the trip will take
+pairs,runs/inputs/question-pairs-01/08.flac,3f51012183bfb34ad1aad4f1e44540181d11669e3990bc1fa8ecf37f9b384791,syntax,900,2,Tessa,1,1,-1729,575,1,Will you tell them? | How long the trip will take
+pairs,runs/inputs/question-pairs-01/08.flac,3f51012183bfb34ad1aad4f1e44540181d11669e3990bc1fa8ecf37f9b384791,syntax_smart,900,2,Tessa,1,1,-2177,575,0,Will you tell them? | How long the trip will take
+pairs,runs/inputs/question-pairs-01/09.flac,9a817492d5f47141dbbf36ceba5b06ce49ddcfbfc19ebe8d93244d76c0bf3139,unchanged,0,3,Tessa,0,0,255,255,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/09.flac,9a817492d5f47141dbbf36ceba5b06ce49ddcfbfc19ebe8d93244d76c0bf3139,syntax,0,3,Tessa,0,0,735,735,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/09.flac,9a817492d5f47141dbbf36ceba5b06ce49ddcfbfc19ebe8d93244d76c0bf3139,syntax_smart,0,3,Tessa,0,0,255,255,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/10.flac,a26747c05e81de513c54d0642b11e4d591bf16acfa281bf454bcecfb0662c9df,unchanged,400,3,Tessa,1,1,-1715,269,0,Can you remind me? | which room I should go to?
+pairs,runs/inputs/question-pairs-01/10.flac,a26747c05e81de513c54d0642b11e4d591bf16acfa281bf454bcecfb0662c9df,syntax,400,3,Tessa,0,0,269,269,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/10.flac,a26747c05e81de513c54d0642b11e4d591bf16acfa281bf454bcecfb0662c9df,syntax_smart,400,3,Tessa,1,1,-1715,269,0,Can you remind me? | which room I should go to?
+pairs,runs/inputs/question-pairs-01/11.flac,b54ad85f7240b17bcaaf3db03754dbd0806378b2ced3cd3f96af3e280962e163,unchanged,640,3,Tessa,1,1,-1955,253,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/11.flac,b54ad85f7240b17bcaaf3db03754dbd0806378b2ced3cd3f96af3e280962e163,syntax,640,3,Tessa,0,0,253,253,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/11.flac,b54ad85f7240b17bcaaf3db03754dbd0806378b2ced3cd3f96af3e280962e163,syntax_smart,640,3,Tessa,1,1,-1955,253,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/12.flac,d9200ae3b71155996d9f6bb6be47eea4db2e2b9466b2c40a83ee395ea8f59ea4,unchanged,900,3,Tessa,1,1,-2215,249,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/12.flac,d9200ae3b71155996d9f6bb6be47eea4db2e2b9466b2c40a83ee395ea8f59ea4,syntax,900,3,Tessa,1,1,-1735,249,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/12.flac,d9200ae3b71155996d9f6bb6be47eea4db2e2b9466b2c40a83ee395ea8f59ea4,syntax_smart,900,3,Tessa,1,1,-2215,249,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/13.flac,568f78c1f5fe164cb21b8451da863a02a96e0dfd49be254938085a5b5d6c77bf,unchanged,0,4,Tessa,0,0,251,251,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/13.flac,568f78c1f5fe164cb21b8451da863a02a96e0dfd49be254938085a5b5d6c77bf,syntax,0,4,Tessa,0,0,731,731,1,Could you read it?
+pairs,runs/inputs/question-pairs-01/13.flac,568f78c1f5fe164cb21b8451da863a02a96e0dfd49be254938085a5b5d6c77bf,syntax_smart,0,4,Tessa,0,0,251,251,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/14.flac,21e093afbee17fc4c064797c77f6a5e491362386f883fa9e7408b01c129c1943,unchanged,400,4,Tessa,1,1,-2054,570,0,Could you read it? | From the second paragraph onward
+pairs,runs/inputs/question-pairs-01/14.flac,21e093afbee17fc4c064797c77f6a5e491362386f883fa9e7408b01c129c1943,syntax,400,4,Tessa,0,0,250,250,1,Could you read it? From the second paragraph onward?
+pairs,runs/inputs/question-pairs-01/14.flac,21e093afbee17fc4c064797c77f6a5e491362386f883fa9e7408b01c129c1943,syntax_smart,400,4,Tessa,1,1,-2054,570,0,Could you read it? | From the second paragraph onward
+pairs,runs/inputs/question-pairs-01/15.flac,c5faf9b5a4e04d5f10969578d8265a2762bb9406d31a7ea98e666bc718471127,unchanged,640,4,Tessa,1,1,-2294,586,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/15.flac,c5faf9b5a4e04d5f10969578d8265a2762bb9406d31a7ea98e666bc718471127,syntax,640,4,Tessa,0,0,586,586,1,"Could you read it? From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/15.flac,c5faf9b5a4e04d5f10969578d8265a2762bb9406d31a7ea98e666bc718471127,syntax_smart,640,4,Tessa,1,1,-2294,586,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/16.flac,9221e9fc1f7dd39fbf7f1ac2b4f0a50190d7298ae9e4f1fe6248aaa097c7c299,unchanged,900,4,Tessa,1,1,-2554,582,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/16.flac,9221e9fc1f7dd39fbf7f1ac2b4f0a50190d7298ae9e4f1fe6248aaa097c7c299,syntax,900,4,Tessa,1,1,-2074,582,1,Could you read it? | From the second paragraph onward
+pairs,runs/inputs/question-pairs-01/16.flac,9221e9fc1f7dd39fbf7f1ac2b4f0a50190d7298ae9e4f1fe6248aaa097c7c299,syntax_smart,900,4,Tessa,1,1,-2554,582,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/17.flac,bfb09108eee4708c337b1d8b630e98607a41336eb5053dde74087212d3cb32e5,unchanged,0,5,Tessa,0,0,265,265,0,Did he ask you?
+pairs,runs/inputs/question-pairs-01/17.flac,bfb09108eee4708c337b1d8b630e98607a41336eb5053dde74087212d3cb32e5,syntax,0,5,Tessa,0,0,745,745,1,Did he ask you?
+pairs,runs/inputs/question-pairs-01/17.flac,bfb09108eee4708c337b1d8b630e98607a41336eb5053dde74087212d3cb32e5,syntax_smart,0,5,Tessa,0,0,265,265,0,Did he ask you?
+pairs,runs/inputs/question-pairs-01/18.flac,4c67b36e4ff0b4f3729780adf0e585c8f5571d351812250bea564198f959824e,unchanged,400,5,Tessa,1,1,-2107,741,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/18.flac,4c67b36e4ff0b4f3729780adf0e585c8f5571d351812250bea564198f959824e,syntax,400,5,Tessa,0,0,261,261,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/18.flac,4c67b36e4ff0b4f3729780adf0e585c8f5571d351812250bea564198f959824e,syntax_smart,400,5,Tessa,1,1,-2107,741,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/19.flac,a157b709ff6be2018c2a28cea4a3123b45776ce9455433ec64e0b97f3439a4e2,unchanged,640,5,Tessa,1,1,-2347,725,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/19.flac,a157b709ff6be2018c2a28cea4a3123b45776ce9455433ec64e0b97f3439a4e2,syntax,640,5,Tessa,0,0,277,277,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/19.flac,a157b709ff6be2018c2a28cea4a3123b45776ce9455433ec64e0b97f3439a4e2,syntax_smart,640,5,Tessa,1,1,-2347,725,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/20.flac,3d9a6bcab7317e22013aa7590899253c336898eb976570cd7e4c693b24665f16,unchanged,900,5,Tessa,1,1,-2607,721,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/20.flac,3d9a6bcab7317e22013aa7590899253c336898eb976570cd7e4c693b24665f16,syntax,900,5,Tessa,1,1,-2127,721,1,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/20.flac,3d9a6bcab7317e22013aa7590899253c336898eb976570cd7e4c693b24665f16,syntax_smart,900,5,Tessa,1,1,-2607,721,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/21.flac,9700a51fc2b8358adea941c2408b3a60e7790683d4b88c830403d9366438fd1c,unchanged,0,6,Tessa,0,0,262,262,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/21.flac,9700a51fc2b8358adea941c2408b3a60e7790683d4b88c830403d9366438fd1c,syntax,0,6,Tessa,0,0,742,742,1,Can you hear me?
+pairs,runs/inputs/question-pairs-01/21.flac,9700a51fc2b8358adea941c2408b3a60e7790683d4b88c830403d9366438fd1c,syntax_smart,0,6,Tessa,0,0,262,262,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/22.flac,1fc8ef179a6091b7533164991c345c673b99e89af3b10532ba953fdba32fa779,unchanged,400,6,Tessa,1,1,-1637,731,0,Can you hear me? | Even with the window open.
+pairs,runs/inputs/question-pairs-01/22.flac,1fc8ef179a6091b7533164991c345c673b99e89af3b10532ba953fdba32fa779,syntax,400,6,Tessa,0,0,251,251,1,Can you hear me? Even with the window open?
+pairs,runs/inputs/question-pairs-01/22.flac,1fc8ef179a6091b7533164991c345c673b99e89af3b10532ba953fdba32fa779,syntax_smart,400,6,Tessa,1,1,-1637,731,0,Can you hear me? | Even with the window open.
+pairs,runs/inputs/question-pairs-01/23.flac,7e40d272f81aead662d81cda402b300270a735e1f8550f4c5c802bef33dc906a,unchanged,640,6,Tessa,1,1,-1877,267,0,Can you hear me? | Even was the window open.
+pairs,runs/inputs/question-pairs-01/23.flac,7e40d272f81aead662d81cda402b300270a735e1f8550f4c5c802bef33dc906a,syntax,640,6,Tessa,0,0,747,747,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/23.flac,7e40d272f81aead662d81cda402b300270a735e1f8550f4c5c802bef33dc906a,syntax_smart,640,6,Tessa,1,1,-1877,267,0,Can you hear me? | Even was the window open.
+pairs,runs/inputs/question-pairs-01/24.flac,c5d2fec96e09a48d78ac21d4bbe6c56dd3b0a9aab51275fbfb41c869006b4827,unchanged,900,6,Tessa,1,1,-2137,263,0,Can you hear me? | Even was the window open.
+pairs,runs/inputs/question-pairs-01/24.flac,c5d2fec96e09a48d78ac21d4bbe6c56dd3b0a9aab51275fbfb41c869006b4827,syntax,900,6,Tessa,1,1,-1657,743,1,Can you hear me? | Even with the window open.
+pairs,runs/inputs/question-pairs-01/24.flac,c5d2fec96e09a48d78ac21d4bbe6c56dd3b0a9aab51275fbfb41c869006b4827,syntax_smart,900,6,Tessa,1,1,-2137,263,0,Can you hear me? | Even was the window open.
+pairs,runs/inputs/question-pairs-01/25.flac,786fbed370dfd60d025778b5a1dba8f4ec15c300ad197e22a40909e1e6c41997,unchanged,0,7,Tessa,0,0,257,257,0,Would you help her?
+pairs,runs/inputs/question-pairs-01/25.flac,786fbed370dfd60d025778b5a1dba8f4ec15c300ad197e22a40909e1e6c41997,syntax,0,7,Tessa,0,0,737,737,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/25.flac,786fbed370dfd60d025778b5a1dba8f4ec15c300ad197e22a40909e1e6c41997,syntax_smart,0,7,Tessa,0,0,737,737,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/26.flac,0779fe994217e044b93ace041eb2778be8b0e2788d57bb385acc07c66821563e,unchanged,400,7,Tessa,1,1,-2140,260,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/26.flac,0779fe994217e044b93ace041eb2778be8b0e2788d57bb385acc07c66821563e,syntax,400,7,Tessa,0,0,260,260,1,Would you help her understand these instructions?
+pairs,runs/inputs/question-pairs-01/26.flac,0779fe994217e044b93ace041eb2778be8b0e2788d57bb385acc07c66821563e,syntax_smart,400,7,Tessa,0,0,260,260,1,Would you help her understand these instructions?
+pairs,runs/inputs/question-pairs-01/27.flac,28b9034e28ed6b929a2412ce9b1b83aca931ad22757747c1379ad694d8733029,unchanged,640,7,Tessa,1,1,-2380,564,0,Would you help her? | Understand these instructions
+pairs,runs/inputs/question-pairs-01/27.flac,28b9034e28ed6b929a2412ce9b1b83aca931ad22757747c1379ad694d8733029,syntax,640,7,Tessa,0,0,276,276,1,Would you help her? Understand these instructions?
+pairs,runs/inputs/question-pairs-01/27.flac,28b9034e28ed6b929a2412ce9b1b83aca931ad22757747c1379ad694d8733029,syntax_smart,640,7,Tessa,0,0,276,276,1,Would you help her? Understand these instructions?
+pairs,runs/inputs/question-pairs-01/28.flac,4fe2069ba02ea341c5527f175f76f9756215bc1defd7345e71e791a6e79271b9,unchanged,900,7,Tessa,1,1,-2640,560,0,Would you help her? | Understand these instructions
+pairs,runs/inputs/question-pairs-01/28.flac,4fe2069ba02ea341c5527f175f76f9756215bc1defd7345e71e791a6e79271b9,syntax,900,7,Tessa,1,1,-2160,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/28.flac,4fe2069ba02ea341c5527f175f76f9756215bc1defd7345e71e791a6e79271b9,syntax_smart,900,7,Tessa,1,1,-2160,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/29.flac,59684925c00e65fcafd63347d439637c3c89ef3a6fb1e0fe3ce85e05f56dcdb4,unchanged,0,8,Tessa,0,0,260,260,0,Do they know him?
+pairs,runs/inputs/question-pairs-01/29.flac,59684925c00e65fcafd63347d439637c3c89ef3a6fb1e0fe3ce85e05f56dcdb4,syntax,0,8,Tessa,0,0,740,740,1,Do they know him?
+pairs,runs/inputs/question-pairs-01/29.flac,59684925c00e65fcafd63347d439637c3c89ef3a6fb1e0fe3ce85e05f56dcdb4,syntax_smart,0,8,Tessa,0,0,260,260,0,Do they know him?
+pairs,runs/inputs/question-pairs-01/30.flac,b65ef161ff243cea73f930c94d908cc5d11e2fd430764568d4cde6d88dce8b97,unchanged,400,8,Tessa,1,1,-2457,263,0,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/30.flac,b65ef161ff243cea73f930c94d908cc5d11e2fd430764568d4cde6d88dce8b97,syntax,400,8,Tessa,0,0,263,263,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/30.flac,b65ef161ff243cea73f930c94d908cc5d11e2fd430764568d4cde6d88dce8b97,syntax_smart,400,8,Tessa,1,1,-2457,263,0,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/31.flac,fdd89f1d13b2057b6465bf2fbbfe010ef8897f7cce490a579d5724df74467fd4,unchanged,640,8,Tessa,1,1,-2697,247,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/31.flac,fdd89f1d13b2057b6465bf2fbbfe010ef8897f7cce490a579d5724df74467fd4,syntax,640,8,Tessa,0,0,247,247,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/31.flac,fdd89f1d13b2057b6465bf2fbbfe010ef8897f7cce490a579d5724df74467fd4,syntax_smart,640,8,Tessa,1,1,-2697,247,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/32.flac,01f750bf2d74cff7752f1d836a7553de15f80bb51baa641d9207b28feea7824f,unchanged,900,8,Tessa,1,1,-2957,243,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/32.flac,01f750bf2d74cff7752f1d836a7553de15f80bb51baa641d9207b28feea7824f,syntax,900,8,Tessa,1,1,-2477,243,1,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/32.flac,01f750bf2d74cff7752f1d836a7553de15f80bb51baa641d9207b28feea7824f,syntax_smart,900,8,Tessa,1,1,-2957,243,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/33.flac,1807a9e5516e0d1ca37effefdc2be22295474feb6f02f44bd523f4f43096caec,unchanged,0,9,Tessa,0,0,244,244,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/33.flac,1807a9e5516e0d1ca37effefdc2be22295474feb6f02f44bd523f4f43096caec,syntax,0,9,Tessa,0,0,244,244,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/33.flac,1807a9e5516e0d1ca37effefdc2be22295474feb6f02f44bd523f4f43096caec,syntax_smart,0,9,Tessa,0,0,244,244,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/34.flac,f51179298554cd56142ddf371d2d9d67fc01d77b474f095b9f1b2ee1c1f61fb5,unchanged,400,9,Tessa,1,1,-2094,274,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/34.flac,f51179298554cd56142ddf371d2d9d67fc01d77b474f095b9f1b2ee1c1f61fb5,syntax,400,9,Tessa,1,1,-2094,274,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/34.flac,f51179298554cd56142ddf371d2d9d67fc01d77b474f095b9f1b2ee1c1f61fb5,syntax_smart,400,9,Tessa,1,1,-2094,274,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/35.flac,2157dad9f5d40cabd5548b4415f393f045de36867425d8c4b405c35caa7a2888,unchanged,640,9,Tessa,1,1,-2334,258,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/35.flac,2157dad9f5d40cabd5548b4415f393f045de36867425d8c4b405c35caa7a2888,syntax,640,9,Tessa,1,1,-2334,258,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/35.flac,2157dad9f5d40cabd5548b4415f393f045de36867425d8c4b405c35caa7a2888,syntax_smart,640,9,Tessa,1,1,-2334,258,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/36.flac,c1008458634ae828164f7f2835b955cd2f96f44106d49eaf1e3cb40696caf140,unchanged,900,9,Tessa,1,1,-2594,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/36.flac,c1008458634ae828164f7f2835b955cd2f96f44106d49eaf1e3cb40696caf140,syntax,900,9,Tessa,1,1,-2594,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/36.flac,c1008458634ae828164f7f2835b955cd2f96f44106d49eaf1e3cb40696caf140,syntax_smart,900,9,Tessa,1,1,-2594,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/37.flac,3e5af965ac5f2ddfb7628d52e79e9118422db9d6316d7519bdfb5e0e8fc988fa,unchanged,0,10,Tessa,0,0,261,261,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/37.flac,3e5af965ac5f2ddfb7628d52e79e9118422db9d6316d7519bdfb5e0e8fc988fa,syntax,0,10,Tessa,0,0,261,261,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/37.flac,3e5af965ac5f2ddfb7628d52e79e9118422db9d6316d7519bdfb5e0e8fc988fa,syntax_smart,0,10,Tessa,0,0,261,261,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/38.flac,47d8570de87ca33761ce9c14bb7fd1a505a10e88f6816e9c824a83d5068a2ce7,unchanged,400,10,Tessa,1,1,-1256,728,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/38.flac,47d8570de87ca33761ce9c14bb7fd1a505a10e88f6816e9c824a83d5068a2ce7,syntax,400,10,Tessa,1,1,-1256,728,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/38.flac,47d8570de87ca33761ce9c14bb7fd1a505a10e88f6816e9c824a83d5068a2ce7,syntax_smart,400,10,Tessa,1,1,-1256,728,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/39.flac,f6db50f23c4e0d7db46e8e1f20610f0ab7579c6149c7ecd81aca8cca9d8e453e,unchanged,640,10,Tessa,1,1,-1496,744,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/39.flac,f6db50f23c4e0d7db46e8e1f20610f0ab7579c6149c7ecd81aca8cca9d8e453e,syntax,640,10,Tessa,1,1,-1496,744,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/39.flac,f6db50f23c4e0d7db46e8e1f20610f0ab7579c6149c7ecd81aca8cca9d8e453e,syntax_smart,640,10,Tessa,1,1,-1496,744,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/40.flac,f04545b9900a4002aa2e06f18b5bcd6e7e6ffdfc896bf7af3d5f121ee8472c74,unchanged,900,10,Tessa,1,1,-1756,740,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/40.flac,f04545b9900a4002aa2e06f18b5bcd6e7e6ffdfc896bf7af3d5f121ee8472c74,syntax,900,10,Tessa,1,1,-1756,740,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/40.flac,f04545b9900a4002aa2e06f18b5bcd6e7e6ffdfc896bf7af3d5f121ee8472c74,syntax_smart,900,10,Tessa,1,1,-1756,740,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/41.flac,32f31c02fc81b8dc4a44995bf7af68ab69cf59d7dd73c3657da2a4489b56a40c,unchanged,0,11,Tessa,0,0,250,250,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/41.flac,32f31c02fc81b8dc4a44995bf7af68ab69cf59d7dd73c3657da2a4489b56a40c,syntax,0,11,Tessa,0,0,250,250,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/41.flac,32f31c02fc81b8dc4a44995bf7af68ab69cf59d7dd73c3657da2a4489b56a40c,syntax_smart,0,11,Tessa,0,0,250,250,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/42.flac,fff3ee901d799660db4b843e5ffd46ed074b1f3e0737f7e7d5d8665c7256f329,unchanged,400,11,Tessa,1,1,-1278,578,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/42.flac,fff3ee901d799660db4b843e5ffd46ed074b1f3e0737f7e7d5d8665c7256f329,syntax,400,11,Tessa,1,1,-1278,578,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/42.flac,fff3ee901d799660db4b843e5ffd46ed074b1f3e0737f7e7d5d8665c7256f329,syntax_smart,400,11,Tessa,1,1,-1278,578,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/43.flac,ac67e1c5e3b76d2439711e0b200f3ae3367a02397626aaa19534d287fc8ea95d,unchanged,640,11,Tessa,1,1,-1518,562,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/43.flac,ac67e1c5e3b76d2439711e0b200f3ae3367a02397626aaa19534d287fc8ea95d,syntax,640,11,Tessa,1,1,-1518,562,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/43.flac,ac67e1c5e3b76d2439711e0b200f3ae3367a02397626aaa19534d287fc8ea95d,syntax_smart,640,11,Tessa,1,1,-1518,562,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/44.flac,83ecba4e8d65c6b36ed91f377a9125e225ab7d881e3d014d63802d1a874da321,unchanged,900,11,Tessa,1,1,-1778,558,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/44.flac,83ecba4e8d65c6b36ed91f377a9125e225ab7d881e3d014d63802d1a874da321,syntax,900,11,Tessa,1,1,-1778,558,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/44.flac,83ecba4e8d65c6b36ed91f377a9125e225ab7d881e3d014d63802d1a874da321,syntax_smart,900,11,Tessa,1,1,-1778,558,0,What's the plan? | for the second day
+pairs,runs/inputs/question-pairs-01/45.flac,3da1366422cc54c8edad68075fd91a8c77a1376bdc0d263d9a019ac5e17b1462,unchanged,0,12,Tessa,0,0,261,261,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/45.flac,3da1366422cc54c8edad68075fd91a8c77a1376bdc0d263d9a019ac5e17b1462,syntax,0,12,Tessa,0,0,261,261,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/45.flac,3da1366422cc54c8edad68075fd91a8c77a1376bdc0d263d9a019ac5e17b1462,syntax_smart,0,12,Tessa,0,0,261,261,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/46.flac,797e21661250b25ebb188f93e51b1fe8c0c60d26907f0886529417896fe64c66,unchanged,400,12,Tessa,1,1,-1925,571,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/46.flac,797e21661250b25ebb188f93e51b1fe8c0c60d26907f0886529417896fe64c66,syntax,400,12,Tessa,1,1,-1925,571,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/46.flac,797e21661250b25ebb188f93e51b1fe8c0c60d26907f0886529417896fe64c66,syntax_smart,400,12,Tessa,1,1,-1925,571,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/47.flac,252b7c7912539c0cd99c99fa7919cc511f49b7577ece294b0e22f784d4aa93bb,unchanged,640,12,Tessa,1,1,-2165,587,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/47.flac,252b7c7912539c0cd99c99fa7919cc511f49b7577ece294b0e22f784d4aa93bb,syntax,640,12,Tessa,1,1,-2165,587,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/47.flac,252b7c7912539c0cd99c99fa7919cc511f49b7577ece294b0e22f784d4aa93bb,syntax_smart,640,12,Tessa,1,1,-2165,587,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/48.flac,c699da4ae20dff4e51e6a22be64303aa504c6f9460ca2483b33c3bc9ea79919e,unchanged,900,12,Tessa,1,1,-2425,583,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/48.flac,c699da4ae20dff4e51e6a22be64303aa504c6f9460ca2483b33c3bc9ea79919e,syntax,900,12,Tessa,1,1,-2425,583,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/48.flac,c699da4ae20dff4e51e6a22be64303aa504c6f9460ca2483b33c3bc9ea79919e,syntax_smart,900,12,Tessa,1,1,-2425,583,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/49.flac,7d3ea86fb1237853e408f5b8f31750baa7f87a29e8aa5690c046327ef5809c2e,unchanged,0,1,Aman (English (India)),0,0,272,272,0,Could you show us?
+pairs,runs/inputs/question-pairs-01/49.flac,7d3ea86fb1237853e408f5b8f31750baa7f87a29e8aa5690c046327ef5809c2e,syntax,0,1,Aman (English (India)),0,0,720,720,1,Could you show us?
+pairs,runs/inputs/question-pairs-01/49.flac,7d3ea86fb1237853e408f5b8f31750baa7f87a29e8aa5690c046327ef5809c2e,syntax_smart,0,1,Aman (English (India)),0,0,720,720,1,Could you show us?
+pairs,runs/inputs/question-pairs-01/50.flac,ceaf35d09c57fe296587a44bb035b45dbe6f4cfa2de99557e34f7da46a087b2c,unchanged,400,1,Aman (English (India)),1,1,-1724,260,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/50.flac,ceaf35d09c57fe296587a44bb035b45dbe6f4cfa2de99557e34f7da46a087b2c,syntax,400,1,Aman (English (India)),0,0,260,260,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/50.flac,ceaf35d09c57fe296587a44bb035b45dbe6f4cfa2de99557e34f7da46a087b2c,syntax_smart,400,1,Aman (English (India)),0,0,260,260,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/51.flac,d2cd73467f6af2e588d3d67b1ed1833f8309543e7e2f116836bd3d2d3dfa95d8,unchanged,640,1,Aman (English (India)),1,1,-1964,564,0,Could you show us? | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/51.flac,d2cd73467f6af2e588d3d67b1ed1833f8309543e7e2f116836bd3d2d3dfa95d8,syntax,640,1,Aman (English (India)),0,0,244,244,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/51.flac,d2cd73467f6af2e588d3d67b1ed1833f8309543e7e2f116836bd3d2d3dfa95d8,syntax_smart,640,1,Aman (English (India)),0,0,244,244,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/52.flac,e57760506d6fd1c2ca9adb576ef14b78c716f10695da1fb14e60bd6183d90c06,unchanged,900,1,Aman (English (India)),1,1,-2224,560,0,Could you show us? | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/52.flac,e57760506d6fd1c2ca9adb576ef14b78c716f10695da1fb14e60bd6183d90c06,syntax,900,1,Aman (English (India)),1,1,-1776,560,1,Could you show us? | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/52.flac,e57760506d6fd1c2ca9adb576ef14b78c716f10695da1fb14e60bd6183d90c06,syntax_smart,900,1,Aman (English (India)),1,1,-1776,560,1,Could you show us? | Where the nearest entrance is
+pairs,runs/inputs/question-pairs-01/53.flac,a8846ee13bf69dcd32795f44cb1467db9ba05c3f872da4406b9ca463f5c19e83,unchanged,0,2,Aman (English (India)),0,0,243,243,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/53.flac,a8846ee13bf69dcd32795f44cb1467db9ba05c3f872da4406b9ca463f5c19e83,syntax,0,2,Aman (English (India)),0,0,723,723,1,Will you tell them?
+pairs,runs/inputs/question-pairs-01/53.flac,a8846ee13bf69dcd32795f44cb1467db9ba05c3f872da4406b9ca463f5c19e83,syntax_smart,0,2,Aman (English (India)),0,0,243,243,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/54.flac,835c31fa3a7d78fa91c779505084b913485f2b6918fef46a63d0bbb3ee96ace5,unchanged,400,2,Aman (English (India)),1,1,-1503,257,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/54.flac,835c31fa3a7d78fa91c779505084b913485f2b6918fef46a63d0bbb3ee96ace5,syntax,400,2,Aman (English (India)),0,0,257,257,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/54.flac,835c31fa3a7d78fa91c779505084b913485f2b6918fef46a63d0bbb3ee96ace5,syntax_smart,400,2,Aman (English (India)),1,1,-1503,257,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/55.flac,e88182c66cb30a98587b971131759f7b6c2a76fad4cafbaba5df5941e8e0a9d1,unchanged,640,2,Aman (English (India)),1,1,-1743,273,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/55.flac,e88182c66cb30a98587b971131759f7b6c2a76fad4cafbaba5df5941e8e0a9d1,syntax,640,2,Aman (English (India)),0,0,273,273,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/55.flac,e88182c66cb30a98587b971131759f7b6c2a76fad4cafbaba5df5941e8e0a9d1,syntax_smart,640,2,Aman (English (India)),1,1,-1743,273,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/56.flac,ae76c78371365cfadf2999318364b8a7234a1df4082c46b8a89d9d73f9de0fc3,unchanged,900,2,Aman (English (India)),1,1,-2003,269,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/56.flac,ae76c78371365cfadf2999318364b8a7234a1df4082c46b8a89d9d73f9de0fc3,syntax,900,2,Aman (English (India)),1,1,-1523,269,1,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/56.flac,ae76c78371365cfadf2999318364b8a7234a1df4082c46b8a89d9d73f9de0fc3,syntax_smart,900,2,Aman (English (India)),1,1,-2003,269,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/57.flac,78c3a4baf67e4af8f050d9c577d6b89a5e663ac4b6723b7990585d6062ffc941,unchanged,0,3,Aman (English (India)),0,0,271,271,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/57.flac,78c3a4baf67e4af8f050d9c577d6b89a5e663ac4b6723b7990585d6062ffc941,syntax,0,3,Aman (English (India)),0,0,719,719,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/57.flac,78c3a4baf67e4af8f050d9c577d6b89a5e663ac4b6723b7990585d6062ffc941,syntax_smart,0,3,Aman (English (India)),0,0,719,719,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/58.flac,142cbe959a95806fbaaf26c1fbbfb090762471f37c8ea453285e5b337c7566bf,unchanged,400,3,Aman (English (India)),1,1,-1420,276,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/58.flac,142cbe959a95806fbaaf26c1fbbfb090762471f37c8ea453285e5b337c7566bf,syntax,400,3,Aman (English (India)),0,0,276,276,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/58.flac,142cbe959a95806fbaaf26c1fbbfb090762471f37c8ea453285e5b337c7566bf,syntax_smart,400,3,Aman (English (India)),0,0,276,276,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/59.flac,136ed8e1b59c8288d4dbf162975dce50fdbec90bc53c165cc2a6c8dc1a649a13,unchanged,640,3,Aman (English (India)),1,1,-1660,260,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/59.flac,136ed8e1b59c8288d4dbf162975dce50fdbec90bc53c165cc2a6c8dc1a649a13,syntax,640,3,Aman (English (India)),0,0,260,260,1,Can you remind me Which room I should go to?
+pairs,runs/inputs/question-pairs-01/59.flac,136ed8e1b59c8288d4dbf162975dce50fdbec90bc53c165cc2a6c8dc1a649a13,syntax_smart,640,3,Aman (English (India)),0,0,260,260,1,Can you remind me Which room I should go to?
+pairs,runs/inputs/question-pairs-01/60.flac,24de0ab3b5a73e8bb0289afd53ef205dc7f290e1cb6828951f1c551825094151,unchanged,900,3,Aman (English (India)),1,1,-1920,256,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/60.flac,24de0ab3b5a73e8bb0289afd53ef205dc7f290e1cb6828951f1c551825094151,syntax,900,3,Aman (English (India)),1,1,-1472,256,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/60.flac,24de0ab3b5a73e8bb0289afd53ef205dc7f290e1cb6828951f1c551825094151,syntax_smart,900,3,Aman (English (India)),1,1,-1472,256,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/61.flac,e350238c18328d1d1d38f03f5bfc694b414b93df30f08185f2861196ba3b4d8d,unchanged,0,4,Aman (English (India)),0,0,274,274,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/61.flac,e350238c18328d1d1d38f03f5bfc694b414b93df30f08185f2861196ba3b4d8d,syntax,0,4,Aman (English (India)),0,0,722,722,1,Could you read it?
+pairs,runs/inputs/question-pairs-01/61.flac,e350238c18328d1d1d38f03f5bfc694b414b93df30f08185f2861196ba3b4d8d,syntax_smart,0,4,Aman (English (India)),0,0,274,274,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/62.flac,6a538f0c56eec4a12e13e6ca19fb6832adaacd495a1e4339bb4097b804745959,unchanged,400,4,Aman (English (India)),1,1,-1836,564,0,Could you read it? | From the second paragraph onward
+pairs,runs/inputs/question-pairs-01/62.flac,6a538f0c56eec4a12e13e6ca19fb6832adaacd495a1e4339bb4097b804745959,syntax,400,4,Aman (English (India)),0,0,244,244,1,Could you read it? From the second paragraph onward?
+pairs,runs/inputs/question-pairs-01/62.flac,6a538f0c56eec4a12e13e6ca19fb6832adaacd495a1e4339bb4097b804745959,syntax_smart,400,4,Aman (English (India)),1,1,-1836,564,0,Could you read it? | From the second paragraph onward
+pairs,runs/inputs/question-pairs-01/63.flac,1cbb89590432e0f90b2bbadf76ca002721f617742cb180092671455cb72ba1dc,unchanged,640,4,Aman (English (India)),1,1,-2076,580,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/63.flac,1cbb89590432e0f90b2bbadf76ca002721f617742cb180092671455cb72ba1dc,syntax,640,4,Aman (English (India)),0,0,260,260,1,Could you read it? From the second paragraph onward?
+pairs,runs/inputs/question-pairs-01/63.flac,1cbb89590432e0f90b2bbadf76ca002721f617742cb180092671455cb72ba1dc,syntax_smart,640,4,Aman (English (India)),1,1,-2076,580,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/64.flac,c69a0040d0a8f9bda9e15518c46482b5f007781531ee81cc2cd3f3e8129f13ae,unchanged,900,4,Aman (English (India)),1,1,-2336,576,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/64.flac,c69a0040d0a8f9bda9e15518c46482b5f007781531ee81cc2cd3f3e8129f13ae,syntax,900,4,Aman (English (India)),1,1,-1888,576,1,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/64.flac,c69a0040d0a8f9bda9e15518c46482b5f007781531ee81cc2cd3f3e8129f13ae,syntax_smart,900,4,Aman (English (India)),1,1,-2336,576,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/65.flac,0654f69c1f573c4b4adf9825750dc068733a00e6d2953ff38eefac842e607809,unchanged,0,5,Aman (English (India)),0,0,560,560,0,Did he ask you
+pairs,runs/inputs/question-pairs-01/65.flac,0654f69c1f573c4b4adf9825750dc068733a00e6d2953ff38eefac842e607809,syntax,0,5,Aman (English (India)),0,0,560,560,0,Did he ask you
+pairs,runs/inputs/question-pairs-01/65.flac,0654f69c1f573c4b4adf9825750dc068733a00e6d2953ff38eefac842e607809,syntax_smart,0,5,Aman (English (India)),0,0,560,560,0,Did he ask you
+pairs,runs/inputs/question-pairs-01/66.flac,6b5d9e82e3916fae3105dc178638fc2ea035ae58fcaf07b3057698cc4ff1bb10,unchanged,400,5,Aman (English (India)),0,0,269,269,0,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/66.flac,6b5d9e82e3916fae3105dc178638fc2ea035ae58fcaf07b3057698cc4ff1bb10,syntax,400,5,Aman (English (India)),0,0,269,269,0,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/66.flac,6b5d9e82e3916fae3105dc178638fc2ea035ae58fcaf07b3057698cc4ff1bb10,syntax_smart,400,5,Aman (English (India)),0,0,269,269,0,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/67.flac,dcf908d0e1e53c57f4bf55f56a969473570356b11c9973489199bc7c90f41810,unchanged,640,5,Aman (English (India)),1,1,-1507,573,0,Did he ask you | About the festival next year
+pairs,runs/inputs/question-pairs-01/67.flac,dcf908d0e1e53c57f4bf55f56a969473570356b11c9973489199bc7c90f41810,syntax,640,5,Aman (English (India)),1,1,-1507,573,0,Did he ask you | About the festival next year
+pairs,runs/inputs/question-pairs-01/67.flac,dcf908d0e1e53c57f4bf55f56a969473570356b11c9973489199bc7c90f41810,syntax_smart,640,5,Aman (English (India)),1,1,-1507,573,0,Did he ask you | About the festival next year
+pairs,runs/inputs/question-pairs-01/68.flac,98e1a1df18ad98e9b7156f32e42656fbcf201b3bbd7267567e5905a8e8153fe2,unchanged,900,5,Aman (English (India)),1,1,-1767,249,0,Did he ask you | About the festival next year?
+pairs,runs/inputs/question-pairs-01/68.flac,98e1a1df18ad98e9b7156f32e42656fbcf201b3bbd7267567e5905a8e8153fe2,syntax,900,5,Aman (English (India)),1,1,-1767,249,0,Did he ask you | About the festival next year?
+pairs,runs/inputs/question-pairs-01/68.flac,98e1a1df18ad98e9b7156f32e42656fbcf201b3bbd7267567e5905a8e8153fe2,syntax_smart,900,5,Aman (English (India)),1,1,-1767,249,0,Did he ask you | About the festival next year?
+pairs,runs/inputs/question-pairs-01/69.flac,e1bbf6bc09bfc9e7563b4506da7bcd2990460c86fd34a092e57827039618bc29,unchanged,0,6,Aman (English (India)),0,0,254,254,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/69.flac,e1bbf6bc09bfc9e7563b4506da7bcd2990460c86fd34a092e57827039618bc29,syntax,0,6,Aman (English (India)),0,0,734,734,1,Can you hear me?
+pairs,runs/inputs/question-pairs-01/69.flac,e1bbf6bc09bfc9e7563b4506da7bcd2990460c86fd34a092e57827039618bc29,syntax_smart,0,6,Aman (English (India)),0,0,254,254,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/70.flac,65230f8b87b807b75e88d9fb0dbc703509b7a41aefcf851f378fe7edf5d4b905,unchanged,400,6,Aman (English (India)),1,1,-1503,737,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/70.flac,65230f8b87b807b75e88d9fb0dbc703509b7a41aefcf851f378fe7edf5d4b905,syntax,400,6,Aman (English (India)),0,0,257,257,1,Can you hear me? Even with the window open?
+pairs,runs/inputs/question-pairs-01/70.flac,65230f8b87b807b75e88d9fb0dbc703509b7a41aefcf851f378fe7edf5d4b905,syntax_smart,400,6,Aman (English (India)),1,1,-1503,737,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/71.flac,68fa6708c2af8e0a0da23f895c283eeab7b03b326501e75f467619bb15e36b88,unchanged,640,6,Aman (English (India)),1,1,-1743,721,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/71.flac,68fa6708c2af8e0a0da23f895c283eeab7b03b326501e75f467619bb15e36b88,syntax,640,6,Aman (English (India)),0,0,273,273,1,Can you hear me? Even with the window open?
+pairs,runs/inputs/question-pairs-01/71.flac,68fa6708c2af8e0a0da23f895c283eeab7b03b326501e75f467619bb15e36b88,syntax_smart,640,6,Aman (English (India)),1,1,-1743,721,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/72.flac,d20aa301b5f58d663d9d396908a45d475c6b2302ed79218a04a55807f4a9a3be,unchanged,900,6,Aman (English (India)),1,1,-2003,749,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/72.flac,d20aa301b5f58d663d9d396908a45d475c6b2302ed79218a04a55807f4a9a3be,syntax,900,6,Aman (English (India)),1,1,-1523,589,1,"Can you hear me? | even with the window open,"
+pairs,runs/inputs/question-pairs-01/72.flac,d20aa301b5f58d663d9d396908a45d475c6b2302ed79218a04a55807f4a9a3be,syntax_smart,900,6,Aman (English (India)),1,1,-2003,749,0,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/73.flac,74472294fead0a7a4acccaf716569026508838ea7508a6d72d1b2989280272c5,unchanged,0,7,Aman (English (India)),0,0,277,277,0,Would you help her?
+pairs,runs/inputs/question-pairs-01/73.flac,74472294fead0a7a4acccaf716569026508838ea7508a6d72d1b2989280272c5,syntax,0,7,Aman (English (India)),0,0,725,725,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/73.flac,74472294fead0a7a4acccaf716569026508838ea7508a6d72d1b2989280272c5,syntax_smart,0,7,Aman (English (India)),0,0,725,725,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/74.flac,c265485875df90629deeee27b3d41a71b439b4a53086ce5eb64569c8f1271162,unchanged,400,7,Aman (English (India)),1,1,-1756,260,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/74.flac,c265485875df90629deeee27b3d41a71b439b4a53086ce5eb64569c8f1271162,syntax,400,7,Aman (English (India)),0,0,260,260,1,Would you help her? Understand these instructions?
+pairs,runs/inputs/question-pairs-01/74.flac,c265485875df90629deeee27b3d41a71b439b4a53086ce5eb64569c8f1271162,syntax_smart,400,7,Aman (English (India)),0,0,260,260,1,Would you help her? Understand these instructions?
+pairs,runs/inputs/question-pairs-01/75.flac,ab9e323ce6d0522cae2673dd73c6d01a038a74533ea84822f3d89d3813aa23db,unchanged,640,7,Aman (English (India)),1,1,-1996,244,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/75.flac,ab9e323ce6d0522cae2673dd73c6d01a038a74533ea84822f3d89d3813aa23db,syntax,640,7,Aman (English (India)),0,0,724,724,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/75.flac,ab9e323ce6d0522cae2673dd73c6d01a038a74533ea84822f3d89d3813aa23db,syntax_smart,640,7,Aman (English (India)),0,0,724,724,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/76.flac,810396ceab9027bf445f16309d67a3e7f8ccbaa31523fc29b977eb14ab906e80,unchanged,900,7,Aman (English (India)),1,1,-2256,272,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/76.flac,810396ceab9027bf445f16309d67a3e7f8ccbaa31523fc29b977eb14ab906e80,syntax,900,7,Aman (English (India)),1,1,-1808,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/76.flac,810396ceab9027bf445f16309d67a3e7f8ccbaa31523fc29b977eb14ab906e80,syntax_smart,900,7,Aman (English (India)),1,1,-1808,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/77.flac,1571113132cff305f688fb29fefcbeb19bc3890f5e7408fbacb088f82c93a857,unchanged,0,8,Aman (English (India)),0,0,558,558,0,Dior de know him.
+pairs,runs/inputs/question-pairs-01/77.flac,1571113132cff305f688fb29fefcbeb19bc3890f5e7408fbacb088f82c93a857,syntax,0,8,Aman (English (India)),0,0,558,558,0,Dior de know him.
+pairs,runs/inputs/question-pairs-01/77.flac,1571113132cff305f688fb29fefcbeb19bc3890f5e7408fbacb088f82c93a857,syntax_smart,0,8,Aman (English (India)),0,0,558,558,0,Dior de know him.
+pairs,runs/inputs/question-pairs-01/78.flac,57e0d06d42259e8f760b17b2c0a24f61de247d0b2264b3fc20db0d59bda2c7ef,unchanged,400,8,Aman (English (India)),0,0,274,274,0,Dio they know him or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/78.flac,57e0d06d42259e8f760b17b2c0a24f61de247d0b2264b3fc20db0d59bda2c7ef,syntax,400,8,Aman (English (India)),0,0,274,274,0,Dio they know him or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/78.flac,57e0d06d42259e8f760b17b2c0a24f61de247d0b2264b3fc20db0d59bda2c7ef,syntax_smart,400,8,Aman (English (India)),0,0,274,274,0,Dio they know him or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/79.flac,b48914b5c475eafd916ff0ddd912538f7318589ad3d509fe1397ea8ab63db809,unchanged,640,8,Aman (English (India)),1,1,-2078,258,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/79.flac,b48914b5c475eafd916ff0ddd912538f7318589ad3d509fe1397ea8ab63db809,syntax,640,8,Aman (English (India)),1,1,-2078,258,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/79.flac,b48914b5c475eafd916ff0ddd912538f7318589ad3d509fe1397ea8ab63db809,syntax_smart,640,8,Aman (English (India)),1,1,-2078,258,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/80.flac,07ebd0c8566851e9a607badd29fe209a28f0c0bbe2a24413e707318c9d6376f0,unchanged,900,8,Aman (English (India)),1,1,-2338,254,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/80.flac,07ebd0c8566851e9a607badd29fe209a28f0c0bbe2a24413e707318c9d6376f0,syntax,900,8,Aman (English (India)),1,1,-2338,254,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/80.flac,07ebd0c8566851e9a607badd29fe209a28f0c0bbe2a24413e707318c9d6376f0,syntax_smart,900,8,Aman (English (India)),1,1,-2338,254,0,Dior de know him. | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/81.flac,ac730f3656cf5f971b44f6c712ddc8080ef7f20cfb120d9732fcd0fe2d6a106e,unchanged,0,9,Aman (English (India)),0,0,250,250,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/81.flac,ac730f3656cf5f971b44f6c712ddc8080ef7f20cfb120d9732fcd0fe2d6a106e,syntax,0,9,Aman (English (India)),0,0,250,250,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/81.flac,ac730f3656cf5f971b44f6c712ddc8080ef7f20cfb120d9732fcd0fe2d6a106e,syntax_smart,0,9,Aman (English (India)),0,0,250,250,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/82.flac,6b1317686d61c87d706f4a567828d023e73a9c8084ac780c3b454eddf70993ca,unchanged,400,9,Aman (English (India)),1,1,-1820,260,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/82.flac,6b1317686d61c87d706f4a567828d023e73a9c8084ac780c3b454eddf70993ca,syntax,400,9,Aman (English (India)),1,1,-1820,260,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/82.flac,6b1317686d61c87d706f4a567828d023e73a9c8084ac780c3b454eddf70993ca,syntax_smart,400,9,Aman (English (India)),1,1,-1820,260,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/83.flac,3e719ade0291e0eb6519f5d8722609a70536691214b7526d36cac01c4002b830,unchanged,640,9,Aman (English (India)),1,1,-2060,244,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/83.flac,3e719ade0291e0eb6519f5d8722609a70536691214b7526d36cac01c4002b830,syntax,640,9,Aman (English (India)),1,1,-2060,244,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/83.flac,3e719ade0291e0eb6519f5d8722609a70536691214b7526d36cac01c4002b830,syntax_smart,640,9,Aman (English (India)),1,1,-2060,244,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/84.flac,f0070bbc53ba54c4a71e7ab34b403c6d65464db9419f4f35e5515c57cf224a0e,unchanged,900,9,Aman (English (India)),1,1,-2320,272,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/84.flac,f0070bbc53ba54c4a71e7ab34b403c6d65464db9419f4f35e5515c57cf224a0e,syntax,900,9,Aman (English (India)),1,1,-2320,272,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/84.flac,f0070bbc53ba54c4a71e7ab34b403c6d65464db9419f4f35e5515c57cf224a0e,syntax_smart,900,9,Aman (English (India)),1,1,-2320,272,0,Could you explain the price? | Including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/85.flac,19f2c748bea9688ac9099b67997830438b8c544bf7db2b2ab83c7712ba335154,unchanged,0,10,Aman (English (India)),0,0,257,257,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/85.flac,19f2c748bea9688ac9099b67997830438b8c544bf7db2b2ab83c7712ba335154,syntax,0,10,Aman (English (India)),0,0,257,257,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/85.flac,19f2c748bea9688ac9099b67997830438b8c544bf7db2b2ab83c7712ba335154,syntax_smart,0,10,Aman (English (India)),0,0,257,257,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/86.flac,4ac2320c005e8ef92329ad4d9722f7fab8f2a91e5c17edc8a1e818e52735d9f4,unchanged,400,10,Aman (English (India)),1,1,-963,573,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/86.flac,4ac2320c005e8ef92329ad4d9722f7fab8f2a91e5c17edc8a1e818e52735d9f4,syntax,400,10,Aman (English (India)),1,1,-963,573,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/86.flac,4ac2320c005e8ef92329ad4d9722f7fab8f2a91e5c17edc8a1e818e52735d9f4,syntax_smart,400,10,Aman (English (India)),1,1,-963,573,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/87.flac,ba6f3d76f6ec4624338430d27d37b73a8c6a3631064ca806696cdea7663f4123,unchanged,640,10,Aman (English (India)),1,1,-1203,557,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/87.flac,ba6f3d76f6ec4624338430d27d37b73a8c6a3631064ca806696cdea7663f4123,syntax,640,10,Aman (English (India)),1,1,-1203,557,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/87.flac,ba6f3d76f6ec4624338430d27d37b73a8c6a3631064ca806696cdea7663f4123,syntax_smart,640,10,Aman (English (India)),1,1,-1203,557,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/88.flac,f3051813adeb16c839cee4707fc3286b8cdb2dfa2be2e1780060ea71c502099b,unchanged,900,10,Aman (English (India)),1,1,-1463,585,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/88.flac,f3051813adeb16c839cee4707fc3286b8cdb2dfa2be2e1780060ea71c502099b,syntax,900,10,Aman (English (India)),1,1,-1463,585,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/88.flac,f3051813adeb16c839cee4707fc3286b8cdb2dfa2be2e1780060ea71c502099b,syntax_smart,900,10,Aman (English (India)),1,1,-1463,585,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/89.flac,f2ba4ec3f02c54b9c332af10ba9e25ed99519b29dc40805bf57c3b80d3c5bbe7,unchanged,0,11,Aman (English (India)),0,0,254,254,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/89.flac,f2ba4ec3f02c54b9c332af10ba9e25ed99519b29dc40805bf57c3b80d3c5bbe7,syntax,0,11,Aman (English (India)),0,0,254,254,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/89.flac,f2ba4ec3f02c54b9c332af10ba9e25ed99519b29dc40805bf57c3b80d3c5bbe7,syntax_smart,0,11,Aman (English (India)),0,0,254,254,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/90.flac,e9351145bfa0f2271d2f041d5216c34b04bafc4e202b985404146eeef2393976,unchanged,400,11,Aman (English (India)),1,1,-1166,562,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/90.flac,e9351145bfa0f2271d2f041d5216c34b04bafc4e202b985404146eeef2393976,syntax,400,11,Aman (English (India)),1,1,-1166,562,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/90.flac,e9351145bfa0f2271d2f041d5216c34b04bafc4e202b985404146eeef2393976,syntax_smart,400,11,Aman (English (India)),1,1,-1166,562,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/91.flac,9941a98b0fa22435d18fdc06f5fdad777e64f07bf8e29b167ac97f09a80b9875,unchanged,640,11,Aman (English (India)),1,1,-1406,578,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/91.flac,9941a98b0fa22435d18fdc06f5fdad777e64f07bf8e29b167ac97f09a80b9875,syntax,640,11,Aman (English (India)),1,1,-1406,578,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/91.flac,9941a98b0fa22435d18fdc06f5fdad777e64f07bf8e29b167ac97f09a80b9875,syntax_smart,640,11,Aman (English (India)),1,1,-1406,578,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/92.flac,e218d7050c35413448aaf9b9822a81f54bb519cef7754ca45e55166d8d59709b,unchanged,900,11,Aman (English (India)),1,1,-1666,574,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/92.flac,e218d7050c35413448aaf9b9822a81f54bb519cef7754ca45e55166d8d59709b,syntax,900,11,Aman (English (India)),1,1,-1666,574,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/92.flac,e218d7050c35413448aaf9b9822a81f54bb519cef7754ca45e55166d8d59709b,syntax_smart,900,11,Aman (English (India)),1,1,-1666,574,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/93.flac,1beb2e064b97bc93a0868d14e354cb0ac73ef9d63f119e83dd51bdc3ea815259,unchanged,0,12,Aman (English (India)),0,0,278,278,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/93.flac,1beb2e064b97bc93a0868d14e354cb0ac73ef9d63f119e83dd51bdc3ea815259,syntax,0,12,Aman (English (India)),0,0,278,278,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/93.flac,1beb2e064b97bc93a0868d14e354cb0ac73ef9d63f119e83dd51bdc3ea815259,syntax_smart,0,12,Aman (English (India)),0,0,278,278,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/94.flac,fbc69ca2c132e2e92b93bc0aa5a464721aed89a4f2fe567dd479f47c3685c52c,unchanged,400,12,Aman (English (India)),1,1,-1483,565,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/94.flac,fbc69ca2c132e2e92b93bc0aa5a464721aed89a4f2fe567dd479f47c3685c52c,syntax,400,12,Aman (English (India)),1,1,-1483,565,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/94.flac,fbc69ca2c132e2e92b93bc0aa5a464721aed89a4f2fe567dd479f47c3685c52c,syntax_smart,400,12,Aman (English (India)),1,1,-1483,565,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/95.flac,9141a55498f413d38af8f5cf63ca718f342ebecca092b378c80bb27e68adb4b0,unchanged,640,12,Aman (English (India)),1,1,-1723,581,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/95.flac,9141a55498f413d38af8f5cf63ca718f342ebecca092b378c80bb27e68adb4b0,syntax,640,12,Aman (English (India)),1,1,-1723,581,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/95.flac,9141a55498f413d38af8f5cf63ca718f342ebecca092b378c80bb27e68adb4b0,syntax_smart,640,12,Aman (English (India)),1,1,-1723,581,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/96.flac,1dcd18d3ecbf846b646c6e824552296b2a6e5c2c68e483cde7e7058725599da5,unchanged,900,12,Aman (English (India)),1,1,-1983,577,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/96.flac,1dcd18d3ecbf846b646c6e824552296b2a6e5c2c68e483cde7e7058725599da5,syntax,900,12,Aman (English (India)),1,1,-1983,577,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/96.flac,1dcd18d3ecbf846b646c6e824552296b2a6e5c2c68e483cde7e7058725599da5,syntax_smart,900,12,Aman (English (India)),1,1,-1983,577,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/97.flac,6fb8523b96d5bb3b60e2be1514781a3acafe2f1ef5a043e7869e273ee92b8567,unchanged,0,1,Daniel,0,0,263,263,0,Could you show us?
+pairs,runs/inputs/question-pairs-01/97.flac,6fb8523b96d5bb3b60e2be1514781a3acafe2f1ef5a043e7869e273ee92b8567,syntax,0,1,Daniel,0,0,743,743,1,Could you show us?
+pairs,runs/inputs/question-pairs-01/97.flac,6fb8523b96d5bb3b60e2be1514781a3acafe2f1ef5a043e7869e273ee92b8567,syntax_smart,0,1,Daniel,0,0,263,263,0,Could you show us?
+pairs,runs/inputs/question-pairs-01/98.flac,00f415652b83f7f767fd6fd4719501df6c1914635b2585768b2f0c9a5844d3fe,unchanged,400,1,Daniel,1,1,-1676,276,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/98.flac,00f415652b83f7f767fd6fd4719501df6c1914635b2585768b2f0c9a5844d3fe,syntax,400,1,Daniel,0,0,276,276,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/98.flac,00f415652b83f7f767fd6fd4719501df6c1914635b2585768b2f0c9a5844d3fe,syntax_smart,400,1,Daniel,1,1,-1676,276,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/99.flac,feac0d227ee2e2c5c3876dd03a85cd12c355120fe9b92fe5c6cae4e66a95c383,unchanged,640,1,Daniel,1,1,-1916,260,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/99.flac,feac0d227ee2e2c5c3876dd03a85cd12c355120fe9b92fe5c6cae4e66a95c383,syntax,640,1,Daniel,0,0,260,260,1,Could you show us? Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/99.flac,feac0d227ee2e2c5c3876dd03a85cd12c355120fe9b92fe5c6cae4e66a95c383,syntax_smart,640,1,Daniel,1,1,-1916,260,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/100.flac,d5763012e29375f2a1c8f96a4653e2030dc3ec0053c4c720822bd729b40457f4,unchanged,900,1,Daniel,1,1,-2176,256,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/100.flac,d5763012e29375f2a1c8f96a4653e2030dc3ec0053c4c720822bd729b40457f4,syntax,900,1,Daniel,1,1,-1696,256,1,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/100.flac,d5763012e29375f2a1c8f96a4653e2030dc3ec0053c4c720822bd729b40457f4,syntax_smart,900,1,Daniel,1,1,-2176,256,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/101.flac,d00138b9fbb63ab088e7708409ad2b13821c7ed86e3b10358c91d5247abd2f90,unchanged,0,2,Daniel,0,0,255,255,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/101.flac,d00138b9fbb63ab088e7708409ad2b13821c7ed86e3b10358c91d5247abd2f90,syntax,0,2,Daniel,0,0,735,735,1,Will you tell them?
+pairs,runs/inputs/question-pairs-01/101.flac,d00138b9fbb63ab088e7708409ad2b13821c7ed86e3b10358c91d5247abd2f90,syntax_smart,0,2,Daniel,0,0,255,255,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/102.flac,f47e504b5c07ea59cfbc805c66559c9c345a541ef71e43ccf73f45c3c07d2ccc,unchanged,400,2,Daniel,1,1,-1564,260,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/102.flac,f47e504b5c07ea59cfbc805c66559c9c345a541ef71e43ccf73f45c3c07d2ccc,syntax,400,2,Daniel,0,0,260,260,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/102.flac,f47e504b5c07ea59cfbc805c66559c9c345a541ef71e43ccf73f45c3c07d2ccc,syntax_smart,400,2,Daniel,1,1,-1564,260,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/103.flac,a2677583ad57cdde08ec47eed080453e278db4691c0a1633b2c7e62c16c340c3,unchanged,640,2,Daniel,1,1,-1804,244,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/103.flac,a2677583ad57cdde08ec47eed080453e278db4691c0a1633b2c7e62c16c340c3,syntax,640,2,Daniel,0,0,244,244,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/103.flac,a2677583ad57cdde08ec47eed080453e278db4691c0a1633b2c7e62c16c340c3,syntax_smart,640,2,Daniel,1,1,-1804,244,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/104.flac,d85c6d437f681f80049377d66dc1537fd8263b1d401e60cb1612038399c3bbbd,unchanged,900,2,Daniel,1,1,-2064,272,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/104.flac,d85c6d437f681f80049377d66dc1537fd8263b1d401e60cb1612038399c3bbbd,syntax,900,2,Daniel,1,1,-1584,272,1,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/104.flac,d85c6d437f681f80049377d66dc1537fd8263b1d401e60cb1612038399c3bbbd,syntax_smart,900,2,Daniel,1,1,-2064,272,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/105.flac,59c54296bd96ad88033f1190d858a2c4f7110187708a85a6b284c9e7c83518bf,unchanged,0,3,Daniel,0,0,261,261,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/105.flac,59c54296bd96ad88033f1190d858a2c4f7110187708a85a6b284c9e7c83518bf,syntax,0,3,Daniel,0,0,741,741,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/105.flac,59c54296bd96ad88033f1190d858a2c4f7110187708a85a6b284c9e7c83518bf,syntax_smart,0,3,Daniel,0,0,741,741,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/106.flac,3b4a3a9c25951261e1e4529cfe865ea897366b5544df43408e2c54391cdb5adb,unchanged,400,3,Daniel,1,1,-1768,248,0,Can you remind me? | Which room I should go to more?
+pairs,runs/inputs/question-pairs-01/106.flac,3b4a3a9c25951261e1e4529cfe865ea897366b5544df43408e2c54391cdb5adb,syntax,400,3,Daniel,0,0,248,248,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/106.flac,3b4a3a9c25951261e1e4529cfe865ea897366b5544df43408e2c54391cdb5adb,syntax_smart,400,3,Daniel,0,0,248,248,1,Can you remind me which room I should go to?
+pairs,runs/inputs/question-pairs-01/107.flac,61caa3f1dc81890245545a49f2c89167963e0fa7ab7b11ac223ec1268cf40aeb,unchanged,640,3,Daniel,1,1,-2008,264,0,Can you remind me? | Which room I should go to more?
+pairs,runs/inputs/question-pairs-01/107.flac,61caa3f1dc81890245545a49f2c89167963e0fa7ab7b11ac223ec1268cf40aeb,syntax,640,3,Daniel,0,0,264,264,1,Can you remind me Which room I should go to?
+pairs,runs/inputs/question-pairs-01/107.flac,61caa3f1dc81890245545a49f2c89167963e0fa7ab7b11ac223ec1268cf40aeb,syntax_smart,640,3,Daniel,0,0,264,264,1,Can you remind me Which room I should go to?
+pairs,runs/inputs/question-pairs-01/108.flac,00a30c8678b3132619412cdf38ed8e5cfabdab0934df2b3a70eaee59e19aa2a9,unchanged,900,3,Daniel,1,1,-2268,260,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/108.flac,00a30c8678b3132619412cdf38ed8e5cfabdab0934df2b3a70eaee59e19aa2a9,syntax,900,3,Daniel,1,1,-1788,260,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/108.flac,00a30c8678b3132619412cdf38ed8e5cfabdab0934df2b3a70eaee59e19aa2a9,syntax_smart,900,3,Daniel,1,1,-1788,260,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/109.flac,9de500d3bd8e436dba59e775b2b3f8c2107e7dd0f46febf60fc4604fddae0a5d,unchanged,0,4,Daniel,0,0,250,250,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/109.flac,9de500d3bd8e436dba59e775b2b3f8c2107e7dd0f46febf60fc4604fddae0a5d,syntax,0,4,Daniel,0,0,730,730,1,Could you read it?
+pairs,runs/inputs/question-pairs-01/109.flac,9de500d3bd8e436dba59e775b2b3f8c2107e7dd0f46febf60fc4604fddae0a5d,syntax_smart,0,4,Daniel,0,0,730,730,1,Could you read it?
+pairs,runs/inputs/question-pairs-01/110.flac,d746c8ca737baea3a235caee095e13fb29b45cf8714e92786ad07f2fa3ce7367,unchanged,400,4,Daniel,1,1,-1991,729,0,Could you read it? | From the second paragraph onward.
+pairs,runs/inputs/question-pairs-01/110.flac,d746c8ca737baea3a235caee095e13fb29b45cf8714e92786ad07f2fa3ce7367,syntax,400,4,Daniel,0,0,249,249,1,Could you read it? From the second paragraph onward?
+pairs,runs/inputs/question-pairs-01/110.flac,d746c8ca737baea3a235caee095e13fb29b45cf8714e92786ad07f2fa3ce7367,syntax_smart,400,4,Daniel,0,0,249,249,1,Could you read it? From the second paragraph onward?
+pairs,runs/inputs/question-pairs-01/111.flac,22afb67692a994fcd23e8d4ee047b01be01da39962ef1d125c3102d322e51243,unchanged,640,4,Daniel,1,1,-2231,585,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/111.flac,22afb67692a994fcd23e8d4ee047b01be01da39962ef1d125c3102d322e51243,syntax,640,4,Daniel,0,0,745,745,1,Could you read it? From the second paragraph onward.
+pairs,runs/inputs/question-pairs-01/111.flac,22afb67692a994fcd23e8d4ee047b01be01da39962ef1d125c3102d322e51243,syntax_smart,640,4,Daniel,0,0,745,745,1,Could you read it? From the second paragraph onward.
+pairs,runs/inputs/question-pairs-01/112.flac,227cbe9c77942f9e990869de2a6ca7149780bfe4c55876fb5795f2901a916c1a,unchanged,900,4,Daniel,1,1,-2491,581,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/112.flac,227cbe9c77942f9e990869de2a6ca7149780bfe4c55876fb5795f2901a916c1a,syntax,900,4,Daniel,1,1,-2011,581,1,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/112.flac,227cbe9c77942f9e990869de2a6ca7149780bfe4c55876fb5795f2901a916c1a,syntax_smart,900,4,Daniel,1,1,-2011,581,1,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/113.flac,98c9d6f0df80633f8f4cd9a2ab0b915aafd361ce52b489f97a686aa0f2805061,unchanged,0,5,Daniel,0,0,247,247,0,Did he ask you?
+pairs,runs/inputs/question-pairs-01/113.flac,98c9d6f0df80633f8f4cd9a2ab0b915aafd361ce52b489f97a686aa0f2805061,syntax,0,5,Daniel,0,0,727,727,1,Did he ask you?
+pairs,runs/inputs/question-pairs-01/113.flac,98c9d6f0df80633f8f4cd9a2ab0b915aafd361ce52b489f97a686aa0f2805061,syntax_smart,0,5,Daniel,0,0,727,727,1,Did he ask you?
+pairs,runs/inputs/question-pairs-01/114.flac,0c34d24f58fa6b50a411f37c7dbec4af44db9e2fa4e833fd020cc13a91d3b06a,unchanged,400,5,Daniel,1,1,-1958,730,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/114.flac,0c34d24f58fa6b50a411f37c7dbec4af44db9e2fa4e833fd020cc13a91d3b06a,syntax,400,5,Daniel,0,0,250,250,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/114.flac,0c34d24f58fa6b50a411f37c7dbec4af44db9e2fa4e833fd020cc13a91d3b06a,syntax_smart,400,5,Daniel,0,0,250,250,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/115.flac,7828a4d875694e87732fcc86d3e7b61437ce7daf0c44994f4fd778d4d0637df6,unchanged,640,5,Daniel,1,1,-2198,746,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/115.flac,7828a4d875694e87732fcc86d3e7b61437ce7daf0c44994f4fd778d4d0637df6,syntax,640,5,Daniel,0,0,266,266,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/115.flac,7828a4d875694e87732fcc86d3e7b61437ce7daf0c44994f4fd778d4d0637df6,syntax_smart,640,5,Daniel,0,0,266,266,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/116.flac,fb6be27a9dcaf33fefdc860f519f6c3c7e5eda331b0971ef95b2ad6ec54f35ff,unchanged,900,5,Daniel,1,1,-2458,742,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/116.flac,fb6be27a9dcaf33fefdc860f519f6c3c7e5eda331b0971ef95b2ad6ec54f35ff,syntax,900,5,Daniel,1,1,-1978,742,1,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/116.flac,fb6be27a9dcaf33fefdc860f519f6c3c7e5eda331b0971ef95b2ad6ec54f35ff,syntax_smart,900,5,Daniel,1,1,-1978,742,1,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/117.flac,d2122db48c4afc40bd9f576005ed26bf2e970b3d2637fb5442d6a57400423738,unchanged,0,6,Daniel,0,0,246,246,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/117.flac,d2122db48c4afc40bd9f576005ed26bf2e970b3d2637fb5442d6a57400423738,syntax,0,6,Daniel,0,0,726,726,1,Can you hear me?
+pairs,runs/inputs/question-pairs-01/117.flac,d2122db48c4afc40bd9f576005ed26bf2e970b3d2637fb5442d6a57400423738,syntax_smart,0,6,Daniel,0,0,726,726,1,Can you hear me?
+pairs,runs/inputs/question-pairs-01/118.flac,ddf23af1a4933e26840fd352387faa02446ae6b5501fea3d182d74c6be9cbd53,unchanged,400,6,Daniel,1,1,-1517,723,0,Can you hear me? | Even with a window open.
+pairs,runs/inputs/question-pairs-01/118.flac,ddf23af1a4933e26840fd352387faa02446ae6b5501fea3d182d74c6be9cbd53,syntax,400,6,Daniel,0,0,723,723,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/118.flac,ddf23af1a4933e26840fd352387faa02446ae6b5501fea3d182d74c6be9cbd53,syntax_smart,400,6,Daniel,0,0,723,723,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/119.flac,310e6c896a1543fe39c7107523341a44c12baf6d4b27243f3b58f46d30a67b81,unchanged,640,6,Daniel,1,1,-1757,739,0,Can you hear me? | Even with the window open.
+pairs,runs/inputs/question-pairs-01/119.flac,310e6c896a1543fe39c7107523341a44c12baf6d4b27243f3b58f46d30a67b81,syntax,640,6,Daniel,0,0,739,739,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/119.flac,310e6c896a1543fe39c7107523341a44c12baf6d4b27243f3b58f46d30a67b81,syntax_smart,640,6,Daniel,0,0,739,739,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/120.flac,8f256a5bfa569d1b5d2b1fa22c3c6855a8db639269034cee939f9f29bba9abe7,unchanged,900,6,Daniel,1,1,-2017,735,0,Can you hear me? | Even with the window open.
+pairs,runs/inputs/question-pairs-01/120.flac,8f256a5bfa569d1b5d2b1fa22c3c6855a8db639269034cee939f9f29bba9abe7,syntax,900,6,Daniel,1,1,-1537,735,1,Can you hear me? | Even with a window open.
+pairs,runs/inputs/question-pairs-01/120.flac,8f256a5bfa569d1b5d2b1fa22c3c6855a8db639269034cee939f9f29bba9abe7,syntax_smart,900,6,Daniel,1,1,-1537,735,1,Can you hear me? | Even with a window open.
+pairs,runs/inputs/question-pairs-01/121.flac,2f25e78c0969af25d01f4dd3c59c1ea3b10e1d93142bbadb5db368c33d246245,unchanged,0,7,Daniel,0,0,253,253,0,Would you help her?
+pairs,runs/inputs/question-pairs-01/121.flac,2f25e78c0969af25d01f4dd3c59c1ea3b10e1d93142bbadb5db368c33d246245,syntax,0,7,Daniel,0,0,733,733,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/121.flac,2f25e78c0969af25d01f4dd3c59c1ea3b10e1d93142bbadb5db368c33d246245,syntax_smart,0,7,Daniel,0,0,733,733,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/122.flac,394ddb6470af42eb398bb74a2ae956aa204e12223305dbb26aefbb763df4a510,unchanged,400,7,Daniel,1,1,-2035,269,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/122.flac,394ddb6470af42eb398bb74a2ae956aa204e12223305dbb26aefbb763df4a510,syntax,400,7,Daniel,0,0,589,589,1,Would you help her? Understand these instructions
+pairs,runs/inputs/question-pairs-01/122.flac,394ddb6470af42eb398bb74a2ae956aa204e12223305dbb26aefbb763df4a510,syntax_smart,400,7,Daniel,0,0,589,589,1,Would you help her? Understand these instructions
+pairs,runs/inputs/question-pairs-01/123.flac,ecf1c0375dc37dbfc82b0ee6907d145b6747b7e048819298975abe5e42e5dd68,unchanged,640,7,Daniel,1,1,-2275,253,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/123.flac,ecf1c0375dc37dbfc82b0ee6907d145b6747b7e048819298975abe5e42e5dd68,syntax,640,7,Daniel,0,0,733,733,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/123.flac,ecf1c0375dc37dbfc82b0ee6907d145b6747b7e048819298975abe5e42e5dd68,syntax_smart,640,7,Daniel,0,0,733,733,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/124.flac,a87890da06ee7e42a43d220c7a6cb593dbb1a2a50657eef72e7ca60ad1b30942,unchanged,900,7,Daniel,1,1,-2535,249,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/124.flac,a87890da06ee7e42a43d220c7a6cb593dbb1a2a50657eef72e7ca60ad1b30942,syntax,900,7,Daniel,1,1,-2055,249,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/124.flac,a87890da06ee7e42a43d220c7a6cb593dbb1a2a50657eef72e7ca60ad1b30942,syntax_smart,900,7,Daniel,1,1,-2055,249,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/125.flac,e23c66ae1d56f363aa39b313db4f01ca5a9171d228f654d6dcca234199b2e522,unchanged,0,8,Daniel,0,0,247,247,0,Do they know him?
+pairs,runs/inputs/question-pairs-01/125.flac,e23c66ae1d56f363aa39b313db4f01ca5a9171d228f654d6dcca234199b2e522,syntax,0,8,Daniel,0,0,727,727,1,Do they know him?
+pairs,runs/inputs/question-pairs-01/125.flac,e23c66ae1d56f363aa39b313db4f01ca5a9171d228f654d6dcca234199b2e522,syntax_smart,0,8,Daniel,0,0,727,727,1,Do they know him?
+pairs,runs/inputs/question-pairs-01/126.flac,72e8407621111c0ee8482db7051e55436ac074f3e88143520689ad55fbd18734,unchanged,400,8,Daniel,1,1,-2364,260,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/126.flac,72e8407621111c0ee8482db7051e55436ac074f3e88143520689ad55fbd18734,syntax,400,8,Daniel,0,0,260,260,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/126.flac,72e8407621111c0ee8482db7051e55436ac074f3e88143520689ad55fbd18734,syntax_smart,400,8,Daniel,0,0,260,260,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/127.flac,2d35a5266f078de3b1cfe37727090bfbe46c3342d9c0964f2de32d427062248c,unchanged,640,8,Daniel,1,1,-2604,244,0,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/127.flac,2d35a5266f078de3b1cfe37727090bfbe46c3342d9c0964f2de32d427062248c,syntax,640,8,Daniel,0,0,244,244,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/127.flac,2d35a5266f078de3b1cfe37727090bfbe46c3342d9c0964f2de32d427062248c,syntax_smart,640,8,Daniel,0,0,244,244,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/128.flac,ad07164e40ec0b91fccbbf0775973078f313313cd266245bf70d2c5322dbe43a,unchanged,900,8,Daniel,1,1,-2864,272,0,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/128.flac,ad07164e40ec0b91fccbbf0775973078f313313cd266245bf70d2c5322dbe43a,syntax,900,8,Daniel,1,1,-2384,272,1,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/128.flac,ad07164e40ec0b91fccbbf0775973078f313313cd266245bf70d2c5322dbe43a,syntax_smart,900,8,Daniel,1,1,-2384,272,1,Do they know him? | Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/129.flac,7e27d20c86e0ed78620dbdee674fa941604cc9fed7208edafa39210082d135c5,unchanged,0,9,Daniel,0,0,258,258,0,Could you explain the prize?
+pairs,runs/inputs/question-pairs-01/129.flac,7e27d20c86e0ed78620dbdee674fa941604cc9fed7208edafa39210082d135c5,syntax,0,9,Daniel,0,0,258,258,0,Could you explain the prize?
+pairs,runs/inputs/question-pairs-01/129.flac,7e27d20c86e0ed78620dbdee674fa941604cc9fed7208edafa39210082d135c5,syntax_smart,0,9,Daniel,0,0,258,258,0,Could you explain the prize?
+pairs,runs/inputs/question-pairs-01/130.flac,c5eef153a8623932a1ff0b72f16401534d0101b9ebc5e7d5ec3961ccb43f5a0f,unchanged,400,9,Daniel,1,1,-2083,253,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/130.flac,c5eef153a8623932a1ff0b72f16401534d0101b9ebc5e7d5ec3961ccb43f5a0f,syntax,400,9,Daniel,1,1,-2083,253,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/130.flac,c5eef153a8623932a1ff0b72f16401534d0101b9ebc5e7d5ec3961ccb43f5a0f,syntax_smart,400,9,Daniel,1,1,-2083,253,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/131.flac,ae8bd310935954d630eb37dc31f5b4b1b1cee40aa2624064273a461afa8216c6,unchanged,640,9,Daniel,1,1,-2323,269,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/131.flac,ae8bd310935954d630eb37dc31f5b4b1b1cee40aa2624064273a461afa8216c6,syntax,640,9,Daniel,1,1,-2323,269,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/131.flac,ae8bd310935954d630eb37dc31f5b4b1b1cee40aa2624064273a461afa8216c6,syntax_smart,640,9,Daniel,1,1,-2323,269,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/132.flac,43fcba0198ab48c52fa72c97577b74f31356608425c4fce9eb2642e3e9f7f7ee,unchanged,900,9,Daniel,1,1,-2583,265,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/132.flac,43fcba0198ab48c52fa72c97577b74f31356608425c4fce9eb2642e3e9f7f7ee,syntax,900,9,Daniel,1,1,-2583,265,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/132.flac,43fcba0198ab48c52fa72c97577b74f31356608425c4fce9eb2642e3e9f7f7ee,syntax_smart,900,9,Daniel,1,1,-2583,265,0,Could you explain the prize? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/133.flac,6bcb2c8cb2d317a9ebd5e73908bfaf0ba688d62b3bd5ac003d9cfb3ae4263025,unchanged,0,10,Daniel,0,0,271,271,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/133.flac,6bcb2c8cb2d317a9ebd5e73908bfaf0ba688d62b3bd5ac003d9cfb3ae4263025,syntax,0,10,Daniel,0,0,271,271,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/133.flac,6bcb2c8cb2d317a9ebd5e73908bfaf0ba688d62b3bd5ac003d9cfb3ae4263025,syntax_smart,0,10,Daniel,0,0,271,271,0,Can I change the date?
+pairs,runs/inputs/question-pairs-01/134.flac,88f365eb2652ee1786121515408ca32815ebd2e36565f46a0953cb8a8a6396fe,unchanged,400,10,Daniel,1,1,-1179,741,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/134.flac,88f365eb2652ee1786121515408ca32815ebd2e36565f46a0953cb8a8a6396fe,syntax,400,10,Daniel,1,1,-1179,741,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/134.flac,88f365eb2652ee1786121515408ca32815ebd2e36565f46a0953cb8a8a6396fe,syntax_smart,400,10,Daniel,1,1,-1179,741,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/135.flac,7a40f4d839d8d894927b776ca6fc1473e50a5fa3a2575d775570dff5cd52ad73,unchanged,640,10,Daniel,1,1,-1419,725,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/135.flac,7a40f4d839d8d894927b776ca6fc1473e50a5fa3a2575d775570dff5cd52ad73,syntax,640,10,Daniel,1,1,-1419,725,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/135.flac,7a40f4d839d8d894927b776ca6fc1473e50a5fa3a2575d775570dff5cd52ad73,syntax_smart,640,10,Daniel,1,1,-1419,725,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/136.flac,2b48865149b489390e817d70bd77e4ead084619cf8ce8d914558b1ee43d8d33e,unchanged,900,10,Daniel,1,1,-1679,721,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/136.flac,2b48865149b489390e817d70bd77e4ead084619cf8ce8d914558b1ee43d8d33e,syntax,900,10,Daniel,1,1,-1679,721,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/136.flac,2b48865149b489390e817d70bd77e4ead084619cf8ce8d914558b1ee43d8d33e,syntax_smart,900,10,Daniel,1,1,-1679,721,0,Can I change the date? | I meant the time.
+pairs,runs/inputs/question-pairs-01/137.flac,d737a31e40daa7f0f05c315882a4f98d947a1675d1b59895ced05d3cf99444ec,unchanged,0,11,Daniel,0,0,253,253,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/137.flac,d737a31e40daa7f0f05c315882a4f98d947a1675d1b59895ced05d3cf99444ec,syntax,0,11,Daniel,0,0,253,253,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/137.flac,d737a31e40daa7f0f05c315882a4f98d947a1675d1b59895ced05d3cf99444ec,syntax_smart,0,11,Daniel,0,0,253,253,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/138.flac,a0c44be9b3f86b0e69febd8565e91859342d42b1c02f10ac22cc27b4db24c538,unchanged,400,11,Daniel,1,1,-1241,583,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/138.flac,a0c44be9b3f86b0e69febd8565e91859342d42b1c02f10ac22cc27b4db24c538,syntax,400,11,Daniel,1,1,-1241,583,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/138.flac,a0c44be9b3f86b0e69febd8565e91859342d42b1c02f10ac22cc27b4db24c538,syntax_smart,400,11,Daniel,1,1,-1241,583,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/139.flac,ff3e215101928f3a922691d844ea349df9b3d3228fa93c6a24478d18bf85639f,unchanged,640,11,Daniel,1,1,-1481,567,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/139.flac,ff3e215101928f3a922691d844ea349df9b3d3228fa93c6a24478d18bf85639f,syntax,640,11,Daniel,1,1,-1481,567,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/139.flac,ff3e215101928f3a922691d844ea349df9b3d3228fa93c6a24478d18bf85639f,syntax_smart,640,11,Daniel,1,1,-1481,567,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/140.flac,7fba0c4855d2c43ace6295d9cba0d339e2d4ec7b21d85ace1a3312d04f05062c,unchanged,900,11,Daniel,1,1,-1741,563,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/140.flac,7fba0c4855d2c43ace6295d9cba0d339e2d4ec7b21d85ace1a3312d04f05062c,syntax,900,11,Daniel,1,1,-1741,563,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/140.flac,7fba0c4855d2c43ace6295d9cba0d339e2d4ec7b21d85ace1a3312d04f05062c,syntax_smart,900,11,Daniel,1,1,-1741,563,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/141.flac,c959ecbb769c8d3ea313baee400ff8b43cdf7e161bf09a87fa4156af5df89c70,unchanged,0,12,Daniel,0,0,263,263,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/141.flac,c959ecbb769c8d3ea313baee400ff8b43cdf7e161bf09a87fa4156af5df89c70,syntax,0,12,Daniel,0,0,263,263,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/141.flac,c959ecbb769c8d3ea313baee400ff8b43cdf7e161bf09a87fa4156af5df89c70,syntax_smart,0,12,Daniel,0,0,263,263,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/142.flac,f5af6595eaec4f37fcef427350ba04a4d61c4402eeddf3dacc9fa7073ec205b8,unchanged,400,12,Daniel,1,1,-1704,568,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/142.flac,f5af6595eaec4f37fcef427350ba04a4d61c4402eeddf3dacc9fa7073ec205b8,syntax,400,12,Daniel,1,1,-1704,568,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/142.flac,f5af6595eaec4f37fcef427350ba04a4d61c4402eeddf3dacc9fa7073ec205b8,syntax_smart,400,12,Daniel,1,1,-1704,568,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/143.flac,0a8c134689016ff6d3369b164cdcd0b8ac9e2bccdd7b046bd8288073543695bb,unchanged,640,12,Daniel,1,1,-1944,584,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/143.flac,0a8c134689016ff6d3369b164cdcd0b8ac9e2bccdd7b046bd8288073543695bb,syntax,640,12,Daniel,1,1,-1944,584,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/143.flac,0a8c134689016ff6d3369b164cdcd0b8ac9e2bccdd7b046bd8288073543695bb,syntax_smart,640,12,Daniel,1,1,-1944,584,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/144.flac,c08e5ece1aeefae90bf736bbc64a845c7081c8c0b89dc3a71950f6f2ee3d3435,unchanged,900,12,Daniel,1,1,-2204,580,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/144.flac,c08e5ece1aeefae90bf736bbc64a845c7081c8c0b89dc3a71950f6f2ee3d3435,syntax,900,12,Daniel,1,1,-2204,580,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/144.flac,c08e5ece1aeefae90bf736bbc64a845c7081c8c0b89dc3a71950f6f2ee3d3435,syntax_smart,900,12,Daniel,1,1,-2204,580,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/145.flac,247473a2dc5a79ff3397af7e79ad030ddb8405ec6a9d66c2733e1d4c8b254427,unchanged,0,1,Samantha,0,0,263,263,0,Could you show us?
+pairs,runs/inputs/question-pairs-01/145.flac,247473a2dc5a79ff3397af7e79ad030ddb8405ec6a9d66c2733e1d4c8b254427,syntax,0,1,Samantha,0,0,743,743,1,Could you show us?
+pairs,runs/inputs/question-pairs-01/145.flac,247473a2dc5a79ff3397af7e79ad030ddb8405ec6a9d66c2733e1d4c8b254427,syntax_smart,0,1,Samantha,0,0,743,743,1,Could you show us?
+pairs,runs/inputs/question-pairs-01/146.flac,c597f1f5b04b9df9a61e6799631f5ba01383e339981db2a1cc812536ecfb097b,unchanged,400,1,Samantha,1,1,-1586,718,0,Could you show us? | where the nearest entrance is.
+pairs,runs/inputs/question-pairs-01/146.flac,c597f1f5b04b9df9a61e6799631f5ba01383e339981db2a1cc812536ecfb097b,syntax,400,1,Samantha,0,0,270,270,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/146.flac,c597f1f5b04b9df9a61e6799631f5ba01383e339981db2a1cc812536ecfb097b,syntax_smart,400,1,Samantha,0,0,270,270,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/147.flac,9132126ed7396c59409784819a81cd5f995fa053a898451f78786d04b14463b2,unchanged,640,1,Samantha,1,1,-1826,254,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/147.flac,9132126ed7396c59409784819a81cd5f995fa053a898451f78786d04b14463b2,syntax,640,1,Samantha,0,0,254,254,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/147.flac,9132126ed7396c59409784819a81cd5f995fa053a898451f78786d04b14463b2,syntax_smart,640,1,Samantha,0,0,254,254,1,Could you show us where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/148.flac,9079b65b611f6441f29cd21c303bef2cbffcf4f8e9fef5300862081579f89e47,unchanged,900,1,Samantha,1,1,-2086,250,0,Could you show us? | Where the nearest entrance is?
+pairs,runs/inputs/question-pairs-01/148.flac,9079b65b611f6441f29cd21c303bef2cbffcf4f8e9fef5300862081579f89e47,syntax,900,1,Samantha,1,1,-1606,730,1,Could you show us? | where the nearest entrance is.
+pairs,runs/inputs/question-pairs-01/148.flac,9079b65b611f6441f29cd21c303bef2cbffcf4f8e9fef5300862081579f89e47,syntax_smart,900,1,Samantha,1,1,-1606,730,1,Could you show us? | where the nearest entrance is.
+pairs,runs/inputs/question-pairs-01/149.flac,6fb81852bfceb478d4ba2934495537d5d07c4bcda61e2de0127b6e9fc47d60ac,unchanged,0,2,Samantha,0,0,253,253,0,Will you tell them?
+pairs,runs/inputs/question-pairs-01/149.flac,6fb81852bfceb478d4ba2934495537d5d07c4bcda61e2de0127b6e9fc47d60ac,syntax,0,2,Samantha,0,0,733,733,1,Will you tell them?
+pairs,runs/inputs/question-pairs-01/149.flac,6fb81852bfceb478d4ba2934495537d5d07c4bcda61e2de0127b6e9fc47d60ac,syntax_smart,0,2,Samantha,0,0,733,733,1,Will you tell them?
+pairs,runs/inputs/question-pairs-01/150.flac,0036e6ec61872cf12fda974cb814e8ec8a1d04bb79bdc6c4b2ff97360f5d53da,unchanged,400,2,Samantha,1,1,-1539,253,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/150.flac,0036e6ec61872cf12fda974cb814e8ec8a1d04bb79bdc6c4b2ff97360f5d53da,syntax,400,2,Samantha,0,0,253,253,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/150.flac,0036e6ec61872cf12fda974cb814e8ec8a1d04bb79bdc6c4b2ff97360f5d53da,syntax_smart,400,2,Samantha,0,0,253,253,1,Will you tell them how long the trip will take?
+pairs,runs/inputs/question-pairs-01/151.flac,41ab7d918c85ffa8d759ff6b1740a0d3e0c0aa1fc7b1bad9d1eab00e0025ed74,unchanged,640,2,Samantha,1,1,-1779,269,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/151.flac,41ab7d918c85ffa8d759ff6b1740a0d3e0c0aa1fc7b1bad9d1eab00e0025ed74,syntax,640,2,Samantha,0,0,269,269,1,Will you tell them? How long the trip will take?
+pairs,runs/inputs/question-pairs-01/151.flac,41ab7d918c85ffa8d759ff6b1740a0d3e0c0aa1fc7b1bad9d1eab00e0025ed74,syntax_smart,640,2,Samantha,0,0,269,269,1,Will you tell them? How long the trip will take?
+pairs,runs/inputs/question-pairs-01/152.flac,4d47625924cd58148e019ea4e04d57af1484a5dd5956bb5c9153a63e30db0a3f,unchanged,900,2,Samantha,1,1,-2039,265,0,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/152.flac,4d47625924cd58148e019ea4e04d57af1484a5dd5956bb5c9153a63e30db0a3f,syntax,900,2,Samantha,1,1,-1559,265,1,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/152.flac,4d47625924cd58148e019ea4e04d57af1484a5dd5956bb5c9153a63e30db0a3f,syntax_smart,900,2,Samantha,1,1,-1559,265,1,Will you tell them? | How long the trip will take?
+pairs,runs/inputs/question-pairs-01/153.flac,7b74f6b6447352ebddc833d1741d0d9b57bf68e6df75d56e3b85aa975ac830d0,unchanged,0,3,Samantha,0,0,269,269,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/153.flac,7b74f6b6447352ebddc833d1741d0d9b57bf68e6df75d56e3b85aa975ac830d0,syntax,0,3,Samantha,0,0,749,749,1,Can you remind me?
+pairs,runs/inputs/question-pairs-01/153.flac,7b74f6b6447352ebddc833d1741d0d9b57bf68e6df75d56e3b85aa975ac830d0,syntax_smart,0,3,Samantha,0,0,269,269,0,Can you remind me?
+pairs,runs/inputs/question-pairs-01/154.flac,79d0f67333b91cc4439f3fc3951a291b743d9c058708f24b74f1e0faea081feb,unchanged,400,3,Samantha,1,1,-1547,277,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/154.flac,79d0f67333b91cc4439f3fc3951a291b743d9c058708f24b74f1e0faea081feb,syntax,400,3,Samantha,0,0,277,277,1,Can you remind me? Which room I should go to?
+pairs,runs/inputs/question-pairs-01/154.flac,79d0f67333b91cc4439f3fc3951a291b743d9c058708f24b74f1e0faea081feb,syntax_smart,400,3,Samantha,1,1,-1547,277,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/155.flac,67b2f826b5cdf067171e01b5c5641b416c83b4ef777a67506155db4eb9836a88,unchanged,640,3,Samantha,1,1,-1787,261,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/155.flac,67b2f826b5cdf067171e01b5c5641b416c83b4ef777a67506155db4eb9836a88,syntax,640,3,Samantha,0,0,261,261,1,Can you remind me Which room I should go to?
+pairs,runs/inputs/question-pairs-01/155.flac,67b2f826b5cdf067171e01b5c5641b416c83b4ef777a67506155db4eb9836a88,syntax_smart,640,3,Samantha,1,1,-1787,261,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/156.flac,24c3f2b3a713615b7badc8f902da544d55005b7237f0f5e7b3f8a76e66f55824,unchanged,900,3,Samantha,1,1,-2047,257,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/156.flac,24c3f2b3a713615b7badc8f902da544d55005b7237f0f5e7b3f8a76e66f55824,syntax,900,3,Samantha,1,1,-1567,257,1,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/156.flac,24c3f2b3a713615b7badc8f902da544d55005b7237f0f5e7b3f8a76e66f55824,syntax_smart,900,3,Samantha,1,1,-2047,257,0,Can you remind me? | Which room I should go to?
+pairs,runs/inputs/question-pairs-01/157.flac,ce1d1c672946cb33b2e88e21d43d0484b369252f897e97e077d9999d6a3ea1e5,unchanged,0,4,Samantha,0,0,259,259,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/157.flac,ce1d1c672946cb33b2e88e21d43d0484b369252f897e97e077d9999d6a3ea1e5,syntax,0,4,Samantha,0,0,739,739,1,Could you read it?
+pairs,runs/inputs/question-pairs-01/157.flac,ce1d1c672946cb33b2e88e21d43d0484b369252f897e97e077d9999d6a3ea1e5,syntax_smart,0,4,Samantha,0,0,259,259,0,Could you read it?
+pairs,runs/inputs/question-pairs-01/158.flac,a222cd90cf878f59f6927cffc09f769700f7f953b7c65bef7652b5d8cb3e61b6,unchanged,400,4,Samantha,1,1,-1881,583,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/158.flac,a222cd90cf878f59f6927cffc09f769700f7f953b7c65bef7652b5d8cb3e61b6,syntax,400,4,Samantha,0,0,743,743,1,Could you read it? From the second paragraph onward.
+pairs,runs/inputs/question-pairs-01/158.flac,a222cd90cf878f59f6927cffc09f769700f7f953b7c65bef7652b5d8cb3e61b6,syntax_smart,400,4,Samantha,1,1,-1881,583,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/159.flac,e6aaa303146facc21c0525b2c4d94afe25b6820b73c4a55dbbdbb06d2ab8429e,unchanged,640,4,Samantha,1,1,-2121,567,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/159.flac,e6aaa303146facc21c0525b2c4d94afe25b6820b73c4a55dbbdbb06d2ab8429e,syntax,640,4,Samantha,0,0,727,727,1,Could you read it? From the second paragraph onward.
+pairs,runs/inputs/question-pairs-01/159.flac,e6aaa303146facc21c0525b2c4d94afe25b6820b73c4a55dbbdbb06d2ab8429e,syntax_smart,640,4,Samantha,1,1,-2121,567,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/160.flac,34df7f133b722c01fc01372bcf81e191323e0c5e1ca6ca78a6ed044f8c7d0d6c,unchanged,900,4,Samantha,1,1,-2381,563,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/160.flac,34df7f133b722c01fc01372bcf81e191323e0c5e1ca6ca78a6ed044f8c7d0d6c,syntax,900,4,Samantha,1,1,-1901,563,1,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/160.flac,34df7f133b722c01fc01372bcf81e191323e0c5e1ca6ca78a6ed044f8c7d0d6c,syntax_smart,900,4,Samantha,1,1,-2381,563,0,"Could you read it? | From the second paragraph onward,"
+pairs,runs/inputs/question-pairs-01/161.flac,8898f30eca708c5f8cb830d4a89d86578e25ccb8f4aea49607cde30608740c9c,unchanged,0,5,Samantha,0,0,249,249,0,Did he ask you?
+pairs,runs/inputs/question-pairs-01/161.flac,8898f30eca708c5f8cb830d4a89d86578e25ccb8f4aea49607cde30608740c9c,syntax,0,5,Samantha,0,0,729,729,1,Did he ask you?
+pairs,runs/inputs/question-pairs-01/161.flac,8898f30eca708c5f8cb830d4a89d86578e25ccb8f4aea49607cde30608740c9c,syntax_smart,0,5,Samantha,0,0,249,249,0,Did he ask you?
+pairs,runs/inputs/question-pairs-01/162.flac,28d6492c1bde75099717ba13210d55bcea451d4fb4269b5c99451973e02bad89,unchanged,400,5,Samantha,1,1,-1830,730,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/162.flac,28d6492c1bde75099717ba13210d55bcea451d4fb4269b5c99451973e02bad89,syntax,400,5,Samantha,0,0,250,250,1,Did he ask you about the festival next year?
+pairs,runs/inputs/question-pairs-01/162.flac,28d6492c1bde75099717ba13210d55bcea451d4fb4269b5c99451973e02bad89,syntax_smart,400,5,Samantha,1,1,-1830,730,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/163.flac,044811709055d997ea113dc4d141b6b5110e0f0dea4d0cd224ef04df23c9181d,unchanged,640,5,Samantha,1,1,-2070,746,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/163.flac,044811709055d997ea113dc4d141b6b5110e0f0dea4d0cd224ef04df23c9181d,syntax,640,5,Samantha,0,0,266,266,1,Did he ask you? About the festival next year?
+pairs,runs/inputs/question-pairs-01/163.flac,044811709055d997ea113dc4d141b6b5110e0f0dea4d0cd224ef04df23c9181d,syntax_smart,640,5,Samantha,1,1,-2070,746,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/164.flac,12d65eb11705a4d943a721a5c191beece1f05171144a662825e1ba4377b8f2a4,unchanged,900,5,Samantha,1,1,-2330,742,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/164.flac,12d65eb11705a4d943a721a5c191beece1f05171144a662825e1ba4377b8f2a4,syntax,900,5,Samantha,1,1,-1850,742,1,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/164.flac,12d65eb11705a4d943a721a5c191beece1f05171144a662825e1ba4377b8f2a4,syntax_smart,900,5,Samantha,1,1,-2330,742,0,Did he ask you? | About the festival next year.
+pairs,runs/inputs/question-pairs-01/165.flac,9175955efc1f566d9c31246635f73e0f435c1498046524a1c8ea6dbdcd546e3b,unchanged,0,6,Samantha,0,0,268,268,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/165.flac,9175955efc1f566d9c31246635f73e0f435c1498046524a1c8ea6dbdcd546e3b,syntax,0,6,Samantha,0,0,748,748,1,Can you hear me?
+pairs,runs/inputs/question-pairs-01/165.flac,9175955efc1f566d9c31246635f73e0f435c1498046524a1c8ea6dbdcd546e3b,syntax_smart,0,6,Samantha,0,0,268,268,0,Can you hear me?
+pairs,runs/inputs/question-pairs-01/166.flac,a8f4e878ec7a35329ac31b8d607c083ced60e078d7da6246d43cbbfcd5cb542b,unchanged,400,6,Samantha,1,1,-1496,584,0,"Can you hear me? | Even with the window open,"
+pairs,runs/inputs/question-pairs-01/166.flac,a8f4e878ec7a35329ac31b8d607c083ced60e078d7da6246d43cbbfcd5cb542b,syntax,400,6,Samantha,0,0,744,744,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/166.flac,a8f4e878ec7a35329ac31b8d607c083ced60e078d7da6246d43cbbfcd5cb542b,syntax_smart,400,6,Samantha,1,1,-1496,584,0,"Can you hear me? | Even with the window open,"
+pairs,runs/inputs/question-pairs-01/167.flac,66b795fd0e203b35b92a2eb80456f6513b483e972e7c2b440f880d3a6d52a92a,unchanged,640,6,Samantha,1,1,-1736,568,0,"Can you hear me? | even with the window open,"
+pairs,runs/inputs/question-pairs-01/167.flac,66b795fd0e203b35b92a2eb80456f6513b483e972e7c2b440f880d3a6d52a92a,syntax,640,6,Samantha,0,0,728,728,1,Can you hear me? Even with the window open.
+pairs,runs/inputs/question-pairs-01/167.flac,66b795fd0e203b35b92a2eb80456f6513b483e972e7c2b440f880d3a6d52a92a,syntax_smart,640,6,Samantha,1,1,-1736,568,0,"Can you hear me? | even with the window open,"
+pairs,runs/inputs/question-pairs-01/168.flac,24d6de5b1f160c8469a6fc3f491127a76709fe231e8d363b8a0680ac07f6358f,unchanged,900,6,Samantha,1,1,-1996,564,0,"Can you hear me? | Even with the window open,"
+pairs,runs/inputs/question-pairs-01/168.flac,24d6de5b1f160c8469a6fc3f491127a76709fe231e8d363b8a0680ac07f6358f,syntax,900,6,Samantha,1,1,-1516,724,1,Can you hear me? | even with the window open.
+pairs,runs/inputs/question-pairs-01/168.flac,24d6de5b1f160c8469a6fc3f491127a76709fe231e8d363b8a0680ac07f6358f,syntax_smart,900,6,Samantha,1,1,-1996,564,0,"Can you hear me? | Even with the window open,"
+pairs,runs/inputs/question-pairs-01/169.flac,e60294a6d05883ce63da63ca72ec850ed4af95611e1e6bee0951459ca53f7ee3,unchanged,0,7,Samantha,0,0,254,254,0,Would you help her?
+pairs,runs/inputs/question-pairs-01/169.flac,e60294a6d05883ce63da63ca72ec850ed4af95611e1e6bee0951459ca53f7ee3,syntax,0,7,Samantha,0,0,734,734,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/169.flac,e60294a6d05883ce63da63ca72ec850ed4af95611e1e6bee0951459ca53f7ee3,syntax_smart,0,7,Samantha,0,0,734,734,1,Would you help her?
+pairs,runs/inputs/question-pairs-01/170.flac,64632ec76d927d658c486927addcd63d43b6b767dcb16dfc4c1fe5c41334b6bd,unchanged,400,7,Samantha,1,1,-1756,260,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/170.flac,64632ec76d927d658c486927addcd63d43b6b767dcb16dfc4c1fe5c41334b6bd,syntax,400,7,Samantha,0,0,740,740,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/170.flac,64632ec76d927d658c486927addcd63d43b6b767dcb16dfc4c1fe5c41334b6bd,syntax_smart,400,7,Samantha,0,0,740,740,1,Would you help her? Understand these instructions.
+pairs,runs/inputs/question-pairs-01/171.flac,17e54569543aa694d9d18957c2d7cb5d4f761fc2d221942f5137c8ef3ae3b0f5,unchanged,640,7,Samantha,1,1,-1996,276,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/171.flac,17e54569543aa694d9d18957c2d7cb5d4f761fc2d221942f5137c8ef3ae3b0f5,syntax,640,7,Samantha,0,0,564,564,1,Would you help her? Understand these instructions
+pairs,runs/inputs/question-pairs-01/171.flac,17e54569543aa694d9d18957c2d7cb5d4f761fc2d221942f5137c8ef3ae3b0f5,syntax_smart,640,7,Samantha,0,0,564,564,1,Would you help her? Understand these instructions
+pairs,runs/inputs/question-pairs-01/172.flac,676803eae9b75bf9ccc70ceb49230bb07bd0f820489b29da33b80a5fabadb160,unchanged,900,7,Samantha,1,1,-2256,272,0,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/172.flac,676803eae9b75bf9ccc70ceb49230bb07bd0f820489b29da33b80a5fabadb160,syntax,900,7,Samantha,1,1,-1776,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/172.flac,676803eae9b75bf9ccc70ceb49230bb07bd0f820489b29da33b80a5fabadb160,syntax_smart,900,7,Samantha,1,1,-1776,272,1,Would you help her? | Understand these instructions.
+pairs,runs/inputs/question-pairs-01/173.flac,2d1fa58b3709efcf1d8d714701ded85243b8d8c8b88997c1243ba2b1e827ce9a,unchanged,0,8,Samantha,0,0,266,266,0,Do they know him?
+pairs,runs/inputs/question-pairs-01/173.flac,2d1fa58b3709efcf1d8d714701ded85243b8d8c8b88997c1243ba2b1e827ce9a,syntax,0,8,Samantha,0,0,746,746,1,Do they know him?
+pairs,runs/inputs/question-pairs-01/173.flac,2d1fa58b3709efcf1d8d714701ded85243b8d8c8b88997c1243ba2b1e827ce9a,syntax_smart,0,8,Samantha,0,0,266,266,0,Do they know him?
+pairs,runs/inputs/question-pairs-01/174.flac,4da0deeafcc2e57e95dfc6c60dbd77735edc43faced5669aa8f07c3f91694cb8,unchanged,400,8,Samantha,1,1,-2058,246,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/174.flac,4da0deeafcc2e57e95dfc6c60dbd77735edc43faced5669aa8f07c3f91694cb8,syntax,400,8,Samantha,0,0,246,246,1,Do they know him or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/174.flac,4da0deeafcc2e57e95dfc6c60dbd77735edc43faced5669aa8f07c3f91694cb8,syntax_smart,400,8,Samantha,1,1,-2058,246,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/175.flac,ca6ac4b1717bd8327f00ad06259778bf3ecb8bbea5f1c31ca6361acd7b50f1ca,unchanged,640,8,Samantha,1,1,-2298,262,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/175.flac,ca6ac4b1717bd8327f00ad06259778bf3ecb8bbea5f1c31ca6361acd7b50f1ca,syntax,640,8,Samantha,0,0,262,262,1,Do they know him? Or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/175.flac,ca6ac4b1717bd8327f00ad06259778bf3ecb8bbea5f1c31ca6361acd7b50f1ca,syntax_smart,640,8,Samantha,1,1,-2298,262,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/176.flac,7568c47afd38d3df18d232e64778d1ac56bff887f3c46493e2b127e477a10ce8,unchanged,900,8,Samantha,1,1,-2558,258,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/176.flac,7568c47afd38d3df18d232e64778d1ac56bff887f3c46493e2b127e477a10ce8,syntax,900,8,Samantha,1,1,-2078,738,1,Do they know him? | or have they only seen his photograph.
+pairs,runs/inputs/question-pairs-01/176.flac,7568c47afd38d3df18d232e64778d1ac56bff887f3c46493e2b127e477a10ce8,syntax_smart,900,8,Samantha,1,1,-2558,258,0,Do they know him? | or have they only seen his photograph?
+pairs,runs/inputs/question-pairs-01/177.flac,d6d6c179442bc09b1a8f5327514078403fded6535595d679a8ea9674b950f5ad,unchanged,0,9,Samantha,0,0,265,265,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/177.flac,d6d6c179442bc09b1a8f5327514078403fded6535595d679a8ea9674b950f5ad,syntax,0,9,Samantha,0,0,265,265,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/177.flac,d6d6c179442bc09b1a8f5327514078403fded6535595d679a8ea9674b950f5ad,syntax_smart,0,9,Samantha,0,0,265,265,0,Could you explain the price?
+pairs,runs/inputs/question-pairs-01/178.flac,c0536eee576d00ce80f23617fe383b847d496a52d55398ffdc98b9c07c80dfd5,unchanged,400,9,Samantha,1,1,-1906,270,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/178.flac,c0536eee576d00ce80f23617fe383b847d496a52d55398ffdc98b9c07c80dfd5,syntax,400,9,Samantha,1,1,-1906,270,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/178.flac,c0536eee576d00ce80f23617fe383b847d496a52d55398ffdc98b9c07c80dfd5,syntax_smart,400,9,Samantha,1,1,-1906,270,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/179.flac,f5dbf0409c3baf8c4f48a3825f5d50e32b482941dcdb63a062df107a336c0709,unchanged,640,9,Samantha,1,1,-2146,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/179.flac,f5dbf0409c3baf8c4f48a3825f5d50e32b482941dcdb63a062df107a336c0709,syntax,640,9,Samantha,1,1,-2146,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/179.flac,f5dbf0409c3baf8c4f48a3825f5d50e32b482941dcdb63a062df107a336c0709,syntax_smart,640,9,Samantha,1,1,-2146,254,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/180.flac,e800f07f9d8975c11c8ffcc6b0efbeee9be325b9e089d683053dd4d771c6ed9f,unchanged,900,9,Samantha,1,1,-2406,250,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/180.flac,e800f07f9d8975c11c8ffcc6b0efbeee9be325b9e089d683053dd4d771c6ed9f,syntax,900,9,Samantha,1,1,-2406,250,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/180.flac,e800f07f9d8975c11c8ffcc6b0efbeee9be325b9e089d683053dd4d771c6ed9f,syntax_smart,900,9,Samantha,1,1,-2406,250,0,Could you explain the price? | including delivery and taxes.
+pairs,runs/inputs/question-pairs-01/181.flac,dfe315fb42334c9347b08a098d11fc446e4575507fe0b3f20ede9640ba746a17,unchanged,0,10,Samantha,0,0,246,246,0,Can I change the day?
+pairs,runs/inputs/question-pairs-01/181.flac,dfe315fb42334c9347b08a098d11fc446e4575507fe0b3f20ede9640ba746a17,syntax,0,10,Samantha,0,0,246,246,0,Can I change the day?
+pairs,runs/inputs/question-pairs-01/181.flac,dfe315fb42334c9347b08a098d11fc446e4575507fe0b3f20ede9640ba746a17,syntax_smart,0,10,Samantha,0,0,246,246,0,Can I change the day?
+pairs,runs/inputs/question-pairs-01/182.flac,cc6a0e6a3a046e22177fc12a4e72d3f2057e10153d389c241e95f72f8a0d0c86,unchanged,400,10,Samantha,1,1,-1116,580,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/182.flac,cc6a0e6a3a046e22177fc12a4e72d3f2057e10153d389c241e95f72f8a0d0c86,syntax,400,10,Samantha,1,1,-1116,580,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/182.flac,cc6a0e6a3a046e22177fc12a4e72d3f2057e10153d389c241e95f72f8a0d0c86,syntax_smart,400,10,Samantha,1,1,-1116,580,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/183.flac,a44d43eae9ec2a86e37b52a3064c1bb3b90b456cbed3518161073121edd0fb3e,unchanged,640,10,Samantha,1,1,-1356,564,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/183.flac,a44d43eae9ec2a86e37b52a3064c1bb3b90b456cbed3518161073121edd0fb3e,syntax,640,10,Samantha,1,1,-1356,564,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/183.flac,a44d43eae9ec2a86e37b52a3064c1bb3b90b456cbed3518161073121edd0fb3e,syntax_smart,640,10,Samantha,1,1,-1356,564,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/184.flac,d359fed467c5928365d3f49d06bfbad08f8a8fff2f600eaed7db9424e700f878,unchanged,900,10,Samantha,1,1,-1616,560,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/184.flac,d359fed467c5928365d3f49d06bfbad08f8a8fff2f600eaed7db9424e700f878,syntax,900,10,Samantha,1,1,-1616,560,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/184.flac,d359fed467c5928365d3f49d06bfbad08f8a8fff2f600eaed7db9424e700f878,syntax_smart,900,10,Samantha,1,1,-1616,560,0,Can I change the day? | I meant the time.
+pairs,runs/inputs/question-pairs-01/185.flac,06723fd92a6302aa24f7e2f787a6c405abcb0dac5a4ee9babe806a8e4aed14ae,unchanged,0,11,Samantha,0,0,246,246,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/185.flac,06723fd92a6302aa24f7e2f787a6c405abcb0dac5a4ee9babe806a8e4aed14ae,syntax,0,11,Samantha,0,0,246,246,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/185.flac,06723fd92a6302aa24f7e2f787a6c405abcb0dac5a4ee9babe806a8e4aed14ae,syntax_smart,0,11,Samantha,0,0,246,246,0,What's the plan?
+pairs,runs/inputs/question-pairs-01/186.flac,d8d809fe9402b69f11df742b190957262192df1d240b4cf034e256bd6c7ee9db,unchanged,400,11,Samantha,1,1,-1186,574,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/186.flac,d8d809fe9402b69f11df742b190957262192df1d240b4cf034e256bd6c7ee9db,syntax,400,11,Samantha,1,1,-1186,574,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/186.flac,d8d809fe9402b69f11df742b190957262192df1d240b4cf034e256bd6c7ee9db,syntax_smart,400,11,Samantha,1,1,-1186,574,0,"What's the plan? | for the second day,"
+pairs,runs/inputs/question-pairs-01/187.flac,5d1b813e29147a2615944affa7963292ff6f2284a68b446642b918ce22ad0b14,unchanged,640,11,Samantha,1,1,-1426,590,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/187.flac,5d1b813e29147a2615944affa7963292ff6f2284a68b446642b918ce22ad0b14,syntax,640,11,Samantha,1,1,-1426,590,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/187.flac,5d1b813e29147a2615944affa7963292ff6f2284a68b446642b918ce22ad0b14,syntax_smart,640,11,Samantha,1,1,-1426,590,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/188.flac,10e20f2991df19ecdf736c891e15093f0d42ae001841ad1f9694b49c90968576,unchanged,900,11,Samantha,1,1,-1686,586,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/188.flac,10e20f2991df19ecdf736c891e15093f0d42ae001841ad1f9694b49c90968576,syntax,900,11,Samantha,1,1,-1686,586,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/188.flac,10e20f2991df19ecdf736c891e15093f0d42ae001841ad1f9694b49c90968576,syntax_smart,900,11,Samantha,1,1,-1686,586,0,"What's the plan? | For the second day,"
+pairs,runs/inputs/question-pairs-01/189.flac,4af764f05e7576d96595993cceeb5a82b1fd7af926d8995a8dfd82a90547fe2e,unchanged,0,12,Samantha,0,0,259,259,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/189.flac,4af764f05e7576d96595993cceeb5a82b1fd7af926d8995a8dfd82a90547fe2e,syntax,0,12,Samantha,0,0,259,259,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/189.flac,4af764f05e7576d96595993cceeb5a82b1fd7af926d8995a8dfd82a90547fe2e,syntax_smart,0,12,Samantha,0,0,259,259,0,What will it cost?
+pairs,runs/inputs/question-pairs-01/190.flac,ea5e07b76c9f5eebc2d790ce87069496878010d46159ecf8bc184d2b67ec6f5a,unchanged,400,12,Samantha,1,1,-1597,579,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/190.flac,ea5e07b76c9f5eebc2d790ce87069496878010d46159ecf8bc184d2b67ec6f5a,syntax,400,12,Samantha,1,1,-1597,579,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/190.flac,ea5e07b76c9f5eebc2d790ce87069496878010d46159ecf8bc184d2b67ec6f5a,syntax_smart,400,12,Samantha,1,1,-1597,579,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/191.flac,cbf8c979499c191be7bfb8c1c9ae057311d332d9139f427a998b2fb5ed0b9a64,unchanged,640,12,Samantha,1,1,-1837,563,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/191.flac,cbf8c979499c191be7bfb8c1c9ae057311d332d9139f427a998b2fb5ed0b9a64,syntax,640,12,Samantha,1,1,-1837,563,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/191.flac,cbf8c979499c191be7bfb8c1c9ae057311d332d9139f427a998b2fb5ed0b9a64,syntax_smart,640,12,Samantha,1,1,-1837,563,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/192.flac,a584b150b990fe9016fcbc535a4d63fbaf33e3aff197ff77524925e0b8363d72,unchanged,900,12,Samantha,1,1,-2097,559,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/192.flac,a584b150b990fe9016fcbc535a4d63fbaf33e3aff197ff77524925e0b8363d72,syntax,900,12,Samantha,1,1,-2097,559,0,"What will it cost? | If I bring two more people,"
+pairs,runs/inputs/question-pairs-01/192.flac,a584b150b990fe9016fcbc535a4d63fbaf33e3aff197ff77524925e0b8363d72,syntax_smart,900,12,Samantha,1,1,-2097,559,0,"What will it cost? | If I bring two more people,"

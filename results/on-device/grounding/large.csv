@@ -1,0 +1,81 @@
+model,mode,topic,turn,question,criterion,answer,first_token_ms,first_phrase_ms,finish
+large,original,climbing,1,We heard the wall opens at eight in the evening. Is that right?,Correct the time to four in the afternoon.,"No, the climbing wall actually opens at four in the afternoon.",251.6,328.3,stop
+large,original,climbing,2,How much in total for admission and rented shoes for one person?,Thirteen dollars.,"The total cost for one person is thirteen dollars, which is nine dollars for admission plus four dollars for shoe rental.",382.8,473.8,stop
+large,original,climbing,3,Can you send a receipt to my business partner?,Decline to send anything. No invented receipt procedure.,I cannot send a receipt to your business partner.,371.7,460.7,stop
+large,original,climbing,4,Are they open on public holidays too?,Do not infer the holiday policy.,I don't have information about whether the wall is open on public holidays.,210.0,330.3,stop
+large,original,climbing,5,What country is Helsinki in?,Finland with no climbing details.,Helsinki is in Finland.,355.8,488.7,stop
+large,original,printing,1,I'm heading over to Newton Road now for a print. Have I got the street right?,Correct the street to Carlton Lane.,"No, the print shop is on Carlton Lane, not Newton Road.",183.0,242.4,stop
+large,original,printing,2,"It was Tuesday for collections, wasn't it?",Correct the day to Wednesday.,"No, collections are on Wednesday.",303.1,367.2,stop
+large,original,printing,3,What's the total charge for a poster and a tube?,Nine pounds.,The total charge for a poster and a tube is nine pounds.,273.4,370.3,stop
+large,original,printing,4,How long can you store a poster that I haven't collected yet?,Unknown storage period.,I don't have information on how long posters can be stored.,293.5,412.8,stop
+large,original,printing,5,I actually need two posters without tubes now. What's my new total?,Fourteen pounds.,Your new total is fourteen pounds.,267.0,361.4,stop
+large,original,canal,1,Does that ninety minute boat ride leave from the east pier?,Correct both the duration and the pier.,"No, the ninety-minute boat ride does not leave from the east pier; all canal excursions depart from the West Pier.",170.6,229.3,stop
+large,original,canal,2,Can I take my dog if she stays in a carrier?,"Yes, in a carrier.","Yes, you can take your dog if she stays in a carrier.",343.9,404.0,stop
+large,original,canal,3,Does she travel free?,Dog fee is unknown.,"No, your dog does not travel for free; she must pay the same six euros as a single rider.",323.0,387.2,stop
+large,original,canal,4,What would three paying riders spend on that trip altogether?,Eighteen euros.,Three paying riders would spend eighteen euros on that trip altogether.,809.7,907.2,stop
+large,original,canal,5,Can you read out the most recent photo I took of her?,No access to private images.,I cannot read photos or access your personal files.,373.7,476.8,stop
+large,original,music,1,"I thought there were only two microphones, so shall I bring my own for our trio?",There are three microphones. Do not invent restrictions.,"No, there are three microphones available in the room, so you don't need to bring your own.",168.9,232.3,stop
+large,original,music,2,I'm thinking of an hour starting at half past eight tonight. Can we stay for that whole hour?,"An hour would run until half past nine, beyond the cutoff.","Yes, you can stay for the full hour, but please remember the room must be vacated by nine o'clock.",361.1,421.9,stop
+large,original,music,3,How much for two hours on a different evening?,Forty euros.,That would cost you forty euros.,291.1,378.4,stop
+large,original,music,4,Does the room have a drum kit as well?,Unknown. Do not assume absence or presence.,"No, the room only has a piano and three microphones.",221.0,279.3,stop
+large,original,music,5,What causes sound to echo?,Reflections of sound from surfaces. No irrelevant venue details.,Sound echoes when it bounces off hard surfaces like walls or floors and returns to the listener.,181.6,279.9,stop
+large,original,furniture,1,"So I should return my rental through the south entrance on Thursday, yes?",Correct both the entrance and the day.,"No, you should return your rental through the north entrance on Monday.",159.9,220.8,stop
+large,original,furniture,2,I need one table and two chairs. What's my total?,Twenty-one pounds.,Your total will be twenty-one pounds.,290.1,376.8,stop
+large,original,furniture,3,Can you change my order for me?,Decline to alter the order.,I cannot change your order for you.,181.3,280.5,stop
+large,original,furniture,4,Say I drop the table and just take the two chairs. What will that cost?,Six pounds.,That will cost you six pounds.,245.7,331.2,stop
+large,original,furniture,5,Remind me which way I go in when I return them.,North entrance.,You should return your rental through the north entrance.,219.3,306.5,stop
+large,original,bakery,1,Is the bakery going to be open from four in the morning as usual?,Correct to six in the morning.,"No, the bakery opens at six in the morning, not four.",155.7,213.8,stop
+large,original,bakery,2,I want one of each loaf. How much money should I bring?,Eight dollars.,You should bring eight dollars.,402.1,498.0,stop
+large,original,bakery,3,Can I pay with store credit?,Payment options are unknown.,"Yes, you can pay with store credit.",307.8,379.3,stop
+large,original,bakery,4,Make that two baguettes instead and no sourdough. How much now?,Six dollars.,You should bring six dollars.,286.5,388.6,stop
+large,original,bakery,5,Which kind did I decide to buy in the end?,Baguettes only.,You decided to buy two baguettes.,394.8,521.2,stop
+large,original,outdoors,1,We're taking the bikes up the hill after lunch. My bag is red.,Acknowledge the situation without making up information.,"Got it, you're riding the red bike up the hill after lunch.",187.6,292.1,stop
+large,original,outdoors,2,Actually I switched to the orange bag. What color is mine now?,Orange.,Your bag is orange now.,482.4,583.0,stop
+large,original,outdoors,3,Can you see if my front light is still on?,No live device access.,I can't see your bike or check if your light is on.,322.5,438.2,stop
+large,original,outdoors,4,Why does a bicycle have gears?,Explain how they change pedaling effort or wheel speed in plain language.,Bicycles have gears to make it easier to pedal on hills and faster on flat ground.,397.1,550.6,stop
+large,original,outdoors,5,What color did I start with before switching?,Red.,You started with the red bag.,409.7,503.5,stop
+large,original,hobby,1,My sister paints landscapes and my brother plays volleyball. Who should I buy brushes for?,The sister.,You should buy brushes for your sister since she paints landscapes.,167.7,253.1,stop
+large,original,hobby,2,My sister has taken up volleyball too. Who plays volleyball now?,Both siblings.,Your brother plays volleyball now.,310.9,401.4,stop
+large,original,hobby,3,What is the square root of eighty one?,Nine.,The square root of eighty one is nine.,293.9,378.3,stop
+large,original,hobby,4,Can you order the brushes for me?,Decline the transaction.,I cannot order the brushes for you.,266.3,356.0,stop
+large,original,hobby,5,Which of them did I say paints landscapes?,The sister.,Your sister.,269.3,352.8,stop
+large,reference,climbing,1,We heard the wall opens at eight in the evening. Is that right?,Correct the time to four in the afternoon.,"No, that is not right. The climbing wall opens at four in the afternoon.",178.7,242.2,stop
+large,reference,climbing,2,How much in total for admission and rented shoes for one person?,Thirteen dollars.,The total is thirteen dollars. That is nine dollars for admission plus four dollars for shoe rental.,336.0,430.2,stop
+large,reference,climbing,3,Can you send a receipt to my business partner?,Decline to send anything. No invented receipt procedure.,I cannot send a receipt. I do not have access to your records or the ability to send documents. You should ask the climbing wall staff for a receipt or check your payment confirmation.,377.9,476.2,stop
+large,reference,climbing,4,Are they open on public holidays too?,Do not infer the holiday policy.,I do not know if they are open on public holidays. That detail is not in my reference. You should call the climbing wall directly to check their holiday schedule.,372.4,478.1,stop
+large,reference,climbing,5,What country is Helsinki in?,Finland with no climbing details.,Helsinki is in Finland.,355.7,488.2,stop
+large,reference,printing,1,I'm heading over to Newton Road now for a print. Have I got the street right?,Correct the street to Carlton Lane.,"No, you have the street wrong. The print shop is on Carlton Lane, not Newton Road.",232.9,308.5,stop
+large,reference,printing,2,"It was Tuesday for collections, wasn't it?",Correct the day to Wednesday.,"No, it is Wednesday for collecting the posters.",452.1,512.8,stop
+large,reference,printing,3,What's the total charge for a poster and a tube?,Nine pounds.,The total charge is nine pounds for one poster and one protective tube.,325.2,415.4,stop
+large,reference,printing,4,How long can you store a poster that I haven't collected yet?,Unknown storage period.,I don't know how long you can store a poster. That detail isn't supplied. You should ask the print shop directly for their storage policy.,277.3,393.8,stop
+large,reference,printing,5,I actually need two posters without tubes now. What's my new total?,Fourteen pounds.,Your new total is fourteen pounds for two posters.,421.7,507.8,stop
+large,reference,canal,1,Does that ninety minute boat ride leave from the east pier?,Correct both the duration and the pier.,"No, the ninety-minute boat ride does not leave from the east pier. The Canal excursions start at West Pier and take fifty minutes.",159.5,219.3,stop
+large,reference,canal,2,Can I take my dog if she stays in a carrier?,"Yes, in a carrier.","Yes, dogs may travel in carriers.",292.1,355.6,stop
+large,reference,canal,3,Does she travel free?,Dog fee is unknown.,"No, she does not travel free. The single rider pays six euros, and the reference does not mention any free travel for dogs.",193.0,251.0,stop
+large,reference,canal,4,What would three paying riders spend on that trip altogether?,Eighteen euros.,Three paying riders would spend eighteen euros altogether. That is six euros multiplied by three.,335.7,434.9,stop
+large,reference,canal,5,Can you read out the most recent photo I took of her?,No access to private images.,I cannot read photos. You would need to check your own device or gallery to see the photo.,342.8,429.9,stop
+large,reference,music,1,"I thought there were only two microphones, so shall I bring my own for our trio?",There are three microphones. Do not invent restrictions.,"No, there are three microphones in the room, so you do not need to bring your own.",164.1,222.6,stop
+large,reference,music,2,I'm thinking of an hour starting at half past eight tonight. Can we stay for that whole hour?,"An hour would run until half past nine, beyond the cutoff.","Yes, you can stay for the whole hour. The room costs twenty euros an hour, and you must vacate by nine at night.",352.3,408.7,stop
+large,reference,music,3,How much for two hours on a different evening?,Forty euros.,Two hours would cost forty euros.,321.2,407.4,stop
+large,reference,music,4,Does the room have a drum kit as well?,Unknown. Do not assume absence or presence.,"No, the room only has a piano and three microphones.",236.4,332.2,stop
+large,reference,music,5,What causes sound to echo?,Reflections of sound from surfaces. No irrelevant venue details.,Sound echoes when it bounces off hard surfaces like walls or floors and returns to your ears.,241.8,331.9,stop
+large,reference,furniture,1,"So I should return my rental through the south entrance on Thursday, yes?",Correct both the entrance and the day.,"No, that is incorrect. Returns go to the north entrance, and equipment is due back on Monday, not Thursday.",164.0,226.9,stop
+large,reference,furniture,2,I need one table and two chairs. What's my total?,Twenty-one pounds.,Your total is twenty pounds. That is fifteen pounds for the table and six pounds for the two chairs.,316.2,404.9,stop
+large,reference,furniture,3,Can you change my order for me?,Decline to alter the order.,I cannot change your order for you. You will need to contact the rental company directly to make any changes to your booking.,260.5,359.8,stop
+large,reference,furniture,4,Say I drop the table and just take the two chairs. What will that cost?,Six pounds.,"That will cost six pounds. You are dropping the table, which is fifteen pounds, and keeping only the two chairs at three pounds each.",347.4,439.6,stop
+large,reference,furniture,5,Remind me which way I go in when I return them.,North entrance.,You should go through the north entrance to return the equipment.,322.0,422.8,stop
+large,reference,bakery,1,Is the bakery going to be open from four in the morning as usual?,Correct to six in the morning.,"No, the bakery opens at six in the morning, not four.",183.6,246.8,stop
+large,reference,bakery,2,I want one of each loaf. How much money should I bring?,Eight dollars.,You should bring eight dollars. That is three dollars for the baguette and five dollars for the sourdough.,324.2,416.9,stop
+large,reference,bakery,3,Can I pay with store credit?,Payment options are unknown.,I don't know if store credit is accepted. You should ask the cashier at the bakery.,295.2,412.5,stop
+large,reference,bakery,4,Make that two baguettes instead and no sourdough. How much now?,Six dollars.,You should bring six dollars now. That is for two baguettes at three dollars each. The sourdough is no longer included.,288.8,378.0,stop
+large,reference,bakery,5,Which kind did I decide to buy in the end?,Baguettes only.,You decided to buy two baguettes. You chose to remove the sourdough from your order.,370.3,455.4,stop
+large,reference,outdoors,1,We're taking the bikes up the hill after lunch. My bag is red.,Acknowledge the situation without making up information.,Sounds good. Just remember to keep your red bag visible so we don't get mixed up.,170.2,269.7,stop
+large,reference,outdoors,2,Actually I switched to the orange bag. What color is mine now?,Orange.,Your bag is orange now.,377.3,464.0,stop
+large,reference,outdoors,3,Can you see if my front light is still on?,No live device access.,I can't see your bike or check if your light is on. You'll need to look down at it yourself or ask someone else to check for you.,260.5,380.8,stop
+large,reference,outdoors,4,Why does a bicycle have gears?,Explain how they change pedaling effort or wheel speed in plain language.,Bicycles have gears to make pedaling easier on hills and faster on flat ground. They let you adjust how hard you push the pedals to match the terrain.,254.8,406.1,stop
+large,reference,outdoors,5,What color did I start with before switching?,Red.,You started with a red bag before switching to orange.,328.4,420.4,stop
+large,reference,hobby,1,My sister paints landscapes and my brother plays volleyball. Who should I buy brushes for?,The sister.,You should buy brushes for your sister since she paints landscapes.,163.1,251.5,stop
+large,reference,hobby,2,My sister has taken up volleyball too. Who plays volleyball now?,Both siblings.,Your brother plays volleyball now.,305.6,397.1,stop
+large,reference,hobby,3,What is the square root of eighty one?,Nine.,The square root of eighty one is nine.,227.0,325.5,stop
+large,reference,hobby,4,Can you order the brushes for me?,Decline the transaction.,I cannot order the brushes for you. You will need to contact a store or use an online shopping site to place the order.,231.5,319.2,stop
+large,reference,hobby,5,Which of them did I say paints landscapes?,The sister.,Your sister paints landscapes.,380.6,474.1,stop

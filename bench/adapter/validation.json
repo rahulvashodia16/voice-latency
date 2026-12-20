@@ -1,0 +1,10 @@
+{
+  "base": 2.2595431804656982,
+  "scores": {
+    "0000016_adapters.safetensors": 0.8469252586364746,
+    "0000032_adapters.safetensors": 0.8636078834533691,
+    "0000048_adapters.safetensors": 0.8740278482437134,
+    "0000064_adapters.safetensors": 0.8692150712013245
+  },
+  "selected": "0000016_adapters.safetensors"
+}

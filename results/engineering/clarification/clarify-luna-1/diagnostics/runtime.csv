@@ -1,0 +1,5 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+clarify,clarify-luna-1-clarify,livekit,6,1,True,220,6.534,0,10.874,12.031,2298,4.907708,1690,13.359042,0,0,0,1480,1,0,0,0,0,0,0,0,0,40,3,1,1
+clarify,clarify-luna-1-clarify,pipecat,6,1,True,205,2.677,0,11.81,13.799,2295,49.832667,1710,68.616708,0,0,0,1520,1,0,0,0,0,0,0,0,0,33,4,2,1
+combined,clarify-luna-1-combined,livekit,6,1,True,221,2.425,0,9.542,10.417,2352,3.794084,1769,13.720292,0,0,0,1585,1,0,0,0,0,0,0,0,0,37,5,2,0
+combined,clarify-luna-1-combined,pipecat,6,1,True,229,2.487,0,10.402,11.139,2558,11.418833,1430,11.65825,0,0,0,1846,1,0,0,0,0,0,0,0,0,31,2,2,0

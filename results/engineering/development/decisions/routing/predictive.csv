@@ -1,0 +1,7 @@
+policy,directed,attempts,no_token,ambiguous,observed,median_ms,p95_ms,over_500
+first_260,False,2474,123,6,2345,308.398,518.3695,139
+first_260,True,229,21,0,208,345.661,525.9267,12
+selected_260,False,2694,144,6,2544,311.848,517.9624,148
+selected_260,True,9,0,0,9,444.471,761.4082,3
+supported_260,False,2625,133,5,2487,311.212,516.1447,141
+supported_260,True,78,11,1,66,367.711,651.3567,10

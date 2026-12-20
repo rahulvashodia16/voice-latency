@@ -1,0 +1,5 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+combined,phonon-1-1-combined,livekit,10,1,True,450,2.771,0,7.485,10.111,5165,5.284542,3744,20.917458,0,0,0,1557,1,0,0,0,0,0,0,0,0,76,13,3,7
+combined,phonon-1-1-combined,pipecat,10,1,True,440,3.503,0,6.696,7.68,5137,7.772292,3454,15.039625,0,0,0,1468,1,0,0,0,0,0,0,0,0,73,12,5,3
+phonon,phonon-1-1-phonon,livekit,10,1,True,445,3.027,0,8.862,9.552,5173,7.159209,3568,12.86725,0,0,0,1691,1,0,0,0,0,0,0,0,0,80,16,5,7
+phonon,phonon-1-1-phonon,pipecat,10,1,True,430,3.738,0,8.542,9.846,5103,7.231416,3398,15.856,0,0,0,1902,1,0,0,0,0,0,0,0,0,70,13,5,5

@@ -1,0 +1,14 @@
+group,arm,offers,traceable,any_earlier,any_identical,any_identical_token_in_time,any_identical_full_in_time,any_identical_full_in_time_original_useful_late,one_slot_matching_opportunity,lost_original_matching_opening_original_timely
+dev5,combined,20,18,12,0,0,0,0,0,0
+dev5,confirmed,20,19,0,0,0,0,0,0,0
+dev5,early,20,14,7,0,0,0,0,0,0
+dev5,private,20,16,9,0,0,0,0,0,0
+dev5,text,20,17,12,1,0,0,0,0,0
+heldout-held-1,combined,48,28,15,2,0,0,0,0,0
+heldout-held-1,text,48,18,8,2,0,0,0,0,0
+joined-1-1,combined,20,14,9,2,1,0,0,0,0
+joined-1-1,joined,20,15,11,1,0,0,0,0,0
+joined-2-1,combined,20,15,15,5,0,0,0,0,1
+joined-2-1,joined,20,16,15,5,3,3,2,1,1
+speaker-held-1,combined,48,33,28,4,1,1,0,0,1
+speaker-held-1,text,48,39,26,2,1,1,1,0,0

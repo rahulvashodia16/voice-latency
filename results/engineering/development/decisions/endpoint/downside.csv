@@ -1,0 +1,10 @@
+uid,arm,worker,index,family,gap,n,slower_donors,flips,possible_loss,loss_at_20,loss_at_40
+a30a9c6061d8329a,combined,livekit,3,joined-2-1,393.0,1,1,0,0,0,0
+821c170a569f90aa,local-values,livekit,7,values-1-1,392.667,2,1,0,0,0,0
+13d38a3e4e338877,values,pipecat,4,values-1-1,415.0,1,1,0,0,0,0
+4d52bb1ed0c22155,combined,pipecat,10,values-2-1,499.333,2,0,0,0,1,1
+8b09e99058c82aa8,local-values,livekit,5,values-2-1,476.667,2,2,1,1,0,0
+096008563128e8fb,local-values,pipecat,10,values-2-1,422.0,2,2,0,0,0,0
+253172e0d81c7608,phonon,livekit,10,values-2-1,496.667,3,2,2,1,0,1
+69cad7fa8d634dd5,phonon,pipecat,9,values-2-1,483.0,1,1,0,0,0,0
+adcc8c1bfb64579f,phonon,pipecat,1,phonon-1-1,463.667,1,1,1,1,0,1

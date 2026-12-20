@@ -1,0 +1,29 @@
+uid,mode,q,case,reference,matched,same_plain,calls,modeled_calls,evidence_events,dropped,max_slip,baseline,kw,word,kind,lag,sample_age,hold_margin
+1-ack,v2-retry,310,ack,Mmm,True,True,2,2,0,0,10.042,,False,,,,,
+1-ack,v2-dither,310,ack,Mmm,True,True,2,2,0,0,10.054,,False,,,,,
+1-command,v2-retry,310,command,Stop.,True,True,4,4,0,0,10.045,,True,,,,,
+1-command,v2-dither,310,command,Stop.,True,True,4,4,2,0,10.04,,True,,,,,
+2-ack,v2-retry,310,ack,hmmm...,True,True,2,2,0,0,10.039,,False,,,,,
+2-ack,v2-dither,310,ack,hmmm...,True,True,2,2,0,0,10.044,,False,,,,,
+2-command,v2-retry,310,command,Wait!,True,True,3,3,0,0,10.042,,True,,,,,
+2-command,v2-dither,310,command,Wait!,True,True,3,3,2,0,10.054,,True,wait,command,319.0,304,520
+3-ack,v2-retry,310,ack,Hmm...,True,True,2,2,0,0,10.312,,False,,,,,
+3-ack,v2-dither,310,ack,Hmm...,True,True,2,2,0,0,10.042,,False,,,,,
+3-command,v2-retry,310,command,No!,True,True,3,3,2,0,10.051,,False,no,denial,329.0,284,540
+3-command,v2-dither,310,command,No!,True,True,3,3,1,0,10.098,no,False,no,denial,329.0,284,540
+4-ack,v2-retry,310,ack,Mmm,True,True,3,3,0,0,10.04,,False,,,,,
+4-ack,v2-dither,310,ack,Mmm,True,True,3,3,0,0,10.067,,False,,,,,
+4-command,v2-retry,310,command,Stop.,True,True,1,1,0,0,10.043,stop,False,stop,command,310.0,268,630
+4-command,v2-dither,310,command,Stop.,True,True,1,1,0,0,10.053,stop,False,stop,command,310.0,268,630
+5-ack,v2-retry,310,ack,Hmmm!,True,True,1,1,0,0,10.039,,False,,,,,
+5-ack,v2-dither,310,ack,Hmmm!,True,True,1,1,0,0,10.047,,False,,,,,
+5-command,v2-retry,310,command,Wait!,True,True,3,3,2,0,10.04,,False,wait,command,357.0,276,580
+5-command,v2-dither,310,command,Wait!,True,True,3,3,2,0,10.05,,False,wait,command,357.0,276,580
+6-ack,v2-retry,310,ack,Hmmm hmm.,True,True,3,3,0,0,10.046,,False,,,,,
+6-ack,v2-dither,310,ack,Hmmm hmm.,True,True,3,3,0,0,10.055,,False,,,,,
+6-command,v2-retry,310,command,No!,True,True,2,2,1,0,10.04,,False,no,denial,315.0,300,630
+6-command,v2-dither,310,command,No!,True,True,2,2,1,0,10.049,,False,no,denial,315.0,300,630
+7-ack,v2-retry,310,ack,Hmmm hmm.,True,True,6,6,0,0,10.046,,False,,,,,
+7-ack,v2-dither,310,ack,Hmmm hmm.,True,True,6,6,0,0,10.04,,False,,,,,
+7-command,v2-retry,310,command,Stop.,True,True,3,3,2,0,10.05,,True,stop,command,309.0,284,550
+7-command,v2-dither,310,command,Stop.,True,True,3,3,2,0,10.042,,True,stop,command,309.0,284,550

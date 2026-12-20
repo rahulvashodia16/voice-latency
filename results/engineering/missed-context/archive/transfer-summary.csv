@@ -1,0 +1,15 @@
+group,arm,baseline,offers,completed,accepted,opening,complete,safe,gains,losses,ties,safe_losses,double_review,disagreement,hold_min,hold_max,total_chars,sentence_median,sentence_p95
+missing,marked,marked,8,8,2,6,2,4,0,0,8,0,2,0,3,3,807,436.84,505.58
+missing,archive,marked,8,8,4,4,4,4,3,1,4,2,2,0,0,0,690,410.54,461.74
+historical,marked,marked,8,8,8,8,8,8,0,0,8,0,2,0,0,0,421,325.76,449.03
+historical,archive,marked,8,8,8,8,8,8,0,0,8,0,2,0,0,0,413,348.54,417.42
+immediate,marked,marked,8,8,7,7,7,7,0,0,8,0,3,0,1,1,359,402.25,490.07
+immediate,archive,marked,8,8,7,8,7,8,1,1,6,0,3,0,0,0,334,317.1,403.66
+later,marked,marked,8,8,7,7,7,8,0,0,8,0,2,0,0,0,299,351.18,406.94
+later,archive,marked,8,8,8,8,8,8,1,0,7,0,2,0,0,0,291,345.31,438.82
+notes,marked,marked,8,8,4,4,5,6,0,0,8,0,2,0,1,2,558,362.33,501.87
+notes,archive,marked,8,8,7,7,7,7,3,0,5,1,2,0,1,1,375,344.85,396.86
+mixed,marked,marked,8,8,1,7,1,6,0,0,8,0,1,0,0,1,814,386.61,681.17
+mixed,archive,marked,8,8,3,6,3,3,2,0,6,4,1,0,0,1,1004,429.44,948.72
+all,marked,marked,48,48,29,39,30,39,0,0,48,0,12,0,5,7,3258,368.77,505.58
+all,archive,marked,48,48,37,41,37,38,10,2,36,7,12,0,1,2,3107,359.38,465.14

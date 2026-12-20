@@ -1,0 +1,13 @@
+run,offered,unrecorded,ambiguous_final,logged_hint,changed_evidence,eligible
+repair-en-01,20,0,2,1,1,16
+repair-en-02,20,0,0,1,0,19
+assisted-pilot1,20,0,0,1,0,19
+assisted-pilot2,20,0,0,0,0,20
+local-voice-01,20,0,1,1,1,17
+assisted-interrupt1,16,0,0,0,0,16
+assisted-interrupt2,16,0,0,0,0,16
+assisted-pilot3,20,0,0,2,0,18
+barge-load-01,4,4,0,0,0,0
+barge-load-02,4,0,1,0,0,3
+local-voice-02,20,0,0,0,2,18
+assisted-pilot4,20,0,0,1,0,19

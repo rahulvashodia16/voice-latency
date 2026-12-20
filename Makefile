@@ -1,15 +1,24 @@
 PY = .venv/bin/python
 WORKERS ?= 5
 
-.PHONY: setup review live build test check calibrate loopback cold screen realtime freeze confirm phone sip-check sip-phone interrupt extensions export slides video
+.PHONY: setup setup-local review live assisted local build test check calibrate loopback cold screen realtime freeze confirm phone sip-check sip-phone interrupt extensions export slides video local-report
 setup:
 	bash scripts/setup.sh
+
+setup-local:
+	bash scripts/setup.sh --local
+
+local:
+	$(PY) -m control.app --local --port 8788
 
 review:
 	$(PY) -m control.app
 
 live:
 	$(PY) -m control.app --paid
+
+assisted:
+	./Start\ Assisted\ Voice\ Lab.command --no-open
 
 build:
 	cd client && npm run build
@@ -68,6 +77,13 @@ export:
 
 slides:
 	$(PY) -m presentation.deck
+
+local-report:
+	$(PY) -m presentation.on_device
+	$(PY) -m presentation.on_device_video
+	$(PY) -m presentation.calls --local
+	$(PY) -m presentation.calls --browser
+	$(PY) -m bench.standalone
 
 video:
 	$(PY) -m presentation.video --paid

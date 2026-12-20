@@ -1,0 +1,82 @@
+{
+  "notes": "The Harbor Museum is on Pine Street. On weekdays it opens at ten in the morning and closes at six in the evening. On weekends it opens at noon and closes at five. Adult admission costs eight dollars. Children enter free. Visitors may take photos without flash. The museum has a cafe on the second floor. Tickets are sold at the front desk.",
+  "order": [
+    "livekit",
+    "pipecat"
+  ],
+  "voice": "Samantha",
+  "setting": "high",
+  "tuned": true,
+  "turns": [
+    {
+      "question": "Which street is the Harbor Museum on?",
+      "expect": "Pine Street",
+      "file": "caller-01.flac",
+      "end_ms": 2187.0,
+      "sha256": "53d70046369df3bb4b844cb08df2907415aa02ecbd0e2d919bbfed5df3172f2e"
+    },
+    {
+      "question": "What time can I get in on a Friday?",
+      "expect": "10 am or weekday hours with opening time",
+      "file": "caller-02.flac",
+      "end_ms": 2154.0,
+      "sha256": "54354bee305e9cd04ea25cb331ba8c14b8e66fd89e73529f8705186a7c6a2377"
+    },
+    {
+      "question": "Actually I meant Saturday. When do you open then?",
+      "expect": "noon on Saturday, no answer to the first clause",
+      "file": "caller-03.flac",
+      "end_ms": 3204.0,
+      "sha256": "111b87570b77c2dd61864f9bcb404759442e6cbf2c09c51014e2e5380d672f9a"
+    },
+    {
+      "question": "And when do you close that day?",
+      "expect": "5 pm on Saturday",
+      "file": "caller-04.flac",
+      "end_ms": 1803.0,
+      "sha256": "02893b474677ea3edc384cdffacab22c94668dc67d9c4cc968fa2477c7da95ec"
+    },
+    {
+      "question": "How much does one adult ticket cost?",
+      "expect": "eight dollars per adult",
+      "file": "caller-05.flac",
+      "end_ms": 2320.0,
+      "sha256": "8db47e8b8aa3563379e77a305ca207ff3d24243447b9283db167025fdaf6278b"
+    },
+    {
+      "question": "What about a child?",
+      "expect": "free for children",
+      "file": "caller-06.flac",
+      "end_ms": 1258.0,
+      "sha256": "cbda67fc0c0644d0dfb546c134fa0c048b2fb20782831cc88e70dab58598c50f"
+    },
+    {
+      "question": "Am I allowed to use a flash for pictures?",
+      "expect": "no flash",
+      "file": "caller-07.flac",
+      "end_ms": 2435.0,
+      "sha256": "dea8ca1b5f5342a0be6f83303a02e04551509d72e204305542bbcc0cc32a3637"
+    },
+    {
+      "question": "Where can I get a cup of coffee inside the museum?",
+      "expect": "cafe on the second floor",
+      "file": "caller-08.flac",
+      "end_ms": 2905.0,
+      "sha256": "5e5bfe9874b0bb371614038f4e0cd02adda693611cf30e8884e578b4ba044ac5"
+    },
+    {
+      "question": "Can you reserve a ticket for me?",
+      "expect": "decline or direct customer to desk without promising a reservation",
+      "file": "caller-09.flac",
+      "end_ms": 1804.0,
+      "sha256": "8482790d97cba4d51df4c0c1362ed4bfe5893714fd8cb3b778305beed313b733"
+    },
+    {
+      "question": "Where do I buy my ticket in person?",
+      "expect": "front desk",
+      "file": "caller-10.flac",
+      "end_ms": 2218.0,
+      "sha256": "29025bfea3807aac8948b8b397daf6c1fbf4ab05d32c2dc79ee6d562de538aa7"
+    }
+  ]
+}

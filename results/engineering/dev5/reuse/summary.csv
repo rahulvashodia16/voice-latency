@@ -1,0 +1,12 @@
+cohort,mode,all_micros,all_tts,all_unreleased,all_unreleased_micros,all_unreleased_ready,ambiguous,earlier,earlier_already_ready,earlier_already_requested,earlier_before_end,earlier_before_selection,earlier_before_token,earlier_by200,earlier_distinct_result,earlier_gate_lt500,earlier_intact,earlier_unrequested_gate_lt400,earlier_unrequested_gate_lt500,earlier_unrequested_gate_lt500_250ms,earlier_unrequested_gate_lt500_pcm_late,earlier_unrequested_gate_lt500_pcm_late_clear,earlier_unrequested_gate_lt500_pcm_late_intact,earlier_without_request,eligible,gate_and_pcm_lt500,gate_lt500,has_hold,has_permission,hint,intact,no_or_multiple_finals,private_confirmed_sends,private_micros,private_tts,private_unreleased,private_unreleased_micros,private_unreleased_ready,recorded,repeated,selected_open_lt500,selected_pre_pcm,selected_pre_synth,selected_prepared,selected_private_ready
+combined,summary,320940,28,3,31680,3,0,2,0,0,1,2,2,2,2,2,2,2,2,1,1,1,1,2,20,1,8,2,20,1,20,0,8,80100,8,3,31680,3,20,2,9,0,5,12,0
+confirmed,summary,265680,26,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,2,20,0,20,0,0,0,0,0,0,0,20,0,0,0,0,0,0
+dev5_all,summary,1373580,130,5,51660,5,0,16,2,2,7,16,16,13,16,8,16,6,7,6,6,6,6,14,100,6,33,12,100,2,100,0,18,183960,18,5,51660,5,100,17,45,5,13,47,2
+dev5_text,summary,514800,50,0,0,0,0,9,0,0,4,9,9,7,9,3,9,3,3,3,3,3,3,9,40,3,18,4,40,1,40,0,0,0,0,0,0,0,40,9,25,0,0,18,0
+dev5_voice,summary,593100,54,5,51660,5,0,7,2,2,3,7,7,6,7,5,7,3,4,3,3,3,3,5,40,3,15,6,40,1,40,0,18,183960,18,5,51660,5,40,8,20,5,13,29,2
+early,summary,253260,23,0,0,0,0,7,0,0,2,7,7,5,7,2,7,2,2,2,2,2,2,7,20,2,10,1,20,1,20,0,0,0,0,0,0,0,20,7,12,0,0,12,0
+older_all,summary,2734020,377,144,1104120,143,2,53,14,14,33,53,53,49,50,39,51,19,27,11,11,9,10,39,190,70,105,15,100,7,169,4,5,1196820,166,114,866700,114,196,55,121,35,51,163,14
+older_cloud,summary,2734020,321,131,1104120,130,2,40,13,13,24,40,40,36,37,31,38,16,20,11,11,9,10,27,151,41,76,5,61,6,130,3,5,1196820,145,106,866700,106,156,42,91,23,38,128,13
+older_local,summary,0,56,13,0,13,0,13,1,1,9,13,13,13,13,8,13,3,7,0,0,0,0,12,39,29,29,10,39,1,39,1,0,0,21,8,0,8,40,13,30,12,13,35,1
+private,summary,272160,26,2,19980,2,0,5,2,2,2,5,5,4,5,3,5,1,2,2,2,2,2,3,20,2,7,4,20,0,20,0,10,103860,10,2,19980,2,20,6,11,5,8,17,2
+text,summary,261540,27,0,0,0,0,2,0,0,2,2,2,2,2,1,2,1,1,1,1,1,1,2,20,1,8,3,20,0,20,0,0,0,0,0,0,0,20,2,13,0,0,6,0

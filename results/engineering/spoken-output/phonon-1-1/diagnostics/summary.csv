@@ -1,0 +1,7 @@
+arm,worker,offered,useful_in_time,useful_late,boundary_uncertain,content_or_playout,pipeline_or_eligibility,premature,no_valid_alignment_or_start,no_recording,measured_transcript,exact,exact_correct,exact_hit,nonexact_correct,nonexact_hit,measured_edits,measured_words,all_edits,all_reference,last_prerequisite
+combined,both,20,1,15,0,4,0,0,0,0,20,14,12,0,4,1,8,310,8,310,"{""voice"": 10, ""permission"": 2, ""hold"": 8}"
+combined,livekit,10,1,7,0,2,0,0,0,0,10,7,6,0,2,1,4,155,4,155,"{""voice"": 6, ""permission"": 1, ""hold"": 3}"
+combined,pipecat,10,0,8,0,2,0,0,0,0,10,7,6,0,2,0,4,155,4,155,"{""permission"": 1, ""hold"": 5, ""voice"": 4}"
+phonon,both,20,4,12,0,4,0,0,0,0,20,14,13,3,3,1,8,310,8,310,"{""hold"": 10, ""voice"": 8, ""permission"": 2}"
+phonon,livekit,10,3,6,0,1,0,0,0,0,10,7,7,3,2,0,4,155,4,155,"{""hold"": 5, ""voice"": 5}"
+phonon,pipecat,10,1,6,0,3,0,0,0,0,10,7,6,0,1,1,4,155,4,155,"{""permission"": 2, ""hold"": 5, ""voice"": 3}"

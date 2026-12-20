@@ -1,0 +1,130 @@
+[
+  {
+    "id": "live-demo/livekit",
+    "worker": "livekit",
+    "seconds": 68.11,
+    "sha256": "2605eb55a280a7a61ad5b5ffba9bee9e4dc7594dc8fa9ca6c3be20004e4a93a0",
+    "turns": [
+      {
+        "question": "I'm planning a trip to Kyoto. Which country is that in?",
+        "answer": "Kyoto is in Japan.",
+        "gap": 1738,
+        "start": 0.534,
+        "end": 8.045
+      },
+      {
+        "question": "What currency should I take with me?",
+        "answer": "You should take Japanese yen for Kyoto.",
+        "gap": 1239,
+        "start": 8.045,
+        "end": 14.607
+      },
+      {
+        "question": "When does the weekend workshop start, and how much does it cost?",
+        "answer": "The weekend workshop starts at seven thirty in the evening, and it costs nine hundred Indian rupees per person.",
+        "gap": 1111,
+        "start": 14.607,
+        "end": 26.725
+      },
+      {
+        "question": "Can you book me a seat right now?",
+        "answer": "I can’t book seats directly from here, but I can help you prepare. Tell me the number of people and the name for the booking, and I’ll draft the details you can give to the organizers.",
+        "gap": 1565,
+        "start": 26.725,
+        "end": 40.767
+      },
+      {
+        "question": "Actually, I'm going to Rome instead. What currency do I need now?",
+        "answer": "For Rome, you’ll need euros.",
+        "gap": 1909,
+        "start": 40.767,
+        "end": 49.704
+      },
+      {
+        "question": "Could you explain how a rainbow forms?",
+        "answer": "Starts explaining the rainbow. The caller interrupts.",
+        "gap": 2175,
+        "start": 49.704,
+        "end": 55.015
+      },
+      {
+        "question": "Wait, what's twelve times eight?",
+        "answer": "Twelve times eight is ninety-six.",
+        "gap": 1579,
+        "start": 55.015,
+        "end": 61.786
+      },
+      {
+        "question": "Do you remember which city I'm visiting now?",
+        "answer": "You’re visiting Rome now.",
+        "gap": 1157,
+        "start": 61.786,
+        "end": 67.952
+      }
+    ]
+  },
+  {
+    "id": "live-demo/pipecat",
+    "worker": "pipecat",
+    "seconds": 67.86,
+    "sha256": "d91e61a6b4eaf7939d36b6c8c16d32184ac8f518aedad650357531364333571e",
+    "turns": [
+      {
+        "question": "I'm planning a trip to Kyoto. Which country is that in?",
+        "answer": "Kyoto is in Japan.",
+        "gap": 1558,
+        "start": 0.532,
+        "end": 7.853
+      },
+      {
+        "question": "What currency should I take with me?",
+        "answer": "Take Japanese yen (JPY).",
+        "gap": 1277,
+        "start": 7.853,
+        "end": 14.435
+      },
+      {
+        "question": "When does the weekend workshop start, and how much does it cost?",
+        "answer": "The weekend workshop starts at seven thirty in the evening, and it costs nine hundred Indian rupees per person.",
+        "gap": 2645,
+        "start": 14.435,
+        "end": 28.033
+      },
+      {
+        "question": "Can you book me a seat right now?",
+        "answer": "I can’t book seats or take reservations directly, but I can help you get ready—what’s the date of the weekend workshop and how many seats do you need?",
+        "gap": 1291,
+        "start": 28.033,
+        "end": 40.715
+      },
+      {
+        "question": "Actually, I'm going to Rome instead. What currency do I need now?",
+        "answer": "Rome is in Italy, so use euros (EUR).",
+        "gap": 1180,
+        "start": 40.715,
+        "end": 49.632
+      },
+      {
+        "question": "Could you explain how a rainbow forms?",
+        "answer": "Starts explaining the rainbow. The caller interrupts.",
+        "gap": 2200,
+        "start": 49.632,
+        "end": 54.973
+      },
+      {
+        "question": "Wait, what's twelve times eight?",
+        "answer": "Twelve times eight is ninety-six.",
+        "gap": 1117,
+        "start": 54.973,
+        "end": 61.354
+      },
+      {
+        "question": "Do you remember which city I'm visiting now?",
+        "answer": "You said you’re going to Rome now.",
+        "gap": 1019,
+        "start": 61.354,
+        "end": 67.701
+      }
+    ]
+  }
+]

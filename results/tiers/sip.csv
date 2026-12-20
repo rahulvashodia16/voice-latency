@@ -1,0 +1,17 @@
+profile,worker,codec,sample_rate,frame_ms,auth,up,down,missing_sequences,bye_ok,received_sizes,setup_ms,short_buffer
+astra-default,livekit,PCMU,8000,20,True,4551,4550,0,True,{'160': 4550},22.03,True
+astra-default,pipecat,PCMU,8000,20,True,4711,4710,0,True,{'160': 4710},19.65,True
+astra-fast,livekit,PCMU,8000,20,True,4442,4441,0,True,{'160': 4441},21.15,True
+astra-fast,pipecat,PCMU,8000,20,True,4622,4621,0,True,{'160': 4621},19.52,True
+astra-ultrafast,livekit,PCMU,8000,20,True,4439,4438,0,True,{'160': 4438},24.32,True
+astra-ultrafast,pipecat,PCMU,8000,20,True,4451,4450,0,True,{'160': 4450},1038.03,True
+luna-default,livekit,PCMU,8000,20,True,3771,3770,0,True,{'160': 3770},23.31,True
+luna-default,pipecat,PCMU,8000,20,True,4055,4054,0,True,{'160': 4054},21.31,True
+luna-fast,livekit,PCMU,8000,20,True,3918,3917,0,True,{'160': 3917},1047.8,True
+luna-fast,pipecat,PCMU,8000,20,True,4023,4022,0,True,{'160': 4022},16.99,True
+sol-default,livekit,PCMU,8000,20,True,4288,4287,0,True,{'160': 4287},23.54,True
+sol-default,pipecat,PCMU,8000,20,True,4029,4028,0,True,{'160': 4028},20.7,True
+sol-fast,livekit,PCMU,8000,20,True,4321,4320,0,True,{'160': 4320},24.89,True
+sol-fast,pipecat,PCMU,8000,20,True,3599,3598,0,True,{'160': 3598},16.83,True
+sol-ultrafast,livekit,PCMU,8000,20,True,4212,4211,0,True,{'160': 4211},39.44,True
+sol-ultrafast,pipecat,PCMU,8000,20,True,4081,4080,0,True,{'160': 4080},1038.52,True

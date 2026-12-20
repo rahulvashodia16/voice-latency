@@ -1,0 +1,17 @@
+run,route,profile,attempts,timed,p50,p95,fast,fast_and_correct,correct,livekit_p50,pipecat_p50,livekit_hits,pipecat_hits,drafts,receipts,confirmed,confirmed_replies
+t62astradefaultweb,WebRTC,astra-default,20,20,1662.2,2064.0,0,0,20,1649.3,1695.8,0,0,188,187,187,20
+t62solfastweb,WebRTC,sol-fast,20,20,791.5,953.3,1,1,20,812.3,678.3,0,1,232,230,230,20
+t62astrafastweb,WebRTC,astra-fast,20,20,1050.8,1399.7,0,0,20,897.8,1114.5,0,0,224,224,224,20
+t62lunafastweb,WebRTC,luna-fast,20,19,514.3,694.7,9,9,18,574.7,441.0,2,7,259,259,259,20
+t62lunadefaultweb,WebRTC,luna-default,20,20,475.5,724.7,12,12,18,475.5,473.7,6,6,251,251,251,20
+t62astraultrafastweb,WebRTC,astra-ultrafast,20,20,711.2,1004.0,1,1,20,730.5,640.0,1,0,240,240,240,20
+t62soldefaultweb,WebRTC,sol-default,20,20,807.0,1236.0,1,1,20,807.0,819.0,0,1,241,241,241,20
+t62solultrafastweb,WebRTC,sol-ultrafast,20,20,784.3,1035.3,0,0,20,880.2,720.3,0,0,243,242,242,20
+t62solultrafastsip,SIP,sol-ultrafast,20,20,813.8,1068.9,0,0,20,813.8,779.9,0,0,273,273,273,20
+t62soldefaultsip,SIP,sol-default,20,20,869.1,1159.4,0,0,19,869.1,884.8,0,0,276,276,276,20
+t62astraultrafastsip,SIP,astra-ultrafast,20,20,904.4,1206.9,1,1,20,976.2,806.8,1,0,254,254,254,20
+t62lunadefaultsip,SIP,luna-default,20,20,523.8,875.8,7,7,17,529.9,516.3,3,4,307,307,307,20
+t62lunafastsip,SIP,luna-fast,20,20,505.1,833.2,10,10,14,533.3,503.9,5,5,302,302,302,20
+t62astrafastsip,SIP,astra-fast,20,20,1168.7,1478.2,0,0,20,1117.2,1184.8,0,0,263,260,260,20
+t62solfastsip,SIP,sol-fast,20,20,787.7,988.4,1,1,19,787.7,781.2,0,1,297,297,297,20
+t62astradefaultsip,SIP,astra-default,20,20,1372.8,1891.6,0,0,20,1313.8,1506.4,0,0,212,210,210,20

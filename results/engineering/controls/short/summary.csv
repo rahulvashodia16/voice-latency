@@ -1,0 +1,9 @@
+band,group,clips,checked,detected,rate,sessions,macro_rate,lower,upper,sessions_with_detection,detected_age_median_ms,median_probe_ms
+linear,all_other,9,9,0,0.0,7,0.0,0.0,0.0,0,,10.973
+linear,command,5,5,3,0.6,5,0.6,0.2,1.0,3,610,9.122
+linear,nasal,7,7,0,0.0,7,0.0,0.0,0.0,0,,10.973
+linear,no,2,2,0,0.0,2,0.0,0.0,0.0,0,,12.092
+PCMU,all_other,9,9,0,0.0,7,0.0,0.0,0.0,0,,11.164
+PCMU,command,5,5,5,1.0,5,1.0,1.0,1.0,5,600,8.71
+PCMU,nasal,7,7,0,0.0,7,0.0,0.0,0.0,0,,11.164
+PCMU,no,2,2,0,0.0,2,0.0,0.0,0.0,0,,11.984

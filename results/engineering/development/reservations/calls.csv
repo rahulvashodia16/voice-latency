@@ -1,0 +1,11 @@
+run,worker,source_sha256,loop_peak_ms,before,after,turn_before,media_capture_peak_ms,controller_peak_ms,preview_start_ms,preview_before_audio_ms,preview_drop_count,peak_precharged_ms
+repair-en-04,livekit,084ff6dfeff2b1d9438395b13c4ef4619bd4e15b2959c0317bf59eeffccbcac6,317.047834,state,history_committed,3,371.388542,153.368,4392,1138.762833,24,0.0
+repair-en-04,pipecat,1497a5c503fcdb94a2057e24d3c6c09f46ea9641e52989c39b133cf499c7ffa9,180.136667,release,permit_end,7,62.6825,24.727,7131,-971.250042,22,0.0
+phonon-1-1/phonon-1-1-combined,livekit,b328ecd3f886704532cb0ee0491ba03f990373377c15a7884f9d62a8b73e9501,5.284542,permit_begin,manual_end_requested,10,20.917458,2.771,1557,2226.143667,0,4.613459
+phonon-1-1/phonon-1-1-combined,pipecat,e4d3f78d210ddbeac1c984e2ceaf14df3c361c84763e2d2dc4737d72a9448f35,7.772292,raw_interim,preview,9,15.039625,3.503,1468,2865.416125,0,5.376292
+phonon-1-1/phonon-1-1-phonon,livekit,a17fb42f877dc1cc2fcf26ccb1a8298de4ad9a053d4e40f337574472d040a2f5,7.159209,permit_begin,opening,5,12.86725,3.027,1691,2545.281292,0,6.139918
+phonon-1-1/phonon-1-1-phonon,pipecat,89f80e7995f817854ef0498529e2f2699a4a3bfa0c3ec640d4f572c686beda48,7.231416,draft_request,proposal,3,15.856,3.738,1902,2557.348917,0,5.868208
+phonon-2-1/phonon-2-1-combined,livekit,15562dcc93ee7fa3b2bbdf8f61448045e2bbafb1a1d92c06d9b6c5eccd5e4cd3,7.991125,permit_begin,permit_end,4,17.61575,3.965,1631,2521.7555,0,6.478208
+phonon-2-1/phonon-2-1-combined,pipecat,c8c640a1787bf5ca76ad54e08b91c072316b0d9efce816e7d91826a4207a3824,10.152041,permit_end,state,4,25.777209,3.008,1573,2871.742125,0,0.0
+phonon-2-1/phonon-2-1-phonon,livekit,2e7cb6c067c30161f99cb982cc0ee2565930be08a989a8783df84cb900fde32d,8.034042,permit_begin,raw_interim,4,17.193125,3.057,1579,2257.35825,0,5.982291
+phonon-2-1/phonon-2-1-phonon,pipecat,0eb6746a31a6df2fb514eafc5933d26c39dd9c0f3c2c2aebe218109a9096e3c0,5.939166,permit_begin,manual_end_requested,7,12.272417,2.753,1565,2695.91575,0,3.787

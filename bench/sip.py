@@ -21,10 +21,12 @@ import soundfile as sf
 from livekit import api
 
 from bench.fixtures import FIXTURES
+from bench.network import Link, Receiver, VoiceClock
 from bench.peer import Peer
 from bench.phone import ROUTES, Phone, read_clip, schedule, wait_until
 from bench.run import OUT, execute, save_json
 from bench.scoring import speech_regions
+from control.ports import signaling_port
 from control.rooms import LOCAL, Lab, child_env, port, terminate
 
 IP = "127.0.0.1"
@@ -237,14 +239,27 @@ class Call:
         """One RTP sequence and one stereo clock through the entire conversation."""
         rate = 8000
         start = time.monotonic()
-        play = last = 0
+        play = 0
+        pacing = self.stats["pacing"] = dict(late_packets=0,max_delay_ms=0)
+        clock = VoiceClock()
+        profile = getattr(self.bridge,"impairment",None)
+        if profile:
+            seed = self.bridge.seed
+            self.stats["simulation"]=sim=dict(profile=profile,seed=seed)
+            clock=Receiver(pcm,sim)
+            def deliver(seq,stamp,payload):
+                clock.receive(seq,stamp,payload,round((time.monotonic()-start)*rate))
+            up=Link(profile,seed,"up",self.rtp.send)
+            down=Link(profile,seed,"down",deliver)
+            sim.update(up=up.stats,down=down.stats)
         loop = asyncio.get_running_loop()
 
         async def receive():
-            nonlocal play, last
+            nonlocal play
             previous = None
             while True:
-                item = audio_packet(await loop.sock_recv(self.rtp, 4096))
+                packet = await loop.sock_recv(self.rtp,4096)
+                item = audio_packet(packet)
                 if not item:
                     continue
                 seq, payload = item
@@ -258,6 +273,9 @@ class Call:
                 sizes = self.stats["received_sizes"]
                 sizes[str(n)] = sizes.get(str(n), 0) + 1
                 self.stats["down"] += 1
+                if profile:
+                    down.submit(seq,int.from_bytes(packet[4:8],"big"),payload)
+                    continue
                 play = max(play, round((time.monotonic() - start) * rate))
                 if play + n > len(pcm):
                     return
@@ -265,32 +283,53 @@ class Call:
                 pcm[play : play + n, 1] = np.frombuffer(samples, "<i2")
                 play += n
                 if audioop.rms(samples, 2) > 190:
-                    last = play
+                    clock.mark(play)
 
         rx = asyncio.create_task(receive())
         ssrc = secrets.randbits(32)
         try:
             for i in range(len(pcm) // 160):
-                await wait_until(start + (i + 1) * 0.02)
+                due=start+(i+1)*0.02
+                await wait_until(due)
+                delay_ms=round(1000*(time.monotonic()-due),3)
+                pacing["max_delay_ms"]=max(delay_ms,pacing["max_delay_ms"])
+                if delay_ms>20:
+                    pacing["late_packets"]+=1
                 buf = audioop.lin2ulaw(pcm[i * 160 : (i + 1) * 160, 0].tobytes(), 2)
                 packet = struct.pack("!BBHII", 128, 128 if i == 0 else 0, i, i * 160, ssrc) + buf
-                await loop.sock_sendall(self.rtp, packet)
+                if profile:
+                    up.submit(packet)
+                    down.check()
+                else:
+                    await loop.sock_sendall(self.rtp, packet)
                 self.stats["up"] += 1
                 elapsed = round((time.monotonic() - start) * rate)
                 if rx.done():
                     rx.result()
-                if finished(elapsed, last):
+                if finished(elapsed, clock.heard(elapsed)):
                     break
         finally:
             rx.cancel()
             await asyncio.gather(rx, return_exceptions=True)
+            if profile:
+                up.close()
+                down.close()
+                up.check()
+                down.check()
+                play=clock.play
         return pcm[: max(play, elapsed)]
 
 
 class Bridge:
-    def __init__(self, lab):
+    def __init__(self, lab, *, short_buffer=False, impairment=None, seed=0):
+        self.impairment, self.seed = impairment,seed
         self.lab = lab
-        self.port = port()
+        self.binary = LOCAL / "bin" / ("sip-loopback-short" if short_buffer else "sip-loopback")
+        if getattr(lab, "pcm", False):
+            if not short_buffer:
+                raise ValueError("The SIP PCM build requires --short-buffer")
+            self.binary = LOCAL / "bin" / "sip-loopback-pcm"
+        self.port = signaling_port()
         self.user = "local-test"
         self.password = secrets.token_hex(20)
         self.stack = AsyncExitStack()
@@ -322,7 +361,7 @@ class Bridge:
         try:
             with (LOCAL / "log" / "sip.log").open("ab") as log:
                 process = await asyncio.create_subprocess_exec(
-                    str(LOCAL / "bin/sip-loopback"),
+                    str(self.binary),
                     env={**child_env(), "SIP_CONFIG_BODY": json.dumps(cfg)},
                     stdout=log,
                     stderr=log,

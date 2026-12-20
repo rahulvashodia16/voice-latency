@@ -19,3 +19,4 @@ runs/
 Start Voice Lab.command
 submission/
 *.zip
+!results/cloud/v23-source.zip

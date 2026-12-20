@@ -1,0 +1,9 @@
+arm,worker,model,offers,recorded,preview,preview_unavailable,preview_dropped,joined_preview,matched_selection,matched_confirmation,manual_end_deferred,manual_end_requested,continuation,resumed,flux_trigger,confirmed,endpoint_abandoned,conditional_hold,draft_request,draft_error,draft_retry,speech_retry,synthesis_input,synthesis_skipped,permit_uncertain,cancelled,history_skipped,mic_backlog,dispute_requests,joint_requests
+combined,livekit,luna-default,10,True,190,0,0,0,0,0,0,13,4,2,14,10,0,5,57,0,0,0,12,0,0,0,0,0,0,0
+combined,pipecat,luna-default,10,True,192,0,0,0,0,0,0,13,4,5,14,10,0,4,56,0,0,0,11,0,0,0,0,0,0,0
+local-values,livekit,luna-default,10,True,191,0,0,0,0,0,0,12,4,3,14,10,0,4,56,0,0,0,10,0,0,0,0,0,0,0
+local-values,pipecat,luna-default,10,True,192,0,0,0,0,0,0,12,3,2,13,10,0,2,63,0,0,0,10,0,0,0,0,0,0,0
+phonon,livekit,luna-default,10,True,192,0,0,0,0,0,0,13,3,3,13,10,0,5,61,0,0,0,12,0,0,0,0,0,0,0
+phonon,pipecat,luna-default,10,True,193,0,0,0,0,0,0,11,3,3,13,10,0,4,57,0,0,0,12,0,0,0,0,0,0,0
+values,livekit,luna-default,10,True,200,0,0,0,0,0,0,12,2,4,12,10,0,3,56,0,0,0,12,0,0,0,0,0,0,0
+values,pipecat,luna-default,10,True,194,0,0,0,0,0,0,13,4,3,14,10,0,4,57,0,0,0,10,0,0,0,0,0,0,0

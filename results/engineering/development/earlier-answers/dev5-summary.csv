@@ -1,0 +1,16 @@
+group,arm,mode,offers,eligible,new_micros,preempted_micros,existing_menu,late_menus,compatible,complete_ok,displaced_exact,earlier,earlier_done_m200,earlier_start_m200,early_equal,exact,exact_complete,exact_cross,exact_first,first_ok,later_old_same,menu,menu_first,menu_first_audio,menu_first_late_voice,menu_full,menu_full_late_voice,menu_permission,menu_request_m200,new_voice,old_voice,permission_ok,preempted_old,prior_complete_ok,prior_done_m200,prior_exact_voice,prior_first_ok,prior_permission_ok,prior_repeat,prior_request_m200,prior_start_m200,repeat,request_m200,voice_m200
+dev5,combined,existing,20,18,0,0,3,2,7,4,0,12,2,3,0,0,0,0,0,6,0,3,1,1,1,1,1,2,0,0,8,10,0,3,10,5,4,7,0,0,12,0,0,2
+dev5,combined,one,20,18,46260,0,3,6,7,4,0,12,5,7,0,0,0,0,0,6,0,7,3,3,3,2,2,6,0,5,8,10,0,3,10,5,4,7,0,0,12,0,0,3
+dev5,combined,repeat,20,18,0,0,0,0,0,4,0,12,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,8,10,0,3,10,5,4,7,0,0,12,0,0,0
+dev5,confirmed,existing,20,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+dev5,confirmed,one,20,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+dev5,confirmed,repeat,20,19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,0,0,0,0,0,0,0,0,0,0,0
+dev5,early,existing,20,14,0,0,0,0,4,4,0,7,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0,0,9,0,3,5,0,4,5,1,2,7,0,2,0
+dev5,early,one,20,14,54000,0,0,4,4,4,0,7,3,4,0,0,0,0,0,5,0,4,2,2,2,1,1,3,1,6,0,9,0,3,5,0,4,5,1,2,7,0,2,1
+dev5,early,repeat,20,14,5940,0,0,0,0,4,0,7,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,1,0,9,0,3,5,0,4,5,1,2,7,0,2,0
+dev5,private,existing,20,16,0,0,2,2,5,4,0,9,1,2,0,0,0,0,0,6,0,2,1,1,1,1,1,2,0,0,10,10,0,4,7,6,6,8,0,0,9,0,0,1
+dev5,private,one,20,16,48420,11340,1,4,5,4,0,9,1,4,0,0,0,0,0,6,0,4,3,3,3,1,1,4,0,5,10,10,1,4,7,6,6,8,0,0,9,0,0,1
+dev5,private,repeat,20,16,0,0,0,0,0,4,0,9,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,10,10,0,4,7,6,6,8,0,0,9,0,0,0
+dev5,text,existing,20,17,0,0,0,0,3,5,0,12,0,0,1,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,11,0,5,8,0,6,9,0,1,12,0,1,0
+dev5,text,one,20,17,48060,0,0,3,3,5,0,12,0,3,1,1,0,0,0,6,0,3,0,0,0,0,0,3,0,5,0,11,0,5,8,0,6,9,0,1,12,0,1,0
+dev5,text,repeat,20,17,0,0,0,0,0,5,0,12,0,0,1,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0,0,11,0,5,8,0,6,9,0,1,12,0,1,0

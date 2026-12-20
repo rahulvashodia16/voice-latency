@@ -1,0 +1,13 @@
+worker,index,arm,base_uid,base_recorded,base_aligned,base_ms,base_quality,base_correct,base_fast,base_success,base_early,base_louder_success,base_starts,base_submitted,base_released,base_both_20,candidate_uid,candidate_recorded,candidate_aligned,candidate_ms,candidate_quality,candidate_correct,candidate_fast,candidate_success,candidate_early,candidate_louder_success,candidate_starts,candidate_submitted,candidate_released,candidate_both_20,correct_delta,success_delta
+livekit,1,hearing,f701bd629e70404f,True,True,834.333,False,False,False,False,False,False,5,44,44,False,943da2bab26de31a,True,True,1173.333,False,False,False,False,False,False,1,28,28,False,0,0
+livekit,2,hearing,e421c35126b0ebfe,True,True,1161.0,False,False,False,False,False,False,5,49,49,False,afaae75b24df39b4,True,True,1205.0,True,True,False,False,False,False,2,46,46,False,1,0
+livekit,3,hearing,5cd43eb3f010c95f,True,True,802.333,True,True,False,False,False,False,6,41,41,False,87dc5054dfde00b5,True,True,760.333,True,True,False,False,False,False,5,29,29,False,0,0
+livekit,4,hearing,2c80a23a80fb538b,True,True,,False,False,False,False,False,False,7,35,0,False,61ae0c411a9a7843,True,True,599.333,True,True,False,False,False,False,5,43,43,False,1,0
+livekit,5,hearing,e247e23c2c9fa00e,True,True,758.0,False,False,False,False,False,False,6,52,52,False,239d5a19a18ddd7a,True,True,,False,False,False,False,False,False,5,44,0,False,0,0
+livekit,6,hearing,5be2db33e7ddff95,True,True,1097.0,True,True,False,False,False,False,4,66,66,False,248e9e1d1a345871,True,True,660.0,True,True,False,False,False,False,5,50,50,False,0,0
+pipecat,1,hearing,f45ae8110fe450fe,True,True,1136.667,False,False,False,False,False,False,5,44,44,False,603375fe073e37cd,True,True,1140.333,False,False,False,False,False,False,1,28,28,False,0,0
+pipecat,2,hearing,0c9ae6b7cf26ebe1,True,True,1264.333,False,False,False,False,False,False,4,30,30,False,f703408d617e06c1,True,True,1356.0,True,True,False,False,False,False,2,46,46,False,1,0
+pipecat,3,hearing,bb4cb478c5b2a013,True,True,1132.667,True,True,False,False,False,False,5,29,29,False,5ec028753f50d431,True,True,1337.333,True,True,False,False,False,False,6,29,29,False,0,0
+pipecat,4,hearing,59a6ebf129c0ccca,True,True,851.667,True,True,False,False,False,False,7,43,43,False,f9d2f4a3447c9cf6,True,True,838.333,True,True,False,False,False,False,6,43,43,False,0,0
+pipecat,5,hearing,972e5c63abf4bf48,True,True,,False,False,False,False,False,False,6,47,0,False,a1a9243ac835e13b,True,True,882.0,True,True,False,False,False,False,5,78,78,False,1,0
+pipecat,6,hearing,07a93429fa074d3b,True,True,538.333,True,True,False,False,False,False,4,64,64,False,714fd7c38fdfbec1,True,True,905.0,True,True,False,False,False,False,4,60,60,False,0,0

@@ -1,5 +1,7 @@
 bench/plan.csv -text
 *.wav binary
+*.flac binary
+*.gguf binary
 *.gz binary
 *.png binary
 *.pdf binary

@@ -1,0 +1,37 @@
+uid,worker,arm,index,flux_trigger,manual_end_requested,continuation,endpoint_abandoned,history_gap,missed_question_request,missed_question_ready,missed_question_sent,missed_question_failed,release,history_committed,reason,question,triggers
+0edab9321a58526f,livekit,normal,1,1,1,0,0,0,0,0,0,0,1,1,,,manual
+d2bb7af39732aa68,livekit,normal,2,1,1,0,1,0,0,0,0,0,0,0,resumed,,model
+9f6aa2fc2e76da0c,livekit,normal,3,2,1,1,0,0,0,0,0,0,1,1,,,manual model
+f6dbb4be6dd2cebf,livekit,normal,4,1,0,0,0,0,0,0,0,0,1,1,,,model
+87d765ad5befadee,livekit,normal,5,1,1,0,1,0,0,0,0,0,0,0,resumed,,manual
+ae82dc96bd4472c1,livekit,normal,6,1,1,0,0,0,0,0,0,0,1,1,,,manual
+88cbc4cef7fb1aab,livekit,normal,7,2,2,1,0,0,0,0,0,0,1,1,,,manual manual
+651d5f9bb8fef9a2,livekit,normal,8,2,2,1,0,0,0,0,0,0,1,1,,,manual model
+59689b78ec66f4da,livekit,normal,9,1,0,0,0,0,0,0,0,0,1,1,,,model
+cd30af8f83231ec9,livekit,ask,1,2,2,1,0,0,0,0,0,0,1,1,,,manual manual
+2b68725ea3deae63,livekit,ask,2,1,0,0,1,1,1,0,0,0,0,0,resumed,,model
+8b653595c8c42d2f,livekit,ask,3,1,0,0,0,0,0,0,0,0,1,1,,,model
+3c4acbdae8f232cb,livekit,ask,4,1,0,0,0,0,0,0,0,0,1,1,,,model
+6d33c32a29c68f53,livekit,ask,5,1,1,0,1,1,1,0,0,0,0,0,resumed,,manual
+068f5b9cfb055fae,livekit,ask,6,1,1,0,0,0,0,0,0,0,1,1,,,manual
+03df3c44c5a3be00,livekit,ask,7,2,2,1,0,0,0,0,0,0,1,1,,,manual manual
+80cd2b6ad0848004,livekit,ask,8,2,2,1,0,0,0,0,0,0,1,1,,,manual model
+5622c37f7bf130c7,livekit,ask,9,1,0,0,0,0,0,0,0,0,1,1,,,model
+e855303655ee3b73,pipecat,ask,1,1,1,0,0,0,0,0,0,0,1,1,,,manual
+e1ee060872ab1ebf,pipecat,ask,2,1,0,0,1,1,1,0,0,0,0,0,resumed,,model
+946cf387705961c1,pipecat,ask,3,1,0,0,0,0,0,0,0,0,2,1,,,model
+62a314c43abad378,pipecat,ask,4,1,0,0,0,0,0,0,0,0,1,1,,,model
+e9ad41a15af581d7,pipecat,ask,5,1,1,0,1,1,1,0,0,0,0,0,resumed,,model
+bc693e15e1ea7543,pipecat,ask,6,1,1,0,0,0,0,0,0,0,1,1,,,manual
+8b14b0b78c197491,pipecat,ask,7,2,2,1,0,0,0,0,0,0,1,1,,,model manual
+115789d5b9f50172,pipecat,ask,8,1,0,0,0,0,0,0,0,0,1,1,,,model
+b420fbd86a456054,pipecat,ask,9,1,0,0,0,0,0,0,0,0,1,1,,,model
+7d85872fa592b180,pipecat,normal,1,1,1,0,0,0,0,0,0,0,1,1,,,manual
+6f24cf16cd519f1b,pipecat,normal,2,1,0,0,1,0,0,0,0,0,0,0,resumed,,model
+326ee4e09e98554d,pipecat,normal,3,2,1,1,0,0,0,0,0,0,1,1,,,manual model
+3dcd14e7c92290fe,pipecat,normal,4,1,0,0,0,0,0,0,0,0,1,1,,,model
+7689b5e82b7bf3ae,pipecat,normal,5,1,1,0,1,0,0,0,0,0,0,0,resumed,,manual
+5844c2404cef942d,pipecat,normal,6,1,1,0,0,0,0,0,0,0,1,1,,,manual
+4140b1ae8e26d81d,pipecat,normal,7,2,2,1,0,0,0,0,0,0,1,1,,,manual manual
+e61c60b267ca0fe4,pipecat,normal,8,1,1,0,0,0,0,0,0,0,1,1,,,model
+06e2dcc08293bb3e,pipecat,normal,9,1,0,0,0,0,0,0,0,0,1,1,,,model

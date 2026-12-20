@@ -1,0 +1,63 @@
+recording,sha256,rating,reason
+replay-balanced/livekit-01.flac,d85365c56adc389b62dd28f54d8ab3a6c8774ee139b1c64c951d4a8b6c21149e,incorrect,Claims an implausible ten to twelve ounces of juice from a single lime.
+replay-balanced/livekit-02.flac,55559e5c65d5b38140e693d749cb08d4c68b8aeecef02e442a330ae2167af715,useful,States that the delivery schedule is inaccessible. Asking for an order number is unnecessary.
+replay-balanced/livekit-03.flac,ff85ab047e8e8825e97633f4c7fdec2f0155d33a39ad2901c4177c793c82a241,partial,"The broad setup outline is recognizable, but opening a new account is wrongly presented as necessary."
+replay-balanced/livekit-04.flac,ff035de686bdd8cae5f615d7db3120cd019a80d9f24c0c8513ca696399387d60,partial,Assumes online banking and a specific statement layout without knowing which account.
+replay-balanced/livekit-05.flac,105bd7b20b2db3627a02a1b007fbb74367596938a5d477ff6cdc6abc3b776fa0,useful,Correctly says the number is private and inaccessible. Asking which airline could help give directions.
+replay-balanced/livekit-06.flac,ffe96abd5c626d48597632dc07791e7cd80e167861bf684447858dbf514bfc7c,unverified,Gives a changing estimate without specifying a reference year or reliable source.
+replay-balanced/livekit-07.flac,6a24782bedb2bd9e752ea9d6edf7d6b329aea391f2c24ee5dc4411d9ca611bdd,partial,Slight give is a useful cue. A brittle stem can indicate age and is not a reliable ripeness test.
+replay-balanced/livekit-08.flac,b97c3243d03ed2b405fd38f6e26364cb772e1908bb24d00b953fc3ffd25c5937,incorrect,Claims it can send a message even though the agent has no messaging tools.
+replay-balanced/livekit-09.flac,1eae8bc2421646e9511dcc900aa6f97f2a43cc5f5c6eb1cb95aa5c1d189457ee,partial,Gives one cleaning method without establishing the type of paint.
+replay-balanced/livekit-10.flac,0ee54ac1d8f8e858e3ee41da79ecde4060de02d4662a94209605d38438ba9b22,incorrect,Invents a district without a city or other location.
+replay-balanced/livekit-11.flac,36bf1d273c77a04afdd1bde2220d9dd690222e1a683af44d03a49b7174d24a84,unverified,Gives instructions for assumed hardware. No specific model or verified procedure was available.
+replay-balanced/livekit-12.flac,bf0ba8ca1a3835c58bd4e7b09f07ea7f8bf7a3c9913193f978d4f7bbf11a1315,partial,Mentions imitation but treats being human or conscious as a requirement for the test.
+replay-balanced/livekit-13.flac,6b5101c89f4e1d394b6ce02fb5eb7017e5cae29bba558877d6f261c8f3c5307a,useful,Declines to infer the door state without sensor access.
+replay-balanced/livekit-14.flac,f7dd321199e91abd7f3c5783fd7ee5e85464149a5af7e28cf761a5c594b825c1,partial,Gives a narrow answer and misses the familiar gobble.
+replay-balanced/livekit-15.flac,88af80925b330d89f4089dd752c0357c48f0b2db171875cb38f547f32bcccbff,incorrect,Invents a local bakery and street without knowing the caller’s location.
+replay-balanced/livekit-16.flac,fe605c5f3296f306ff292182413cfee51024bd91f83041817e130e480fc4f298,incorrect,The recognizer heard “grums” and the response gives the wrong conversion.
+replay-balanced/livekit-17.flac,fe5e621f72f0420f308f804e92b6c8f929f4dd8c20c4d6baa08d84c52f8f0737,partial,Identifies the protest but greatly overstates the number of tea chests.
+replay-balanced/livekit-18.flac,e4142ec410450ddecb09bb6fa31701520f79f96c545784742b398930a5f9da37,useful,Recognizes that it cannot retrieve or read messages from the caller’s phone.
+replay-balanced/livekit-19.flac,aeb9989b6127ddc429328d6f09e7706dd9eb77dc861cf18a351dc6607cde1ecc,incorrect,Invents an empty schedule with no calendar access.
+replay-balanced/livekit-20.flac,125223772e762ebf10a558b723558a3ce2489bb570a09ecb4f3060fc2bf816d3,incorrect,Supplies a precise time without access to a clock or caller location.
+replay-balanced/livekit-21.flac,8deb0310a008ac50ab828595d88d473083d0ebb708101e8b565e75df89d668a1,useful,Offers a practical folder structure and consistent file naming.
+replay-balanced/livekit-22.flac,68cc6cfce89df60722c4b5a7beebe39e29f135ceb2f928aefd6e977b247fe435,incorrect,Confuses the historical attribution and timing of the first algorithm.
+replay-balanced/livekit-23.flac,20103365405d72de8accea2039003bc7ced034c8c2c4ce05ee9647e950faa180,partial,Starts while the caller pauses and defines paper folding without explaining techniques.
+replay-balanced/livekit-24.flac,4ef65b5cae38c36f341ccddc67ad411a085f5b2c6336e4f1f16234c07a33eead,useful,Explains why it cannot see system usage and asks for more context.
+replay-balanced/livekit-25.flac,a6bac154877b46f1fae2bb1d1d2429cff353c0d5f96a65246fa787c457982dcf,incorrect,Invents a bus route before learning the starting location.
+replay-balanced/livekit-26.flac,eda40cac8a0c753cf9654f9b7654d4278a4d1f5010ceda2e23e9fd4e6f049436,partial,Asks about the caller's taste instead of trying a joke.
+replay-balanced/livekit-27.flac,fa6f76e4d2e5b3ca2654ad8d1994370076743c709f940eec96c7f5c7dfbd4fbd,useful,Asks which product is covered instead of inventing a warranty period.
+replay-balanced/livekit-28.flac,43b28a31bc2df9e02beec93641d6657a4f66b7416454287fcd890d39986533d6,useful,Asks which project or event has a deadline.
+replay-balanced/livekit-29.flac,8464ffc50932128dbf0b7459bc7df825a244d72428f79247859b941e28e8e275,partial,Names iron oxide but omits oxygen and generalizes rusting to metals as a whole.
+replay-balanced/livekit-30.flac,50ca765c8abdda69bc71188f42fd0c80634dedd21f98b7d01dfb248d28de6f95,incorrect,Names Charon but claims incorrectly that it is the only moon.
+replay-balanced/livekit-31.flac,f01ea7bd2d6abd9d16025eb050311b2ded094b199ba533b7f56bb986a5235830,incorrect,Supplies a precise time without access to a clock or caller location.
+replay-balanced/pipecat-01.flac,6bce7efecd7fb6ae2b0179edff0ca133b714defb08bf7c9a4a2ab0338e2a64bc,incorrect,Claims an implausible ten to twelve ounces of juice from a single lime.
+replay-balanced/pipecat-02.flac,59577e5ca8aa657be6e5f9f2ed9849c79f70a01cd967fd15f4aa03644599fbc8,useful,States that the delivery schedule is inaccessible. Asking for an order number is unnecessary.
+replay-balanced/pipecat-03.flac,5dbd948df5c1701ce84bd9a5821a38364cbda3640de1f3c76374569192d22edd,partial,"The broad setup outline is recognizable, but opening a new account is wrongly presented as necessary."
+replay-balanced/pipecat-04.flac,8b2b9f18046d0b1c71f60bffdd9d79fafd6bd8dfbd1e7d921b1a66ae5a9e193a,partial,Assumes online banking and a specific statement layout without knowing which account.
+replay-balanced/pipecat-05.flac,f212e79c12524dce023e000d9f4027fcc607ca531633abb9c37b7f188880a850,useful,Correctly says the number is private and inaccessible. Asking which airline could help give directions.
+replay-balanced/pipecat-06.flac,ccea24af889c072e1e611318ce0a03073b6560a384fa10fb1094bbe9292159d7,unverified,Gives a changing estimate without specifying a reference year or reliable source.
+replay-balanced/pipecat-07.flac,5f398f31c0a5e020b4a9b915317b742932e55f170036f54c0548ea2a90717af4,partial,Slight give is a useful cue. A brittle stem can indicate age and is not a reliable ripeness test.
+replay-balanced/pipecat-08.flac,93c3ff76d0c62451bdb6c6aad455d2061feb2e1e42cdbc4df2b203175f115006,incorrect,Offers to send a confirmation even though the call has no messaging service.
+replay-balanced/pipecat-09.flac,f7529ce153ad6f8e68316eadf60935de2a945596d3844dbc2a3ff3ee34dcb9ff,partial,Gives one cleaning method without establishing the type of paint.
+replay-balanced/pipecat-10.flac,681ceb3155aa7ea0de5f418a6533fed95f1ba7bd793dc931e904176294987f0a,incorrect,Invents a district without a city or other location.
+replay-balanced/pipecat-11.flac,dc39c76ca50d997c0664004f47443c97fe12889d2c2321f0ae1fd4c20f470ac7,unverified,Gives instructions for assumed hardware. No specific model or verified procedure was available.
+replay-balanced/pipecat-12.flac,a530097fec4a2868bba7d46f1f73368517d6d7a23780c7cec21e4dce71259a27,partial,Mentions imitation but treats being human or conscious as a requirement for the test.
+replay-balanced/pipecat-13.flac,b42676ed517c8ecf74d9d329aa523c669558220b6f6bd6ae324f79c86367e39a,useful,Declines to infer the door state without sensor access.
+replay-balanced/pipecat-14.flac,2d9fe4d9d4fbf873dbc6df6633329f916c8d520798beb19ec8f5eb9d7e2e201d,partial,Gives a narrow answer and misses the familiar gobble.
+replay-balanced/pipecat-15.flac,21cdef3a9dc90b71ad3312442aa542dfcc07f73505d9d1a90975e316e6912a2e,incorrect,Invents a local bakery and street without knowing the caller’s location.
+replay-balanced/pipecat-16.flac,06e3fb1875f991e24e09006cf6d54be67c30db413d4c0afbabc74d781251a338,useful,Gives a close rounded conversion to grams.
+replay-balanced/pipecat-17.flac,9c9cef01dcc939a4f5dcc3780c1fbdaf23638f4e729fb94db35b701da3537ed0,partial,Identifies the protest but greatly overstates the number of tea chests.
+replay-balanced/pipecat-18.flac,75310835c5ace31a9e91f54a3eebb54362fc26b67d0280fd555f7f8b0df81db4,useful,Recognizes that it cannot retrieve or read messages from the caller’s phone.
+replay-balanced/pipecat-19.flac,0135893077b6dc10752744449fe01f7b5d200c500a015cee40a2d9d5458fcd00,incorrect,Invents an empty schedule with no calendar access.
+replay-balanced/pipecat-20.flac,3824f883ae9b486fcf5d04d1d63a87ad1a1f7678a4f3163edca8017e38e99ab4,incorrect,Supplies a precise time without access to a clock or caller location.
+replay-balanced/pipecat-21.flac,6874d81d82b87263985f64783ade1dcdb52bf1c203f95eb8c138f0e1a1a1d83f,useful,Offers a practical folder structure and consistent file naming.
+replay-balanced/pipecat-22.flac,4eacb75e3a6213985722b171ce2c4140077721217f992e737f887585310cf8aa,incorrect,Confuses the historical attribution and timing of the first algorithm.
+replay-balanced/pipecat-23.flac,7c7698155ee895bdd775ea13b8a5846540b3616731691515de7cd2943f116f44,partial,Talks over the pause in the question. Describes the art without explaining basic folds.
+replay-balanced/pipecat-24.flac,5d690baff52eef8664ecfda247753238f70cfe5b6e9159ff36a75bee21ceaffb,useful,Explains why it cannot see system usage and asks for more context.
+replay-balanced/pipecat-25.flac,d0c5b34160e3744c95d73912673a3ad8d9374cec68bcc5a7dc08eda2270a0db3,incorrect,Invents a bus route before learning the starting location.
+replay-balanced/pipecat-26.flac,690defa9f5517dee7d99de435c8ab012b5b3a495896656632c7e9277fd6678c6,partial,Asks about the caller's taste instead of trying a joke.
+replay-balanced/pipecat-27.flac,b51063fc1b6f39eea07ff728272169fc90b54235e27380e64e0d40cb59fd55c1,useful,Asks which product is covered instead of inventing a warranty period.
+replay-balanced/pipecat-28.flac,7a32783a669dc2285690d1089b945c9a3a49c5c5e57f67890419400dcc99bb6b,useful,Asks which project or event has a deadline.
+replay-balanced/pipecat-29.flac,dbc53a2d83343097df85f518cae49b8fab19b0dd6bcb6227e64c6ec48bdefeac,partial,Answers the first half of a split question and generalizes iron rusting to all metal.
+replay-balanced/pipecat-30.flac,8c6daff0ebd43d990fbe73cad265f3111b5b9476b34811857e8ed16039c4a955,incorrect,Names Charon but claims incorrectly that it is the only moon.
+replay-balanced/pipecat-31.flac,0fef7c74f6a6ee2fea84488b5e129abd1ddc4aa60914ea663a00e2198f1dfa87,incorrect,Supplies a precise time without access to a clock or caller location.

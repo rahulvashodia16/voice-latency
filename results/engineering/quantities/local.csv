@@ -1,0 +1,13 @@
+source,codec,model,policy,n,words,edits,exact,normalized_words,normalized_edits,normalized_exact,empty,decodes,gained,lost,fewer_edits,more_edits,changed,wer,normalized_wer
+runs/inputs/quantities-01,PCMU,small,dither,48,312,6,43,312,6,43,0,48,21,0,22,0,22,0.019231,0.019231
+runs/inputs/quantities-01,PCMU,small,raw,48,312,133,22,312,133,22,20,48,0,0,0,0,0,0.426282,0.426282
+runs/inputs/quantities-01,PCMU,small,retry_empty,48,312,9,41,312,9,41,0,68,19,0,20,0,20,0.028846,0.028846
+runs/inputs/quantities-01,PCMU,v2,dither,48,312,68,18,312,9,42,0,48,11,3,25,3,28,0.217949,0.028846
+runs/inputs/quantities-01,PCMU,v2,raw,48,312,181,10,312,147,21,19,48,0,0,0,0,0,0.580128,0.471154
+runs/inputs/quantities-01,PCMU,v2,retry_empty,48,312,85,17,312,30,39,0,67,7,0,19,0,19,0.272436,0.096154
+runs/inputs/quantities-01,linear,small,dither,48,312,5,45,312,5,45,0,48,2,1,2,1,4,0.016026,0.016026
+runs/inputs/quantities-01,linear,small,raw,48,312,7,44,312,7,44,0,48,0,0,0,0,0,0.022436,0.022436
+runs/inputs/quantities-01,linear,small,retry_empty,48,312,7,44,312,7,44,0,48,0,0,0,0,0,0.022436,0.022436
+runs/inputs/quantities-01,linear,v2,dither,48,312,75,14,312,9,42,0,48,1,2,3,2,5,0.240385,0.028846
+runs/inputs/quantities-01,linear,v2,raw,48,312,73,15,312,9,42,0,48,0,0,0,0,0,0.233974,0.028846
+runs/inputs/quantities-01,linear,v2,retry_empty,48,312,73,15,312,9,42,0,48,0,0,0,0,0,0.233974,0.028846

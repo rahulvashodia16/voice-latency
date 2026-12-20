@@ -1,0 +1,7 @@
+mode,codec,n,ever,median_if_present,max_slip,enabled,exact,early,available_120,raw_errors,canonical_errors,drops,redecodes,recovered
+small-retry,PCMU,31,26,-191.71,9.3,31,25,23,26,16,16,0,28,27
+small-retry,linear,31,26,-194.53,7.62,31,26,24,26,11,11,0,0,0
+v2-dither,PCMU,31,28,-165.24,9.3,31,26,24,28,14,14,0,0,0
+v2-dither,linear,31,30,-190.87,7.62,31,27,26,29,10,10,0,0,0
+v2-retry,PCMU,31,27,-160.2,9.3,31,26,23,27,20,20,0,17,17
+v2-retry,linear,31,30,-175.13,7.62,31,27,26,29,10,10,0,0,0

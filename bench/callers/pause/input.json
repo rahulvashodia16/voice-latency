@@ -1,0 +1,20 @@
+{
+  "notes": "",
+  "turns": [
+    {
+      "text": "I need to get from Boston to New York. What would you recommend?",
+      "end_ms": 4153.0,
+      "file": "1.flac"
+    },
+    {
+      "text": "Can you tell me how many seconds are in a minute?",
+      "end_ms": 2925.0,
+      "file": "2.flac"
+    },
+    {
+      "text": "I want the blue one, actually the green one. Which color should I buy?",
+      "end_ms": 4469.0,
+      "file": "3.flac"
+    }
+  ]
+}

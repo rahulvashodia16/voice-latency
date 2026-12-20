@@ -1,0 +1,52 @@
+{
+  "notes": "The city garden opens at nine in the morning on weekdays. Admission costs four dollars per adult. Children enter free. The entrance is on Oak Street. Guided walks start at noon.",
+  "voice": "Samantha",
+  "order": [
+    "livekit",
+    "pipecat"
+  ],
+  "setting": "medium",
+  "tuned": true,
+  "turns": [
+    {
+      "switch": "low",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-01.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7"
+    },
+    {
+      "switch": "medium",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-02.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7"
+    },
+    {
+      "switch": "high",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-03.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7"
+    },
+    {
+      "question": "Could you explain in detail how to start a vegetable garden from scratch?",
+      "interrupt": true,
+      "file": "caller-04.flac",
+      "end_ms": 4021.0,
+      "sha256": "1e7603cda45304c3672f6b7dc9f4851fa63000edff06face7260bc8706e5de62"
+    },
+    {
+      "question": "Wait, where is the entrance to the city garden?",
+      "file": "caller-05.flac",
+      "end_ms": 2724.0,
+      "sha256": "af287f9ea8dd7899f3880873402d37a7a592227d84a535afdd2ee8728fdea781"
+    },
+    {
+      "question": "Do children have to pay to get in?",
+      "file": "caller-06.flac",
+      "end_ms": 1997.0,
+      "sha256": "bde53d5f3d33e43eef858f4176ec942b47583a99fc220652fc2c6ed52c499ce5"
+    }
+  ]
+}

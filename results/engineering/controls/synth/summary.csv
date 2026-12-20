@@ -1,0 +1,7 @@
+band,group,clips,checked,detected,rate,sessions,macro_rate,lower,upper,sessions_with_detection,detected_age_median_ms,median_probe_ms
+linear,all_other,1184,1177,0,0.0,8,0.0,0.0,0.0,0,,12.97
+linear,command,48,47,34,0.7083333333333334,8,0.7083333333333334,0.5416666666666666,0.875,8,730.0,9.0495
+linear,other,1184,1177,0,0.0,8,0.0,0.0,0.0,0,,12.97
+PCMU,all_other,1184,1175,0,0.0,8,0.0,0.0,0.0,0,,12.9575
+PCMU,command,48,47,39,0.8125,8,0.8125,0.6875,0.9166666666666667,8,710,8.905000000000001
+PCMU,other,1184,1175,0,0.0,8,0.0,0.0,0.0,0,,12.9575

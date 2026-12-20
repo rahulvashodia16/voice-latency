@@ -1,0 +1,83 @@
+{
+  "notes": "The Bay Aquarium stands across from the ferry terminal. Doors open at nine in the morning. The last entry is at four in the afternoon. The aquarium closes at five. The penguin feeding begins at noon in the blue hall. Children under five enter free. An adult pass costs twelve dollars. The gift shop is near the exit. Visitors may take pictures but video recording is prohibited.",
+  "voice": "Samantha",
+  "order": [
+    "pipecat",
+    "livekit"
+  ],
+  "setting": "adaptive",
+  "tuned": true,
+  "reference_mode": true,
+  "turns": [
+    {
+      "question": "What landmark is opposite the Bay Aquarium?",
+      "expect": "ferry terminal",
+      "file": "caller-01.flac",
+      "end_ms": 2527.0,
+      "sha256": "0aae484d0eb11be1f95dd4df010489347d5f8ee8a2810211dfa3fd6b8d868104"
+    },
+    {
+      "question": "When can visitors first come in?",
+      "expect": "9 am",
+      "file": "caller-02.flac",
+      "end_ms": 1913.0,
+      "sha256": "2abbcf49741ded0ea47764fd4796fbcf0fbfa0f2d4dd95bb24be7b08360153d0"
+    },
+    {
+      "question": "What is the latest time they let people in?",
+      "expect": "4 pm last entry",
+      "file": "caller-03.flac",
+      "end_ms": 2299.0,
+      "sha256": "1b91c6e412ad645108bc4d8e61ee6977f3eda0bbd88758ed79d8585fb1e02b66"
+    },
+    {
+      "question": "What time does the aquarium actually close?",
+      "expect": "5 pm",
+      "file": "caller-04.flac",
+      "end_ms": 2689.0,
+      "sha256": "c44952c173167b520e90a1da371384cb2850bfb9bc56ef447485aaa09852674a"
+    },
+    {
+      "question": "When will the penguins be fed?",
+      "expect": "noon",
+      "file": "caller-05.flac",
+      "end_ms": 1760.0,
+      "sha256": "172ad833805f07f1aa937e91a5f79f3f929b6ff8d480b6b12c247da3bdc29dd9"
+    },
+    {
+      "question": "Which hall should we go to for that?",
+      "expect": "blue hall",
+      "file": "caller-06.flac",
+      "end_ms": 1920.0,
+      "sha256": "f8e9d0783f12b0a1118ca4be1a215ca54f83877f4dceba7f597f85f9cc9ce05c"
+    },
+    {
+      "question": "How much is a pass for an adult?",
+      "expect": "twelve dollars",
+      "file": "caller-07.flac",
+      "end_ms": 1920.0,
+      "sha256": "c28c86fa939244565890ef10acbd2da9cd0de80ab739d4aa4b26bcee9cf32893"
+    },
+    {
+      "question": "Does my four year old need to pay?",
+      "expect": "free for a four year old",
+      "file": "caller-08.flac",
+      "end_ms": 2108.0,
+      "sha256": "42d4755b3cfdd118f62745e60e96bd7e24a71d378804bce0a2d8d3ed2159de96"
+    },
+    {
+      "question": "Are we allowed to record a video of the fish?",
+      "expect": "no video recording",
+      "file": "caller-09.flac",
+      "end_ms": 2392.0,
+      "sha256": "87da2c3cef9cc73aa084a8b4f65e3eb4a196d4b0387664f05c93be663583c914"
+    },
+    {
+      "question": "Where can I buy a souvenir on the way out?",
+      "expect": "gift shop near the exit",
+      "file": "caller-10.flac",
+      "end_ms": 2358.0,
+      "sha256": "63f060d9722ef037122c67b56b8397f83f97b7cc1a510d65c89435f69225dade"
+    }
+  ]
+}

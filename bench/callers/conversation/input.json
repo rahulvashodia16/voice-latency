@@ -1,0 +1,46 @@
+{
+  "notes": "The weekend workshop starts at seven thirty in the evening. The entry fee is nine hundred Indian rupees per person.",
+  "turns": [
+    {
+      "text": "I'm planning a trip to Kyoto. Which country is that in?",
+      "end_ms": 3177.0,
+      "file": "1.flac"
+    },
+    {
+      "text": "What currency should I take with me?",
+      "end_ms": 1841.0,
+      "file": "2.flac"
+    },
+    {
+      "text": "When does the weekend workshop start, and how much does it cost?",
+      "end_ms": 3647.0,
+      "file": "3.flac"
+    },
+    {
+      "text": "Can you book me a seat right now?",
+      "end_ms": 1692.0,
+      "file": "4.flac"
+    },
+    {
+      "text": "Actually, I'm going to Rome instead. What currency do I need now?",
+      "end_ms": 4136.0,
+      "file": "5.flac"
+    },
+    {
+      "text": "Could you explain how a rainbow forms?",
+      "end_ms": 2070.0,
+      "file": "6.flac",
+      "interrupt": true
+    },
+    {
+      "text": "Wait, what's twelve times eight?",
+      "end_ms": 1918.0,
+      "file": "7.flac"
+    },
+    {
+      "text": "Do you remember which city I'm visiting now?",
+      "end_ms": 2347.0,
+      "file": "8.flac"
+    }
+  ]
+}

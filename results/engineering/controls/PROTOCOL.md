@@ -1,0 +1,8 @@
+# Playback controls on short speech
+
+19 December 2026. Record this check before the Speech Commands test shard is complete. Keep the current five-command keyword model and its stock setting fixed. There is no tuning on this test set. Its vocabulary covers only **stop** among the labeled isolated words. Count **no** as a separate negative for this acoustic detector. A separate text rule can recognize a rejection depending on context. This screen does not run that rule.
+
+Run [control_probe](../../../bench/control_probe.py) with the preselected microphone lead, one second trailing quiet, causal energy floor, and timer-driven recognition on all rows of the pinned Speech Commands v0.02 test split. Read the label table only at scoring. Count all missed opportunities including those with no decision, background audio and short clips. The same signal goes through uncompressed and PCMU branches. Never pool those branches. No retries for accuracy. Record all detections and report the clip-weighted and equal-session rates, with separate figures for stop, no, the other eight core words, 25 auxiliary words and noise. Also report all clips other than stop. Exclude background alone from session estimates. Give descriptive uncertainty for the average session with 10,000 draws of whole session IDs with replacement using seed 32019. A zero-event bootstrap interval does not establish absence of risk.
+
+The detector can withdraw audio and cannot authorize an answer or external action. Do not assign question-answer credit. Synthetic command and acknowledgment trials are development tests. The human screen covers isolated, labeled speech only. Recording-session IDs cannot verify distinct people. No hourly or conversational rate follows from this class mix.
+

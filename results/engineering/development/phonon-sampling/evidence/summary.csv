@@ -1,0 +1,7 @@
+group,form,temperature,n,accepted,insertion,omission,substitution,unclear,median_ready_ms,p95_ready_ms,median_done_ms,p95_done_ms
+choice,comma,0.0,12,11,0,0,1,0,13.104,15.668,69.564,79.267
+choice,comma,0.3,12,11,0,0,1,0,14.482,17.081,71.126,76.135
+choice,original,0.0,12,11,0,0,1,0,14.898,15.242,64.412,71.791
+choice,original,0.3,12,11,0,0,1,0,14.187,19.756,65.613,74.329
+control,original,0.0,12,8,2,0,2,1,14.613,16.217,58.802,74.088
+control,original,0.3,12,8,2,0,2,1,13.287,15.719,59.276,74.066

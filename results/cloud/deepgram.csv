@@ -1,0 +1,25 @@
+model,endpoint,frame_ms,q,finals,first_exact_ms,final_ms,transcript
+flux-general-en,api.in,40,I'm planning a trip to Kyoto. Which country is that in?,1,-29,128,"I'm planning a trip to Kyoto, which country is that in?"
+flux-general-en,api.in,40,What currency should I take with me?,1,-69,95,What currency should I take with me?
+flux-general-en,api.in,40,"When does the weekend workshop start, and how much does it cost?",2,-66,97,and how much does it cost?
+flux-general-en,api.in,40,Can you book me a seat right now?,1,61,217,Can you book me a seat right now?
+flux-general-en,api.in,40,"Actually, I'm going to Rome instead. What currency do I need now?",1,67,129,"Actually, I'm going to Rome instead, what currency do I need now?"
+flux-general-en,api.in,40,Could you explain how a rainbow forms?,1,207,814,Could you explain how a rainbow forms?
+flux-general-en,api.in,40,"Wait, what's twelve times eight?",1,-2,163,"Wait, what's twelve times eight?"
+flux-general-en,api.in,40,Do you remember which city I'm visiting now?,1,-59,106,Do you remember which city I'm visiting now?
+flux-general-en,api,80,I'm planning a trip to Kyoto. Which country is that in?,1,232,354,"I'm planning a trip to Kyoto, which country is that in?"
+flux-general-en,api,80,What currency should I take with me?,1,450,712,What currency should I take with me?
+flux-general-en,api,80,"When does the weekend workshop start, and how much does it cost?",1,-1136,-743,When does the weekend workshop start?
+flux-general-en,api,80,Can you book me a seat right now?,0,,,
+flux-general-en,api,80,"Actually, I'm going to Rome instead. What currency do I need now?",3,142,341,"Actually, I'm going to Rome instead, what currency do I need now?"
+flux-general-en,api,80,Could you explain how a rainbow forms?,0,,,
+flux-general-en,api,80,"Wait, what's twelve times eight?",1,-1836,-1836,Could you explain how a rainbow forms?
+flux-general-en,api,80,Do you remember which city I'm visiting now?,2,1001,1266,Do you remember which city I'm visiting now?
+nova-3,api.in,40,I'm planning a trip to Kyoto. Which country is that in?,1,403,403,I'm planning a trip to Kyoto. Which country is that in?
+nova-3,api.in,40,What currency should I take with me?,1,164,415,What currency should I take with me?
+nova-3,api.in,40,"When does the weekend workshop start, and how much does it cost?",1,298,298,"When does the weekend workshop start, and how much does it cost?"
+nova-3,api.in,40,Can you book me a seat right now?,1,97,416,Can you book me a seat right now?
+nova-3,api.in,40,"Actually, I'm going to Rome instead. What currency do I need now?",2,425,425,What currency do I need now?
+nova-3,api.in,40,Could you explain how a rainbow forms?,1,664,664,Could you explain how a rainbow forms?
+nova-3,api.in,40,"Wait, what's twelve times eight?",1,357,357,Wait. What's twelve times eight?
+nova-3,api.in,40,Do you remember which city I'm visiting now?,1,426,426,Do you remember which city I'm visiting now?

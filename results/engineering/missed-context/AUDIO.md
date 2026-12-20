@@ -1,0 +1,7 @@
+# Recovery on a recorded browser call
+
+Use [this synthetic nine-turn dialogue](../../../bench/missed_calls.py) with Daniel. Compare the ordinary assisted policy with the optional repeat question on both SDKs. Both use regional Flux, v2 blank-only retry, Luna Standard and Flash in an isolated browser call with high eagerness. Alternate worker order and reverse the order of the policies between the two workers. No extra vocabulary, domain rules or intent cues go to the worker. These are development cases, separate from speed and independent testing.
+
+Keep the full raw recording. In the second turn, only the first 75 ms of a spoken correction survive an artificial input cut after 310 ms of silence. In turn five, a separate 85 ms burst after 440 ms simulates an unrelated disturbance. Turn seven has an uncut correction after 430 ms. The timing is fixed by the test caller and does not inspect the worker. A preceding request, subsequent current and earlier recall, an unrelated calculation, an explicit update and final recall test the rest of the call.
+
+Report actual primary endings, abandonments, attempted and delivered questions, repeated or stale speech, false alarms, caller silence, the subsequent responses and all costs. Listen to the actual return. A repeat question may help the conversation. It always misses the original response target. The caller follows the same script even after a repeat question, so this exercise cannot measure how often a real user would reply or continue.

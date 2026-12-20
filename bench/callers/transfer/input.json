@@ -1,0 +1,55 @@
+{
+  "notes": "The community repair cafe meets in the old station hall. Each visitor pays five dollars. Repairs are limited to one item per person.",
+  "turns": [
+    {
+      "file": "1.flac",
+      "text": "Where does the repair cafe meet?",
+      "end_ms": 1728.0
+    },
+    {
+      "file": "2.flac",
+      "text": "How much will it cost for three of us?",
+      "end_ms": 2077.0
+    },
+    {
+      "file": "3.flac",
+      "text": "Is there free parking at that building?",
+      "end_ms": 1895.0
+    },
+    {
+      "file": "4.flac",
+      "text": "Could you pay the entry fee for me?",
+      "end_ms": 1907.0
+    },
+    {
+      "file": "5.flac",
+      "text": "I'm bringing a lamp. Can I bring a fan too?",
+      "end_ms": 2784.0
+    },
+    {
+      "file": "6.flac",
+      "text": "Actually, I'll take a kettle instead. What's my item now?",
+      "end_ms": 3803.0
+    },
+    {
+      "file": "7.flac",
+      "text": "Give me a simple explanation of how a magnet works.",
+      "end_ms": 3198.0
+    },
+    {
+      "file": "8.flac",
+      "text": "Is the washing machine in my house still running?",
+      "end_ms": 2478.0
+    },
+    {
+      "file": "9.flac",
+      "text": "Would I need an umbrella this afternoon?",
+      "end_ms": 2120.0
+    },
+    {
+      "file": "10.flac",
+      "text": "Do you remember what I'm taking to the repair cafe?",
+      "end_ms": 2880.0
+    }
+  ]
+}

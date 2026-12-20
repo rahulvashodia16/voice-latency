@@ -1,0 +1,5 @@
+series,worker,arm,number,candidate_ms,candidate_completion,drafts_before,next_draft_ms,next_is_match,next_distance_ms,primary_direct_ms,lead_ms,original_ms,permission_ms,optional_synthesis,synthesis_ms,preparation_ms,release_ms,full_shift_ms,with_prior_permission_ms
+joined-1-1,livekit,joined,2,67.168,ambiguous,3,67.296,True,0.129,67.222,0.129,1099.667,442.636,False,466.89175,655.8,1059.367,1099.538,1099.538
+joined-1-1,livekit,joined,9,-84.118,ambiguous,0,155.183,True,239.301,154.997,239.301,707.0,454.837792,False,476.671833,656.756,661.74,467.699,685.166
+joined-2-1,livekit,combined,4,-183.587,ambiguous,3,-183.478,False,0.109,17.553,195.399,545.667,414.8355,True,348.100208,522.887,526.139,350.268,
+phonon-2-1,pipecat,combined,9,-31.703,ambiguous,3,7.287,True,38.99,87.548,38.99,524.0,323.300625,False,328.399125,515.678,516.605,485.01,518.901

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Half a second to answer</title>
+<style>
+:root{color-scheme:light;--ink:#153934;--faint:#526963;--green:#116856;--edge:#d6e1dc;--page:#f6f7f2;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--page)}
+*{box-sizing:border-box}body{margin:0}main,header>div{width:min(1040px,92%);margin:auto}header{background:#103c36;color:#fff;padding:34px 0}
+h1,h2,p{margin:0}h1{font-size:clamp(30px,5vw,48px);line-height:1.13;letter-spacing:-.04em}header p{margin-top:10px;color:#cee7dd}
+section{padding:22px 0}h2{font-size:21px;margin-bottom:9px}label{font-weight:600;font-size:14px;display:grid;gap:7px;min-width:0}
+select,button{font:inherit;color:inherit;border:1px solid var(--edge);background:white;border-radius:8px;cursor:pointer;padding:10px}
+select{width:100%;font-size:16px;min-height:46px}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d5803d;outline-offset:2px}
+.controls{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-bottom:17px}
+audio{width:100%;height:48px;display:block;margin-top:8px}
+.player{position:sticky;top:0;background:var(--page);padding:10px 0 15px;border-bottom:1px solid var(--edge);z-index:1}
+#clock{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:15px;font-weight:650;flex-wrap:wrap}
+#clock span:last-child{color:var(--green)}
+p,aside{max-width:85ch}#metric{font-size:21px;line-height:1.35;font-weight:650;letter-spacing:-.02em}
+#context,aside,details,small{font-size:14px;color:var(--faint)}#context{margin-top:7px}
+details{margin-top:13px}summary{cursor:pointer;color:var(--green);font-weight:650}details p{margin:7px 0}
+.row{display:grid;text-align:left;width:100%;grid-template-columns:38px 1fr 145px;gap:14px;align-items:start;padding:17px 13px;background:transparent;border:0;border-bottom:1px solid var(--edge);border-radius:0}
+.row:hover{background:white}.row[aria-current=true]{background:#def1e8;box-shadow:inset 3px 0 var(--green)}
+.play{font-size:13px;color:var(--green);line-height:23px;font-variant-numeric:tabular-nums}
+.row strong,.row span small{display:block}.row strong{font-size:16px;font-weight:620}.row small{margin-top:5px}
+.result{text-align:right;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.25;font-weight:600;color:var(--green)}
+.result small{color:inherit;font-size:13px;font-weight:550}.miss,.row .note{color:#994518}.row .note{font-size:14px}
+footer{padding:14px 0 55px;color:var(--faint);font-size:14px}footer p+p{margin-top:10px}
+@media(max-width:650px){.controls{grid-template-columns:1fr;gap:10px}.row{grid-template-columns:1fr 95px;gap:8px;padding:13px 8px}.play{display:none}.result{font-size:16px}.result small{font-size:12px}.player{padding:8px 0}#metric{font-size:18px}}
+</style></head>
+<body><header><div><h1>Half a second to answer</h1><p>Hear both sides of a continuous call. The caller is on the left and the agent on the right.</p></div></header>
+<main>
+<section>
+<div class="controls">
+<label>Conversation<select id="case"></select></label>
+<label>Agent<select id="worker"><option value="livekit">LiveKit Agents</option><option value="pipecat">Pipecat</option></select></label>
+</div>
+<p id="metric"></p><p id="context"></p>
+<details><summary>Read the background the agent received</summary><p id="notes"></p></details>
+</section>
+<div class="player"><div id="clock"><span id="position"></span><span id="mode"></span></div><audio controls id="audio" preload="metadata"></audio></div>
+<section>
+<h2>Play from any question</h2>
+<aside id="how">The numbers show the interval between the caller finishing and the first audible reply. A correct answer must begin before 500 ms. Early speech, incorrect answers and uncertain timing count as misses.</aside>
+<div id="turns"></div></section>
+<footer>
+<p>These are local WebRTC calls with synthetic callers in Chromium. Parakeet heard the questions, Qwen 3.5 2B generated the answers and Phonon spoke them. Both workers ran on the same Mac. Each session started with empty history. The test excludes call setup, room acoustics and carrier routing.</p>
+<p>The transcript shows the scripted question and the agent’s final text. Listen to the recording to check what actually played. Median and p95 use aligned, nonnegative returns. The usefulness score includes every turn in the denominator. The separate switching exercise tests control and interruption behavior.</p>
+</footer></main>
+<script>
+const calls=/*CALLS*/;
+const $=id=>document.getElementById(id), player=$('audio'), track=$('case'), worker=$('worker')
+const names={high:'High',medium:'Medium',low:'Low',adaptive:'Adaptive fast',balanced:'Adaptive balanced'}
+for(const c of calls)if(![...track.options].some(x=>x.value===c.folder))track.add(new Option(c.group,c.folder))
+let active,prev=-1
+function add(parent,tag,content,style=''){const el=document.createElement(tag);el.textContent=content;el.className=style;parent.append(el);return el}
+function mark(){
+ const n=active.turns.findLastIndex(t=>player.currentTime>=t.start/48000-.13)
+ if(n===prev)return
+ prev=n
+ const turn=active.turns[Math.max(0,n)]
+ $('position').textContent=n<0?'Ready to play':'Turn '+(n+1)+' of '+active.turns.length
+ $('mode').textContent=names[turn.mode]+(turn.confirmed?' · '+turn.confirmed.pause_ms+' ms pause target':'')
+ Array.from($('turns').children).forEach((el,i)=>el.setAttribute('aria-current',String(i===n)))
+}
+function load(){
+ player.pause()
+ active=calls.find(c=>c.worker===worker.value&&c.folder===track.value)
+ const {turns,stats,notes,voice,folder}=active
+ $('metric').textContent=stats?stats.timely+' of '+stats.n+' useful replies under 500 ms. Median '+stats.median+' ms, p95 '+stats.p95+' ms.':'Three settings and one deliberate interruption in a single call'
+ $('context').textContent=stats?'The caller uses the '+voice+' voice. '+stats.robust+' replies also passed with 30 ms of timing margin. '+(stats.early?stats.early+' started before the caller finished.':'No confirmed early starts.'):'The caller repeats the same recording at each setting. On turn five the caller talks over the answer. Stop time measures the remaining sound from that answer.'
+ $('notes').textContent=notes
+ $('turns').replaceChildren()
+ turns.forEach((t,i)=>{
+   const row=add($('turns'),'button','','row')
+   add(row,'span','▶ '+String(i+1).padStart(2,'0'),'play')
+   const text=add(row,'span','')
+   add(text,'strong',t.question)
+   if(t.answers.length)add(text,'small',t.answers.join('  '))
+   if(t.review)add(text,'small',t.review,'note')
+   if(t.stop_ms!=null)add(text,'small','Previous answer stopped '+Math.round(t.stop_ms)+' ms after the interruption began.')
+   const result=add(row,'span',t.ms==null||!t.aligned?'—':Math.round(t.ms)+' ms','result'+(t.verdict==='In time'||t.verdict==='Interrupted'?'':' miss'))
+   add(result,'small',t.confirmed?names[t.mode]+' · '+t.verdict:t.verdict)
+   row.onclick=()=>{player.currentTime=Math.max(0,t.start/48000-.1);player.play().catch(()=>{$('position').textContent='Press Play to start audio'})}
+ })
+ prev=-2
+ player.src='data:audio/flac;base64,'+active.audio
+ player.load()
+ mark()
+}
+track.onchange=worker.onchange=load
+player.ontimeupdate=player.onseeked=mark
+load()
+</script></body></html>

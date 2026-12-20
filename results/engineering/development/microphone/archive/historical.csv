@@ -1,0 +1,6 @@
+cohort,arm,offers,aligned,exact,gap480,quiet480,quiet_adjacent,quiet_near,quiet_between,unmatched_gt80,successes,success_and_exact,success_and_near
+speaker,combined,48,46,11,25,25,25,9,6,0,2,1,0
+speaker,overlap,48,47,7,27,27,27,8,4,0,3,1,0
+speaker,text,48,47,5,32,32,32,9,5,0,0,0,0
+heldout,combined,48,45,18,20,20,20,4,2,2,2,1,0
+heldout,text,48,44,18,16,16,16,3,2,2,0,0,0

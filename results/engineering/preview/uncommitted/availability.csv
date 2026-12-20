@@ -1,0 +1,5 @@
+target,rule,n,before_commit,median_ms,by_0_ms,by_120_ms,by_250_ms,by_500_ms
+reference,first,31,23,335.51,0,0,3,21
+reference,through_commit,31,23,335.51,0,0,3,21
+transcript,first,31,28,327.01,0,0,5,26
+transcript,through_commit,31,28,327.01,0,0,5,26

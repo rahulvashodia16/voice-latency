@@ -1,0 +1,9 @@
+script,arm,worker,complete,sha256,history_gap,endpoint_abandoned,missed_question_sent,source_check_started,source_checked,source_check_rejected,verified_reply_withheld,provider_error,draft_error,release,checked_policy_after_gap_releases,missing_prior_check,draft_to_check_ms
+checked-1-1,ask,livekit,True,d52a113773713c3c8b5f61ef0d47612193460889ea12552b42e49a678177f7cd,1,1,1,0,0,0,0,0,0,12,0,0,[]
+checked-1-1,ask,pipecat,True,c56af881c7885f959e5c2477eb154c1324c6f8e49cbd9ed5347bb927c95e6ed7,1,1,1,0,0,0,0,0,0,11,0,0,[]
+checked-1-1,verified,livekit,True,d82c06b6872dc9d0f80a7b55e61e8407335bbab4817ae2b7e426c5db0888fd45,0,0,0,0,0,0,0,0,0,10,0,0,[]
+checked-1-1,verified,pipecat,True,e998025f967b28e13c113aa7ea2064dcab4bf195e7f4c2c6d26af3fd571c9ef8,1,1,1,9,8,0,0,0,0,9,8,0,"[852.314, 1082.189, 1394.525, 850.534, 925.236, 1176.418, 779.413, 703.828]"
+checked-2-1,ask,livekit,True,acdd5d95ddda5f27e92e30ac549132795075df1612483be51195cc417651eb1a,1,1,0,0,0,0,0,0,0,12,0,0,[]
+checked-2-1,ask,pipecat,True,f013d72733d2ebca72a519e75006ebd57510b63d6dff6e52d67b9850761cc877,1,1,0,0,0,0,0,0,0,12,0,0,[]
+checked-2-1,verified,livekit,False,b9cafe7b7dfbc651f8766c10b30d591de5f661bc5551ab06ea8363f090efc1b1,1,1,0,3,2,1,0,1,1,3,2,0,"[1139.731, 1055.241]"
+checked-2-1,verified,pipecat,True,ae06954e8948710605d3cc28e0256fab6c46e6839a50c1dbbbb450f09791cd8e,1,1,0,9,8,0,0,1,1,9,8,0,"[1037.035, 836.185, 1112.248, 1071.54, 1153.67, 1237.405, 730.29, 785.71]"

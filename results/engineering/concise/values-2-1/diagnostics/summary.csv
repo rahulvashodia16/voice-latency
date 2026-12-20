@@ -1,0 +1,13 @@
+arm,worker,offered,useful_in_time,useful_late,boundary_uncertain,content_or_playout,pipeline_or_eligibility,premature,no_valid_alignment_or_start,no_recording,measured_transcript,exact,exact_correct,exact_hit,nonexact_correct,nonexact_hit,measured_edits,measured_words,all_edits,all_reference,last_prerequisite
+combined,both,20,1,17,0,2,0,0,0,0,20,17,15,1,3,0,5,316,5,316,"{""voice"": 14, ""hold"": 2, ""unobserved"": 1, ""permission"": 3}"
+combined,livekit,10,0,9,0,1,0,0,0,0,10,8,7,0,2,0,3,158,3,158,"{""voice"": 7, ""hold"": 1, ""unobserved"": 1, ""permission"": 1}"
+combined,pipecat,10,1,8,0,1,0,0,0,0,10,9,8,1,1,0,2,158,2,158,"{""voice"": 7, ""hold"": 1, ""permission"": 2}"
+local-values,both,20,3,16,0,1,0,0,0,0,20,17,16,3,3,0,4,316,4,316,"{""permission"": 3, ""voice"": 15, ""hold"": 2}"
+local-values,livekit,10,1,8,0,1,0,0,0,0,10,8,7,1,2,0,3,158,3,158,"{""permission"": 2, ""voice"": 7, ""hold"": 1}"
+local-values,pipecat,10,2,8,0,0,0,0,0,0,10,9,9,2,1,0,1,158,1,158,"{""voice"": 8, ""hold"": 1, ""permission"": 1}"
+phonon,both,20,5,13,0,2,0,0,0,0,20,16,15,5,3,0,6,316,6,316,"{""voice"": 15, ""hold"": 4, ""unobserved"": 1}"
+phonon,livekit,10,2,8,0,0,0,0,0,0,10,8,8,2,2,0,3,158,3,158,"{""voice"": 8, ""hold"": 1, ""unobserved"": 1}"
+phonon,pipecat,10,3,5,0,2,0,0,0,0,10,8,7,3,1,0,3,158,3,158,"{""voice"": 7, ""hold"": 3}"
+values,both,20,0,17,0,3,0,0,0,0,20,18,15,0,2,0,4,316,4,316,"{""voice"": 15, ""hold"": 4, ""unobserved"": 1}"
+values,livekit,10,0,9,0,1,0,0,0,0,10,9,8,0,1,0,2,158,2,158,"{""voice"": 7, ""hold"": 3}"
+values,pipecat,10,0,8,0,2,0,0,0,0,10,9,7,0,1,0,2,158,2,158,"{""voice"": 8, ""hold"": 1, ""unobserved"": 1}"

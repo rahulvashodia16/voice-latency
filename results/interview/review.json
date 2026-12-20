@@ -1,0 +1,210 @@
+{
+  "gallery": {
+    "name": "North Gallery · Fresh questions",
+    "livekit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "aquarium": {
+    "name": "Bay Aquarium · Fresh questions",
+    "livekit": [
+      true,
+      "The caller asked when the doors open. The agent gave the last admission time instead.",
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      "The caller asked when the doors open. The agent gave the last admission time instead.",
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "changed": {
+    "name": "North Gallery · New facts, identical audio",
+    "livekit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "switch": {
+    "name": "Garden · Switches and interruption",
+    "livekit": [
+      "The recorder skipped a block in this turn. Its timing is uncertain.",
+      true,
+      true,
+      "The agent began an unhelpful refusal. The caller interrupted it on the next turn.",
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      "The agent began an unhelpful refusal. The caller interrupted it on the next turn.",
+      true,
+      true
+    ]
+  },
+  "harbor": {
+    "name": "Harbor Museum · Original",
+    "livekit": [
+      true,
+      "The museum opens at ten on Fridays. The agent gave the weekend opening time.",
+      "The agent began speaking during a correction. A later correct answer cannot rescue the turn.",
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      "The museum opens at ten on Fridays. The agent gave the weekend opening time.",
+      "The agent began speaking during a correction. A later correct answer cannot rescue the turn.",
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "railway": {
+    "name": "Railway Museum · Original",
+    "livekit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "The recognizer heard “assistant’s dog” and the agent missed the exception for assistance dogs."
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "The recognizer heard “assistant’s dog” and the agent missed the exception for assistance dogs."
+    ]
+  },
+  "harbor-replay": {
+    "name": "Harbor Museum · Replay",
+    "livekit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "railway-replay": {
+    "name": "Railway Museum · Replay",
+    "livekit": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "The recognizer heard “assistant’s dog” and the agent missed the exception for assistance dogs."
+    ],
+    "pipecat": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      "The recognizer heard “assistant’s dog” and the agent missed the exception for assistance dogs."
+    ]
+  }
+}

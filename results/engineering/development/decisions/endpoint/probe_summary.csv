@@ -1,0 +1,7 @@
+group,pairs,distinct_events,distinct_clips,median_abs_ms,p90_abs_ms,one_or_more_above_200,both_above_200,setup_wins,symmetric_mean_gain,gain_at_20,toll_if_20
+all,185,230,41,23.33,153.649,74,40,96,24.107,17.056,4.107
+phase,94,121,24,27.551,168.784,36,16,47,29.346,22.265,9.346
+end-confidence,91,109,38,20.088,95.331,38,24,49,18.695,11.676,-1.305
+same_coverage,82,102,36,18.814,104.792,36,24,42,18.833,11.87,-1.167
+same_coverage_setting,38,76,29,22.989,199.485,19,11,20,25.233,17.658,5.233
+same_coverage_setting_no_resume,37,74,29,23.331,199.485,18,10,19,25.786,18.135,5.786

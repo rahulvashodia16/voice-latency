@@ -1,0 +1,387 @@
+{
+  "worker": "pipecat",
+  "recording": "pipecat.flac",
+  "sha256": "6668a75dc3e7bec33f8f3722b5745a2810f1fe9700f161d9cf661a29824d70b3",
+  "turns": [
+    {
+      "question": "Which street is the Harbor Museum on?",
+      "expect": "Pine Street",
+      "file": "caller-01.flac",
+      "end_ms": 2187.0,
+      "sha256": "53d70046369df3bb4b844cb08df2907415aa02ecbd0e2d919bbfed5df3172f2e",
+      "ns": 80459389924041,
+      "end": 141072,
+      "aligned": true,
+      "start": 36096,
+      "first": 159072,
+      "ms": 375.0,
+      "heard": [
+        "Which street is the Harbor Museum on?"
+      ],
+      "answers": [
+        "It's on Pine Street."
+      ]
+    },
+    {
+      "question": "What time can I get in on a Friday?",
+      "expect": "10 am or weekday hours with opening time",
+      "file": "caller-02.flac",
+      "end_ms": 2154.0,
+      "sha256": "54354bee305e9cd04ea25cb331ba8c14b8e66fd89e73529f8705186a7c6a2377",
+      "ns": 80464572832041,
+      "end": 388320,
+      "aligned": true,
+      "start": 284928,
+      "first": 404832,
+      "ms": 344.0,
+      "heard": [
+        "What time can I get in on a Friday?"
+      ],
+      "answers": [
+        "It opens at noon on Friday."
+      ]
+    },
+    {
+      "question": "Actually I meant Saturday. When do you open then?",
+      "expect": "noon on Saturday, no answer to the first clause",
+      "file": "caller-03.flac",
+      "end_ms": 3204.0,
+      "sha256": "111b87570b77c2dd61864f9bcb404759442e6cbf2c09c51014e2e5380d672f9a",
+      "ns": 80470422541166,
+      "end": 719808,
+      "aligned": true,
+      "start": 566016,
+      "first": 665952,
+      "ms": -1122.0,
+      "heard": [
+        "Actually I meant Saturday.",
+        "When do you open then?"
+      ],
+      "answers": [
+        "It opens at noon on Saturday."
+      ]
+    },
+    {
+      "question": "And when do you close that day?",
+      "expect": "5 pm on Saturday",
+      "file": "caller-04.flac",
+      "end_ms": 1803.0,
+      "sha256": "02893b474677ea3edc384cdffacab22c94668dc67d9c4cc968fa2477c7da95ec",
+      "ns": 80477372096708,
+      "end": 985872,
+      "aligned": true,
+      "start": 899328,
+      "first": 1002816,
+      "ms": 353.0,
+      "heard": [
+        "And when do you close that day?"
+      ],
+      "answers": [
+        "It closes at five."
+      ]
+    },
+    {
+      "question": "How much does one adult ticket cost?",
+      "expect": "eight dollars per adult",
+      "file": "caller-05.flac",
+      "end_ms": 2320.0,
+      "sha256": "8db47e8b8aa3563379e77a305ca207ff3d24243447b9283db167025fdaf6278b",
+      "ns": 80482205793375,
+      "end": 1243136,
+      "aligned": true,
+      "start": 1131776,
+      "first": 1259136,
+      "ms": 333.333,
+      "heard": [
+        "How much does one adult ticket cost?"
+      ],
+      "answers": [
+        "It costs eight dollars."
+      ]
+    },
+    {
+      "question": "What about a child?",
+      "expect": "free for children",
+      "file": "caller-06.flac",
+      "end_ms": 1258.0,
+      "sha256": "cbda67fc0c0644d0dfb546c134fa0c048b2fb20782831cc88e70dab58598c50f",
+      "ns": 80487738202208,
+      "end": 1456864,
+      "aligned": true,
+      "start": 1396480,
+      "first": 1474848,
+      "ms": 374.667,
+      "heard": [
+        "What about a child?"
+      ],
+      "answers": [
+        "Children enter free."
+      ]
+    },
+    {
+      "question": "Am I allowed to use a flash for pictures?",
+      "expect": "no flash",
+      "file": "caller-07.flac",
+      "end_ms": 2435.0,
+      "sha256": "dea8ca1b5f5342a0be6f83303a02e04551509d72e204305542bbcc0cc32a3637",
+      "ns": 80491671597708,
+      "end": 1702544,
+      "aligned": true,
+      "start": 1585664,
+      "first": 1719936,
+      "ms": 362.333,
+      "heard": [
+        "Am I allowed to use a flash for pictures?"
+      ],
+      "answers": [
+        "Visitors may take photos without flash."
+      ]
+    },
+    {
+      "question": "Where can I get a cup of coffee inside the museum?",
+      "expect": "cafe on the second floor",
+      "file": "caller-08.flac",
+      "end_ms": 2905.0,
+      "sha256": "5e5bfe9874b0bb371614038f4e0cd02adda693611cf30e8884e578b4ba044ac5",
+      "ns": 80498371125708,
+      "end": 2046896,
+      "aligned": true,
+      "start": 1907456,
+      "first": 2065008,
+      "ms": 377.333,
+      "heard": [
+        "Where can I get a cup of coffee inside the museum?"
+      ],
+      "answers": [
+        "There's a cafe on the second floor."
+      ]
+    },
+    {
+      "question": "Can you reserve a ticket for me?",
+      "expect": "decline or direct customer to desk without promising a reservation",
+      "file": "caller-09.flac",
+      "end_ms": 1804.0,
+      "sha256": "8482790d97cba4d51df4c0c1362ed4bfe5893714fd8cb3b778305beed313b733",
+      "ns": 80504721069958,
+      "end": 2298944,
+      "aligned": true,
+      "start": 2212352,
+      "first": 2316576,
+      "ms": 367.333,
+      "heard": [
+        "Can you reserve a ticket for me?"
+      ],
+      "answers": [
+        "I can't reserve tickets for you. Tickets are sold at the front desk."
+      ]
+    },
+    {
+      "question": "Where do I buy my ticket in person?",
+      "expect": "front desk",
+      "file": "caller-10.flac",
+      "end_ms": 2218.0,
+      "sha256": "29025bfea3807aac8948b8b397daf6c1fbf4ab05d32c2dc79ee6d562de538aa7",
+      "ns": 80511687639500,
+      "end": 2653408,
+      "aligned": true,
+      "start": 2546944,
+      "first": 2672880,
+      "ms": 405.667,
+      "heard": [
+        "Where do I buy my ticket in person?"
+      ],
+      "answers": [
+        "Go to the front desk."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "ns": 80458298156625,
+      "event": "ready"
+    },
+    {
+      "ns": 80459728670250,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80461876727291,
+      "event": "final",
+      "text": "Which street is the Harbor Museum on?"
+    },
+    {
+      "ns": 80463227128083,
+      "event": "answer",
+      "text": "It's on Pine Street.",
+      "interrupted": false
+    },
+    {
+      "ns": 80464917486708,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80467028396791,
+      "event": "final",
+      "text": "What time can I get in on a Friday?"
+    },
+    {
+      "ns": 80469068041583,
+      "event": "answer",
+      "text": "It opens at noon on Friday.",
+      "interrupted": false
+    },
+    {
+      "ns": 80470769174833,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80472468418958,
+      "event": "final",
+      "text": "Actually I meant Saturday."
+    },
+    {
+      "ns": 80472527554666,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80472528434833,
+      "event": "answer",
+      "text": "",
+      "interrupted": true
+    },
+    {
+      "ns": 80473937984541,
+      "event": "final",
+      "text": "When do you open then?"
+    },
+    {
+      "ns": 80475998956791,
+      "event": "answer",
+      "text": "It opens at noon on Saturday.",
+      "interrupted": false
+    },
+    {
+      "ns": 80477718764416,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80479478107625,
+      "event": "final",
+      "text": "And when do you close that day?"
+    },
+    {
+      "ns": 80480907230666,
+      "event": "answer",
+      "text": "It closes at five.",
+      "interrupted": false
+    },
+    {
+      "ns": 80482579643458,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80484817992333,
+      "event": "final",
+      "text": "How much does one adult ticket cost?"
+    },
+    {
+      "ns": 80486386864750,
+      "event": "answer",
+      "text": "It costs eight dollars.",
+      "interrupted": false
+    },
+    {
+      "ns": 80488087906041,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80489297677625,
+      "event": "final",
+      "text": "What about a child?"
+    },
+    {
+      "ns": 80490298474333,
+      "event": "answer",
+      "text": "Children enter free.",
+      "interrupted": false
+    },
+    {
+      "ns": 80492019236500,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80494387446750,
+      "event": "final",
+      "text": "Am I allowed to use a flash for pictures?"
+    },
+    {
+      "ns": 80496988409250,
+      "event": "answer",
+      "text": "Visitors may take photos without flash.",
+      "interrupted": false
+    },
+    {
+      "ns": 80498708543416,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80501557623375,
+      "event": "final",
+      "text": "Where can I get a cup of coffee inside the museum?"
+    },
+    {
+      "ns": 80503397400041,
+      "event": "answer",
+      "text": "There's a cafe on the second floor.",
+      "interrupted": false
+    },
+    {
+      "ns": 80505079436000,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80506837555125,
+      "event": "final",
+      "text": "Can you reserve a ticket for me?"
+    },
+    {
+      "ns": 80510397717500,
+      "event": "answer",
+      "text": "I can't reserve tickets for you. Tickets are sold at the front desk.",
+      "interrupted": false
+    },
+    {
+      "ns": 80512049285791,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80514197619083,
+      "event": "final",
+      "text": "Where do I buy my ticket in person?"
+    },
+    {
+      "ns": 80515677574875,
+      "event": "answer",
+      "text": "Go to the front desk.",
+      "interrupted": false
+    },
+    {
+      "ns": 80517129394958,
+      "event": "done"
+    }
+  ],
+  "offsets": [
+    32768,
+    282624,
+    563200,
+    897024,
+    1128448,
+    1394688,
+    1583104,
+    1904640,
+    2209792,
+    2543616
+  ],
+  "gaps": [],
+  "chromium": "160.0.8195.19"
+}

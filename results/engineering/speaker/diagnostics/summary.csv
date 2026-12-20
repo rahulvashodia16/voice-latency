@@ -1,0 +1,10 @@
+arm,worker,offered,useful_in_time,useful_late,boundary_uncertain,content_or_playout,pipeline_or_eligibility,premature,no_valid_alignment_or_start,no_recording,measured_transcript,exact,exact_correct,exact_hit,nonexact_correct,nonexact_hit,measured_edits,measured_words,all_edits,all_reference,last_prerequisite
+combined,both,48,2,15,0,16,13,0,0,2,46,14,9,2,8,0,75,512,91,528,"{""voice"": 40, ""permission"": 3, ""unobserved"": 2, ""hold"": 3}"
+combined,livekit,24,2,7,0,8,5,0,0,2,22,6,4,2,5,0,37,248,53,264,"{""voice"": 18, ""permission"": 2, ""unobserved"": 2, ""hold"": 2}"
+combined,pipecat,24,0,8,0,8,8,0,0,0,24,8,5,0,3,0,38,264,38,264,"{""voice"": 22, ""hold"": 1, ""permission"": 1}"
+overlap,both,48,3,21,0,9,14,0,0,1,47,11,8,1,16,2,84,520,92,528,"{""unobserved"": 48}"
+overlap,livekit,24,2,8,0,6,7,0,0,1,23,6,5,1,5,1,42,256,50,264,"{""unobserved"": 24}"
+overlap,pipecat,24,1,13,0,3,7,0,0,0,24,5,3,0,11,1,42,264,42,264,"{""unobserved"": 24}"
+text,both,48,0,20,0,21,4,0,2,1,45,16,10,0,10,0,75,497,106,528,"{""voice"": 43, ""unobserved"": 3, ""hold"": 2}"
+text,livekit,24,0,10,0,10,2,0,1,1,22,8,5,0,5,0,36,243,57,264,"{""voice"": 21, ""unobserved"": 2, ""hold"": 1}"
+text,pipecat,24,0,10,0,11,2,0,1,0,23,8,5,0,5,0,39,254,49,264,"{""voice"": 22, ""unobserved"": 1, ""hold"": 1}"

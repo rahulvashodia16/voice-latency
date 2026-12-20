@@ -1,0 +1,47 @@
+1
+00:00:01,807 --> 00:00:10,487
+Caller  ·  "Hi, I'm calling to see if you have any shows coming up this Sunday for my six-year-old niece. How about a show at 2:00 PM? Is it still on?"
+
+2
+00:00:11,164 --> 00:00:14,226
+LiveKit  ·  Yes, the show is on at 2:30 PM on Sunday.
+
+3
+00:00:16,881 --> 00:00:24,984
+Caller  ·  "Great, so the show is at 2:30 PM on Sunday. Is it a full show or a half-show? And how much will it cost for two people to go?"
+
+4
+00:00:25,663 --> 00:00:31,738
+LiveKit  ·  The show is a full show starting at 2:30 PM on Sunday, and the price for two people is eight pounds.
+
+5
+00:00:34,441 --> 00:00:45,609
+Caller  ·  "Perfect, so it's a full show at 2:30 PM on Sunday for eight pounds total. Is there anything else I should know, like if there are any special tickets or if I need to book in advance?"
+
+6
+00:00:46,217 --> 00:00:50,049
+LiveKit  ·  You don't need to book in advance, and there are no special tickets required.
+
+7
+00:00:52,530 --> 00:01:01,210
+Caller  ·  "Hi, I'm calling to see if you have any shows coming up this Sunday for my six-year-old niece. How about a show at 2:00 PM? Is it still on?"
+
+8
+00:01:01,741 --> 00:01:04,805
+Pipecat  ·  Yes, the show is on at 2:30 PM on Sunday.
+
+9
+00:01:07,250 --> 00:01:15,354
+Caller  ·  "Great, so the show is at 2:30 PM on Sunday. Is it a full show or a half-show? And how much will it cost for two people to go?"
+
+10
+00:01:15,914 --> 00:01:21,986
+Pipecat  ·  The show is a full show starting at 2:30 PM on Sunday, and the price for two people is eight pounds.
+
+11
+00:01:24,851 --> 00:01:36,019
+Caller  ·  "Perfect, so it's a full show at 2:30 PM on Sunday for eight pounds total. Is there anything else I should know, like if there are any special tickets or if I need to book in advance?"
+
+12
+00:01:36,423 --> 00:01:40,255
+Pipecat  ·  You don't need to book in advance, and there are no special tickets required.

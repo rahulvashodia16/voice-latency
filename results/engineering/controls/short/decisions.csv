@@ -1,0 +1,29 @@
+id,band,evaluations,detected,sample_age_ms,decoder_ms,group,word
+1-ack,linear,1,False,530,15.286,nasal,Mmm
+1-ack,PCMU,1,False,530,11.453,nasal,Mmm
+1-command,linear,1,True,850,9.122,command,Stop.
+1-command,PCMU,1,True,850,9.397,command,Stop.
+2-ack,linear,1,False,430,10.973,nasal,hmmm...
+2-ack,PCMU,1,False,420,11.164,nasal,hmmm...
+2-command,linear,1,True,610,8.667,command,Wait!
+2-command,PCMU,1,True,610,8.605,command,Wait!
+3-ack,linear,1,False,570,13.615,nasal,Hmm...
+3-ack,PCMU,1,False,570,13.274,nasal,Hmm...
+3-command,linear,1,False,590,13.226,no,No!
+3-command,PCMU,1,False,590,13.17,no,No!
+4-ack,linear,1,False,530,10.777,nasal,Mmm
+4-ack,PCMU,1,False,530,10.831,nasal,Mmm
+4-command,linear,1,False,520,11.393,command,Stop.
+4-command,PCMU,1,True,500,8.71,command,Stop.
+5-ack,linear,1,False,360,10.921,nasal,Hmmm!
+5-ack,PCMU,1,False,360,10.976,nasal,Hmmm!
+5-command,linear,1,False,570,13.7,command,Wait!
+5-command,PCMU,1,True,570,8.609,command,Wait!
+6-ack,linear,1,False,580,13.151,nasal,Hmmm hmm.
+6-ack,PCMU,1,False,580,13.244,nasal,Hmmm hmm.
+6-command,linear,1,False,500,10.958,no,No!
+6-command,PCMU,1,False,500,10.798,no,No!
+7-ack,linear,1,False,460,10.829,nasal,Hmmm hmm.
+7-ack,PCMU,1,False,460,10.703,nasal,Hmmm hmm.
+7-command,linear,1,True,600,8.78,command,Stop.
+7-command,PCMU,1,True,600,8.899,command,Stop.

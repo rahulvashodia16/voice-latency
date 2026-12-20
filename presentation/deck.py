@@ -579,20 +579,53 @@ def followup(add, data, comparisons):
             )
             + line(
                 "Replay",
-                "Open AI-Calls.mp4 or choose AI calls in Listen.html. Each gap starts at the end of the caller’s speech and stops at the first sound of the reply.",
+                "Open AI-Calls.mp4 or choose AI caller on SIP under Recordings in Listen.html. Gaps run from the end of the caller’s speech to the first sound of the reply.",
             )
             + "</div>",
             "Two synthetic conversations · No microphone, handset or carrier · Separate from the repeatable benchmark.",
             "mint",
         )
+    path = DEST / "live-demo/calls.json"
+    if path.is_file():
+        rows = []
+        for call in json.loads(path.read_text()):
+            gaps = [t["gap"] for t in call["turns"]]
+            rows.append(
+                [
+                    NAMES[call["worker"]],
+                    f"{call['seconds']:.1f} s",
+                    ms(min(gaps)),
+                    ms(np.median(gaps)),
+                    ms(max(gaps)),
+                    f"{sum(g < 500 for g in gaps)}/{len(gaps)}",
+                ]
+            )
+        add(
+            "Live demo &nbsp; / &nbsp; Browser audio",
+            "Eight turns in one call",
+            '<p class="lead">Each agent heard the same synthetic caller through the microphone input. The caller followed a script. The agents generated their replies live.</p>'
+            + table(["Agent", "Duration", "Fastest", "Median", "Slowest", "Under 500 ms"], rows)
+            + '<div style="margin-top:32px">'
+            + line(
+                "Interrupt",
+                "The caller switched from Kyoto to Rome, interrupted a rainbow explanation and asked for twelve times eight. Both agents answered ninety-six and remembered Rome.",
+            )
+            + line(
+                "Replay",
+                "Open Recordings in Listen.html and play from turn 6. Neither agent reached the half-second goal on these questions.",
+            )
+            + "</div>",
+            "Two WebRTC calls · Deepgram Flux, GPT-5.4 nano and ElevenLabs Flash · No carrier or physical microphone.",
+        )
 
 
-def render(slides, *, offset=0):
-    MEDIA.mkdir(exist_ok=True, parents=True)
+def render(slides, *, offset=0, pdf=None):
+    media = MEDIA / pdf.stem if pdf else MEDIA
+    media.mkdir(exist_ok=True, parents=True)
     css = Path(__file__).with_name("theme.css").read_text()
     body = "".join(s["html"] for s in slides)
     page_html = f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Half Second · Voice latency</title><style>{css}</style><body>{body}</body></html>'
-    (MEDIA / ("calls.html" if offset else "deck.html")).write_text(page_html)
+    (media / ("calls.html" if offset else "deck.html")).write_text(page_html)
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
             headless=True, executable_path=os.getenv("CHROMIUM_PATH"), env=child_env()
@@ -607,14 +640,16 @@ def render(slides, *, offset=0):
         if issues:
             raise ValueError(f"Slide overflow (page, space, overflow) {issues}")
         if not offset:
-            page.pdf(path=str(DEST / "Findings.pdf"), prefer_css_page_size=True, print_background=True)
+            page.pdf(
+                path=str(pdf or DEST / "Findings.pdf"), prefer_css_page_size=True, print_background=True
+            )
         for i, frame in enumerate(page.locator(".slide").all()):
             if slides[i]["audio"]:
                 slides[i]["wave"] = frame.evaluate("""el=>{
                     const a=el.getBoundingClientRect(), b=el.querySelector('svg.wave-svg').getBoundingClientRect()
                     return [b.x-a.x,b.y-a.y,b.width,b.height].map(x=>Math.round(x*4/3))
                 }""")
-            frame.screenshot(path=str(MEDIA / f"{i + offset + 1:02}.png"))
+            frame.screenshot(path=str(media / f"{i + offset + 1:02}.png"))
         browser.close()
     if offset:
         return
@@ -623,7 +658,7 @@ def render(slides, *, offset=0):
         for i, s in enumerate(slides)
         if not s.get("appendix")
     ]
-    (MEDIA / "sequence.json").write_text(json.dumps(save, indent=2))
+    (media / "sequence.json").write_text(json.dumps(save, indent=2))
     print("Rendered", len(slides), "slides.")
 
 

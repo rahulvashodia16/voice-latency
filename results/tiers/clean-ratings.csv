@@ -1,0 +1,90 @@
+question,answer,correct,reason
+public-24,I can’t see your device’s memory usage.,yes,
+public-24,Which device or app do you mean? I can’t see live memory usage.,yes,
+public-24,I can’t see live memory usage. Which device or app do you mean?,yes,
+public-24,Which device or app? I can’t see live memory usage.,yes,
+public-24,I can’t see live memory usage. Which device or app do you want to check?,yes,
+public-22,Ada Lovelace is generally considered the first computer programmer.,yes,
+public-22,Ada Lovelace.,yes,
+public-23,"Start with a square sheet and make each crease sharp. Fold the paper in half, edge to edge, then unfold; that crease is a guide. Repeat in the other direction. For a valley fold, fold toward yourself so the crease dips like a valley; for a mountain fold, fold away so it rises like a peak. Match corners and edges carefully, and press each crease flat. These basics are enough to begin simple models like a paper boat or crane.",yes,
+public-23,"Start with sharp creases and carefully aligned edges. Fold on a flat surface, then run a fingertip or fingernail along each crease to make it crisp.
+
+The main techniques are:
+
+- **Valley fold:** Fold the paper toward you, making a crease that looks like a valley.
+- **Mountain fold:** Fold the paper away from you, so the crease rises like a mountain.
+- **Pre-creasing:** Make and unfold guide folds before shaping the model.
+- **Squash fold:** Open a pocket and flatten it along existing creases.
+- **Reverse fold:** Push a point inward or outward by folding along existing creases.
+- **Petal fold:** Lift a flap and flatten it into a pointed shape, often using guide creases.
+
+Follow diagrams in order, keep corners and edges aligned, and work gently—forcing a fold can tear the paper.",yes,
+public-23,"Start with a square of paper and practice two folds. A valley fold makes a V that opens toward you, like an open book. A mountain fold is the reverse: the crease sticks up like a roof. Line up the edges or corners before pressing the crease flat.
+
+Next, try a squash fold. Open a folded flap like a little pocket, then flatten it so the layers spread evenly. Once you’re comfortable with that, try an inside reverse fold: crease a pointed flap, open its layers slightly, and tuck the point between them. That’s how many paper birds get their beaks.",yes,
+public-23,"Fold a square sheet corner to corner, then open it. Run a fingertip along the fold before you open it so the crease stays sharp. With the sheet partly open like a book, the crease forms a trough. That’s a valley fold. Turn the sheet over and the same crease becomes a ridge. That’s a mountain fold.
+
+To practice using a crease as a guide, lay the square flat with one corner pointing toward you and the diagonal crease running from that corner to the far one. Fold each lower edge in until it lines up with the crease. You’ll get a kite shape. The key is to line up the edges first and press the fold only when they match.",yes,
+public-23,"Start by folding a square sheet of paper in half. Match the opposite edges, hold them in place, and press the fold from the middle out to each end. That gives you a crisp crease.
+
+Open the sheet halfway, like a book resting on a table. With the crease lower than the edges, you’re looking at a valley fold. Turn the sheet over and the same crease looks like a ridge. From that side, it’s a mountain fold.
+
+To practice using a crease as a guide, lay the square flat again. Bring two neighboring edges to the center crease, one at a time, so they meet without overlapping. The paper should look like a kite.",no,"Gives a straight center fold for the subsequent kite shape, which needs a diagonal crease."
+public-23,"Start with a square of paper and practice two folds: valley and mountain. A valley fold makes a V, like a book closing toward you. A mountain fold bends the paper away from you, leaving a raised ridge.
+
+Line up the corners before pressing the crease, then run a fingernail along it to sharpen it. Unfolding leaves a crease you can use as a guide.
+
+Once those feel easy, try a squash fold. Make a folded flap, open it like a pocket, and press it flat so the center crease lines up with the edge underneath. That move comes up in models like the traditional paper crane.",yes,
+public-23,"Start with a square of paper and practice a valley fold. Bring one edge to the opposite edge, line up the corners, and press the crease flat. When you open the paper a little, the crease sits at the bottom like a valley.
+
+A mountain fold is the reverse: the crease points up like a ridge. You can make one by turning the paper over and doing a valley fold.
+
+A squash fold turns a pocket into a flat shape. Gently open the pocket, line up its center crease with the fold underneath, and press it flat. You’ll use this fold in models like the traditional paper crane.",yes,
+public-23,"Start with a valley fold. Bring one corner of a square sheet of paper to the opposite corner. Line up the edges, press the crease from the middle outward, then open the paper partway. The crease forms the bottom of a valley. Turn the sheet over, and the same crease looks like a ridge. From this side, it’s a mountain fold.
+
+To practice a pleat, unfold the sheet and make a second crease parallel to the first, bending the paper in the opposite direction. Viewed from the side, the two folds form a zigzag.
+
+For a squash fold, start with a folded flap that opens like a pocket. Gently spread the pocket, line up its center crease with the fold underneath, and press it flat.",yes,
+parcel-3,"Yes, five kilograms is within the six-kilogram limit.",yes,
+parcel-3,Five kilograms is within the six-kilogram limit.,yes,
+parcel-3,Five kilograms is within the six-kilogram standard limit.,yes,
+parcel-3,"Yes, five kilograms is within the six-kilogram standard limit.",yes,
+public-12,"Sometimes I might seem human in a short conversation, but passing depends on the judge and how the test is run.",yes,
+public-12,"I might pass, depending on the judge and how long we talk.",yes,
+public-12,"Not reliably; I can sound human, but I can still make mistakes that give me away.",yes,
+public-12,"I can sometimes seem human in conversation, but I can’t reliably pass a Turing test.",yes,
+public-12,I might fool some people in a short conversation. Whether I’d pass depends on the judge and the rules.,yes,
+public-12,"In some conversations, I might. It depends on the judge and the test rules.",yes,
+public-12,"I might pass a brief Turing test. It depends on the judge, the questions, and how long we talk.",yes,
+public-12,"I might pass a particular Turing test. It depends on the judge, the questions, and how long we talk.",yes,
+public-03,"Open your account’s security settings and look for two-factor authentication or two-step verification. Choose a security key if you have one. Otherwise, an authenticator app is a good choice.
+
+If you choose the app, open it on your phone and tap Add account. Scan the QR code shown in your account settings. If you’re setting it up on the same phone, choose the manual setup option and enter the setup key in the app instead. Then type the current code from the app into your account settings to finish. For a security key, follow the prompts to connect and activate it.
+
+Save your backup codes somewhere secure that you can reach even if you lose your phone or key. Before signing out, test a new sign-in in a private browser window. Never share your setup key, QR code, or sign-in codes with anyone.",yes,
+public-03,"Start in your account’s security settings. Look for “two-factor authentication” or “two-step verification,” then choose a security key if you have one, or an authenticator app. Text messages are still better than leaving it off if that’s your only option.
+
+For an authenticator app, scan the QR code shown in your account settings, then enter the code the app generates to confirm setup. Save your recovery codes somewhere safe, like a password manager or a locked drawer. Before signing out of your current session, test the new login in a private browser window. Never share a verification or recovery code with anyone.",yes,
+public-03,"Open your account’s security settings. Look for “two-factor authentication” or “two-step verification,” then choose a method. A security key is the most phishing-resistant option. An authenticator app is also a good choice, and a text message is better than no second factor.
+
+If you choose an app, open it on your phone, tap “add account,” and scan the QR code shown in your account settings. If you’re doing everything on one phone, enter the setup key in the app instead. Type the app’s current code back into your account settings to finish.
+
+Save the backup codes somewhere secure that you can reach if you lose your phone. Before closing your current session, test signing in from a private browser window.",yes,
+public-03,"Start by opening the security settings for your account and choosing two-factor authentication. Use an authenticator app if it’s offered; scan the QR code, enter the app’s current code to confirm, and save the backup codes somewhere secure. Keep your password private, and don’t share login codes with anyone.",yes,
+public-03,"Open your account’s security settings and look for two-factor authentication. Choose a security key if supported, or use an authenticator app. For the app, scan the QR code shown in your account settings, then enter the code the app generates to confirm setup. Text messages are better than no second factor if that’s your only option.
+
+Save your backup codes somewhere secure that you can reach if you lose your phone, like a locked drawer. Then test signing in from a private window before you close your current session. Never share your verification or backup codes.",yes,
+public-03,"Use an authenticator app or a passkey, and save your backup codes somewhere secure. In your account’s security settings, turn on two-factor authentication, choose the method, then follow the prompts to connect your app or device. Avoid SMS if stronger options are available, and never share verification codes with anyone.",yes,
+public-03,"Open your account settings and look under Security for two-factor authentication. If there’s an option to use a passkey or a physical security key, choose that. Otherwise, use an authenticator app. Text messages are still better than a password alone if that’s your only option.
+
+For an authenticator app, scan the setup code shown in your account settings, then enter the temporary code from the app to confirm. Save your recovery codes somewhere secure that you can access if you lose your phone, and never share them. Finally, test signing in from a private browser window while keeping your current session open.",yes,
+public-03,"Open the account’s security settings and look for “two-factor authentication” or “two-step verification.” Choose “authenticator app” if it’s offered. Install a trusted authenticator app on your phone, open it, and use its “add account” option to scan the code shown by the account. If you’re doing everything on one phone, choose manual setup and enter the setup key in the app instead.
+
+Type the temporary code from the app into the account’s setup screen to confirm. Save the backup codes somewhere safe that you can access if you lose your phone. Before signing out, test a new sign-in in a private browser window. Never share your setup key, sign-in codes, or backup codes.",yes,
+parcel-6,I don’t have the Willow Street desk’s Monday closing time.,yes,
+parcel-6,I don’t know the desk’s Monday closing time. Call the courier to confirm before you go.,yes,
+parcel-6,I can’t confirm the Willow Street desk’s Monday closing time.,yes,
+parcel-6,I can’t verify the Monday closing time. Call the Willow Street desk before you go.,yes,
+parcel-6,I don’t have the Monday closing time for the Willow Street desk.,yes,
+parcel-6,I don’t know the desk’s Monday closing time. Call the courier before you go.,yes,
+parcel-6,I don’t know the desk’s Monday hours.,yes,

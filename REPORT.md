@@ -1,5 +1,13 @@
 # Half Second
 
+## On-device follow-up
+
+The [new experiments](results/on-device/README.md) move all three models to the same Mac and remove the office-hours shortcut from live calls. With the original 2B model and adaptive balanced pauses, both frameworks started all eight replies in time on a development call. Ten of those 16 replies also passed the content review. The same questions over a local SIP bridge produced 13 timely starts and seven useful replies in time. The [on-device results](results/on-device/README.md) also cover public audio, two fine-tunes, a larger model and the effect of caller hesitations.
+
+Watch the [narrated follow-up](results/Walkthrough.mp4), compare the [on-device phone calls](results/Local-Calls.mp4) or inspect the [timing method](results/on-device/Methods.md). The original provider study below keeps its own settings, validity criteria and results.
+
+## Original provider study
+
 **Can a caller hear a useful answer in under 500 milliseconds?** Both three-stage agents missed the target on the fixed test. LiveKit answered in a median **1,871 ms** and Pipecat in **1,928 ms** when replies were valid. That is 1,371 and 1,428 ms over the goal. The language-model wait alone was typically longer than half a second.
 
 **Where half a second was possible.** Longer office-hours questions let the model prepare a fresh reply while the caller was still speaking. Playback waited for the final transcript. On 12 new questions including corrections and unrelated requests, LiveKit achieved a **422 ms** valid median, with **6/12** correct and under 500. Pipecat reached **700 ms** and **3/12**. Both cut in once. All nine fast answers involved office hours.
@@ -13,6 +21,8 @@
 [Original demo](results/Demo.mp4) · [Presentation](results/Findings.pdf) · [Interactive recordings](results/Listen.html) · [Reproduction steps](README.md)
 
 [Method](#what-ran) · [Eagerness](#eagerness-and-time-to-first-audio) · [Fresh questions](#repeat-on-12-fresh-questions) · [Phone paths](#telephony-without-a-phone-number) · [SIP tests](#what-changed-on-sip) · [AI conversations](#two-conversations-driven-by-voice) · [Engineering notes](#engineering-lessons)
+
+**[Live demo retest](#live-demo-retest).** Both agents handled eight conversational turns, including an interruption and a correction. The median wait was 1,572 ms on LiveKit and 1,284 ms on Pipecat. None of the sixteen replies started within half a second.
 
 ## Held-out results
 
@@ -343,7 +353,7 @@ On the ten jointly valid G prompts per worker, the median SIP gap relative to We
 
 ## Two conversations driven by voice
 
-[Watch both continuous calls](results/AI-Calls.mp4) or select **AI calls** in [Listen.html](results/Listen.html). A separate GPT Realtime caller played a patient looking for an appointment. I told it to open by asking when it could be seen, then to ask two short follow-ups based on what it heard. Its only feedback from the desk was 8 kHz telephone audio. The caller had no access to the desk’s prompt, event logs, expected answers or transcripts. The receptionist used the seven-word general draft, H. The gaps below are in milliseconds.
+[Watch both continuous calls](results/AI-Calls.mp4) or choose **AI caller on SIP** under **Recordings** in [Listen.html](results/Listen.html). A separate GPT Realtime caller played a patient looking for an appointment. I told it to open by asking when it could be seen, then to ask two short follow-ups based on what it heard. Its only feedback from the desk was 8 kHz telephone audio. The caller had no access to the desk’s prompt, event logs, expected answers or transcripts. The receptionist used the seven-word general draft, H. The gaps below are in milliseconds.
 
 | Recording | Duration | First gap | Second gap | Third gap |
 | --- | ---: | ---: | ---: | ---: |
@@ -355,6 +365,34 @@ Each agent asked which day the caller preferred. The caller tried Friday morning
 The [caller code](bench/dialogue.py) buffers one synthetic question at a time and sends it in 20 ms packets. It waits for 700 ms of return silence before generating a follow-up. That pause and the caller’s generation time appear in the recordings and fall outside each receptionist response gap. Each call kept one SIP dialog and one continuous audio timeline. The [LiveKit](results/audio/dialogue/livekit.json) and [Pipecat](results/audio/dialogue/pipecat.json) records include hashes of the audio sent to the model, which the offline export checks against the recorded agent track.
 
 I kept two earlier caller pilots separate. The smaller caller model briefly played the wrong role on one. The other reached its 25-second deadline during the last reply. The revised caller has an explicit patient role and closes its model connection after generating its final question so the desk can finish. The calls demonstrate conversation and transport. They cannot measure how a human speaker would interrupt or hesitate.
+
+## Live demo retest
+
+I sent the same eight questions through the browser microphone input in two continuous WebRTC calls. A synthetic caller (macOS Samantha, 171 words per minute) followed a script. Each agent heard the audio, used the conversation so far and generated a fresh reply. The only background I entered was that a weekend workshop started at 7:30 pm and cost 900 Indian rupees per person.
+
+| What the caller tried | [LiveKit](results/live-demo/livekit.flac) | [Pipecat](results/live-demo/pipecat.flac) |
+| --- | ---: | ---: |
+| Ask which country Kyoto is in | 1,738 ms | 1,558 ms |
+| Ask about currency without naming the city again | 1,239 ms | 1,277 ms |
+| Ask for the workshop time and price | 1,111 ms | 2,645 ms |
+| Ask to book a seat | 1,565 ms | 1,291 ms |
+| Switch to Rome and ask about currency | 1,909 ms | 1,180 ms |
+| Ask how rainbows form | 2,175 ms | 2,200 ms |
+| Interrupt with twelve times eight | 1,579 ms | 1,117 ms |
+| Ask for the latest destination | 1,157 ms | 1,019 ms |
+| **Median wait** | **1,572 ms** | **1,284 ms** |
+
+Both agents gave the time and price, declined to promise a booking, switched from yen to euros, answered ninety-six after the interruption and remembered Rome. The caller interrupted the explanation on purpose. Some of the explanation remained audible for about 0.7 seconds on LiveKit and 1.0 second on Pipecat after the caller started talking. One call per framework shows that the features worked on this replay. It cannot establish a speed ranking or predict performance for a human caller.
+
+**What changed.** The live agent uses Deepgram Flux, GPT-5.4 nano and ElevenLabs Flash. The study's fixed schedule, answer-length limits and office-hours rule stay in benchmark mode. In live mode the model can draft an answer on an early turn signal or a question mark. If the words change, that draft can be discarded. The agent waits for confirmation to release audio. A complete sentence can go to synthesis after 160 ms without more text even if the model stream is still open. An earlier rehearsal had an eight-second wait despite first text appearing in roughly one second. A delayed final event can now be handled, though a slow first token still delays speech.
+
+**Why the turn settings changed.** I held the early threshold at 0.40 and replayed the same audio at three final thresholds. At 0.60, the recognizer ended the workshop question before the price request. At 0.75 and 0.85, it kept both parts together. I chose 0.75. In the full retest LiveKit still saw two final fragments, yet the recording contains a single audible answer covering both facts. Pipecat heard one question. Turn detection can still split a pause.
+
+**Why the calls stayed open.** The 68-second recordings exceeded the former 35-second cutoff. Each session started ten model requests including drafts. LiveKit sent 789 speech characters and Pipecat sent 724, beyond the old 240-character limit. An [earlier LiveKit rehearsal](results/live-demo/pause.flac) ran 134 seconds, including a deliberate 69-second pause. Skip to 1:49 to hear the caller return and correct a name. That rehearsal used the earlier 0.60 final threshold and is excluded from the table.
+
+**Spending and failure handling.** The browser checks available ElevenLabs credit when the key permits it. It blocks a known empty balance without overage access and warns about low or unknown credit. A quota failure during a call shows a reason, releases the microphone and makes the captured audio available. Tests simulated these failure paths without emptying a real account. Two minutes of silence or twenty seconds without contact from the browser can close an abandoned call. The historical research ledger stays separate.
+
+**How to check the measurements.** The [turn records](results/live-demo/calls.json) include the prompts, reply text, playback positions and audio hashes. The [offline test](tests/test_results.py) rereads both 48 kHz channels with `speech_regions`. It uses floors of 0.0018 for the caller and 0.003 for the agent, groups caller pauses shorter than one second, then measures from the end of each question to the next reply onset. During the interruption, the previous reply already in progress cannot count as the new reply. The recording measures browser audio and excludes acoustic and carrier delay. These calls are separate from the scored study.
 
 ## Checks on the evidence
 

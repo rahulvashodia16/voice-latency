@@ -1,0 +1,208 @@
+1
+00:00:00,400 --> 00:00:03,481
+Can a voice agent answer a brand new question in half a second?
+
+2
+00:00:03,771 --> 00:00:06,671
+We tested LiveKit and Pipecat on one Mac.
+
+3
+00:00:06,671 --> 00:00:08,227
+We counted two things.
+
+4
+00:00:08,517 --> 00:00:10,381
+How quickly did a voice come back?
+
+5
+00:00:10,381 --> 00:00:12,189
+And did the answer actually help?
+
+6
+00:00:13,400 --> 00:00:15,584
+Both agents listen to the caller's voice.
+
+7
+00:00:15,584 --> 00:00:18,087
+The caller can also give them background notes.
+
+8
+00:00:18,377 --> 00:00:21,804
+A small language model writes a draft as the voice trails off.
+
+9
+00:00:21,804 --> 00:00:25,011
+The speech engine can prepare the first phrase in private.
+
+10
+00:00:25,301 --> 00:00:28,422
+If the caller continues, the agent can discard the draft.
+
+11
+00:00:28,422 --> 00:00:31,161
+This saves time without needing an answer library.
+
+12
+00:00:32,358 --> 00:00:34,815
+Here is the first turn of a browser call.
+
+13
+00:00:34,815 --> 00:00:36,792
+The green waveform is the caller.
+
+14
+00:00:36,792 --> 00:00:38,050
+Purple is the answer.
+
+15
+00:00:38,540 --> 00:00:41,717
+Caller · I'm planning a trip to Kyoto. Which country is that in?
+
+16
+00:00:42,119 --> 00:00:44,034
+LiveKit · Kyoto is a city in Japan.
+
+17
+00:00:46,025 --> 00:00:50,269
+On this trip planning exercise, all sixteen responses with the smaller base
+
+18
+00:00:50,269 --> 00:00:52,249
+model started within half a second.
+
+19
+00:00:52,249 --> 00:00:53,494
+No cloud response did.
+
+20
+00:00:53,784 --> 00:00:57,253
+Four replies mixed up travel currency with a workshop fee.
+
+21
+00:00:57,253 --> 00:00:59,944
+The caller also interrupted two explanations.
+
+22
+00:01:00,234 --> 00:01:02,938
+That left ten useful replies that started in time.
+
+23
+00:01:04,150 --> 00:01:06,965
+First, we trained the model on individual questions.
+
+24
+00:01:06,965 --> 00:01:10,374
+Then we tried conversations with corrections and topic changes.
+
+25
+00:01:10,664 --> 00:01:14,794
+That second approach raised the number of useful replies in time from twenty
+
+26
+00:01:14,794 --> 00:01:16,913
+two to twenty eight, out of thirty six.
+
+27
+00:01:17,203 --> 00:01:19,100
+It also had one early interruption.
+
+28
+00:01:19,100 --> 00:01:22,569
+Under our original rule that kept the base model as the default.
+
+29
+00:01:23,775 --> 00:01:27,259
+Next, we sent the same questions through a local telephone bridge.
+
+30
+00:01:27,549 --> 00:01:31,905
+With the fixed medium pause, zero out of sixteen starts beat the target.
+
+31
+00:01:31,905 --> 00:01:34,022
+With balanced pauses, thirteen did.
+
+32
+00:01:34,312 --> 00:01:36,450
+That setting also starts work earlier.
+
+33
+00:01:36,450 --> 00:01:40,726
+A smaller mixer buffer saved about twenty five milliseconds on an echo test.
+
+34
+00:01:40,726 --> 00:01:42,470
+A carrier could add more delay.
+
+35
+00:01:43,692 --> 00:01:45,819
+Listen to the caller change their mind.
+
+36
+00:01:45,819 --> 00:01:47,945
+Then hear the agent channel on its own.
+
+37
+00:01:47,945 --> 00:01:50,508
+There is a false start before the final answer.
+
+38
+00:01:50,998 --> 00:01:55,468
+Caller · I want the blue one, actually the green one. Which color should I buy?
+[Pipecat starts speaking during the pause]
+
+39
+00:01:55,952 --> 00:01:57,410
+Pipecat · You should buy the green one.
+
+40
+00:02:00,848 --> 00:02:00,987
+Pipecat · [False start]
+
+41
+00:02:04,205 --> 00:02:05,663
+Pipecat · You should buy the green one.
+
+42
+00:02:07,900 --> 00:02:11,156
+We also played thirty one public recordings to each agent.
+
+43
+00:02:11,156 --> 00:02:14,524
+Every recording started a new call with no background notes.
+
+44
+00:02:14,814 --> 00:02:19,235
+With balanced pauses, the original model started fifty three of sixty two
+
+45
+00:02:19,235 --> 00:02:20,204
+replies in time.
+
+46
+00:02:20,204 --> 00:02:22,082
+Just fourteen were also useful.
+
+47
+00:02:22,372 --> 00:02:25,978
+One fast answer invented a bus route before asking where the caller was.
+
+48
+00:02:27,192 --> 00:02:31,871
+For your own test, enter a few new facts, ask a follow up, then interrupt an
+
+49
+00:02:31,871 --> 00:02:32,609
+explanation.
+
+50
+00:02:32,899 --> 00:02:34,200
+Half a second is possible.
+
+51
+00:02:34,200 --> 00:02:37,952
+The hardest part is knowing when a caller has really finished and answering
+
+52
+00:02:37,952 --> 00:02:38,903
+the right question.

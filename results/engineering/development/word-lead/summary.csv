@@ -1,0 +1,13 @@
+source,n,boundary,cap,candidates,earlier,earlier75,before200_prior,before200_predict,before_end_prior,before_end_predict
+conversation,181,punctuation,1,145,19,18,43,51,132,137
+conversation,181,punctuation,2,228,29,26,43,57,132,137
+conversation,181,punctuation,0,308,50,42,43,66,132,141
+conversation,181,word,1,179,1,1,43,44,132,132
+conversation,181,word,2,355,1,1,43,44,132,132
+conversation,181,word,0,933,51,43,43,67,132,141
+public,31,punctuation,1,20,5,5,11,15,27,28
+public,31,punctuation,2,27,6,5,11,15,27,28
+public,31,punctuation,0,36,9,7,11,15,27,28
+public,31,word,1,31,1,1,11,12,27,28
+public,31,word,2,60,2,2,11,13,27,28
+public,31,word,0,144,10,8,11,15,27,28

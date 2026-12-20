@@ -3,6 +3,7 @@
 import csv
 import json
 from collections import Counter
+from itertools import pairwise
 
 import pytest
 import soundfile as sf
@@ -63,6 +64,40 @@ def test_telephone_evidence_and_dynamic_conversations():
             assert rate == 8000 and len(pcm) == record["samples"]
             check(pcm, record)
             assert [t["gap"] for t in call["turns"]] == [t["first_audio_ms"] for t in record["turns"]]
+
+
+def test_live_demo_replies_match_the_stereo_recordings():
+    folder = DEST / "live-demo"
+    calls = json.loads((folder / "calls.json").read_text())
+    assert {c["worker"] for c in calls} == {"livekit", "pipecat"}
+    for call in calls:
+        path = DEST / (call["id"] + ".flac")
+        assert digest(path) == call["sha256"]
+        pcm, rate = sf.read(path, dtype="int16")
+        assert rate == 48000 and len(pcm) / rate > 60
+        assert round(len(pcm) / rate, 2) == call["seconds"]
+        caller = []
+        for start, end in speech_regions(pcm[:, 0], rate, floor=0.0018):
+            if caller and start - caller[-1][1] < rate:
+                caller[-1][1] = end
+            else:
+                caller.append([start, end])
+        replies = speech_regions(pcm[:, 1], rate)
+        assert len(caller) == len(call["turns"]) == 8
+        assert any(a < caller[6][0] < b for a, b in replies)
+        for i, (start, end) in enumerate(caller):
+            stop = caller[i + 1][0] if i + 1 < len(caller) else len(pcm)
+            # Exclude audio already playing when the caller interrupts.
+            first = next(a for a, _ in replies if start <= a < stop)
+            turn = call["turns"][i]
+            assert turn["start"] <= start / rate <= first / rate <= turn["end"]
+            assert round((first - end) * 1000 / rate) == turn["gap"]
+    pcm, rate = sf.read(folder / "pause.flac", dtype="int16")
+    assert len(pcm) > rate * 130
+    for channel in pcm.T:
+        regions = speech_regions(channel, rate)
+        assert regions[-1][0] > rate * 120
+        assert max(b[0] - a[1] for a, b in pairwise(regions)) > rate * 69
 
 
 def test_every_preview_matches_its_measurement():

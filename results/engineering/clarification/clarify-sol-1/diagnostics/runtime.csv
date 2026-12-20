@@ -1,0 +1,5 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+clarify,clarify-sol-1-clarify,livekit,6,1,True,229,3.322,0,9.645,10.634,2442,7.032625,1087,14.462833,0,0,0,1816,1,0,0,0,0,0,0,0,0,36,3,0,0
+clarify,clarify-sol-1-clarify,pipecat,6,1,True,199,3.955,0,10.523,11.428,2215,6.761292,1440,13.609792,0,0,0,1565,1,0,0,0,0,0,0,0,0,40,6,1,1
+combined,clarify-sol-1-combined,livekit,6,1,True,202,2.904,0,9.318,11.045,2127,6.765916,1354,12.82325,0,0,0,1618,1,0,0,0,0,0,0,0,0,33,4,1,0
+combined,clarify-sol-1-combined,pipecat,6,1,True,192,10.569,0,11.359,12.011,2132,17.177375,1338,12.911916,0,0,0,1797,1,0,0,0,0,0,0,0,0,35,5,2,1

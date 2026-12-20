@@ -1,0 +1,11 @@
+n,profile,model,requested_tier,reported_tier,events,deltas,mutations_rejected,all_rejected,text_done,content_done,message_done,final_output,indexed,first_delta_ms,terminal_ms,text_sha256
+0,luna-default,gpt-6-luna,default,default,10,2,2,True,1,1,1,True,True,802.266,826.966,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+3,luna-default,gpt-6-luna,default,default,27,19,19,True,1,1,1,True,True,341.901,366.503,cc3b9db4d0ec811d36406203eabe8dd5b3bd3e4512a1091cc4525d99f6b4de67
+6,luna-default,gpt-6-luna,default,default,15,7,7,True,1,1,1,True,True,254.916,300.614,173a5587c16f9ea814aecb47b2d596a60508e12582314cc45fbf7a8e818dc3e5
+9,luna-fast,gpt-6-luna,fast,fast,10,2,2,True,1,1,1,True,True,316.517,425.446,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+10,sol-default,gpt-6.2-sol,default,default,10,2,2,True,1,1,1,True,True,551.087,561.133,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+11,sol-fast,gpt-6.2-sol,fast,fast,10,2,2,True,1,1,1,True,True,487.266,1204.825,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+12,sol-ultrafast,gpt-6.2-sol,ultrafast,ultrafast,10,2,2,True,1,1,1,True,True,538.421,538.553,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+13,astra-default,gpt-6.2-astra,default,default,10,2,2,True,1,1,1,True,True,1032.509,1224.116,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+14,astra-fast,gpt-6.2-astra,fast,fast,10,2,2,True,1,1,1,True,True,867.906,867.952,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7
+15,astra-ultrafast,gpt-6.2-astra,ultrafast,ultrafast,10,2,2,True,1,1,1,True,True,952.387,1219.734,918032b6cb3c7d96a1bc9ca028820fd14e38b4c165564b5b9f798743672ffcb7

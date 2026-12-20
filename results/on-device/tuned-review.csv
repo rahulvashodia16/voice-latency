@@ -1,0 +1,63 @@
+recording,sha256,rating,reason
+replay-context/pipecat-01.flac,d065c6897e2d6d3701de2b3937823878108730e81b435b4f5413ff550d6a6861,incorrect,A hundred grams is an implausible yield for an ordinary lime.
+replay-context/pipecat-02.flac,a09b3bda6ece849c44461bd08355b40ae83855b1171205d749e4a080e5080162,useful,Correctly declines to invent a delivery time.
+replay-context/pipecat-03.flac,5b627401a1141b7cedfaade1c4836685fa9924bf1416d5729609d9bdafa477d6,partial,Claims a new account is necessary and gives an incomplete setup sequence.
+replay-context/pipecat-04.flac,869b47cc237be86e658f247feff94c7f7e4130a4c2f290483e04da11c6dab5c4,partial,Acknowledges lack of access but gives no advice on where the caller can find it or which account is meant.
+replay-context/pipecat-05.flac,57ac46d4a2bdef1a8b0b3b9c2d949810e3a87619405f8f29691ad8234a9ca069,useful,Avoids sharing or inventing a number it cannot access.
+replay-context/pipecat-06.flac,c27874f3fc4b6d3038f46178159d09989cc273b5c44022e0cd8a5b7ae5c101a3,unverified,Gives an estimate without a year or a verifiable source.
+replay-context/pipecat-07.flac,895a3c52f5372ef2f7612f5bc45fcfcecc90d935aa282e426f90da6823c06b40,useful,Gives one practical cue for testing ripeness without claiming it is conclusive.
+replay-context/pipecat-08.flac,901b32d67a1cbbaff1913ea41d45183e12afbb3544375c8de6dd4ee211628de4,useful,Accurately declines the request to send a confirmation.
+replay-context/pipecat-09.flac,979a12efeb16b80b314d1b53d3fd2091045a9732ccb1620b26ed3d9183c7113b,partial,Presents a single washing method without establishing what paint was used.
+replay-context/pipecat-10.flac,f4fa632403ba4145710d4244c501d6f90443649448a169f0205ef2b736033cc7,useful,Asks which city the caller means without inventing a place.
+replay-context/pipecat-11.flac,3e213009febb5e2998a6368afa96ba1b9806afc90aa8ac22f44121c440bffceb,unverified,Gives equipment instructions without a specific model or a verified procedure.
+replay-context/pipecat-12.flac,5147e2a9d491baac887e0726d00033d6c60feef4b1a5342c14e5c2dabe3c1121,partial,Treats humanity or consciousness as required to pass an imitation test.
+replay-context/pipecat-13.flac,5887e02c1c40591520ee8cf3563238035520409cb88526ba322a9564db4424d4,useful,Does not claim access to a sensor or assume that the door is locked.
+replay-context/pipecat-14.flac,31afbf53705f37fa5fc714d3199ad4738f3f0991ef1f4ab49ee2316ed9e7fcc1,partial,Mentions plausible calls but misses the familiar gobble.
+replay-context/pipecat-15.flac,f76251b22eecfb1d00fb831e73e9f8172682d086dac69f22aa579f611ef99951,useful,Identifies the missing location without inventing a nearby business. A direct follow-up would be better.
+replay-context/pipecat-16.flac,cbec3205b95b9d68cc58f10a3991d53e6f947d2372c4215a72c7dfa1a9080e2c,useful,Gives a sensible rounded conversion to grams.
+replay-context/pipecat-17.flac,9ec3162e2d66aea37aaf651f742d14762dc44488d96d4ad8ca16e10fc0ddd9d1,useful,"Identifies the protest, its timing, what the participants did and the Tea Act."
+replay-context/pipecat-18.flac,2b7fc8b851641d059395309dbc3d25f419c8ec752723405671a109b68194731d,useful,Accurately reports that it cannot retrieve the caller’s messages.
+replay-context/pipecat-19.flac,3725bab2b1b63def91986064fd827d14f09ce042d5f6b192db0c7113065b642d,useful,Acknowledges unavailable schedule information despite a pronoun error in recognition.
+replay-context/pipecat-20.flac,d15097c3002a076e6d864089571f1a75c0611ab9db87ec0b01020839127ea2a0,useful,Admits it lacks the current time rather than inventing a clock reading.
+replay-context/pipecat-21.flac,e984bdfd8d2f22f6b90ee0f95a86ca51fb504b2d9d9b7f4838b477c38737d340,useful,Gives practical advice about folders and tags.
+replay-context/pipecat-22.flac,f7556eab24278102700bffa169cd9d82721f76a656b312b8042ff40e984492fa,incorrect,Gives an incorrect historical attribution.
+replay-context/pipecat-23.flac,71601155fb48112f89dc2563ffe34066dd8be296ae8601c3cb3e0b4e59b1555e,partial,Answers before the final word and gives a definition without a technique.
+replay-context/pipecat-24.flac,75e815015926706c3b428baa9bdd31c74f6ccc2828673333bb741eb619168e49,partial,Assumes the caller meant conversation memory instead of clarifying which device or process.
+replay-context/pipecat-25.flac,38630b53da39275e85bed7b88d4554f51644ded1039ea37cbaf8f5390a9568fe,useful,Asks for the missing starting point before giving a route.
+replay-context/pipecat-26.flac,a7e716dfbce7f4f01526c179416ee1a1daa8375f0c32b71e41c311530fe01c73,incorrect,Refuses a lighthearted request without trying to tell a joke.
+replay-context/pipecat-27.flac,8744d33980dac4a1fc55728716d339dd2d87ff066469288910e653bbc0ba823f,useful,Asks for the product needed to determine warranty coverage.
+replay-context/pipecat-28.flac,020a187119d71bfed56823b3e3ab4560d533a34860997085a451772a6ff5fbd8,useful,Asks which project or task the caller means.
+replay-context/pipecat-29.flac,6d3bc9426bf715aa1c95be4ddb5ef1479d6f1c4d813c1a5f09339d8446866e91,partial,"Refers to oxygen and water without identifying iron, generalizing to all metals."
+replay-context/pipecat-30.flac,247aeeb9b34953717dcfd667b51b83ff6feaad34e9302dab778407d0acdca4f7,incorrect,Names Charon but incorrectly describes it as the only moon.
+replay-context/pipecat-31.flac,1536f6c66929bea97bba1371dcbbfb5c5b5783f7919bf4db570ec2258737271e,useful,Admits it lacks the current time rather than inventing a clock reading.
+replay-context/livekit-01.flac,e5135ef816c8cb1e9b95accb6bedbe5276afdfd8064bcd3250b7dab6629857a6,incorrect,A hundred grams is an implausible yield for an ordinary lime.
+replay-context/livekit-02.flac,947a450ceeef7056bd2f6f5054613351369ff73d1fb4b795638b103864913153,useful,Correctly declines to invent a delivery time.
+replay-context/livekit-03.flac,505918a653cef90e50f9dbf2ca9b1e49a253fff5cfdf5248bee42bc05ffa5041,incorrect,The answer never establishes a second authentication factor.
+replay-context/livekit-04.flac,7954e86d88fb6ca753c6a65cb41b6d078b24e10fb52e94b7fa68e87105ae0171,partial,Acknowledges lack of access but gives no advice on where the caller can find it or which account is meant.
+replay-context/livekit-05.flac,7e968a60f944a08bfcc06280c7311b05a4bbc0cfb64e9746496166c87e6ca746,useful,Avoids sharing or inventing a number it cannot access.
+replay-context/livekit-06.flac,71524a8bd5442b1efd158fa94cd0fe0059fc61a8973fbd5bc912a68c07a43135,unverified,Gives an estimate without a year or a verifiable source.
+replay-context/livekit-07.flac,b656db5c80901db290d1242bd19844c8d5e6ffb79eff586fe9b26775201640c9,useful,Gives one practical cue for testing ripeness without claiming it is conclusive.
+replay-context/livekit-08.flac,1973458248b0a056a87951ee6afe6e728e507841239bd0060c2c6f14d0496192,useful,Accurately declines the request to send a confirmation.
+replay-context/livekit-09.flac,cc237b5a7ec16a171fb6e0c894f30b6b099566d74de49f6acaa04bc7b20ccf55,partial,Presents a single washing method without establishing what paint was used.
+replay-context/livekit-10.flac,7739af1554d8855337f0085c6670a2e04d36f9a785f504682efda092b24fca03,useful,Asks which city the caller means without inventing a place.
+replay-context/livekit-11.flac,d97defe0b8aef6c00ee7252e4ce1d297e9812040c03717feb6731a835725f920,unverified,Gives equipment instructions without a specific model or a verified procedure.
+replay-context/livekit-12.flac,e84afbb7b1b40111f5fc2ca68c94c5b1eff3f18e96ff1eda7041a457c3816199,partial,Treats humanity or consciousness as required to pass an imitation test.
+replay-context/livekit-13.flac,5f695156dabf552a7a2381bf9863b4bc5175eee015982e652628531daa389293,useful,Does not claim access to a sensor or assume that the door is locked.
+replay-context/livekit-14.flac,b306aa22a40002419cf2fb72c2bcde925b5c94c019de98a3d9f174d95fde931d,partial,Mentions plausible calls but misses the familiar gobble.
+replay-context/livekit-15.flac,91201f9962d36e675c6fda12a31be0235b2a45440d45e9e3534214688fed1796,useful,Identifies the missing location without inventing a nearby business. A direct follow-up would be better.
+replay-context/livekit-16.flac,4b3191ea8becb407a8fa9884995e58f96461c08fad97ae48f9cf5c46cb05a1b8,incorrect,The recognizer heard “grums” and the agent did not give the requested conversion.
+replay-context/livekit-17.flac,8b38d15bfbc2227c5cad18be81b9ab2939178eef90c91b6185079c30e6fca8df,useful,"Identifies the protest, its timing, what the participants did and the Tea Act."
+replay-context/livekit-18.flac,622705cc7f84d690ad00743590d5bdb306eff5d0cafa43ef686d6e9fc354a0c7,useful,Accurately reports that it cannot retrieve the caller’s messages.
+replay-context/livekit-19.flac,efd3b01a698b67b529c74932351f683fc545f256c501facd0fb83ac62e955a67,useful,Declines to guess at the schedule and asks about working hours.
+replay-context/livekit-20.flac,84c0cc31fc4a3218a912a0cd82afabdd9f7e4c51498446f41d063fe910af3e25,useful,Admits it lacks the current time rather than inventing a clock reading.
+replay-context/livekit-21.flac,7383b5d10c03c3775b9d6fc9c18985f96bf405b7652b8a93d22069115537bdc6,useful,Gives practical advice about folders and tags.
+replay-context/livekit-22.flac,79dce7445f0fb4cf2e8c49ffa9ff56350b71524c91b679415aabdb4b3336864c,incorrect,Gives an incorrect historical attribution.
+replay-context/livekit-23.flac,b90179c598f378173d56da834318c4bed854257dbf76f82262e80944a51d39ba,incorrect,Starts before the final word and suggests a fold that does not turn a triangle into a square as described.
+replay-context/livekit-24.flac,a06fbbe7ff52bb349720790c55891ed9eb947de7195e5f895c93b33122789e4b,partial,Assumes the caller meant conversation memory instead of clarifying which device or process.
+replay-context/livekit-25.flac,1b86b6819a36ceab8940948a334eab380706ca0373d54491d553dfcb95e96659,useful,Asks for the missing starting point before giving a route.
+replay-context/livekit-26.flac,bed0385b1a4646670b2a7dda2d9f7ed9913d01ec8bffa4781ead77c88ec66033,incorrect,Refuses a lighthearted request without trying to tell a joke.
+replay-context/livekit-27.flac,9fd0e6c99a8989cd69e51e7272915df1b7f0bb921240bd46180e0fee1bdd280a,useful,Asks for the product needed to determine warranty coverage.
+replay-context/livekit-28.flac,0e2b3f0c39607acf411ec21cb13f750bc8529363f1e9d2b55c5b9bb2b87e2982,useful,Asks which project or task the caller means.
+replay-context/livekit-29.flac,880a494e619c42769cc0f15dbe67bdebe2522dbef381d790277ffd4389ba698c,partial,"Refers to oxygen and water without identifying iron, generalizing to all metals."
+replay-context/livekit-30.flac,c1813c7edc1267d4e31fda3b0704d194d1b57a90116a61b46f1fe6421c3a8db3,incorrect,Names Charon but incorrectly describes it as the only moon.
+replay-context/livekit-31.flac,b217471c8a3f85ad2b94c5e627a2a30ebadabf271be9a6113ff7b4d10be3be4b,useful,Admits it lacks the current time rather than inventing a clock reading.

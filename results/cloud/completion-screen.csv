@@ -1,0 +1,121 @@
+id,fragment,head_start_ms,opening_or_timeout_ms,timeout,exact_words,has_answer,original_gap,lead_over_emitted_ms,optimistic_extra
+livekit-01,How much,1179,392,False,False,False,634.667,,False
+livekit-01,How much juice is in,479,345,False,False,False,634.667,,False
+livekit-01,How much juice is in one,239,419,False,False,False,634.667,,False
+livekit-02,When will my,1067,352,False,False,False,472.667,,False
+livekit-02,When will my groceries be,347,1126,False,True,False,472.667,,False
+livekit-03,Can someone,3169,335,False,False,False,763.667,,False
+livekit-03,Can someone explain,2929,340,False,False,False,763.667,,False
+livekit-03,Can someone explain how to,2450,383,False,False,False,763.667,,False
+livekit-03,Can someone explain how to probably,2209,329,False,False,False,763.667,,False
+livekit-03,Can someone explain how to probably set,1967,377,False,False,False,763.667,,False
+livekit-03,Can someone explain how to probably set up,1689,378,False,False,False,763.667,,False
+livekit-04,Where can,1440,335,False,False,False,547.0,,False
+livekit-04,Where can I,1377,336,False,False,False,547.0,,False
+livekit-04,Where can I find,1200,322,False,False,False,547.0,,False
+livekit-04,Where can I find my,720,431,False,False,False,547.0,,False
+livekit-04,Where can I find my account,481,348,False,True,True,547.0,672,True
+livekit-05,What is,1440,343,False,False,False,389.667,,False
+livekit-05,What is my,1201,329,False,False,False,389.667,,False
+livekit-05,What is my frequent,721,388,False,True,False,389.667,,False
+livekit-05,What is my frequent flyer,240,340,False,True,True,389.667,362,False
+livekit-06,What is the,1958,287,False,False,False,734.667,,False
+livekit-06,What is the gross,1480,374,False,False,False,734.667,,False
+livekit-06,What is the gross domestic,960,3617,False,False,False,734.667,,False
+livekit-06,What is the gross domestic product,520,321,False,False,False,734.667,,False
+livekit-06,What is the gross domestic product of,280,340,False,False,False,734.667,,False
+livekit-07,How do,1681,366,False,False,False,816.667,,False
+livekit-07,How do I tell,1441,387,False,False,False,816.667,,False
+livekit-07,How do I tell if,1201,395,False,False,False,816.667,,False
+livekit-07,How do I tell if a,960,384,False,False,False,816.667,,False
+livekit-07,How do I tell if a pineapple,683,373,False,True,True,816.667,885,True
+livekit-07,How do I tell if a pineapple is,481,387,False,True,True,816.667,669,True
+livekit-08,I will,2914,259,False,False,False,505.333,,False
+livekit-08,I will be,2673,290,False,False,False,505.333,,False
+livekit-08,I will be there. Sure appreciate,1433,303,False,False,False,505.333,,False
+livekit-08,I will be there. Sure appreciate it. Can,1152,336,False,False,False,505.333,,False
+livekit-09,What's the,1920,364,False,False,False,726.0,,False
+livekit-09,What's the best,1680,328,False,False,False,726.0,,False
+livekit-09,What's the best way,1401,334,False,False,False,726.0,,False
+livekit-09,What's the best way to,1200,380,False,False,False,726.0,,False
+livekit-09,What's the best way to clean,960,334,False,False,False,726.0,,False
+livekit-09,What's the best way to clean paint,720,408,False,False,False,726.0,,False
+livekit-10,What is the,1400,324,False,False,False,647.333,,False
+livekit-10,What is the name,1200,329,False,False,False,647.333,,False
+livekit-10,What is the name of,960,254,False,False,False,647.333,,False
+livekit-11,How do,2109,378,False,False,False,658.0,,False
+livekit-11,How do I drain,1639,308,False,False,False,658.0,,False
+livekit-11,How do I drain and refill,959,311,False,False,False,658.0,,False
+livekit-11,How do I drain and refill my,479,378,False,False,False,658.0,,False
+livekit-12,Can you,1219,381,False,False,False,503.0,,False
+livekit-12,Can you pass,699,286,False,False,False,503.0,,False
+livekit-12,Can you pass the,681,327,False,False,False,503.0,,False
+livekit-12,Can you pass the touring,161,303,False,False,False,503.0,,False
+livekit-13,Is the back door currently,241,311,False,True,True,561.667,425,True
+livekit-14,What sound,996,313,False,False,False,426.0,,False
+livekit-14,What sound does,776,341,False,False,False,426.0,,False
+livekit-15,Where can,1159,331,False,False,False,880.667,,False
+livekit-15,Where can I,1150,349,False,False,False,880.667,,False
+livekit-15,Where can I get,958,343,False,False,False,880.667,,False
+livekit-15,Where can I get a,719,345,False,False,False,880.667,,False
+livekit-15,Where can I get a good,480,338,False,False,False,880.667,,False
+livekit-16,How many,920,396,False,False,False,571.333,,False
+livekit-16,How many grams,693,350,False,False,False,571.333,,False
+livekit-16,How many grams are,481,334,False,False,False,571.333,,False
+livekit-16,How many grams are in,201,276,False,False,False,571.333,,False
+livekit-17,What was the,998,322,False,False,False,636.667,,False
+livekit-17,What was the Boston,519,10000,True,False,False,636.667,,False
+livekit-17,What was the Boston Tea,279,721,False,True,True,636.667,122,False
+livekit-18,Can you read,2161,330,False,False,False,547.667,,False
+livekit-18,Can you read my,1920,313,False,False,False,547.667,,False
+livekit-18,Can you read my last,1641,327,False,False,False,547.667,,False
+livekit-18,Can you read my last three,1441,404,False,False,False,547.667,,False
+livekit-18,Can you read my last three text,1161,341,False,False,False,547.667,,False
+livekit-18,Can you read my last three text messages,481,332,False,False,False,547.667,,False
+livekit-19,How many,1199,2185,False,False,False,745.667,,False
+livekit-19,How many free,960,358,False,False,False,745.667,,False
+livekit-19,How many free hours,719,473,False,False,False,745.667,,False
+livekit-19,How many free hours do,479,385,False,False,False,745.667,,False
+livekit-19,How many free hours do I,437,369,False,False,False,745.667,,False
+livekit-19,How many free hours do I have,239,367,False,False,False,745.667,,False
+livekit-20,What time,525,304,False,True,True,2073.0,2086,True
+livekit-20,What time is,285,349,False,False,False,2073.0,,False
+livekit-21,What's the,1602,303,False,False,False,678.333,,False
+livekit-21,What's the best way,1359,415,False,False,False,678.333,,False
+livekit-21,What's the best way to organize,882,345,False,False,False,678.333,,False
+livekit-21,What's the best way to organize my,638,351,False,False,False,678.333,,False
+livekit-21,What's the best way to organize my digital,402,341,False,True,True,678.333,692,True
+livekit-22,Who is the,1961,356,False,False,False,494.667,,False
+livekit-22,Who is the first,1721,333,False,False,False,494.667,,False
+livekit-22,Who is the first person,1481,299,False,False,False,494.667,,False
+livekit-22,Who is the first person to,1001,346,False,False,False,494.667,,False
+livekit-22,Who is the first person to write,719,307,False,False,False,494.667,,False
+livekit-22,Who is the first person to write a computer,521,341,False,True,True,494.667,666,False
+livekit-23,Could you,2349,281,False,False,False,653.0,,False
+livekit-23,Could you explain,1920,546,False,False,False,653.0,,False
+livekit-23,Could you explain basic,1440,326,False,False,False,653.0,,False
+livekit-24,What's the,709,302,False,False,False,688.333,,False
+livekit-24,What's the member,508,334,False,False,False,688.333,,False
+livekit-25,How do,1486,318,False,False,False,520.0,,False
+livekit-25,How do I get,1285,304,False,False,False,520.0,,False
+livekit-25,How do I get to the,1045,346,False,False,False,520.0,,False
+livekit-25,How do I get to the zoo,805,324,False,False,False,520.0,,False
+livekit-25,How do I get to the zoo from,565,344,False,False,False,520.0,,False
+livekit-25,How do I get to the zoo from this,324,307,False,False,False,520.0,,False
+livekit-26,Can you,720,318,False,False,False,517.667,,False
+livekit-26,Can you make,480,425,False,False,False,517.667,,False
+livekit-26,Can you make me,238,369,False,False,False,517.667,,False
+livekit-27,What's the,1440,313,False,False,False,778.0,,False
+livekit-27,What's the warranty,960,322,False,False,False,778.0,,False
+livekit-27,What's the warranty coverage,480,316,False,False,False,778.0,,False
+livekit-28,What is the,481,305,False,False,False,516.0,,False
+livekit-28,What is the final,280,348,False,False,False,516.0,,False
+livekit-29,Why does metal,1503,358,False,False,False,594.667,,False
+livekit-29,Why does metal rust,1263,345,False,False,False,594.667,,False
+livekit-29,Why does metal rust when,459,378,False,False,False,594.667,,False
+livekit-29,Why does metal rust when exposed,179,464,False,False,False,594.667,,False
+livekit-30,How many,960,392,False,False,False,607.333,,False
+livekit-30,How many moons,720,413,False,False,False,607.333,,False
+livekit-30,How many moons does,441,354,False,False,False,607.333,,False
+livekit-30,How many moons does Pluto,240,323,False,True,True,607.333,539,True
+livekit-31,What time,298,371,False,False,False,916.333,,False

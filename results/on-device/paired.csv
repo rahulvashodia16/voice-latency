@@ -1,0 +1,15 @@
+before,after,metric,attempts,both,gained,lost,neither
+independent,replay-balanced,started,62,34,19,0,9
+independent,replay-balanced,useful_under_500,62,5,9,3,45
+replay-balanced,replay-context,started,62,52,4,1,5
+replay-balanced,replay-context,useful_under_500,62,11,18,3,30
+phone-balanced,phone-shorter,started,16,13,1,0,2
+phone-balanced,phone-shorter,useful_under_500,16,6,0,1,9
+parcel-base,parcel-context,started,20,20,0,0,0
+parcel-base,parcel-context,useful_under_500,20,12,2,2,4
+browser-balanced,browser-context,started,16,15,0,1,0
+browser-balanced,browser-context,useful_under_500,16,9,4,1,2
+transfer-balanced,transfer-context,started,20,14,4,0,2
+transfer-balanced,transfer-context,useful_under_500,20,10,5,2,3
+requests-balanced,requests-direct,started,48,19,20,1,8
+requests-balanced,requests-direct,useful_under_500,48,13,14,1,20

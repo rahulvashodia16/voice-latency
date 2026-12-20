@@ -1,0 +1,221 @@
+{
+  "turns": [
+    {
+      "index": 1,
+      "sample_id": "0a2570b5-668a-ea08-0546-1db4e518482f",
+      "text": "How much juice is in one lime?",
+      "file": "1.flac",
+      "end_ms": 2060
+    },
+    {
+      "index": 58,
+      "sample_id": "2393dc9d-a670-9868-1e24-96bbde760eba",
+      "text": "When will my groceries be delivered?",
+      "file": "58.flac",
+      "end_ms": 2350
+    },
+    {
+      "index": 64,
+      "sample_id": "934c2ffb-d39d-2163-5fd3-4348360314ef",
+      "text": "Can someone explain how to properly set up two-factor authentication please?",
+      "file": "64.flac",
+      "end_ms": 5320
+    },
+    {
+      "index": 106,
+      "sample_id": "729fa0bd-6bc7-a58f-2e60-1f09ea4b0f1b",
+      "text": "Where can I find my account number?",
+      "file": "106.flac",
+      "end_ms": 2420
+    },
+    {
+      "index": 146,
+      "sample_id": "da15269f-8374-de2b-daf4-2456887859b6",
+      "text": "What is my frequent flyer number?",
+      "file": "146.flac",
+      "end_ms": 2730
+    },
+    {
+      "index": 213,
+      "sample_id": "669d8d90-604b-4e9f-001f-1556a151004b",
+      "text": "What is the gross domestic product of India?",
+      "file": "213.flac",
+      "end_ms": 3270
+    },
+    {
+      "index": 229,
+      "sample_id": "83b01cc7-5fcc-504f-97cb-bddaa0e93b6f",
+      "text": "How do I tell if a pineapple is ripe?",
+      "file": "229.flac",
+      "end_ms": 2450
+    },
+    {
+      "index": 233,
+      "sample_id": "f6bc5001-3f87-1c53-50b2-bc52289e03bc",
+      "text": "I will be there. Sure appreciate it. Can you send me a confirmation?",
+      "file": "233.flac",
+      "end_ms": 3700
+    },
+    {
+      "index": 293,
+      "sample_id": "07042c94-e2f1-b582-5c93-26096068ac57",
+      "text": "What's the best way to clean paintbrushes?",
+      "file": "293.flac",
+      "end_ms": 2740
+    },
+    {
+      "index": 306,
+      "sample_id": "649df219-d80a-69df-9173-80f5a1769723",
+      "text": "What is the name of the waterfront area?",
+      "file": "306.flac",
+      "end_ms": 2540
+    },
+    {
+      "index": 325,
+      "sample_id": "2a67ffe6-8ffe-d881-1217-d61c45f715c7",
+      "text": "How do I drain and refill my hot tub?",
+      "file": "325.flac",
+      "end_ms": 3540
+    },
+    {
+      "index": 382,
+      "sample_id": "76cf8613-9476-a79a-e501-b6192750d7b4",
+      "text": "Can you pass the Turing test?",
+      "file": "382.flac",
+      "end_ms": 2290
+    },
+    {
+      "index": 391,
+      "sample_id": "d4c0818c-1ffa-8cdf-452b-bbc448e21413",
+      "text": "Is the back door currently locked?",
+      "file": "391.flac",
+      "end_ms": 2400
+    },
+    {
+      "index": 457,
+      "sample_id": "ec7becf7-18d0-2daf-a591-bf6cc98aa062",
+      "text": "What sound does a turkey make?",
+      "file": "457.flac",
+      "end_ms": 2550
+    },
+    {
+      "index": 474,
+      "sample_id": "72cbb3b9-a0b7-244a-6e3d-480bd636f112",
+      "text": "Where can I get a good pierogi?",
+      "file": "474.flac",
+      "end_ms": 2430
+    },
+    {
+      "index": 503,
+      "sample_id": "c6a12dfb-07eb-5928-0789-f69a867affd4",
+      "text": "How many grams are in a pound?",
+      "file": "503.flac",
+      "end_ms": 2140
+    },
+    {
+      "index": 505,
+      "sample_id": "8b8005cb-5012-fe0a-02af-3b8c7598f86a",
+      "text": "What was the Boston Tea Party?",
+      "file": "505.flac",
+      "end_ms": 2870
+    },
+    {
+      "index": 567,
+      "sample_id": "dc12cce0-e4ae-2d80-2382-6f342198fdc5",
+      "text": "Can you read my last three text messages out loud?",
+      "file": "567.flac",
+      "end_ms": 4040
+    },
+    {
+      "index": 573,
+      "sample_id": "cb867e37-db90-eafd-f725-1857653b5dcc",
+      "text": "How many free hours do I have tomorrow?",
+      "file": "573.flac",
+      "end_ms": 2380
+    },
+    {
+      "index": 578,
+      "sample_id": "88ce79b4-85ac-cc8a-693f-d2fffd7db635",
+      "text": "What time is it?",
+      "file": "578.flac",
+      "end_ms": 1800
+    },
+    {
+      "index": 587,
+      "sample_id": "c83fa999-7cf5-2f19-95e6-546067c931bc",
+      "text": "What's the best way to organize my digital files?",
+      "file": "587.flac",
+      "end_ms": 2830
+    },
+    {
+      "index": 652,
+      "sample_id": "fe8916fe-68d6-670c-997b-652f8772b827",
+      "text": "Who's the first person to write a computer program?",
+      "file": "652.flac",
+      "end_ms": 3450
+    },
+    {
+      "index": 749,
+      "sample_id": "630dd2e4-7731-3252-c6d1-0043edf786dc",
+      "text": "Could you explain basic origami techniques?",
+      "file": "749.flac",
+      "end_ms": 3850
+    },
+    {
+      "index": 789,
+      "sample_id": "df5d6891-1a0e-02f3-a7f5-2d72287ce32c",
+      "text": "What's the memory usage?",
+      "file": "789.flac",
+      "end_ms": 2770
+    },
+    {
+      "index": 796,
+      "sample_id": "475a8b51-74eb-937c-36b6-e4e0b342bf70",
+      "text": "How do I get to the zoo from this location?",
+      "file": "796.flac",
+      "end_ms": 2970
+    },
+    {
+      "index": 814,
+      "sample_id": "6acedc7d-76ce-570b-fc28-7faa73971860",
+      "text": "Can you make me laugh?",
+      "file": "814.flac",
+      "end_ms": 1780
+    },
+    {
+      "index": 832,
+      "sample_id": "277c6622-a449-784d-fcd9-03567c407e34",
+      "text": "What's the warranty coverage period?",
+      "file": "832.flac",
+      "end_ms": 2810
+    },
+    {
+      "index": 876,
+      "sample_id": "f8ab033f-fd75-d0da-6a0b-9baf55f046de",
+      "text": "What is the final deadline?",
+      "file": "876.flac",
+      "end_ms": 2460
+    },
+    {
+      "index": 899,
+      "sample_id": "b8baf12b-3486-4388-ec7a-d217d14bb76e",
+      "text": "Why does metal rust when exposed to water?",
+      "file": "899.flac",
+      "end_ms": 3150
+    },
+    {
+      "index": 926,
+      "sample_id": "acf09a0e-1c98-ac33-a544-8dd4eb2a79d9",
+      "text": "How many moons does Pluto have?",
+      "file": "926.flac",
+      "end_ms": 2220
+    },
+    {
+      "index": 987,
+      "sample_id": "31d18b27-01a5-1d24-7af4-60b168112425",
+      "text": "What time is it?",
+      "file": "987.flac",
+      "end_ms": 1700
+    }
+  ]
+}

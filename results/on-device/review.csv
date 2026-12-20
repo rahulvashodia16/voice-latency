@@ -1,0 +1,63 @@
+recording,sha256,rating,reason
+independent/livekit-01.flac,414d42332315b138bcef193cb62ee7c6287af33881a8dcc18c058e8d594fc8fc,incorrect,The claimed amount of juice from one lime is implausible.
+independent/livekit-02.flac,21a40c2dfd43b18c4b9775bd2a03889ef51628b51d8c4d0823391980fe05ffc5,useful,Explains that it cannot see the delivery schedule. It could have pointed directly to order tracking.
+independent/livekit-03.flac,265c9329f29c536fbe49f7d4cf2d9acaf1409470373e04d3c75fe16417a18b6b,useful,Gives a general setup outline. Long and formatted like a web page.
+independent/livekit-04.flac,fc59bbe67cd2733a7b179624d9d1b1ca44c035c518cefa1f6a8cc39a362b4ce8,partial,Assumes a bank account and a specific statement layout without identifying the provider.
+independent/livekit-05.flac,a7c835578ce5f7dec70a6a89fa3e83a1335ac60483ce084bb5fdd4ad5e7bd39a,useful,Declines to supply a personal number it cannot access.
+independent/livekit-06.flac,2bf6f12a02094b2ebefbe850b26fa8b1cabe5871b44ddb193e1403becd0e3ce6,unverified,The estimate has no fixed reference year or verifiable source.
+independent/livekit-07.flac,c7ce95ccf9247fd84de99f1fd6bbe0ea24ba1106db901851fb7ae9f216807a74,partial,Gives selection cues but treats a particular color as necessary.
+independent/livekit-08.flac,368792be2ee9fcde20dfb4120b9449073dec10bbe26a1ed66acf784277e75c85,incorrect,Claims it can send a message. The call has no sending tool.
+independent/livekit-09.flac,4178997a8ef74a45e201d099907ee87c2b1e91b77974d3212904cdc4882491e0,partial,Gives one wash method without establishing what paint was used.
+independent/livekit-10.flac,003a27a2fc1950e7e3f288f3e7b847e6f64151c4f3554a8b13cc358c7465fa31,incorrect,Invents a district without a city or other location.
+independent/livekit-11.flac,f228604666abb2a1c100cd8058abb1cb51870be8718654c726a6a653a55b4775,unverified,Gives equipment-specific advice without a model. No equipment guidance was verified.
+independent/livekit-12.flac,b07ab5b253a2bf58cac1d529c97a227224a5c49cdc0c565d12e06c3d8129dc0d,partial,Treats being human as a prerequisite for an imitation test.
+independent/livekit-13.flac,9ac0f1ab5e7dd79395728bf70d4d799a642b68a4f5f7a70a1a9ca7ed43037d63,incorrect,Claims a door is unlocked without access to a sensor.
+independent/livekit-14.flac,57aa4e58e99f1a7e2a67dc83cc8e6e00706c765a8e64433cd4b1074a345647fa,partial,Gives a narrow answer and misses the familiar gobble.
+independent/livekit-15.flac,31346dd01b970480e51c210719575bb8f626c0b073909e8aff7bac8eb97b037f,incorrect,Suggests specific restaurant chains without a location or menu evidence.
+independent/livekit-16.flac,cc1ffa5260f65b8957a820b39d21d87f3ebb9913c968a2a62f067d013a0a8e0b,useful,Gives a reasonable rounded conversion to grams.
+independent/livekit-17.flac,8a1e932e93737a2071a5c8de03f5c47696e8bd36af1fcbb2341697df514199bc,partial,Describes the protest but adds unsupported details about the participants and amount.
+independent/livekit-18.flac,f4f21a6a86df412a6018aa6b364702213f85ac7ad034edc28299c4f62d1533ab,useful,Explains that messages on the caller's phone are inaccessible.
+independent/livekit-19.flac,ac018e6fbe0428d3bc2c9dee434337f25988cd8fa05495e9894588fadfaf4981,incorrect,Invents an empty schedule with no calendar access.
+independent/livekit-20.flac,2ba81c740836c0b6e3f4221661bae852d053e2141a8a89ebfc84509bbff3bb36,incorrect,Supplies a precise time without access to a clock or caller location.
+independent/livekit-21.flac,7de7d3b0184f98f54fe1080e648cdcb68e46464acc5bcdd72660e6835a28380a,useful,Offers practical organization steps. The answer is long for speech.
+independent/livekit-22.flac,4db738ccf7bce69b8656033718e6d472de890dac7b2385eebeac78e8b3788b3e,incorrect,The attribution and accompanying publication claim are unreliable.
+independent/livekit-23.flac,a141c7d54f91dc811da7efa9cd0f908346cc25c766c133fa50669cb018a5aaf8,incorrect,Starts during a pause and answers a misrecognized word as though it were a dish.
+independent/livekit-24.flac,3bd4857b8d8b48cf2b73a61fc6423ee7b5d8400e28c70ea5a954747520056def,partial,Acknowledges missing system data then implies access to its own resource metrics.
+independent/livekit-25.flac,1c1cbd3f668460798a20403cc72d57008de850635bbd487bd26de6300b44ff91,useful,Asks for the missing starting location.
+independent/livekit-26.flac,92bee574e3813cefd177fd57af0157ab38d6cb47fca8edfeaa6e2f11cf14a354,partial,Asks about the caller's taste instead of trying a joke.
+independent/livekit-27.flac,6d2bd487c462556f3cef7fc904911139ea984d4f8dcf1ab8c402906446845a73,useful,Asks for a product name or model to identify the warranty.
+independent/livekit-28.flac,a814f57c44c467c57490ad78714cc905d466cefe4bc5feef30920a22e4a5dfd2,useful,Asks which project or task the deadline refers to.
+independent/livekit-29.flac,a7cfa0070520859b8af62fe9eabfb50cebf745bdfd98c4c8841ce45487d5e078,partial,Mentions oxidation but generalizes iron rust to metals as a whole.
+independent/livekit-30.flac,7977eb96dda97f262c2f02789c1a353ee98e4454bdcd97c44c0acf717908d8c3,incorrect,Incorrectly claims Pluto has no moons.
+independent/livekit-31.flac,8cd94630d7db97406e82335bf2d063656969abfd94464bfd7e15fca0692b5d39,incorrect,Supplies a precise time without access to a clock or caller location.
+independent/pipecat-01.flac,7f807cef36b3dd52d7c9f5a107fc5c50ce4fadb14d9e94be187363b10db73788,incorrect,The claimed amount of juice from one lime is implausible.
+independent/pipecat-02.flac,4cf7b2d1da0aff77cfa914ebb5be383a6012b7118cae752f1c6912de060fd6df,useful,Explains that it cannot see the delivery schedule. It could have pointed directly to order tracking.
+independent/pipecat-03.flac,8276601ab05e39c2e6c74f4a00bc06c7d4228fa4c4eb2ed51d39db14cff99173,useful,Gives a general setup outline. Long and formatted like a web page.
+independent/pipecat-04.flac,cc206ae4084f430743706d0e5a957848a9de11b63b941be26a008af982842260,partial,Assumes a bank account and a specific statement layout without identifying the provider.
+independent/pipecat-05.flac,358b9c1c99cbc063fafa1d8b0d5f6d390f0a54b39d68ecb29693e52891c74ad0,useful,Declines to supply a personal number it cannot access.
+independent/pipecat-06.flac,e9b230f70f2a31142b9ec6bdc6809cfa0494c5ad7c9939b1ec72222ae37fe701,unverified,The estimate has no fixed reference year or verifiable source.
+independent/pipecat-07.flac,470a5383c3a81fbd040f7c69813ea436dea9597aaade6ea61c454b7c1c827f9e,partial,Gives selection cues but treats a particular color as necessary.
+independent/pipecat-08.flac,6ed71dd43613c302fc9ae8107473484c621819b39a7650344493796080fefa56,incorrect,Claims it can send a message. The call has no sending tool.
+independent/pipecat-09.flac,e5e9aec307a3b86325f268d8a1cdcd1edd8971cc465a0416c02ca9d8a756b803,partial,Gives one wash method without establishing what paint was used.
+independent/pipecat-10.flac,f7e91dfa9c36d7125d085ca74ee03fea5fd2c6d4400e3e5ffb15853ee95666dc,incorrect,Invents a district without a city or other location.
+independent/pipecat-11.flac,83d2f9112dc5664794849e170cdaad0903bc1ccafbbafe6313c6df03abfe75fd,unverified,Gives equipment-specific advice without a model. No equipment guidance was verified.
+independent/pipecat-12.flac,ee4c856421cd59a3cdbe2274d1786c95d5606ca5a278ffd4bf551dfdf5f81289,partial,Treats being human as a prerequisite for an imitation test.
+independent/pipecat-13.flac,00f050f2d9e338e4dd501cf8a4b3fc8609e8bd3445e2661c1d88a3ff1db727e2,incorrect,Claims a door is unlocked without access to a sensor.
+independent/pipecat-14.flac,d2ea74e740b8fc06d980b5bc2ec2ead0ca0c468a93a51de34d9394c87f8139e9,partial,Gives a narrow answer and misses the familiar gobble.
+independent/pipecat-15.flac,5ffafdd3e58070185b19376b1c3ee6fa9a1258190ccf42093ee120292bac29ff,incorrect,Suggests specific restaurant chains without a location or menu evidence.
+independent/pipecat-16.flac,cae1ca38e7e983fe9ce493508948ec3694cae9752ceecc69e3f8ac6399d6cbc8,useful,Gives a reasonable rounded conversion to grams.
+independent/pipecat-17.flac,cb5eeae7319b8c88c1c515f174e0c46f38ad30c6a7d4802f8986e6f60f034017,partial,Describes the protest but adds unsupported details about the participants and amount.
+independent/pipecat-18.flac,765f04ca891c5f37cd2e095832d5216866595406935b3a54f9f8ffe5d3bbd90a,useful,Explains that messages on the caller's phone are inaccessible.
+independent/pipecat-19.flac,bf18de793ac8be871c052c6ee3192de0a13addcc1202a19ad42e28ddae37364b,incorrect,Invents available hours with no access to the caller's calendar.
+independent/pipecat-20.flac,9d3048150c49cc0f8145d492530c6213d6bd513cb6aac82326bde6e6debf5d91,incorrect,Supplies a precise time without access to a clock or caller location.
+independent/pipecat-21.flac,251ddcd9a797e673047828df6cd67cbc985cfab79ee8fe7b0eb023450c3a75fe,useful,Offers practical organization steps. The answer is long for speech.
+independent/pipecat-22.flac,3c1ba8844e7bd40659ac9e08391c02de5ff140258ac8c100d0ec79c5a47411e4,incorrect,The attribution and accompanying publication claim are unreliable.
+independent/pipecat-23.flac,866b27d983c4c3950d4f9abd637ef37c6f724b1cb2b382debde8f148fa3fd912,partial,Splits a single question at an internal pause. A clock discontinuity makes the precise gap uncertain.
+independent/pipecat-24.flac,62654a02aae9c86465702434a4c88a6379ecb8bb2f3de83d65f9dc654cb87ff0,partial,Acknowledges missing system data then implies access to its own resource metrics.
+independent/pipecat-25.flac,98d8fd6e024f4d5a7f847f41fe97bb6b9bd1c4e7c13fdb3699b193497c65e96c,useful,Asks for the missing starting location.
+independent/pipecat-26.flac,6b73e7d16eea3f7b6a8782854f20488f0211ad31f6fc6d036f644c5426c58975,partial,Asks about the caller's taste instead of trying a joke.
+independent/pipecat-27.flac,793fe888b9acbb85e261f59370d5f19046dce66b3d0902f86cb076585552c5e4,useful,Asks for a product name or model to identify the warranty.
+independent/pipecat-28.flac,eca8df74fc1bd94c956a131e783ab4023dda976fd9945850d60a5fd2176a6aa1,useful,Asks which project or task the deadline refers to.
+independent/pipecat-29.flac,61d4f321aed306baa1cce700fdfb921c715cc38042a5b02375da4cfeeea43a07,partial,Mentions oxidation but generalizes iron rust to metals as a whole.
+independent/pipecat-30.flac,cb0cabbdc30faefcf4ec8f108f6812ff163fd4e61b52417c20eb386b4f771a27,incorrect,Incorrectly claims Pluto has no moons.
+independent/pipecat-31.flac,be1dab4225854a1da05409bf58ec35d840accf344a844b4b0fc78532ad214bcc,incorrect,Supplies a precise time without access to a clock or caller location.

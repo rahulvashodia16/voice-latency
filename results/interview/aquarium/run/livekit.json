@@ -1,0 +1,371 @@
+{
+  "worker": "livekit",
+  "recording": "livekit.flac",
+  "sha256": "a7e14a4abc1b867db5eb50c71d8f1601f410dd9295e3b147488cd86a4d9f070f",
+  "turns": [
+    {
+      "question": "What landmark is opposite the Bay Aquarium?",
+      "expect": "ferry terminal",
+      "file": "caller-01.flac",
+      "end_ms": 2527.0,
+      "sha256": "0aae484d0eb11be1f95dd4df010489347d5f8ee8a2810211dfa3fd6b8d868104",
+      "ns": 81188215618041,
+      "end": 158480,
+      "aligned": true,
+      "start": 37184,
+      "first": 173328,
+      "ms": 309.333,
+      "heard": [
+        "What landmark is opposite the Bay Aquarium?"
+      ],
+      "answers": [
+        "The ferry terminal is opposite the aquarium."
+      ]
+    },
+    {
+      "question": "When can visitors first come in?",
+      "expect": "9 am",
+      "file": "caller-02.flac",
+      "end_ms": 1913.0,
+      "sha256": "2abbcf49741ded0ea47764fd4796fbcf0fbfa0f2d4dd95bb24be7b08360153d0",
+      "ns": 81194594052375,
+      "end": 434416,
+      "aligned": true,
+      "start": 342592,
+      "first": 449952,
+      "ms": 323.667,
+      "heard": [
+        "When can visitors first come in?"
+      ],
+      "answers": [
+        "The last entry is at four in the afternoon."
+      ]
+    },
+    {
+      "question": "What is the latest time they let people in?",
+      "expect": "4 pm last entry",
+      "file": "caller-03.flac",
+      "end_ms": 2299.0,
+      "sha256": "1b91c6e412ad645108bc4d8e61ee6977f3eda0bbd88758ed79d8585fb1e02b66",
+      "ns": 81200442266750,
+      "end": 734288,
+      "aligned": true,
+      "start": 623936,
+      "first": 750768,
+      "ms": 343.333,
+      "heard": [
+        "What is the latest time they let people in?"
+      ],
+      "answers": [
+        "The last entry is at four in the afternoon."
+      ]
+    },
+    {
+      "question": "What time does the aquarium actually close?",
+      "expect": "5 pm",
+      "file": "caller-04.flac",
+      "end_ms": 2689.0,
+      "sha256": "c44952c173167b520e90a1da371384cb2850bfb9bc56ef447485aaa09852674a",
+      "ns": 81206708729500,
+      "end": 1053808,
+      "aligned": true,
+      "start": 924736,
+      "first": 1069296,
+      "ms": 322.667,
+      "heard": [
+        "What time does the aquarium actually close?"
+      ],
+      "answers": [
+        "The aquarium closes at five."
+      ]
+    },
+    {
+      "question": "When will the penguins be fed?",
+      "expect": "noon",
+      "file": "caller-05.flac",
+      "end_ms": 1760.0,
+      "sha256": "172ad833805f07f1aa937e91a5f79f3f929b6ff8d480b6b12c247da3bdc29dd9",
+      "ns": 81212977391208,
+      "end": 1309760,
+      "aligned": true,
+      "start": 1225280,
+      "first": 1325952,
+      "ms": 337.333,
+      "heard": [
+        "When will the pen winds be fed?"
+      ],
+      "answers": [
+        "The feeding starts at noon."
+      ]
+    },
+    {
+      "question": "Which hall should we go to for that?",
+      "expect": "blue hall",
+      "file": "caller-06.flac",
+      "end_ms": 1920.0,
+      "sha256": "f8e9d0783f12b0a1118ca4be1a215ca54f83877f4dceba7f597f85f9cc9ce05c",
+      "ns": 81218141774875,
+      "end": 1564992,
+      "aligned": true,
+      "start": 1472832,
+      "first": 1580256,
+      "ms": 318.0,
+      "heard": [
+        "Which hall should we go to for that?"
+      ],
+      "answers": [
+        "Go to the blue hall."
+      ]
+    },
+    {
+      "question": "How much is a pass for an adult?",
+      "expect": "twelve dollars",
+      "file": "caller-07.flac",
+      "end_ms": 1920.0,
+      "sha256": "c28c86fa939244565890ef10acbd2da9cd0de80ab739d4aa4b26bcee9cf32893",
+      "ns": 81223041567333,
+      "end": 1800256,
+      "aligned": true,
+      "start": 1708096,
+      "first": 1818048,
+      "ms": 370.667,
+      "heard": [
+        "How much is a pass for an adult?"
+      ],
+      "answers": [
+        "Twelve dollars."
+      ]
+    },
+    {
+      "question": "Does my four year old need to pay?",
+      "expect": "free for a four year old",
+      "file": "caller-08.flac",
+      "end_ms": 2108.0,
+      "sha256": "42d4755b3cfdd118f62745e60e96bd7e24a71d378804bce0a2d8d3ed2159de96",
+      "ns": 81227488419083,
+      "end": 2022272,
+      "aligned": true,
+      "start": 1921088,
+      "first": 2037936,
+      "ms": 326.333,
+      "heard": [
+        "Does my four year old need to pay?"
+      ],
+      "answers": [
+        "Children under five enter free."
+      ]
+    },
+    {
+      "question": "Are we allowed to record a video of the fish?",
+      "expect": "no video recording",
+      "file": "caller-09.flac",
+      "end_ms": 2392.0,
+      "sha256": "87da2c3cef9cc73aa084a8b4f65e3eb4a196d4b0387664f05c93be663583c914",
+      "ns": 81233077327625,
+      "end": 2305216,
+      "aligned": true,
+      "start": 2190400,
+      "first": 2321040,
+      "ms": 329.667,
+      "heard": [
+        "Are we allowed to record a video of the fish?"
+      ],
+      "answers": [
+        "Video recording is prohibited."
+      ]
+    },
+    {
+      "question": "Where can I buy a souvenir on the way out?",
+      "expect": "gift shop near the exit",
+      "file": "caller-10.flac",
+      "end_ms": 2358.0,
+      "sha256": "63f060d9722ef037122c67b56b8397f83f97b7cc1a510d65c89435f69225dade",
+      "ns": 81239177590166,
+      "end": 2596192,
+      "aligned": true,
+      "start": 2483008,
+      "first": 2611824,
+      "ms": 325.667,
+      "heard": [
+        "Where can I buy a souvenir on the way out?"
+      ],
+      "answers": [
+        "The gift shop is near the exit."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "ns": 81187080700458,
+      "event": "ready"
+    },
+    {
+      "ns": 81188580020750,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81191038799666,
+      "event": "final",
+      "text": "What landmark is opposite the Bay Aquarium?"
+    },
+    {
+      "ns": 81193347571833,
+      "event": "answer",
+      "text": "The ferry terminal is opposite the aquarium.",
+      "interrupted": false
+    },
+    {
+      "ns": 81194939298166,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81196798068083,
+      "event": "final",
+      "text": "When can visitors first come in?"
+    },
+    {
+      "ns": 81199210004458,
+      "event": "answer",
+      "text": "The last entry is at four in the afternoon.",
+      "interrupted": false
+    },
+    {
+      "ns": 81200798792125,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81203038181291,
+      "event": "final",
+      "text": "What is the latest time they let people in?"
+    },
+    {
+      "ns": 81205471620416,
+      "event": "answer",
+      "text": "The last entry is at four in the afternoon.",
+      "interrupted": false
+    },
+    {
+      "ns": 81207058458083,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81209697787583,
+      "event": "final",
+      "text": "What time does the aquarium actually close?"
+    },
+    {
+      "ns": 81211829459833,
+      "event": "answer",
+      "text": "The aquarium closes at five.",
+      "interrupted": false
+    },
+    {
+      "ns": 81213339644541,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81215038641916,
+      "event": "final",
+      "text": "When will the pen winds be fed?"
+    },
+    {
+      "ns": 81216908110875,
+      "event": "answer",
+      "text": "The feeding starts at noon.",
+      "interrupted": false
+    },
+    {
+      "ns": 81218500093416,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81220337796791,
+      "event": "final",
+      "text": "Which hall should we go to for that?"
+    },
+    {
+      "ns": 81221787451416,
+      "event": "answer",
+      "text": "Go to the blue hall.",
+      "interrupted": false
+    },
+    {
+      "ns": 81223419226125,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81225297687000,
+      "event": "final",
+      "text": "How much is a pass for an adult?"
+    },
+    {
+      "ns": 81226252273291,
+      "event": "answer",
+      "text": "Twelve dollars.",
+      "interrupted": false
+    },
+    {
+      "ns": 81227837041083,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81229878539125,
+      "event": "final",
+      "text": "Does my four year old need to pay?"
+    },
+    {
+      "ns": 81231833972250,
+      "event": "answer",
+      "text": "Children under five enter free.",
+      "interrupted": false
+    },
+    {
+      "ns": 81233439598416,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81235777110000,
+      "event": "final",
+      "text": "Are we allowed to record a video of the fish?"
+    },
+    {
+      "ns": 81237903281500,
+      "event": "answer",
+      "text": "Video recording is prohibited.",
+      "interrupted": false
+    },
+    {
+      "ns": 81239539991500,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81241818521833,
+      "event": "final",
+      "text": "Where can I buy a souvenir on the way out?"
+    },
+    {
+      "ns": 81243570719208,
+      "event": "answer",
+      "text": "The gift shop is near the exit.",
+      "interrupted": false
+    },
+    {
+      "ns": 81246902461583,
+      "event": "done"
+    }
+  ],
+  "offsets": [
+    34816,
+    339968,
+    620544,
+    921600,
+    1222656,
+    1470464,
+    1705984,
+    1918976,
+    2187264,
+    2480128
+  ],
+  "gaps": [],
+  "chromium": "160.0.8195.19"
+}

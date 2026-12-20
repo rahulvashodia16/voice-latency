@@ -1,0 +1,229 @@
+name,condition,index,valid_stream,finals,manual,native,timeout,requests,deferrals,splits,missing,blank,resumed,withheld,gates,early,no_gate,first_end_ms,last_end_ms,single_gate_ms,nonnegative_single,exact,exact_ready,opportunity,edits,reference_words,recognized
+rishi,ordinary,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,354.06,354.06,354.095,1,0,0,0,2,12,I have two adults and one child. How much is museum A commission?
+rishi,ordinary,2,1,2,1,1,0,1,0,1,0,0,1,1,1,0,0,-1103.213,217.704,,0,0,0,0,2,10,My two hour is on Tuesday. What time do I go?
+rishi,ordinary,3,1,2,1,1,0,1,0,1,0,0,0,0,2,1,0,-1517.114,95.471,,0,1,0,0,0,9,Sorry. I meant Thursday. What time is that one?
+rishi,ordinary,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,494.951,494.951,494.969,1,1,1,0,0,6,Which day did I settle on?
+rishi,ordinary,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,497.643,497.643,497.674,1,0,0,0,3,14,I don't want the two up. Is a bookend necessary to walk in the gardens?
+rishi,ordinary,6,1,2,1,1,0,2,0,1,0,0,0,0,2,1,0,-1629.063,349.754,,0,1,0,0,0,13,Can I bring a pet on a tour? I mean a service dog.
+rishi,ordinary,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4703.375,454.244,,0,1,0,0,0,21,"My locker code is zero four seven. no, zero four nine. Read the new code back one digit at a time."
+rishi,ordinary,8,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,220.425,220.425,220.484,1,1,1,1,0,9,Could you cancel a booking for me right now?
+rishi,ordinary,9,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,244.993,244.993,245.016,1,1,1,1,0,7,What time does the museum close today?
+rishi,ordinary,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,403.035,403.035,403.076,1,0,0,0,2,10,How many minutes are into and a half hours?
+rishi,patient,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,340.268,340.268,340.303,1,0,0,0,2,12,I have two adults and one child. How much is museum A commission?
+rishi,patient,2,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1117.042,362.886,,0,0,0,0,2,10,My two hour is on Tuesday. What time do I go?
+rishi,patient,3,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1685.891,408.669,,0,1,0,0,0,9,Sorry. I meant Thursday. What time is that one?
+rishi,patient,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,379.039,379.039,379.067,1,1,1,1,0,6,Which day did I settle on?
+rishi,patient,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,581.629,581.629,581.659,1,0,0,0,3,14,I don't want the two up. Is a bookend necessary to walk in the gardens?
+rishi,patient,6,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1616.498,346.009,,0,1,0,0,0,13,Can I bring a pet on a tour? I mean a service dog.
+rishi,patient,7,1,3,3,0,0,3,0,1,0,0,1,1,2,1,0,-4709.641,446.338,,0,1,0,0,0,21,My locker code is zero four seven. no zero four nine Read the new code back one digit at a time.
+rishi,patient,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,326.462,326.462,326.484,1,1,1,1,0,9,Could you cancel a booking for me right now?
+rishi,patient,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,387.352,387.352,387.381,1,1,1,1,0,7,What time does the museum close today?
+rishi,patient,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,383.005,383.005,383.023,1,0,0,0,2,10,How many minutes are into and a half hours?
+rishi,both,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,580.198,580.198,580.228,1,0,0,0,2,12,I have two adults and one child. How much is museum A commission?
+rishi,both,2,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1095.297,380.109,,0,0,0,0,2,10,My two hour is on Tuesday. What time do I go?
+rishi,both,3,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1667.174,378.059,,0,1,0,0,0,9,Sorry. I meant Thursday. What time is that one?
+rishi,both,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,368.495,368.495,368.519,1,1,1,1,0,6,Which day did I settle on?
+rishi,both,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,604.483,604.483,604.523,1,0,0,0,3,14,I don't want the two up. Is a bookend necessary to walk in the gardens?
+rishi,both,6,1,2,2,0,0,2,2,1,0,0,0,0,2,1,0,-1491.754,372.203,,0,1,0,0,0,13,Can I bring a pet on a tour? I mean a service dog.
+rishi,both,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4683.078,436.963,,0,1,0,0,0,21,"My locker code is zero four seven. no, zero four nine. Read the new code back one digit at a time."
+rishi,both,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,356.726,356.726,356.739,1,1,1,1,0,9,Could you cancel a booking for me right now?
+rishi,both,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,337.06,337.06,337.089,1,1,1,1,0,7,What time does the museum close today?
+rishi,both,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,371.468,371.468,371.491,1,0,0,0,2,10,How many minutes are into and a half hours?
+rishi,guarded,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,458.662,458.662,458.674,1,0,0,0,2,12,I have two adults and one child. How much is museum A commission?
+rishi,guarded,2,1,2,1,1,0,2,0,1,0,0,1,1,1,0,0,-1084.054,251.621,,0,0,0,0,2,10,My two hour is on Tuesday. What time do I go?
+rishi,guarded,3,1,2,1,1,0,1,0,1,0,0,0,0,2,1,0,-1536.775,73.868,,0,1,0,0,0,9,Sorry. I meant Thursday. What time is that one?
+rishi,guarded,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,253.475,253.475,253.494,1,1,1,1,0,6,Which day did I settle on?
+rishi,guarded,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,469.498,469.498,469.513,1,0,0,0,3,14,I don't want the two up. Is a bookend necessary to walk in the gardens?
+rishi,guarded,6,1,2,1,1,0,1,1,1,0,0,0,0,2,1,0,-1648.392,377.526,,0,1,0,0,0,13,Can I bring a pet on a tour? I mean a service dog.
+rishi,guarded,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4671.174,528.822,,0,1,0,0,0,21,"My locker code is zero four seven. no, zero four nine. Read the new code back one digit at a time."
+rishi,guarded,8,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,180.626,180.626,227.245,1,1,1,1,0,9,Could you cancel a booking for me right now?
+rishi,guarded,9,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,124.721,124.721,226.233,1,1,1,1,0,7,What time does the museum close today
+rishi,guarded,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,302.137,302.137,302.15,1,0,0,0,2,10,How many minutes are into and a half hours!
+daniel,both,1,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1434.586,262.308,,0,1,0,0,0,12,I have two adults and one child. How much is museum admission?
+daniel,both,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,458.46,458.46,458.471,1,1,1,0,0,10,My tour is on Tuesday. What time do I go?
+daniel,both,3,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1424.651,406.153,,0,1,0,0,0,9,"Sorry, I meant Thursday. What time is that one?"
+daniel,both,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,316.031,316.031,316.043,1,1,1,1,0,6,Which day did I settle on?
+daniel,both,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,447.676,447.676,447.692,1,0,0,0,2,14,I don't want that or is a booking necessary to walk in the gardens?
+daniel,both,6,1,2,2,0,0,2,1,1,0,0,0,0,2,1,0,-1363.946,417.999,,0,1,0,0,0,13,Can I bring a pet on a tour? I mean a service dog.
+daniel,both,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4699.848,557.888,,0,1,0,0,0,21,"My locker code is zero four seven. No, zero four nine. Read the new code back one digit at a time."
+daniel,both,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,251.333,251.333,251.349,1,1,1,1,0,9,Could you cancel a booking for me right now?
+daniel,both,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,280.59,280.59,280.604,1,1,1,1,0,7,What time does the museum close today?
+daniel,both,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,407.765,407.765,407.776,1,1,1,0,0,10,How many minutes are in two and a half hours?
+daniel,ordinary,1,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1444.613,290.772,,0,1,0,0,0,12,I have two adults and one child. How much is museum admission?
+daniel,ordinary,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,57.095,57.095,239.975,1,1,1,1,0,10,My tour is on Tuesday. What time do I go?
+daniel,ordinary,3,1,2,1,1,0,1,0,1,0,0,0,0,2,1,0,-1428.668,100.617,,0,1,0,0,0,9,"Sorry, I meant Thursday. What time is that one?"
+daniel,ordinary,4,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,194.592,194.592,229.989,1,1,1,1,0,6,Which day did I settle on?
+daniel,ordinary,5,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-2529.528,441.554,,0,0,0,0,2,14,I don't want that or. Is a booking necessary to walk in the gardens?
+daniel,ordinary,6,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1583.471,415.038,,0,0,0,0,2,13,Can I bring a pet on at all? I mean a service dog.
+daniel,ordinary,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4706.641,550.173,,0,1,0,0,0,21,"My locker code is zero four seven. No, zero four nine. Read the new code back one digit at a time."
+daniel,ordinary,8,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,68.763,68.763,228.285,1,1,1,1,0,9,Could you cancel a booking for me right now?
+daniel,ordinary,9,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,1.236,1.236,,0,1,0,0,0,7,What time does the museum close today
+daniel,ordinary,10,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,11.707,11.707,229.14,1,1,1,1,0,10,How many minutes are in two and a half hours?
+daniel,patient,1,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1458.884,320.395,,0,1,0,0,0,12,I have two adults and one child. How much is museum admission?
+daniel,patient,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,442.288,442.288,442.298,1,1,1,0,0,10,My tour is on Tuesday. What time do I go?
+daniel,patient,3,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1513.775,242.981,,0,1,0,0,0,9,"Sorry, I meant Thursday. What time is that one?"
+daniel,patient,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,345.468,345.468,345.489,1,1,1,1,0,6,Which day did I settle on?
+daniel,patient,5,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-2539.159,477.439,,0,0,0,0,2,14,I don't want that all. Is a booking necessary to walk in the gardens?
+daniel,patient,6,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-1547.67,451.924,,0,0,0,0,2,13,Can I bring a pet on at all? I mean a service dog.
+daniel,patient,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4708.292,555.386,,0,1,0,0,0,21,"My locker code is zero four seven. No, zero four nine. Read the new code back one digit at a time."
+daniel,patient,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,251.55,251.55,251.557,1,1,1,1,0,9,Could you cancel a booking for me right now?
+daniel,patient,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,586.035,586.035,586.059,1,1,1,0,0,7,What time does the museum close today?
+daniel,patient,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,451.106,451.106,451.186,1,1,1,0,0,10,How many minutes are in two and a half hours?
+daniel,guarded,1,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-1454.381,281.512,,0,1,0,0,0,12,I have two adults and one child. How much is museum admission?
+daniel,guarded,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,59.019,59.019,239.985,1,1,1,1,0,10,My tour is on Tuesday. What time do I go?
+daniel,guarded,3,1,2,1,1,0,1,0,1,0,0,0,0,2,1,0,-1439.802,57.058,,0,1,0,0,0,9,"Sorry, I meant Thursday. What time is that one?"
+daniel,guarded,4,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,187.423,187.423,230.017,1,1,1,1,0,6,Which day did I settle on?
+daniel,guarded,5,1,2,2,0,0,2,0,1,0,0,1,1,1,0,0,-2461.669,382.149,,0,0,0,0,2,14,I don't want that all. Is a booking necessary to walk in the gardens?
+daniel,guarded,6,1,2,2,0,0,2,1,1,0,0,1,1,1,0,0,-1242.335,419.818,,0,0,0,0,2,13,Can I bring a pet on at all? I mean a service dog.
+daniel,guarded,7,1,2,2,0,0,2,0,1,0,0,0,0,2,1,0,-4699.795,559.147,,0,1,0,0,0,21,"My locker code is zero four seven. No, zero four nine. Read the new code back one digit at a time."
+daniel,guarded,8,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,68.839,68.839,228.301,1,1,1,1,0,9,Could you cancel a booking for me right now?
+daniel,guarded,9,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,7.572,7.572,,0,1,0,0,0,7,What time does the museum close today
+daniel,guarded,10,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,16.381,16.381,229.167,1,1,1,1,0,10,How many minutes are in two and a half hours?
+ambiguity,guarded,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,454.919,454.919,454.923,1,1,1,0,0,6,Does tide come with life jackets?
+ambiguity,guarded,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,-7.292,-7.292,233.725,1,0,0,0,1,6,Which beer does tide leave from?
+ambiguity,guarded,3,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0,539.319,539.319,539.334,1,0,0,0,5,11,TID. Sorry. T I E D. Which peer?
+ambiguity,guarded,4,1,1,1,0,0,1,2,0,0,0,0,0,1,0,0,390.781,390.781,390.799,1,0,0,0,1,8,What color is the boat at Pier three?
+ambiguity,guarded,5,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,377.486,377.486,377.508,1,1,1,1,0,8,Can I hire the green boat on Sunday?
+ambiguity,guarded,6,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,104.223,104.223,224.923,1,1,1,1,0,8,How many people fit in the yellow one?
+ambiguity,ordinary,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,454.897,454.897,454.912,1,1,1,0,0,6,Does tide come with life jackets?
+ambiguity,ordinary,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,13.113,13.113,233.71,1,0,0,0,1,6,Which beer does tide leave from?
+ambiguity,ordinary,3,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,416.429,416.429,416.444,1,0,0,0,5,11,TID. Sorry. T I E D. Which peer?
+ambiguity,ordinary,4,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,252.859,252.859,252.912,1,0,0,0,1,8,What color is the boat at Pier three
+ambiguity,ordinary,5,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,53.511,53.511,226.561,1,1,1,1,0,8,Can I hire the green boat on Sunday?
+ambiguity,ordinary,6,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,144.989,144.989,224.902,1,1,1,1,0,8,How many people fit in the yellow one?
+ambiguity,both,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,420.226,420.226,420.241,1,1,1,0,0,6,Does tide come with life jackets?
+ambiguity,both,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,354.293,354.293,354.315,1,0,0,0,1,6,Which beer does tide leave from?
+ambiguity,both,3,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,597.901,597.901,597.917,1,0,0,0,5,11,TID. Sorry. T I E D. Which peer?
+ambiguity,both,4,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,430.049,430.049,430.063,1,0,0,0,1,8,What color is the boat at Pier three
+ambiguity,both,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,551.406,551.406,551.418,1,1,1,0,0,8,Can I hire the green boat on Sunday?
+ambiguity,both,6,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,323.271,323.271,323.292,1,1,1,1,0,8,How many people fit in the yellow one?
+ambiguity,patient,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,438.57,438.57,438.582,1,1,1,0,0,6,Does tide come with life jackets?
+ambiguity,patient,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,331.724,331.724,331.754,1,0,0,0,1,6,Which beer does tide leave from?
+ambiguity,patient,3,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,391.98,391.98,392.006,1,0,0,0,5,11,TID. Sorry. T I E D. Which peer?
+ambiguity,patient,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,362.939,362.939,362.957,1,0,0,0,1,8,What color is the boat at Pier three?
+ambiguity,patient,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,364.004,364.004,364.034,1,1,1,1,0,8,Can I hire the green boat on Sunday?
+ambiguity,patient,6,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,514.086,514.086,514.103,1,1,1,0,0,8,How many people fit in the yellow one?
+public,patient,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,333.896,333.896,333.904,1,1,1,1,0,7,How much juice is in one lime?
+public,patient,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,526.126,526.126,526.142,1,1,1,0,0,6,When will my groceries be delivered?
+public,patient,3,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,281.462,281.462,281.473,1,1,1,1,0,12,"Can someone explain how to properly set up two factor authentication, please?"
+public,patient,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,557.546,557.546,557.573,1,1,1,0,0,7,Where can I find my account number?
+public,patient,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,685.282,685.282,685.298,1,1,1,0,0,6,What is my frequent flyer number?
+public,patient,6,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,427.828,427.828,427.847,1,1,1,0,0,8,What is the gross domestic product of India?
+public,patient,7,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,573.973,573.973,573.987,1,1,1,0,0,9,How do I tell if a pineapple is ripe?
+public,patient,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,901.853,901.853,901.876,1,1,1,0,0,13,I will be there. Sure appreciate it. Can you send me a confirmation
+public,patient,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,421.704,421.704,421.729,1,1,1,0,0,7,What's the best way to clean paintbrushes?
+public,patient,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,376.919,376.919,376.927,1,1,1,1,0,8,What is the name of the waterfront area?
+public,patient,11,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,483.007,483.007,483.061,1,1,1,0,0,9,How do I drain and refill my hot tub?
+public,patient,12,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,491.298,491.298,491.322,1,1,1,0,0,6,Can you pass the Turing test?
+public,patient,13,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,562.102,562.102,562.115,1,1,1,0,0,6,Is the back door currently locked?
+public,patient,14,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,253.156,253.156,253.173,1,1,1,1,0,6,What sound does a turkey make?
+public,patient,15,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,376.459,376.459,376.493,1,0,0,0,1,7,Where can I get a good perogie?
+public,patient,16,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,666.608,666.608,666.621,1,1,1,0,0,7,How many grams are in a pound?
+public,patient,17,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,318.564,318.564,318.596,1,1,1,1,0,6,What was the Boston Tea Party?
+public,patient,18,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,585.069,585.069,585.108,1,1,1,0,0,10,can you read my last three text messages out loud
+public,patient,19,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,376.904,376.904,376.923,1,1,1,1,0,8,How many free hours do I have tomorrow?
+public,patient,20,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,689.354,689.354,,0,1,0,0,0,4,What time is it?
+public,patient,21,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,658.432,658.432,658.448,1,1,1,0,0,9,What's the best way to organize my digital files?
+public,patient,22,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,478.916,478.916,478.939,1,0,0,0,2,9,Who is the first person to write a computer program?
+public,patient,23,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,799.728,799.728,799.748,1,1,1,0,0,6,Could you explain basic origami techniques?
+public,patient,24,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,280.502,280.502,290.589,1,1,1,1,0,4,What's the memory usage?
+public,patient,25,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,324.125,324.125,324.139,1,1,1,1,0,10,How do I get to the zoo from this location?
+public,patient,26,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,428.768,428.768,428.783,1,1,1,0,0,5,Can you make me laugh?
+public,patient,27,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,300.848,300.848,,0,1,0,0,0,5,What's the warranty coverage period?
+public,patient,28,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,350.066,350.066,350.099,1,1,1,1,0,5,What is the final deadline?
+public,patient,29,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,396.193,396.193,396.207,1,1,1,1,0,8,Why does metal rust when exposed to water?
+public,patient,30,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,308.769,308.769,308.793,1,1,1,1,0,6,How many moons does Pluto have?
+public,patient,31,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,429.337,429.337,429.359,1,1,1,0,0,4,What time is it?
+public,guarded,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,335.579,335.579,335.6,1,1,1,1,0,7,How much juice is in one lime?
+public,guarded,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,73.93,73.93,232.886,1,1,1,1,0,6,When will my groceries be delivered?
+public,guarded,3,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,216.796,216.796,249.105,1,1,1,1,0,12,"Can someone explain how to properly set up two factor authentication, please?"
+public,guarded,4,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,85.796,85.796,245.688,1,1,1,1,0,7,Where can I find my account number?
+public,guarded,5,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,169.085,169.085,,0,1,0,0,0,6,What is my frequent flyer number
+public,guarded,6,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,347.976,347.976,348.016,1,1,1,1,0,8,What is the gross domestic product of India?
+public,guarded,7,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,462.536,462.536,462.555,1,1,1,0,0,9,How do I tell if a pineapple is ripe?
+public,guarded,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,331.524,331.524,331.56,1,1,1,1,0,13,I will be there. Sure appreciate it. Can you send me a confirmation
+public,guarded,9,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,-73.024,-73.024,,0,0,0,0,1,7,What's the best way to clean paintbrush?
+public,guarded,10,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,373.72,373.72,373.725,1,1,1,1,0,8,What is the name of the waterfront area?
+public,guarded,11,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,432.319,432.319,432.473,1,1,1,0,0,9,How do I drain and refill my hot tub?
+public,guarded,12,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,185.337,185.337,239.609,1,0,0,0,1,6,Can you pass the touring test?
+public,guarded,13,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,224.446,224.446,247.041,1,1,1,1,0,6,Is the back door currently locked?
+public,guarded,14,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,133.627,133.627,233.246,1,1,1,1,0,6,What sound does a turkey make?
+public,guarded,15,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,382.209,382.209,382.228,1,0,0,0,1,7,Where can I get a good perogie?
+public,guarded,16,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,354.603,354.603,522.043,1,1,1,0,0,7,How many grams are in a pound?
+public,guarded,17,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,275.539,275.539,275.572,1,1,1,1,0,6,What was the Boston Tea Party?
+public,guarded,18,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,334.639,334.639,368.39,1,1,1,1,0,10,can you read my last three text messages out loud
+public,guarded,19,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,346.536,346.536,346.588,1,1,1,1,0,8,How many free hours do I have tomorrow?
+public,guarded,20,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,144.216,144.216,,0,1,0,0,0,4,What time is it?
+public,guarded,21,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,214.006,214.006,,0,1,0,0,0,9,What's the best way to organize my digital files?
+public,guarded,22,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,439.446,439.446,439.474,1,0,0,0,2,9,Who is the first person to write a computer program?
+public,guarded,23,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,34.847,34.847,,0,1,0,0,0,6,Could you explain basic origami techniques?
+public,guarded,24,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,255.222,255.222,300.37,1,1,1,1,0,4,What's the memory usage?
+public,guarded,25,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,173.507,173.507,252.623,1,1,1,1,0,10,How do I get to the zoo from this location?
+public,guarded,26,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,-72.83,-72.83,,0,1,0,0,0,5,Can you make me laugh?
+public,guarded,27,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,235.246,235.246,,0,1,0,0,0,5,what's the warranty coverage period
+public,guarded,28,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,245.076,245.076,266.617,1,1,1,1,0,5,What is the final deadline?
+public,guarded,29,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,368.264,368.264,368.277,1,1,1,1,0,8,Why does metal rust when exposed to water?
+public,guarded,30,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,329.14,329.14,329.157,1,1,1,1,0,6,How many moons does Pluto have?
+public,guarded,31,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,351.163,351.163,351.185,1,1,1,1,0,4,What time is it?
+public,ordinary,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,333.839,333.839,333.871,1,1,1,1,0,7,How much juice is in one lime?
+public,ordinary,2,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,72.461,72.461,232.852,1,1,1,1,0,6,When will my groceries be delivered?
+public,ordinary,3,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,172.324,172.324,249.088,1,1,1,1,0,12,"Can someone explain how to properly set up two factor authentication, please?"
+public,ordinary,4,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,42.536,42.536,245.657,1,1,1,1,0,7,Where can I find my account number?
+public,ordinary,5,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,-6.105,-6.105,,0,1,0,0,0,6,What is my frequent flyer number
+public,ordinary,6,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,349.609,349.609,349.628,1,1,1,1,0,8,What is the gross domestic product of India?
+public,ordinary,7,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,573.865,573.865,573.903,1,1,1,0,0,9,How do I tell if a pineapple is ripe?
+public,ordinary,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,903.903,903.903,903.928,1,1,1,0,0,13,I will be there. Sure appreciate it. Can you send me a confirmation?
+public,ordinary,9,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,84.694,84.694,244.581,1,1,1,1,0,7,What's the best way to clean paintbrushes?
+public,ordinary,10,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,372.546,372.546,372.649,1,1,1,1,0,8,What is the name of the waterfront area?
+public,ordinary,11,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,346.294,346.294,346.32,1,1,1,1,0,9,How do I drain and refill my hot tub?
+public,ordinary,12,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,194.96,194.96,239.581,1,0,0,0,1,6,Can you pass the touring test?
+public,ordinary,13,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,241.067,241.067,241.08,1,1,1,1,0,6,Is the back door currently locked?
+public,ordinary,14,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,152.316,152.316,233.233,1,1,1,1,0,6,What sound does a turkey make?
+public,ordinary,15,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,354.818,354.818,354.884,1,0,0,0,1,7,Where can I get a good perogie?
+public,ordinary,16,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,349.992,349.992,522.005,1,1,1,0,0,7,How many grams are in a pound?
+public,ordinary,17,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,244.015,244.015,244.047,1,1,1,1,0,6,What was the Boston Tea Party?
+public,ordinary,18,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,326.745,326.745,368.48,1,1,1,1,0,10,can you read my last three text messages out loud
+public,ordinary,19,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,343.116,343.116,343.155,1,1,1,1,0,8,How many free hours do I have tomorrow?
+public,ordinary,20,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,142.413,142.413,,0,1,0,0,0,4,What time is it?
+public,ordinary,21,1,1,0,1,0,0,0,0,0,0,1,1,0,0,1,206.758,206.758,,0,1,0,0,0,9,What's the best way to organize my digital files?
+public,ordinary,22,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,478.746,478.746,478.79,1,0,0,0,2,9,Who is the first person to write a computer program?
+public,ordinary,23,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,32.955,32.955,,0,1,0,0,0,6,Could you explain basic origami techniques?
+public,ordinary,24,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,278.737,278.737,300.381,1,1,1,1,0,4,What's the memory usage?
+public,ordinary,25,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,173.44,173.44,252.579,1,1,1,1,0,10,How do I get to the zoo from this location?
+public,ordinary,26,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,-75.038,-75.038,,0,1,0,0,0,5,Can you make me laugh?
+public,ordinary,27,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,232.54,232.54,,0,1,0,0,0,5,what's the warranty coverage period
+public,ordinary,28,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,243.348,243.348,266.585,1,1,1,1,0,5,What is the final deadline?
+public,ordinary,29,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,254.297,254.297,358.825,1,1,1,1,0,8,Why does metal rust when exposed to water?
+public,ordinary,30,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,287.202,287.202,287.243,1,1,1,1,0,6,How many moons does Pluto have?
+public,ordinary,31,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,137.711,137.711,203.362,1,1,1,1,0,4,What time is it?
+public,both,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,341.883,341.883,341.901,1,1,1,1,0,7,How much juice is in one lime?
+public,both,2,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,269.694,269.694,269.708,1,1,1,1,0,6,When will my groceries be delivered?
+public,both,3,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,283.183,283.183,707.748,1,1,1,0,0,12,"Can someone explain how to properly set up two factor authentication, please?"
+public,both,4,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,561.509,561.509,561.535,1,1,1,0,0,7,Where can I find my account number?
+public,both,5,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,698.274,698.274,698.288,1,1,1,0,0,6,What is my frequent flyer number?
+public,both,6,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,402.355,402.355,402.373,1,1,1,0,0,8,What is the gross domestic product of India?
+public,both,7,1,1,1,0,0,1,1,0,0,0,0,0,1,0,0,734.46,734.46,734.473,1,1,1,0,0,9,How do I tell if a pineapple is ripe?
+public,both,8,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,390.034,390.034,390.06,1,1,1,1,0,13,I will be there. Sure appreciate it. Can you send me a confirmation
+public,both,9,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,588.62,588.62,588.644,1,1,1,0,0,7,What's the best way to clean paintbrushes?
+public,both,10,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,551.728,551.728,551.74,1,1,1,0,0,8,What is the name of the waterfront area?
+public,both,11,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,370.893,370.893,370.908,1,1,1,1,0,9,How do I drain and refill my hot tub?
+public,both,12,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,280.817,280.817,280.832,1,1,1,1,0,6,Can you pass the Turing test?
+public,both,13,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,607.86,607.86,607.952,1,1,1,0,0,6,Is the back door currently locked?
+public,both,14,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,255.474,255.474,255.483,1,1,1,1,0,6,What sound does a turkey make?
+public,both,15,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,353.206,353.206,353.267,1,0,0,0,1,7,Where can I get a good perogie?
+public,both,16,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,683.586,683.586,904.398,1,1,1,0,0,7,How many grams are in a pound?
+public,both,17,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,291.0,291.0,291.028,1,1,1,1,0,6,What was the Boston Tea Party?
+public,both,18,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,602.045,602.045,602.111,1,1,1,0,0,10,can you read my last three text messages out loud
+public,both,19,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,362.28,362.28,362.298,1,1,1,1,0,8,How many free hours do I have tomorrow?
+public,both,20,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,703.796,703.796,,0,1,0,0,0,4,What time is it?
+public,both,21,1,1,0,1,0,0,0,0,0,0,0,0,1,0,0,673.028,673.028,673.051,1,1,1,0,0,9,What's the best way to organize my digital files?
+public,both,22,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,411.185,411.185,411.209,1,0,0,0,2,9,Who is the first person to write a computer program?
+public,both,23,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,600.149,600.149,600.165,1,1,1,0,0,6,Could you explain basic origami techniques?
+public,both,24,1,1,0,1,0,1,0,0,0,0,0,0,1,0,0,293.02,293.02,293.109,1,1,1,1,0,4,What's the memory usage?
+public,both,25,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,369.218,369.218,369.245,1,1,1,1,0,10,How do I get to the zoo from this location?
+public,both,26,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,439.941,439.941,439.959,1,1,1,0,0,5,Can you make me laugh?
+public,both,27,1,1,0,1,0,0,0,0,0,0,0,1,0,0,1,313.967,313.967,,0,1,0,0,0,5,What's the warranty coverage period?
+public,both,28,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,402.434,402.434,402.455,1,1,1,0,0,5,What is the final deadline?
+public,both,29,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,453.465,453.465,453.498,1,1,1,0,0,8,Why does metal rust when exposed to water?
+public,both,30,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,343.357,343.357,343.372,1,1,1,1,0,6,How many moons does Pluto have?
+public,both,31,1,1,1,0,0,1,0,0,0,0,0,0,1,0,0,462.426,462.426,462.449,1,1,1,0,0,4,What time is it?

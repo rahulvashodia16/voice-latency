@@ -1,0 +1,6 @@
+file,earliest_ms,central_ms,latest_ms,observation
+01.flac,1650,1760,1800,quiet last word and final stop after a loud stressed vowel
+04.flac,3915,3930,3950,isolated knocks more than two seconds after speech
+14.flac,4640,4670,4700,detector cut the last syllable short
+20.flac,5490,5611,5630,weak final consonant after a brief closure
+24.flac,4630,4690,4710,fading final s and an isolated click

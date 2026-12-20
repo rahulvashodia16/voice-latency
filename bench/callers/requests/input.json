@@ -1,0 +1,196 @@
+{
+  "turns": [
+    {
+      "index": 21,
+      "sample_id": "b5a2b5af-7691-56b7-24ee-30eff4527439",
+      "kind": "request",
+      "text": "Tell me about Shakespeare's Globe Theatre",
+      "file": "21.flac",
+      "end_ms": 3270
+    },
+    {
+      "index": 94,
+      "sample_id": "052ba5bd-48a3-2c25-883d-e2f25a953d7e",
+      "kind": "question",
+      "text": "Can you clear my schedule for the morning of the fifth",
+      "file": "94.flac",
+      "end_ms": 3170
+    },
+    {
+      "index": 199,
+      "sample_id": "ee2cbcb3-478d-2fea-bbd2-9780b2388b49",
+      "kind": "question",
+      "text": "What time it is now please",
+      "file": "199.flac",
+      "end_ms": 3830
+    },
+    {
+      "index": 279,
+      "sample_id": "2f1875af-dd01-10cd-ca24-bbcb62f2e668",
+      "kind": "question",
+      "text": "How do you say good morning in German",
+      "file": "279.flac",
+      "end_ms": 2750
+    },
+    {
+      "index": 283,
+      "sample_id": "f90c183c-c448-874d-f8e3-ee40f0da93a0",
+      "kind": "request",
+      "text": "Add organic bananas and a loaf of sourdough bread to my shopping list",
+      "file": "283.flac",
+      "end_ms": 4380
+    },
+    {
+      "index": 296,
+      "sample_id": "52373f22-b2c0-0478-c29b-f775be8fc6a9",
+      "kind": "request",
+      "text": "Find a local charity that supports animal welfare",
+      "file": "296.flac",
+      "end_ms": 3350
+    },
+    {
+      "index": 324,
+      "sample_id": "a1de08dd-b935-2cca-f0d0-b15d1b637092",
+      "kind": "request",
+      "text": "Add a package of whole wheat tortillas and a jar of mild salsa to my list.",
+      "file": "324.flac",
+      "end_ms": 5640
+    },
+    {
+      "index": 334,
+      "sample_id": "42d9c06f-2c15-accb-6490-0e0fb207f479",
+      "kind": "question",
+      "text": "Who is the last tsar of Russia",
+      "file": "334.flac",
+      "end_ms": 2650
+    },
+    {
+      "index": 337,
+      "sample_id": "ce6b7b7b-c2f5-6940-59e9-157347ab5c44",
+      "kind": "question",
+      "text": "What material are modern computer chips made from",
+      "file": "337.flac",
+      "end_ms": 3050
+    },
+    {
+      "index": 406,
+      "sample_id": "7e37595c-0d09-be9b-e4e6-8a212d22dcbd",
+      "kind": "question",
+      "text": "How do fireworks create colors",
+      "file": "406.flac",
+      "end_ms": 3270
+    },
+    {
+      "index": 472,
+      "sample_id": "b56d79e3-f63a-47a2-2372-636b54488815",
+      "kind": "request",
+      "text": "Add check transmission fluid to my vehicle checklist.",
+      "file": "472.flac",
+      "end_ms": 4260
+    },
+    {
+      "index": 502,
+      "sample_id": "23e4acd4-8df5-2f02-9fbe-85cdfcc0156f",
+      "kind": "request",
+      "text": "set my status to out of office for the rest of the day",
+      "file": "502.flac",
+      "end_ms": 3230
+    },
+    {
+      "index": 545,
+      "sample_id": "1fbdf740-3d74-039c-8b01-83084a5d310f",
+      "kind": "question",
+      "text": "How many taste buds does a chicken have",
+      "file": "545.flac",
+      "end_ms": 3410
+    },
+    {
+      "index": 594,
+      "sample_id": "2c2457ff-dc86-fbba-9442-247a2a772816",
+      "kind": "request",
+      "text": "Set a five minute timer for brushing teeth.",
+      "file": "594.flac",
+      "end_ms": 2910
+    },
+    {
+      "index": 605,
+      "sample_id": "35a1a3b6-a8bd-b332-7e8b-2baf3dfc551d",
+      "kind": "request",
+      "text": "Please add toothpaste, paper towels, chicken breast, and lettuce to my grocery list.",
+      "file": "605.flac",
+      "end_ms": 5590
+    },
+    {
+      "index": 613,
+      "sample_id": "2a0be862-9049-4819-4541-a884655ba359",
+      "kind": "request",
+      "text": "Please look up the business hours for the post office on Saturday this week.",
+      "file": "613.flac",
+      "end_ms": 4240
+    },
+    {
+      "index": 675,
+      "sample_id": "8d40c6f4-995a-dad1-3e87-360eb6bb5139",
+      "kind": "question",
+      "text": "What are my appointments for the rest of the today",
+      "file": "675.flac",
+      "end_ms": 2960
+    },
+    {
+      "index": 696,
+      "sample_id": "db642afd-98b1-4eb8-d394-c5fa9a77ff9c",
+      "kind": "question",
+      "text": "What is the theory of plate tectonics",
+      "file": "696.flac",
+      "end_ms": 3070
+    },
+    {
+      "index": 720,
+      "sample_id": "77bc984a-4621-70dd-9527-c724053a6961",
+      "kind": "question",
+      "text": "How many noble gases are in the periodic table",
+      "file": "720.flac",
+      "end_ms": 4250
+    },
+    {
+      "index": 725,
+      "sample_id": "20f0d729-42ea-e829-be72-8a17252d38c5",
+      "kind": "question",
+      "text": "Could you explain how to implement sustainable urban development uh",
+      "file": "725.flac",
+      "end_ms": 5870
+    },
+    {
+      "index": 758,
+      "sample_id": "2eadea4e-63ff-59c8-b7e4-4952a26cc661",
+      "kind": "request",
+      "text": "Show me the results",
+      "file": "758.flac",
+      "end_ms": 2100
+    },
+    {
+      "index": 821,
+      "sample_id": "08dbebb0-b99d-bd24-ad60-04112711f7f9",
+      "kind": "request",
+      "text": "Show me my playlists.",
+      "file": "821.flac",
+      "end_ms": 1780
+    },
+    {
+      "index": 859,
+      "sample_id": "f5482d49-cf6d-2353-9485-fc59debe17e3",
+      "kind": "question",
+      "text": "What are the details of my flight on the tenth",
+      "file": "859.flac",
+      "end_ms": 3480
+    },
+    {
+      "index": 964,
+      "sample_id": "982d07e0-b877-9152-3215-84826a1e62b0",
+      "kind": "request",
+      "text": "Please add laundry detergent to my shopping list.",
+      "file": "964.flac",
+      "end_ms": 3620
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+train|pottery|The ceramics studio has four wheels. Clay costs eight pounds per bag. A new kiln is being installed.
+Tell me something unusual about a shark.|Sharks keep replacing their teeth throughout their lives.
+Do they have bones like we do?|Their skeletons are made of cartilage, the flexible material in your nose.
+How many wheels does the studio have?|The studio has four wheels.
+What will two bags of clay cost altogether?|Two bags cost sixteen pounds.
+Can I fire a bowl there tonight?|I can't confirm that. A new kiln is being installed, so check with the studio first.
+Go back to that animal. What was it?|We were talking about sharks.
+
+train|cricket|The brass band rehearses on Wednesdays at the youth centre. Band members should bring a music stand.
+Would you explain what a cricket umpire does?|The umpire applies the rules and makes decisions during play.
+Does the umpire hit the ball?|No, that's the batter's job.
+Which evening is band practice?|Practice is on Wednesday. I don't have an exact time.
+What should I bring?|Bring a music stand.
+I'm going to practice cricket first. What do I use to hit the ball?|You use a cricket bat.
+Is practice cancelled this week?|Which practice do you mean, cricket or band?
+
+train|bikes|The river trail starts near the library. The north loop is twelve kilometres long. The south loop is five kilometres.
+I'm going to cycle the long one. Which one is that?|That's the north loop, twelve kilometres.
+Actually the shorter one sounds better.|The south loop is five kilometres.
+If I go round twice how far is it?|That makes ten kilometres.
+Can you track my ride this afternoon?|I can't track your ride. A cycling app can record it for you.
+Why do we say a pair of trousers?|The expression comes from trousers being thought of as two leg coverings joined together.
+What was the name of the route I chose?|You chose the south loop.
+
+train|culinary|
+My cousin dislikes mushrooms. Give me a dinner idea with pasta.|Try pasta with roasted tomatoes, garlic and basil.
+Could you make it a bit more filling?|Add white beans or chickpeas for some protein.
+Can you look in my fridge to see if I've got any?|I can't see inside your fridge. What ingredients do you have?
+There's a courgette and some spinach.|Slice the courgette, sauté it and stir in the spinach at the end.
+What was the ingredient I said to leave out?|You wanted to leave out mushrooms.
+Describe dinner in just a few words.|Pasta with tomatoes, courgette and spinach.
+
+train|radio|The community radio station accepts spoken pieces of up to six minutes. Submissions must be in WAV format.
+What file type should I use for the radio piece?|Send a WAV file.
+Mine is eight minutes. How much do I have to cut?|Cut at least two minutes to meet the six-minute limit.
+Will it go out on air tomorrow?|I don't know the broadcast schedule or whether the piece has been selected.
+What is static electricity?|It's a buildup of electric charge on a surface. That's why a rubbed balloon can stick to a wall.
+Can you make that even simpler?|Rubbing a balloon moves charge around, which can make the balloon cling to things.
+Could you upload the recording for me?|I can't upload it from here. Use the station's submission instructions.
+
+train|art|
+My friend Leon wants to start drawing. What does he need?|A pencil, an eraser and a sketchbook are enough to start.
+I said Leon but I meant Luca.|Got it, Luca.
+Give him a ten minute exercise.|Have Luca sketch a mug for five minutes, turn it around and draw it again.
+Why draw it twice?|Changing the angle helps him notice shapes and shadows he missed the first time.
+Who am I buying the sketchbook for?|It's for Luca.
+Can you show me his last drawing?|I don't have access to his drawings.
+
+train|meadow|Meadow Theatre has a cloakroom by the side entrance. Bag storage is three euros a day. Collection closes at nine in the evening.
+What is the biggest ocean?|The Pacific is the largest ocean.
+Is it bigger than the Atlantic?|Yes, the Pacific is larger than the Atlantic.
+Where do I leave my bag at the theatre?|The cloakroom is by the side entrance.
+Could I pick it up at nine thirty tonight?|That would be too late. Collection closes at nine.
+Is there a charge for leaving it there?|Yes, it's three euros a day.
+What was the smaller ocean we talked about?|The Atlantic.
+
+train|chess|The chess ladder accepts entries from members. Each game has a twenty minute time limit. Winners report the score to the secretary.
+My opponent is called Jules. Who do we give the score to?|The winner should report the score to the secretary.
+Actually I just got a message. I'm playing Robin.|You're playing Robin now.
+Are spectators allowed at the games?|I don't know the spectator policy. The club can confirm it.
+How many minutes can we play for?|The game has a twenty-minute limit.
+What is a rook in chess?|A rook is the piece shaped like a castle. It moves in straight lines along rows or columns.
+Remind me who I'm playing.|You're playing Robin.
+
+train|bookshelf|The library runs a seed exchange on the first Tuesday of each month. Packets should be labelled with the variety and the year.
+I saved some tomato seeds. What do I put on the envelope?|Write the variety and the year on it.
+I think the variety is Sungold.|Then write Sungold and the year you saved the seeds.
+It's actually Roma. Which label now?|Use Roma and the year you saved them.
+Is anyone at the library this minute?|I can't see who's there right now.
+How does a sundial work?|The sun casts a moving shadow on a marked surface. The shadow's position shows the time of day.
+When do I take my seeds over?|The exchange is on the first Tuesday of each month.
+
+train|boat|Kayaks are collected at the wooden pier. Everyone gets a paddle and a buoyancy aid. Hire is fourteen pounds for one hour.
+What is the capital of Portugal?|Lisbon.
+What language do people usually speak there?|Portuguese.
+Where do we get the kayaks?|Collect them at the wooden pier.
+How much to hire one for an hour?|Fourteen pounds.
+Can we hire one for a whole day?|I don't have details of full-day hire. Check with the operator.
+Could you call them and find out?|I can't place a call for you.
+
+train|gardening|
+I have a sunny windowsill and very little space. What herb could I grow?|Try basil in a small pot with drainage holes.
+Could you give me another option?|Chives also do well in a pot.
+I'll try the second one then.|Chives sound like a good choice.
+How do I use it in cooking?|Snip the chives over scrambled eggs, potatoes or a salad.
+What's growing on the shelf beside me?|I can't see your shelf. Can you describe the plant?
+Which plant did I decide on for the window?|You chose chives.
+
+train|observatory|Every photography group member can borrow a tripod for five days. The collection point is the back desk.
+What does a camera aperture control?|It controls how much light enters the camera and affects how much of the image looks sharp.
+Where's the tripod collection point?|It's at the back desk.
+Does that mean I have to be a member to borrow one?|Members can borrow one. I don't know the rule for nonmembers.
+Could I keep it for seven days?|The loan lasts five days, so you'd need to ask for an extension.
+Could you get me an extension now?|I can't extend the loan myself. You'll need to ask the group.
+What was the usual loan period again?|Five days.
+
+train|robots|Robo Club is building a solar rover. Each team needs six sensors. A sensor costs two pounds. Sessions are in the design lab.
+How many sensors does a team need?|Each team needs six sensors.
+What's the total price of those for one team?|Six at two pounds each comes to twelve pounds.
+And where do we work?|In the design lab.
+What does solar mean?|It means powered by or related to the sun.
+I'm also making a toy boat at home. How many sensors does my boat need?|What do you want the boat to detect?
+Just the temperature of the water.|One suitable water temperature sensor should be enough.
+
+train|orchestra|
+Can you help me think of a stage name for a cellist called Ira?|How about Ira Strings?
+I meant a drummer, actually.|For a drummer, try Ira Beat.
+Give me one that doesn't include the player's name.|How about Pocket Rhythm?
+Can you see whether anyone else already uses that name?|I can't check live listings. Try searching music platforms and artist directories.
+What instrument did I say the musician plays?|The drums.
+Explain what a metronome does.|It makes regular clicks so a musician can keep a steady tempo.
+
+train|trail|Maps for the woodland walk are available at the visitor hut. Guided walks last ninety minutes. Assistance dogs are welcome.
+How long is a guided walk in hours?|An hour and a half.
+My friend is bringing a pet spaniel. Is that allowed?|I only know that assistance dogs are welcome. Check the pet policy before bringing the spaniel.
+Do you have a map stand?|You can get a map at the visitor hut.
+What's a good snack for a hike?|An apple and a handful of nuts make an easy snack.
+What do the rings on a tree stump tell you?|They can show how old the tree was and how its growth varied over the years.
+Please print a map for me.|I can't print one. You can pick one up at the visitor hut.
+
+train|writing|
+I'm writing a story about a hedgehog called Pip. Suggest a title.|How about Pip and the Midnight Meadow?
+Set it by the sea instead.|Pip and the Secret Cove.
+Change the name to Poppy and say the title again.|Poppy and the Secret Cove.
+Who is the main character?|Poppy the hedgehog.
+Could you save this to my computer?|I can't save files to your computer from here.
+Could you say that title once more so I can write it down?|Poppy and the Secret Cove.
+
+train|mending|The costume collection accepts hats and scarves. Donors leave clean items at the front office. The van comes every Friday morning.
+Can I donate a hat?|Yes, leave it clean at the front office.
+What about a coat?|I don't know whether coats are accepted. Hats and scarves are on the list.
+Has the driver already collected everything today?|I can't check today's collection status.
+What is wool usually made from?|Wool usually comes from the fleece of sheep.
+How many legs does one of those animals have?|A sheep has four legs.
+Tell me when that van normally comes again.|It normally comes on Friday morning.
+
+valid|garden|At Willow Gardens a basket of picked fruit costs four euros. The exit is next to the orchard. Payment is at the farmhouse.
+What animal can turn its head a long way around?|An owl can turn its head about three quarters of a circle.
+Where do I pay for fruit at the gardens?|Pay at the farmhouse.
+I picked four baskets. What does that come to?|Four baskets cost sixteen euros.
+Can I pay with my watch?|I don't know which payment methods they accept.
+How do I find the exit?|It's next to the orchard.
+Could you tell the farmer I'm coming?|I can't contact the farmer for you.
+
+valid|kitchen|
+We're making lunch for someone called Mo. Suggest a sandwich.|Try cheese and tomato on wholegrain bread.
+I got the name wrong. It's for Ali.|The lunch is for Ali.
+What if they dislike cheese?|Try hummus and cucumber instead.
+Do we have cucumber in the kitchen?|I can't see what you have in the kitchen.
+Who did I say needs lunch?|Ali.
+And what spread did you suggest in the second sandwich?|Hummus.
+
+valid|sailing|The sailing association holds its meetings on the last Monday of the month. The only available room is upstairs in the boathouse.
+Is there a meeting every week?|No, it's on the last Monday of each month.
+Where will it take place?|Upstairs in the boathouse.
+Is there a lift?|I don't know whether the boathouse has a lift.
+What's a simple way to remember port and starboard?|Port and left both have four letters. Starboard is the right side.
+Which side was port again?|Port is on the left when you face forward.
+Could you add my name to that meeting?|I can't register you for the meeting.
+
+valid|stationery|The print shop sells sketch paper in packs of twenty. Orders can be picked up from the warehouse.
+How many sheets are in two packs?|Two packs contain forty sheets.
+Could you see if my order's ready yet?|I can't see your order status. Check with the print shop.
+Where's the pickup point?|Collect your order from the warehouse.
+Who's the author of The Hobbit?|J. R. R. Tolkien.
+What kind of book is that?|It's a fantasy adventure.
+Back to the paper, where was I collecting it?|At the warehouse.

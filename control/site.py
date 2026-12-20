@@ -34,13 +34,15 @@ class Site:
         self.app[HOST] = self.host
         self.runner = web.AppRunner(self.app, access_log=None)
         self.dist = Path(os.getenv("VOICE_CLIENT_DIST", ROOT / "client/dist"))
+        self.serve_fixtures = True
 
     async def __aenter__(self):
         async def home(_):
             return web.FileResponse(self.dist / "index.html")
 
         self.app.router.add_get("/", home)
-        self.app.router.add_static("/fixtures/", ROOT / "bench/fixtures")
+        if self.serve_fixtures:
+            self.app.router.add_static("/fixtures/", ROOT / "bench/fixtures")
         self.app.router.add_static("/", self.dist)
         await self.runner.setup()
         await web.TCPSite(self.runner, "127.0.0.1", self.port).start()

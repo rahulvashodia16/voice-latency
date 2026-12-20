@@ -1,0 +1,41 @@
+block,threads,gap,load,id,mode,enabled,first,early,available_120,final,exact,raw_errors,canonical_errors,slip_ms,events,drops,redecodes,recovered
+1,3,176,7.13,1,v2-retry,True,,False,False,How much is museum admission?,False,7,7,2.5,17,0,0,0
+1,3,176,6.72,2,v2-retry,True,,False,False,What time do I go?,False,5,5,5.68,12,0,0,0
+1,3,176,6.5,3,v2-retry,True,,False,False,What time is that one?,False,4,4,3.18,10,0,0,0
+1,3,176,6.5,4,v2-retry,True,-167.28,True,True,Which day did I settle on?,True,0,0,7.13,9,0,0,0
+1,3,176,6.4,5,v2-retry,True,,False,False,Is a booking necessary to walk in the gardens?,False,5,5,6.58,18,0,0,0
+1,3,176,6.13,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,3.25,15,0,0,0
+1,3,176,6.44,7,v2-retry,True,,False,False,Read the new code back one digit at a time.,False,11,11,2.43,28,0,0,0
+1,3,176,6.32,8,v2-retry,True,-497.88,True,True,Could you cancel a booking for me right now?,True,0,0,2.31,14,0,0,0
+1,3,176,6.21,9,v2-retry,True,-225.45,True,True,What time does the museum close today?,True,0,0,2.22,10,0,0,0
+1,3,176,6.68,10,v2-retry,True,-385.78,True,True,How many minutes are in two and a half hours?,True,0,0,2.37,10,0,0,0
+2,3,560,7.18,1,v2-retry,True,-75.63,True,True,I have two adults and one child. How much is museum admission?,True,0,0,3.87,19,0,0,0
+2,3,560,7.01,2,v2-retry,True,-182.03,True,True,My tour is on Tuesday. What time do I go?,True,0,0,2.3,12,0,0,0
+2,3,560,7.25,3,v2-retry,True,,False,False,What time is that one?,False,4,4,2.42,15,0,0,0
+2,3,560,6.91,4,v2-retry,True,-174.75,True,True,Which day did I settle on?,True,0,0,2.31,9,0,0,0
+2,3,560,7.07,5,v2-retry,True,-12.68,True,True,I don't want the tour. Is a booking necessary to walk in the gardens?,True,0,0,2.32,21,0,0,0
+2,3,560,6.99,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.19,14,0,0,0
+2,3,560,7.88,7,v2-retry,True,,False,False,No. 049. Read the new code back one digit at a time.,False,10,7,2.67,35,0,0,0
+2,3,560,7.65,8,v2-retry,True,-499.54,True,True,Could you cancel a booking for me right now?,True,0,0,2.18,14,0,0,0
+2,3,560,7.99,9,v2-retry,True,-223.32,True,True,What time does the museum close today?,True,0,0,3.23,10,0,0,0
+2,3,560,7.99,10,v2-retry,True,-384.49,True,True,How many minutes are in two and a half hours?,True,0,0,2.23,10,0,0,0
+3,3,560,7.67,10,v2-retry,True,-397.62,True,True,How many minutes are in two and a half hours?,True,0,0,3.61,11,0,0,0
+3,3,560,8.02,9,v2-retry,True,-217.09,True,True,What time does the museum close today?,True,0,0,3.09,11,0,0,0
+3,3,560,7.46,8,v2-retry,True,-502.81,True,True,Could you cancel a booking for me right now?,True,0,0,3.95,14,0,0,0
+3,3,560,8.21,7,v2-retry,True,,False,False,No. 049. Read the new code back one digit at a time.,False,10,7,3.4,35,0,0,0
+3,3,560,8.2,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.18,14,0,0,0
+3,3,560,8.58,5,v2-retry,True,25.9,False,True,I don't want the tour. Is a booking necessary to walk in the gardens?,True,0,0,2.43,21,0,0,0
+3,3,560,8.13,4,v2-retry,True,-195.01,True,True,Which day did I settle on?,True,0,0,2.52,9,0,0,0
+3,3,560,8.52,3,v2-retry,True,,False,False,What time is that one?,False,4,4,2.49,16,0,0,0
+3,3,560,8.4,2,v2-retry,True,-113.77,True,True,My tour is on Tuesday. What time do I go?,True,0,0,4.66,12,0,0,0
+3,3,560,8.45,1,v2-retry,True,-70.52,True,True,I have two adults and one child. How much is museum admission?,True,0,0,3.47,19,0,0,0
+4,3,176,8.97,10,v2-retry,True,-393.73,True,True,How many minutes are in two and a half hours?,True,0,0,2.43,11,0,0,0
+4,3,176,8.81,9,v2-retry,True,-238.77,True,True,What time does the museum close today?,True,0,0,2.25,11,0,0,0
+4,3,176,8.59,8,v2-retry,True,-500.58,True,True,Could you cancel a booking for me right now?,True,0,0,2.7,14,0,0,0
+4,3,176,8.06,7,v2-retry,True,,False,False,Read the new code back one digit at a time.,False,11,11,3.01,29,0,0,0
+4,3,176,7.98,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.7,15,0,0,0
+4,3,176,7.77,5,v2-retry,True,,False,False,Is a booking necessary to walk in the gardens?,False,5,5,2.66,18,0,0,0
+4,3,176,7.77,4,v2-retry,True,-197.16,True,True,Which day did I settle on?,True,0,0,3.06,9,0,0,0
+4,3,176,8.03,3,v2-retry,True,,False,False,What time is that one?,False,4,4,2.49,11,0,0,0
+4,3,176,8.59,2,v2-retry,True,,False,False,What time do I go?,False,5,5,3.59,12,0,0,0
+4,3,176,9.26,1,v2-retry,True,,False,False,How much is museum admission?,False,7,7,2.98,17,0,0,0

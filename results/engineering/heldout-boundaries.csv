@@ -1,0 +1,11 @@
+file,earliest_ms,central_ms,latest_ms,observation
+01.flac,5260,5300,5345,short separate noise after last word
+03.flac,3980,4000,4065,soft final affricate and trailing noise
+10.flac,4640,4680,4740,soft final s then a separate thud
+11.flac,5260,5320,5440,persistent engine-like background
+12.flac,5530,5600,5665,trailing breath
+14.flac,5760,5820,5890,background persists past final consonant
+15.flac,4410,4470,4545,background and fading final consonant
+18.flac,4620,4650,4695,isolated noise after last vowel
+19.flac,5250,5350,5440,persistent noise after final syllable
+20.flac,5300,5360,5475,final vowel under sustained noise

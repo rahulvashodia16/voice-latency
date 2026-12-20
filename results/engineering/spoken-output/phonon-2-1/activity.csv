@@ -1,0 +1,5 @@
+arm,worker,model,offers,recorded,preview,preview_unavailable,preview_dropped,joined_preview,matched_selection,matched_confirmation,manual_end_deferred,manual_end_requested,continuation,resumed,flux_trigger,confirmed,endpoint_abandoned,conditional_hold,draft_request,draft_error,draft_retry,speech_retry,synthesis_input,synthesis_skipped,permit_uncertain,cancelled,history_skipped,mic_backlog,dispute_requests,joint_requests
+combined,livekit,luna-default,10,True,204,0,0,0,0,0,0,12,5,6,15,10,0,0,52,0,0,0,14,0,0,0,0,0,0,0
+combined,pipecat,luna-default,10,True,207,0,0,0,0,0,0,11,5,6,15,10,0,0,54,0,0,0,16,0,0,0,0,0,0,0
+phonon,livekit,luna-default,10,True,209,0,0,0,0,0,0,9,3,4,13,10,0,0,49,0,0,0,13,0,0,0,0,0,0,0
+phonon,pipecat,luna-default,10,True,206,0,0,0,0,0,0,7,3,4,13,10,0,0,54,0,0,0,13,0,0,0,0,0,0,0

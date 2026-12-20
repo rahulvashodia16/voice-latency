@@ -14,7 +14,7 @@ from pipecat.observers.base_observer import BaseObserver
 from pipecat.pipeline.pipeline import Pipeline
 from pipecat.pipeline.worker import PipelineParams, PipelineWorker
 from pipecat.processors.aggregators.llm_context import LLMContext
-from pipecat.processors.aggregators.llm_response_universal import LLMContextAggregatorPair
+from pipecat.processors.aggregators.llm_response_universal import LLMContextAggregatorPair, LLMUserAggregatorParams
 from pipecat.services.deepgram.flux.stt import DeepgramFluxSTTService
 from pipecat.services.elevenlabs.tts import ElevenLabsTTSService
 from pipecat.services.openai.llm import OpenAILLMService
@@ -25,7 +25,52 @@ from workers.anticipate import Prediction
 from workers.endpoint import QuietEnd
 from workers.quick import DRAFT_PROMPTS, GeneralDraft
 
-from workers.common import CHAT_MODEL, PROMPT, TTS_MODEL, VOICE, config, serve, STT_URL, PACKET_MS
+from workers.common import (
+    CHAT_MODEL,
+    LIVE_MODEL,
+    LOCAL_MODEL,
+    SENTENCE_GRACE,
+    TTS_MODEL,
+    VOICE,
+    config,
+    ends_sentence,
+    instructions,
+    serve,
+    STT_URL,
+    PACKET_MS,
+)
+
+
+class FlushSentence(F.ControlFrame):
+    """Serialize a delayed flush with text, cancellations and interruptions."""
+
+
+class LiveSpeech(ElevenLabsTTSService):
+    pending_flush = None
+    timer = None
+
+    async def process_frame(self, frame, direction):
+        if isinstance(frame, FlushSentence):
+            if self.pending_flush is frame:
+                self.pending_flush = None
+                remaining = await self._text_aggregator.flush()
+                if remaining:
+                    await self.stop_text_aggregation_metrics()
+                    await self._handle_aggregated_text(self._aggregated_text_frame(remaining))
+            return
+        if isinstance(
+            frame,
+            (F.LLMTextFrame, F.LLMFullResponseEndFrame, F.InterruptionFrame, F.CancelFrame, F.EndFrame),
+        ):
+            if self.timer:
+                self.timer.cancel()
+            self.pending_flush = None
+            if isinstance(frame, F.LLMTextFrame) and ends_sentence(frame.text):
+                marker = self.pending_flush = FlushSentence()
+                self.timer = asyncio.get_running_loop().call_later(
+                    SENTENCE_GRACE, lambda: self.create_task(self.queue_frame(marker))
+                )
+        await super().process_frame(frame, direction)
 
 
 class Tap(BaseObserver):
@@ -74,17 +119,25 @@ class Tap(BaseObserver):
                         output_tokens=metric.value.completion_tokens,
                     )
         elif isinstance(f, F.ErrorFrame):
-            t.log("provider_error", kind=type(f).__name__)
+            t.log(
+                "provider_error",
+                kind=type(f).__name__,
+                fatal=bool(f.fatal),
+                zero_audio=str(f.error).endswith("completed with no audio"),
+            )
+            t.failure(f"{f.category} {f.error}", recoverable=not f.fatal)
 
 
 async def run(spec, t, stop):
+    local = bool(spec.get("local"))
+    cloud = bool(spec.get("cloud"))
     local_end = QuietEnd(t) if spec["condition"] in ("G", "G5") else None
     predictor = local_end or (
         Prediction(t, spec["condition"] == "F") if spec["condition"] in ("F", "N") else None
     )
 
     general = spec["condition"] in DRAFT_PROMPTS
-    if general and not local_end:
+    if (t.live or general) and not local_end and not local and not cloud:
         predictor = GeneralDraft(t)
 
     class Flux(DeepgramFluxSTTService):
@@ -111,7 +164,11 @@ async def run(spec, t, stop):
                     return
                 elif event in ("Update", "EagerEndOfTurn"):
                     t.log("raw_interim", text=text)
-                    action, topic = predictor.update(text)
+                    action, topic = (
+                        predictor.update(text, eager=event == "EagerEndOfTurn")
+                        if t.live
+                        else predictor.update(text)
+                    )
                     if action == "prepare":
                         await self._handle_eager_end_of_turn(topic, data)
                         return
@@ -137,15 +194,29 @@ async def run(spec, t, stop):
         async def _process_context(self, context):
             t.request()
             self.measured_first = False
-            return await super()._process_context(context)
+            if cloud:
+                text = next(m["content"] for m in reversed(context.get_messages())
+                            if m.get("role") == "user")
+                async for piece in spec["audio"].reply(text):
+                    await self._push_llm_text(piece)
+                return
+            if local:
+                voice.begin()
+                stt.order.started.set()
+            result = await super()._process_context(context)
+            if local:
+                voice.prepare(None)
+            return result
 
         async def _push_llm_text(self, text):
             if text and not self.measured_first:
                 self.measured_first = True
                 t.log("model_token_before_gate")
+            if local:
+                voice.prepare(text)
             await super()._push_llm_text(text)
 
-    class Speech(ElevenLabsTTSService):
+    class Speech(LiveSpeech if t.live else ElevenLabsTTSService):
         async def _send_context_init(self, context_id):
             t.charge_speech(" ")
             await super()._send_context_init(context_id)
@@ -168,36 +239,96 @@ async def run(spec, t, stop):
             audio_out_sample_rate=24000,
             audio_in_user_tracks=False,
             audio_out_10ms_chunks=2,
+            **({"audio_out_queue_size_ms": 120} if local or cloud else {}),
         ),
     )
-    stt = Flux(
-        api_key=os.environ["DEEPGRAM_API_KEY"],
-        url=STT_URL,
-        sample_rate=16000,
-        enable_eager_end_of_turn="eager_eot_threshold" in opts,
-        vad_force_turn_endpoint=False,
-        settings=DeepgramFluxSTTService.Settings(**opts),
+    if cloud and spec.get("pcm"):
+        from workers.cloud import MicrophonePackets
+        packets = MicrophonePackets(t, spec["caller_identity"])
+
+        @transport.event_handler("on_data_received")
+        async def microphone(transport, data, participant_id):
+            if data == b"PCM?" and participant_id == packets.caller:
+                await transport.send_message("PCM!", participant_id)
+                return
+            try:
+                for frame in packets.decode(data, participant_id):
+                    await transport.input().push_audio_frame(F.InputAudioRawFrame(
+                        audio=bytes(frame.data), sample_rate=16000, num_channels=1
+                    ))
+            except ValueError as exc:
+                t.failure(exc)
+                stop.set()
+
+    if local or cloud:
+        from workers.pipecat.local import Microphone, Speaker
+
+        stt = Microphone(spec["audio"])
+        voice = Speaker(spec["audio"])
+        model_name = spec["audio"].model if cloud else spec.get("local_model", LOCAL_MODEL)
+        options = {"api_key": os.environ["OPENAI_API_KEY"]} if cloud else spec["local"]
+        llm = Chat(**options, settings=Chat.Settings(model=model_name, temperature=0))
+
+        @llm.event_handler("on_after_process_frame")
+        async def acknowledge_cancel(service, frame):
+            if isinstance(frame, F.UserTurnResponseCancelFrame):
+                voice.discard()
+                stt.order.withdrawn.set()
+    else:
+        stt = Flux(
+            api_key=os.environ["DEEPGRAM_API_KEY"],
+            url=STT_URL,
+            sample_rate=16000,
+            enable_eager_end_of_turn="eager_eot_threshold" in opts,
+            vad_force_turn_endpoint=False,
+            settings=DeepgramFluxSTTService.Settings(**opts),
+        )
+        model_name = LIVE_MODEL if t.live else CHAT_MODEL
+        llm = Chat(
+            api_key=os.environ["OPENAI_API_KEY"],
+            service_tier="priority" if general else None,
+            settings=Chat.Settings(
+                model=model_name,
+                **(
+                    {"extra": {"store": False, "reasoning_effort": "none"}}
+                    if t.live
+                    else {"temperature": 0, "max_completion_tokens": 32, "extra": {"store": False}}
+                ),
+            ),
+        )
+        voice = Speech(
+            api_key=os.environ["ELEVENLABS_API_KEY"],
+            auto_mode=True,
+            sample_rate=24000,
+            settings=Speech.Settings(model=TTS_MODEL, voice=VOICE),
+        )
+    prompt = spec.get("local_prompt") or instructions(
+        "local" if local else spec["condition"], spec.get("notes", "")
     )
-    llm = Chat(
-        api_key=os.environ["OPENAI_API_KEY"],
-        service_tier="priority" if general else None,
-        settings=Chat.Settings(
-            model=CHAT_MODEL, temperature=0, max_completion_tokens=32, extra={"store": False}
-        ),
-    )
-    voice = Speech(
-        api_key=os.environ["ELEVENLABS_API_KEY"],
-        auto_mode=True,
-        sample_rate=24000,
-        settings=Speech.Settings(model=TTS_MODEL, voice=VOICE),
-    )
-    messages = [{"role": "system", "content": DRAFT_PROMPTS.get(spec["condition"], PROMPT)}]
+    messages = [{"role": "system", "content": prompt}]
     if spec.get("history"):
         messages.append({"role": "assistant", "content": spec["history"]})
-    agg = LLMContextAggregatorPair(LLMContext(messages))
+    # Pipecat's implicit strategies construct a local Smart Turn model before STT metadata arrives.
+    user_params = None
+    if cloud:
+        user_params = LLMUserAggregatorParams(
+            user_turn_strategies=stt.eager_user_turn_strategies(enable_interruptions=True)
+        )
+        if hasattr(spec["audio"], "generation"):
+            # An empty turn can deliberately cancel playback. Pipecat's
+            # synthetic recovery message would bypass this worker's rule
+            # that every reply requires a current, committed primary text.
+            user_params.empty_user_turn = None
+    agg = LLMContextAggregatorPair(LLMContext(messages), user_params=user_params)
+    stopped = None
+    if cloud and hasattr(spec["audio"], "generation"):
+        from workers.pipecat.local import generation_hooks
+
+        stopped = generation_hooks(llm, agg.assistant())
     pipeline = Pipeline(
         [transport.input(), stt, agg.user(), llm, voice, transport.output(), agg.assistant()]
     )
+
     worker = PipelineWorker(
         pipeline,
         enable_rtvi=False,
@@ -225,7 +356,8 @@ async def run(spec, t, stop):
 
     @stt.event_handler("on_end_of_turn")
     async def final(stt, text):
-        t.log("provider_end", text=text)
+        if not local or text:
+            t.log("provider_end", text=text)
         t.receiving = False
 
     @agg.user().event_handler("on_user_turn_stopped")
@@ -234,11 +366,17 @@ async def run(spec, t, stop):
 
     @agg.assistant().event_handler("on_assistant_turn_stopped")
     async def answer(aggregator, message):
+        if stopped is not None:
+            spec["audio"].remember(message.content, message.interrupted, generation=stopped.get())
+        elif cloud:
+            spec["audio"].remember(message.content, message.interrupted)
         t.log("answer", text=message.content, interrupted=message.interrupted)
 
     async def warm():
+        if local or cloud:
+            return
         try:
-            await llm._client.models.retrieve(CHAT_MODEL, timeout=5)
+            await llm._client.models.retrieve(model_name, timeout=5)
             t.log("llm_connection_ready")
         except Exception as error:
             t.log("warmup_error", kind=type(error).__name__)

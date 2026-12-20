@@ -1,0 +1,181 @@
+train|linens|The linen stall sells cotton fabric for six dollars a metre and linen for nine dollars a metre. It shuts at one in the afternoon on market days.
+The sign said cotton was nine dollars a metre, didn't it?|Cotton is six dollars a metre. Nine is the price of linen.
+I'll need a metre of both, then. What will I pay?|Six plus nine comes to fifteen dollars.
+It's open until three on market days, right?|It closes at one in the afternoon on market days.
+Would they cut me a sample for free?|I don't know whether they offer free samples.
+Put both pieces aside under my name.|I can't reserve fabric. You'll need to arrange that with the stall.
+
+train|choir|New singers meet at Rowan Hall on Thursday evenings at six. A music folder costs two euros. There is no membership fee.
+I'm joining the choir and a friend said to go to the school on a Friday evening. Where should I turn up?|New singers meet at Rowan Hall on Thursday evenings at six.
+Will the membership cost twenty euros a month?|There's no membership fee.
+Can I get a folder while I'm there?|A music folder costs two euros. I don't know where they're handed out.
+My friend wants one too. What do the two folders come to?|Two folders come to four euros.
+Why does my voice sound different in an empty room?|Hard surfaces reflect sound, and an empty room has fewer soft things to absorb those reflections.
+
+train|clothing|The uniform supplier stocks navy and grey coats. A coat is thirty pounds. Adding initials costs five pounds per coat.
+Can I get a green one with my initials?|The available coat colours are navy and grey. Initials cost five pounds extra.
+Grey will do. What's that altogether for one?|Thirty-five pounds with the initials.
+Hang on, I've changed my mind. I want navy with no letters on it.|A plain navy coat is thirty pounds.
+Could you check the stockroom for my size?|I can't see current stock. The supplier can check your size.
+Which colour have I gone for?|Navy.
+
+train|ferry|The island ferry departs at twenty past eight in the morning. Crossing time is thirty minutes. A passenger pays five euros and a bicycle costs two euros extra.
+I need to ride across tomorrow. Can I catch the one at nine in the morning?|The departure I have is at eight twenty in the morning. I can't confirm a nine o'clock ferry.
+I thought it got there at nine thirty.|The eight twenty departure should arrive around eight fifty.
+I'm going as a foot passenger with my bike. How much for the crossing?|Five euros for you and two for the bike make seven euros.
+Is there a spare seat today?|I can't see live availability.
+Actually we'll be two people, with no bicycles. What's the fare in total?|Ten euros for two passengers.
+
+train|weights|Granola costs three pounds per bag. Dried fruit costs four pounds per packet. The market stand is next to the fountains.
+I've come to the main gate for the granola stand. Is this the right spot?|Look for the stand next to the fountains.
+Can you tell the vendor I'll be late?|I can't contact the vendor.
+I want two bags of granola and one packet of fruit. How much is that?|Six pounds for the granola plus four for the fruit makes ten pounds.
+Does the stall also sell honey?|I don't know whether it sells honey.
+Forget the dried fruit. What am I spending now?|Six pounds for the two bags of granola.
+
+train|woodshop|The woodshop opens at noon on Saturdays. It rents workbenches in two-hour blocks for sixteen dollars. A visitor must bring eye protection.
+Is it true I can start at nine this Saturday?|It opens at noon on Saturdays.
+Fine, do I have to bring anything?|Bring eye protection.
+I'm going in with a friend and we each want our own bench for two hours. What's the total?|That's two blocks at sixteen dollars each, so thirty-two dollars.
+Go ahead and confirm that for us.|I can't reserve the benches. Contact the woodshop to confirm.
+What is the difference between a square and a rectangle?|A rectangle has four right angles. A square is a rectangle with four equal sides.
+
+train|weatherdesk|Fieldwork begins at the oak tree at seven forty in the morning. Everyone will get a compass. Walking distance is three miles.
+I was told we'd hike seven miles and leave at ten. Is that what you have?|It's a three-mile walk starting at seven forty in the morning.
+Is it raining there now?|I don't have live conditions for the site.
+I don't own a compass. Do I need to buy one for this?|No, everyone will get a compass.
+Text me that meeting point.|I can't text it. You're meeting at the oak tree.
+Why does the needle on a compass turn?|The needle is a tiny magnet. It turns to line up with the Earth's magnetic field.
+
+train|dance|A beginner dance session lasts forty-five minutes. A single session is six pounds. Gloves are available at the door for three pounds.
+When I spoke to someone yesterday they said a session would only be twenty minutes. Is that correct?|The beginner session lasts forty-five minutes.
+How much do two participants pay if one needs gloves?|Twelve pounds for the two sessions plus three pounds for gloves makes fifteen pounds.
+I'd like a refund for last time. Can you sort it?|I can't issue a refund. You'd need to contact the organiser.
+How long do I have to claim it?|I don't have the refund terms.
+Could you tell me where Budapest is?|Budapest is the capital of Hungary.
+
+train|equipment|The audio club lends recorders for a week. Borrowers collect them at the media lab. A spare cable costs five euros.
+My friend said I can keep a recorder all month if I collect it from reception. Is that right?|The loan lasts a week and collection is at the media lab.
+Suppose I bring it back a day late. What will you charge?|I don't know the late return policy.
+Put a spare cable on my account as well.|I can't change your account. A spare cable costs five euros.
+What's the price of three cables?|Fifteen euros.
+How do I make a recording sound less echoey?|Move the microphone closer to the speaker and use a room with curtains, rugs or other soft furnishings.
+
+train|station|A shuttle picks up at Gate C at quarter to four in the afternoon. It goes to the science building and takes fifteen minutes.
+Did I hear gate B at a quarter past four?|It's Gate C at three forty-five in the afternoon.
+When would I get there?|Around four in the afternoon.
+Can I take a big suitcase with me?|I don't have the luggage rules for that shuttle.
+I've missed it. Find me another ride.|I can't check live rides. You could try the transport desk or a local taxi service.
+What building was it heading to again?|The science building.
+
+train|laundry|The wash cycle costs four dollars. The dryer costs two dollars. Machines accept coins at the West End location.
+I'm in the West End and the dryer is four dollars, right?|The dryer is two dollars. The wash is four.
+I need one wash and one dry. What's that in total?|Six dollars.
+Are there any machines free at the moment?|I can't see which machines are free.
+Does the one on Park Avenue accept coins as well?|I only have that information for the West End location.
+How do people count in Roman numerals up to three?|One is I, two is II and three is III.
+
+train|farm|The seed exchange meets on the second Friday of every month. Swaps are free. Potting mix is six dollars a sack.
+I was going to come to the exchange this Tuesday. Is that the day?|The exchange meets on the second Friday of the month.
+How much do I owe for the seeds I swap?|There's no charge for swapping.
+Then put me down for two sacks of mix.|I can't place an order. Two sacks would cost twelve dollars.
+Can they be delivered?|I don't know whether delivery is offered.
+Now change the subject. Why do seeds need water to sprout?|Water lets a seed swell and activates the processes that help the new root start growing.
+
+train|studio|A single hour in the recording booth is ten euros. An engineer costs fifteen euros per hour. Recording is by appointment.
+We were told an engineer comes with the booth for ten euros all in. Is that true?|The booth is ten euros an hour. An engineer is another fifteen euros per hour.
+What's the cost with the engineer for one hour?|Twenty-five euros.
+Can I just walk in with my band?|Recording is by appointment.
+I've already made one. Could you move it to next week?|I can't change appointments. Please contact the studio to move it.
+Is Friday free?|I can't see the studio's availability.
+
+train|awards|Prize certificates can be collected at the office until Friday. They carry the name entered on the entry form. Reprints cost three pounds.
+I have until the end of next month to collect mine, yes?|The collection deadline I have is Friday.
+What name is actually on my certificate?|It should match the entry form, but I can't see what you entered.
+Please update it to my full name.|I can't edit your certificate. Ask the office about changing the name.
+Is there a charge if I need them to print it again?|A reprint costs three pounds.
+Why do people put a watermark on paper?|It can help identify the maker and make a document harder to copy convincingly.
+
+train|rental|Paddles are included with a canoe. A canoe rents for twelve dollars per hour and seats two. A dry bag costs five dollars.
+Can the three of us take one canoe?|It seats two, so one canoe won't fit all three of you.
+We only need one for two people now. What does it cost for an hour with a dry bag?|Twelve dollars for the canoe and five for the bag make seventeen dollars.
+Do we pay extra for paddles too?|Paddles are included.
+Is the water calm enough to go out right now?|I can't check current water conditions. Ask the operator before heading out.
+Do you remember how many of us are going now?|Two of you.
+
+train|knitting|The knitting circle meets in Room Seven. A ball of yarn costs four pounds. A set of needles costs six pounds.
+Is it Room Seventeen for knitting this evening?|The knitting circle meets in Room Seven.
+Where else can I buy yarn nearby?|I'd need to know the area to suggest where to look.
+What's the price there for two balls of yarn and one set of needles?|At the circle that would be eight pounds for the yarn plus six for the needles, fourteen pounds total.
+What time does it start?|I don't have a start time for the circle.
+I just found my needles. How much for the yarn by itself?|Eight pounds for two balls.
+
+train|logins|
+Pull up my last invoice and read me the amount.|I can't access your invoices. You can check the billing section of the service you used.
+Then mark that one as paid for me.|I can't change your billing records.
+How do I know if the payment went through?|Look for a receipt or a completed payment in the account you used.
+My name's Lee and I usually pay through an app. Can you see which one?|I can't see your apps or payment history.
+What did I tell you my name was?|Lee.
+
+train|errands|
+I've got a guitar lesson just before my French class. Both are at the arts centre.|You've got guitar first, then French at the arts centre.
+My mistake, it's a Spanish class. What's the order again?|Guitar first, then Spanish.
+How do I ask a shopkeeper for water in Spanish?|You could say, agua por favor. That means water, please.
+Will you call the centre and tell them I'm on my way?|I can't place calls. You can contact the centre directly.
+What instrument am I learning?|Guitar.
+
+train|notebook|
+I'm trying to decide whether to get a notebook with dots or one with lines for sketching floor plans.|A dotted notebook would give you a grid for measuring without many lines across the drawing.
+Order it in dark blue for me.|I can't place an order. You could look for a dark blue dotted notebook.
+Actually black, sorry. Which colour did I just pick?|Black.
+Can you check whether I already have one like that in my desk drawer?|I can't see inside your drawer.
+What made you suggest dots in the first place?|They give you a grid to line up walls and keep the scale consistent.
+
+train|astronomy|
+I'm looking at a really bright light near the horizon. Can you tell me what it is?|I can't see it from here. Where are you looking from and in which direction?
+I haven't got my bearings. How can I find north?|A compass or the compass on your phone can help you locate north.
+Find my phone for me.|I can't locate your phone. You could use a device finder from another device.
+It's in my hand now. Is the torch still on?|I can't see the phone. Check the torch control on its screen.
+Why do distant stars sometimes seem to flicker?|Moving air in the atmosphere bends their light slightly differently from moment to moment.
+
+train|names|
+Our rescue dog is called Cora and our tabby is Max. Which one's the cat?|Max is the cat.
+I got their names backwards. Tell me the dog's name now.|Max is the dog.
+Do you know what street I live on?|You haven't told me and I don't have access to your address.
+Send that information to my landlord.|I can't contact anyone outside this call.
+Which pet is Cora again?|Cora is the cat.
+
+train|museumwork|
+I'm making labels for rocks. What would be a good thing to include?|Include the rock type, where you found it and a feature that helps identify it.
+Can you pull the location from my camera roll?|I can't access your photos. You can check a photo's details for a saved location.
+The first is from Dorset and the second came from Devon.|You've got Dorset first and Devon second.
+Change the second to Cornwall. Which two places go on the labels?|Dorset and Cornwall.
+What did I originally say for the second one?|Devon.
+
+valid|tailor|A trouser repair is nine euros. New buttons are two euros each. Finished work is collected from the counter on Friday.
+Can I pick up my trousers at the warehouse on Monday?|Collection is at the counter on Friday.
+How much for the repair and one button?|Eleven euros.
+What about two buttons with the repair?|Thirteen euros.
+Have you finished mine yet?|I can't check the status of your repair.
+Write to the tailor on my behalf.|I can't send messages. You'll need to contact the tailor directly.
+
+valid|cameras|The video lab has six editing stations. Anyone using a station must sign in. An hour costs eight dollars.
+I heard the lab has ten stations and I don't need to register. Did I hear right?|There are six stations and you need to sign in.
+Does a student get a discount?|I don't have any information on student discounts.
+What's two hours for one of us?|Sixteen dollars.
+Reserve my station for tonight.|I can't make reservations.
+Can you tell me how a microphone works?|It converts tiny vibrations caused by sound waves into an electrical signal.
+
+valid|language|
+My children picked a subject each. Pat chose design and Sam chose geography.|Pat has design and Sam has geography.
+They've just swapped. Who has geography now?|Pat.
+Could you look up their grades for me?|I can't see their school records.
+What is a peninsula?|A piece of land surrounded by water on most sides and joined to a larger land area.
+What did Sam choose originally?|Geography.
+
+valid|rugs|A small rug costs ten pounds to clean and a larger one costs eighteen. Rugs are collected at the red counter.
+I was sent to the blue counter to collect a rug. Is that correct?|Collection is at the red counter.
+We left one of each size. What's the charge for both?|Twenty-eight pounds.
+Can you tell if the red counter is busy just now?|I can't see the queue there.
+What is the turnaround time?|I don't have a turnaround time for the cleaning service.
+I meant to ask about two small rugs and nothing else. How much would that be?|Twenty pounds.

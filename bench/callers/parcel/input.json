@@ -1,0 +1,55 @@
+{
+  "notes": "The courier's standard parcel weight limit is six kilograms. The drop-off desk is on Willow Street. Same-day delivery costs eleven pounds per parcel.",
+  "turns": [
+    {
+      "text": "I need to send a parcel. Where do I drop it off?",
+      "file": "1.flac",
+      "end_ms": 3352.0
+    },
+    {
+      "text": "It weighs eight kilograms. Will that qualify for your standard service?",
+      "file": "2.flac",
+      "end_ms": 4455.0
+    },
+    {
+      "text": "Sorry, it actually weighs five. Is that within the limit?",
+      "file": "3.flac",
+      "end_ms": 3592.0
+    },
+    {
+      "text": "How much would same day delivery cost for two parcels?",
+      "file": "4.flac",
+      "end_ms": 3250.0
+    },
+    {
+      "text": "Can you arrange a pickup for me?",
+      "file": "5.flac",
+      "end_ms": 1797.0
+    },
+    {
+      "text": "How late is the desk open on Mondays?",
+      "file": "6.flac",
+      "end_ms": 2387.0
+    },
+    {
+      "text": "Switching topics. Why does a ball bounce?",
+      "file": "7.flac",
+      "end_ms": 2715.0
+    },
+    {
+      "text": "What is seventeen plus twenty six?",
+      "file": "8.flac",
+      "end_ms": 2224.0
+    },
+    {
+      "text": "Can you see how much battery is left on my phone?",
+      "file": "9.flac",
+      "end_ms": 2987.0
+    },
+    {
+      "text": "How heavy was my parcel again?",
+      "file": "10.flac",
+      "end_ms": 2027.0
+    }
+  ]
+}

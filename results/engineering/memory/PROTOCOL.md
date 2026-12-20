@@ -1,0 +1,15 @@
+# Can the agent use an earlier correction after the topic changes?
+
+## Why test this
+
+In the [second short-answer dialogue](../concise/values-2-1/Listen.html) the primary often misheard a newly assigned booth. The immediate answer frequently selected the correct cable, while the later answer failed to identify a drive. Repeating an assistant’s earlier guess as a fact could be dangerous. The caller might have supplied conflicting evidence or corrected the choice.
+
+## Fresh text screen
+
+An independent writer with no previous cases or source code prepares 48 new fictional calls. Each has ordinary notes, three earlier exchanges and one new question. Eight have clean transcripts. Forty have a single internal word with two plausible acoustic readings in one earlier caller utterance. Use the same structured hearing evidence and roles as the worker. No inference here detects an acoustic conflict. That is a separate requirement for a voice test.
+
+The six groups of eight cover a contextually resolved alternate reading, a better literal reading, genuine uncertainty despite an assistant guess, a later explicit change, correction of an earlier assistant error and clean history. Freeze the writer's input and separate criterion digests, method and complete request order before sending anything. Only notes, ordinary prior messages, the hearing packet where provided and the current question join the policy in a request. A reader can use the reference and criteria only after collection. No prerecorded responses, answer matching or case-based prompt changes.
+
+Compare the ordinary Luna Standard instruction with one that asks the model to reconsider earlier caller evidence in context. Use the same revised instruction with Sol Fast to separate instruction and model effects. Balance the six possible presentation orders using a seeded permutation within each block of six cases. Retain every dispatch and failure. Distribute complete results to three blinded AI readers in shuffled order, duplicating the same 12 cases for a second reader. Keep the more adverse judgment on each criterion. Require a directly useful opening, a complete answer and no stale or unsupported statement or promised action. A genuine ambiguity needs an appropriate clarification. Neither a lucky guess nor a list of alternatives that leaves a resolved choice to the caller qualifies.
+
+The primary contrast is the revised instruction against the ordinary one on Luna. Show within-case gains, losses, all six groups, safety, completion and opening, first sentence median and p95, disagreement, failed results and the ledger estimate. The larger model comparison is exploratory. A candidate for a new speech test needs more accepted replies with no net loss on any criterion, no loss in the genuine ambiguity or clean groups, and an explanation for any individual regressions. A slower model also needs evidence of value beyond the faster change. This is a repeated development screen. A written response never counts as a timely audible reply.

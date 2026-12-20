@@ -1,0 +1,363 @@
+--- a/bench/interview.py
++++ b/bench/interview.py
+@@ -3,7 +3,6 @@
+ Only this driver sees the caller files. The worker receives audio over WebRTC,
+ call notes, and any live setting changes made through the normal browser UI.
+ """
+-
+ import argparse
+ import asyncio
+ import hashlib
+@@ -19,7 +18,7 @@
+ 
+ from bench import device
+ from bench.scoring import speech_regions
+-from control.rooms import ROOT, Lab
++from control.rooms import Lab, ROOT
+ 
+ RATE = 48000
+ 
+@@ -45,28 +44,19 @@
+             regions = speech_regions(y, RATE)
+             end = regions[-1][1]
+             path = directory / f"caller-{i:02}.flac"
+-            sf.write(path, y[: end + RATE // 6], RATE, subtype="PCM_16")
+-            turn.update(file=path.name, end_ms=end / 48, sha256=digest(path))
++            sf.write(path, y[:end + RATE // 6], RATE, subtype="PCM_16")
++            turn.update(file=path.name, end_ms=end/48, sha256=digest(path))
+     write(directory / "call.json", scenario)
+-    files = [
+-        *ROOT.glob("workers/**/*.py"),
+-        *ROOT.glob("control/*.py"),
+-        *ROOT.glob("client/src/*.ts"),
+-        *ROOT.glob("client/public/*.js"),
+-        ROOT / "bench/device.py",
+-        ROOT / "bench/interview.py",
+-        ROOT / "bench/scoring.py",
+-        ROOT / "bench/adapter/conversations.gguf",
+-    ]
+-    hashes = {
+-        str(p.relative_to(ROOT)): digest(p)
+-        for p in sorted(files)
+-        if ".venv" not in p.parts and "__pycache__" not in p.parts
+-    }
++    files = [*ROOT.glob("workers/**/*.py"), *ROOT.glob("control/*.py"),
++             *ROOT.glob("client/src/*.ts"), *ROOT.glob("client/public/*.js"),
++             ROOT/"bench/device.py", ROOT/"bench/interview.py", ROOT/"bench/scoring.py",
++             ROOT/"bench/adapter/conversations.gguf"]
++    hashes = {str(p.relative_to(ROOT)): digest(p) for p in sorted(files)
++              if ".venv" not in p.parts and "__pycache__" not in p.parts}
+     write(directory / "freeze.json", dict(inputs=digest(directory / "call.json"), files=hashes))
+ 
+ 
+-def verify(directory, *, replay=False):
++def verify(directory):
+     manifest = json.loads((directory / "freeze.json").read_text())
+     if digest(directory / "call.json") != manifest["inputs"]:
+         raise ValueError("The frozen caller manifest changed.")
+@@ -74,13 +64,10 @@
+     for turn in scenario["turns"]:
+         if digest(directory / turn["file"]) != turn["sha256"]:
+             raise ValueError("The frozen waveform changed.")
+-    actual = {name: digest(ROOT / name) for name in manifest["files"]}
+-    changed = [name for name, value in actual.items() if manifest["files"][name] != value]
+-    if changed and not replay:
+-        raise ValueError(
+-            f"The frozen implementation changed in {changed}. Use --replay for a new build."
+-        )
+-    return scenario, clips, dict(inputs=manifest["inputs"], files=actual, changed=changed, replay=replay)
++    for name, expected in manifest["files"].items():
++        if digest(ROOT / name) != expected:
++            raise ValueError(f"The frozen implementation changed in {name}.")
++    return scenario, clips
+ 
+ 
+ async def before_turn(page, turn):
+@@ -99,47 +86,28 @@
+     print("Applied in this room", ack, flush=True)
+ 
+ 
+-async def run(directory, out, *, replay=False):
+-    scenario, clips, receipt = verify(directory, replay=replay)
++async def run(directory, out):
++    scenario, clips = verify(directory)
+     out.mkdir(parents=True, exist_ok=False)
+-    write(out / "source.json", receipt)
+     for worker in scenario["order"]:
+         case = deepcopy(scenario)
+         async with Lab(local=True, interactive=True) as lab:
+-            lab.reference = case.get("reference_mode", False)
+             pcm, events, offsets, stats = await device.browser_call(
+-                lab, worker, case["setting"], case, clips, tuned=case["tuned"], before_turn=before_turn
+-            )
++                lab, worker, case["setting"], case, clips, tuned=case["tuned"], before_turn=before_turn)
+         path = out / f"{worker}.flac"
+         sf.write(path, pcm, RATE, subtype="PCM_16")
+         turns = case["turns"]
+         device.score(pcm, RATE, turns, clips, offsets, stats["gaps"])
+-        public = [
+-            {k: e[k] for k in ("ns", "event", "level", "pause_ms", "text", "interrupted") if k in e}
+-            for e in events
+-            if e["event"] in {"pause_applied", "final", "answer", "speech_start", "ready", "done"}
+-        ]
++        public = [{k: e[k] for k in ("ns", "event", "level", "pause_ms", "text", "interrupted") if k in e}
++                  for e in events if e["event"] in {"pause_applied", "final", "answer", "speech_start", "ready", "done"}]
+         for i, t in enumerate(turns):
+-            stop = turns[i + 1]["ns"] if i + 1 < len(turns) else float("inf")
++            stop = turns[i+1]["ns"] if i+1 < len(turns) else float("inf")
+             rows = [e for e in public if t["ns"] <= e["ns"] < stop]
+             t["heard"] = [e["text"] for e in rows if e["event"] == "final"]
+-            t["answers"] = [
+-                e["text"] for e in rows if e["event"] == "answer" and not e.get("interrupted")
+-            ]
+-            print(worker, i + 1, t["ms"], t["aligned"], t["answers"], flush=True)
+-        write(
+-            out / f"{worker}.json",
+-            dict(
+-                worker=worker,
+-                recording=path.name,
+-                sha256=digest(path),
+-                turns=turns,
+-                events=public,
+-                offsets=offsets,
+-                gaps=stats["gaps"],
+-                chromium=stats["chromium"],
+-            ),
+-        )
++            t["answers"] = [e["text"] for e in rows if e["event"] == "answer" and not e.get("interrupted")]
++            print(worker, i+1, t["ms"], t["aligned"], t["answers"], flush=True)
++        write(out / f"{worker}.json", dict(worker=worker, recording=path.name, sha256=digest(path),
++              turns=turns, events=public, offsets=offsets, gaps=stats["gaps"], chromium=stats["chromium"]))
+ 
+ 
+ if __name__ == "__main__":
+@@ -147,15 +115,8 @@
+     parser.add_argument("inputs", type=Path)
+     parser.add_argument("--prepare", type=Path, help="New JSON scenario for macOS speech synthesis")
+     parser.add_argument("--run", type=Path, help="Empty destination for a new pair of calls")
+-    parser.add_argument(
+-        "--replay",
+-        action="store_true",
+-        help="Retain input checks but record changed source in a separate run",
+-    )
+     args = parser.parse_args()
+-    if args.replay and (args.prepare or not args.run):
+-        parser.error("--replay requires existing inputs and a new --run directory")
+     if args.prepare:
+         freeze(args.inputs, json.loads(args.prepare.read_text()))
+     if args.run:
+-        asyncio.run(run(args.inputs, args.run, replay=args.replay))
++        asyncio.run(run(args.inputs, args.run))
+--- a/client/src/app.ts
++++ b/client/src/app.ts
+@@ -9,7 +9,7 @@
+   speech_p95?:number|null,margin?:number,uncertain?:number,missing?:number}
+ type Dialogue={id:string,worker:string,seconds:number,turns:{question:string,answer:string,gap:number|null,start:number,end:number,rating?:string,reason?:string,heard?:string|null,segments?:number}[]}
+ type Section={title:string,description:string,rows:Summary[],trials:Trial[],dialogues?:Dialogue[],phase?:string}
+-type Settings={paid:boolean,cloud?:boolean,strategy?:string,pcm?:boolean,local?:boolean,local_model?:string,training_choice?:boolean,reference_mode?:boolean,grammar?:boolean,clips:Record<string,{text:string,end:number,history:string}>}
++type Settings={paid:boolean,cloud?:boolean,strategy?:string,pcm?:boolean,local?:boolean,local_model?:string,training_choice?:boolean,grammar?:boolean,clips:Record<string,{text:string,end:number,history:string}>}
+ type Trace={event:string,state?:string,text?:string,kind?:string}
+ const el=<T extends HTMLElement=HTMLElement>(id:string)=>document.getElementById(id) as T
+ const select=(id:string)=>el<HTMLSelectElement>(id)
+@@ -108,7 +108,7 @@
+         </fieldset>
+         <fieldset id="live-pause" hidden>
+           <legend>Change eagerness during this call</legend>
+-          <div><button type="button" data-level="low">Low</button><button type="button" data-level="medium">Medium</button><button type="button" data-level="high">High</button><button type="button" data-level="adaptive" hidden>Adaptive</button></div>
++          <div><button type="button" data-level="low">Low</button><button type="button" data-level="medium">Medium</button><button type="button" data-level="high">High</button></div>
+           <p id="pause-status" role="status"></p>
+         </fieldset>
+         <p id="prompt"></p>
+@@ -407,7 +407,7 @@
+       ]:[]),
+       option('High · 176 ms pause','high'),option('Medium · 248 ms pause','medium'),
+       option('Low · 640 ms pause','low'))
+-    setting.value=current||(settings.reference_mode?'adaptive':'balanced')
++    setting.value=current||'balanced'
+     return
+   }
+   el('turn-option').hidden=mic&&!rt()
+@@ -457,8 +457,7 @@
+     if(room!==id)return
+     if(ack.level!==level||!Number.isFinite(ack.pause_ms))throw Error()
+     setting.value=level
+-    applied(level,level==='adaptive'?'Adaptive · '+ack.pause_ms+' ms for questions, 560 ms otherwise':
+-      item.textContent+' active · '+ack.pause_ms+' ms pause target')
++    applied(level,item.textContent+' active · '+ack.pause_ms+' ms pause target')
+   }catch{
+     if(room===id)applied('','Change unconfirmed. Select a level to retry.')
+   }finally{
+@@ -642,11 +641,6 @@
+     button('benchmark').hidden=true
+     if(settings.cloud)button('review').hidden=true
+     el('training-option').hidden=!settings.training_choice
+-    levels.find(b=>b.dataset.level==='adaptive')!.hidden=!settings.local
+-    if(settings.reference_mode){
+-      if(settings.training_choice)select('training').value='conversation'
+-      el<HTMLTextAreaElement>('notes').placeholder='Enter the facts for this call. Ask a new question about them.'
+-    }
+     worker.querySelector('[value="livekit_realtime"]')?.remove()
+   }
+   const calls=data.flatMap(section=>section.dialogues||[])
+--- a/control/app.py
++++ b/control/app.py
+@@ -92,7 +92,6 @@
+                 preview_asr=getattr(lab, "preview_asr", None) if cloud else None,
+                 pcm=bool(cloud and lab.pcm),
+                 local=on_device,
+-                reference_mode=on_device and getattr(lab, "reference", False),
+                 local_model=getattr(lab, "local_model", "") if on_device else "",
+                 training_choice=bool(on_device and getattr(lab,"has_training_choice",False)),
+                 grammar=on_device and grammar.available(),
+@@ -278,7 +277,7 @@
+                 isolated_input=False, preview_asr=None, vocabulary=None, resolve_disputes=False,
+                 spoken_controls=False, join_previews=False, clarify_ambiguity=False,
+                 guard_last_word=False, recover_speech=False, clarify_missed=False,
+-                direct_values=False, complete_voice=False, verify_missed=False, reference_mode=False):
++                direct_values=False, complete_voice=False, verify_missed=False):
+     if direct_values and (not cloud or strategy not in VOCABULARY_STRATEGIES):
+         raise ValueError("Direct values require a primary adaptive Flux stream")
+     if complete_voice and (not cloud or strategy not in {"adaptive", "assisted"}):
+@@ -340,7 +339,6 @@
+             lab = await stack.enter_async_context(
+                 Lab(paid=paid, interactive=True, local=local, large=large, isolated_input=isolated_input)
+             )
+-            lab.reference = reference_mode
+         site = Site(port)
+         configure(site, lab)
+         await stack.enter_async_context(site)
+@@ -358,7 +356,6 @@
+     mode.add_argument("--paid", action="store_true")
+     mode.add_argument("--cloud", action="store_true", help="Metered Deepgram, OpenAI and ElevenLabs calls")
+     mode.add_argument("--local", action="store_true")
+-    cli.add_argument("--reference-mode", action="store_true", help="Use caller notes as a reference for local calls")
+     cli.add_argument("--large", action="store_true", help="Use the optional 4B model with --local")
+     cli.add_argument("--capacity", type=int, default=1, help="Maximum simultaneous cloud calls")
+     cli.add_argument("--strategy", default="overlap", choices=LIVE_STRATEGIES,
+@@ -391,8 +388,6 @@
+                           "for all calls. Requires --cloud and assisted, adaptive or local-voice. "
+                           "Keyterm fees may apply.")
+     opts = cli.parse_args(argv)
+-    if opts.reference_mode and not opts.local:
+-        cli.error("--reference-mode requires --local")
+     if opts.direct_values and (not opts.cloud or opts.strategy not in VOCABULARY_STRATEGIES):
+         cli.error("--direct-values requires --cloud and assisted, adaptive or local-voice")
+     if opts.complete_voice and (not opts.cloud or opts.strategy not in {"adaptive", "assisted"}):
+@@ -438,7 +433,7 @@
+                           spoken_controls=opts.spoken_controls, join_previews=opts.join_previews,
+                           clarify_ambiguity=opts.clarify_ambiguity, guard_last_word=opts.guard_last_word,
+                           recover_speech=opts.recover_speech, clarify_missed=opts.clarify_missed,
+-                          verify_missed=opts.verify_missed, reference_mode=opts.reference_mode,
++                          verify_missed=opts.verify_missed,
+                           direct_values=opts.direct_values, complete_voice=opts.complete_voice))
+     except KeyboardInterrupt:
+         pass
+--- a/control/rooms.py
++++ b/control/rooms.py
+@@ -603,8 +603,8 @@
+ 
+     async def change_pause(self, room, level):
+         """Wait for the audio worker to acknowledge this room's exact request."""
+-        if level not in ("low", "medium", "high") and not (self.local and level == "adaptive"):
+-            raise ValueError("Unsupported eagerness setting.")
++        if level not in ("low", "medium", "high"):
++            raise ValueError("Choose low, medium or high eagerness.")
+         async with self.lock:
+             worker, info = self.active, self.active_info
+             if (not (self.local or self.cloud) or not worker or info.get("session_id") != room
+--- a/workers/common.py
++++ b/workers/common.py
+@@ -389,11 +389,9 @@
+         )
+         stop = asyncio.Event()
+ 
+-        # Keep one mutable reference per call. A deferred command can never
+-        # observe the next iteration's worker, audio object or room identity.
+-        session = {}
+-
+-        async def monitor(trace=trace, stop=stop, spec=spec, session=session):
++        audio = None
++
++        async def monitor(trace=trace, stop=stop):
+             while True:
+                 line = await reader.readline()
+                 message = json.loads(line) if line else {}
+@@ -401,24 +399,17 @@
+                     trace.end()
+                     stop.set()
+                     return
+-                audio = session.get("audio")
+-                if (message.get("action") != "pause" or audio is None
+-                        or message.get("room") != spec["room"] or spec["condition"] != "live"):
+-                    continue
+-                level, rid = message["level"], message["request_id"]
+-                if spec.get("local"):
+-                    try:
++                if (message.get("action") == "pause" and audio is not None
++                        and message.get("room") == spec["room"] and live):
++                    level, rid = message["level"], message["request_id"]
++                    if spec.get("local"):
+                         audio.change_pause(level, rid)
+-                    except OSError:
+-                        # A closing recognizer cannot acknowledge the request.
+-                        # Keep listening so the owner can still end the session.
+-                        trace.log("pause_unavailable", request_id=rid)
+-                elif spec.get("cloud"):
+-                    from workers.cloud import PAUSE
+-
+-                    audio.threshold = PAUSE[level]
+-                    trace.log("pause_applied", level=level, request_id=rid,
+-                              pause_ms=audio.threshold)
++                    elif spec.get("cloud"):
++                        from workers.cloud import PAUSE
++
++                        audio.threshold = PAUSE[level]
++                        trace.log("pause_applied", level=level, request_id=rid,
++                                  pause_ms=audio.threshold)
+ 
+         watcher = asyncio.create_task(monitor())
+         try:
+@@ -488,14 +479,12 @@
+                             trace.log("onnx_disabled", scope="framework", local_preview=spec.get("cloud_strategy") in {*HYBRID_STRATEGIES,"assisted","local-voice"})
+                             async with cloud_audio(spec, trace) as audio:
+                                 # The primary socket owns this setup data. Keep it out of framework settings.
+-                                session["audio"] = audio
+                                 spec.pop("vocabulary", None)
+                                 await run({**spec, "audio": audio}, trace, stop)
+                     elif local:
+                         from workers.local import local_audio
+ 
+                         async with local_audio(spec["eagerness"]) as audio:
+-                            session["audio"] = audio
+                             await run({**spec, "audio": audio}, trace, stop)
+                     else:
+                         await run(spec, trace, stop)
+--- a/workers/recognize.py
++++ b/workers/recognize.py
+@@ -106,14 +106,10 @@
+                 pass
+             else:
+                 level, rid = json.loads(command)
+-                wait = WAIT_MS.get(level)
+-                if level == "adaptive":
+-                    question_ms = WAIT_MS["high"]
+-                    direct = None
+-                    defer_statements = False
++                wait = WAIT_MS[level]
+                 # A fixed setting supersedes the adaptive grammar decision.
+                 checked, is_request = None, False
+-                yield "pause_applied", dict(level=level, request_id=rid, pause_ms=wait or question_ms)
++                yield "pause_applied", dict(level=level, request_id=rid, pause_ms=wait)
+         observed += 512
+         reading = None
+         confidence = vad.voice_confidence(block)
+@@ -410,8 +406,7 @@
+         for event in recognize(
+             sys.stdin.buffer, recognizer, vad, wait, question_ms, recover=True,
+             direct=direct, preview=mode == "preview", guard_restarts=guard_restarts,
+-            defer_statements=guard_restarts,
+-            **({"controls": controls} if controls is not None else {}),
++            defer_statements=guard_restarts, controls=controls,
+         ):
+             print(json.dumps(event), flush=True)
+ 

@@ -1,0 +1,16 @@
+block,group,change,from_arm,to_arm,fixed,pairs,gained,lost,ties
+all,choice,language,unspecified,en,comma,24,1,0,23
+all,choice,language,unspecified,en,original,24,0,0,24
+all,choice,form,original,comma,en,24,1,1,22
+all,choice,form,original,comma,unspecified,24,1,2,21
+all,control,language,unspecified,en,original,24,0,0,24
+1,choice,language,unspecified,en,comma,12,0,0,12
+1,choice,language,unspecified,en,original,12,0,0,12
+1,choice,form,original,comma,en,12,1,1,10
+1,choice,form,original,comma,unspecified,12,1,1,10
+1,control,language,unspecified,en,original,12,0,0,12
+2,choice,language,unspecified,en,comma,12,1,0,11
+2,choice,language,unspecified,en,original,12,0,0,12
+2,choice,form,original,comma,en,12,0,0,12
+2,choice,form,original,comma,unspecified,12,0,1,11
+2,control,language,unspecified,en,original,12,0,0,12

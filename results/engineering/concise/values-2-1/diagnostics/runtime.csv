@@ -1,0 +1,9 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+combined,values-2-1-combined,livekit,10,1,True,459,4.964,0,9.128,10.106,5249,11.619542,3283,12.233792,0,0,0,1582,1,0,0,0,0,0,0,0,0,77,14,1,5
+combined,values-2-1-combined,pipecat,10,1,True,442,2.688,0,9.705,11.754,5167,7.568459,3200,14.595292,0,0,0,1588,1,0,0,0,0,0,0,0,0,80,15,1,5
+local-values,values-2-1-local-values,livekit,10,1,True,424,2.226,0,7.407,9.617,4887,7.314917,2599,14.436833,0,0,0,1612,1,0,0,0,0,0,0,0,0,75,14,1,5
+local-values,values-2-1-local-values,pipecat,10,1,True,395,6.5,0,8.528,9.686,4670,8.865792,2340,12.681041,0,0,0,1822,1,0,0,0,0,0,0,0,0,78,15,1,6
+phonon,values-2-1-phonon,livekit,10,1,True,410,4.926,0,8.836,9.596,4750,7.297,2477,17.045625,0,0,0,1602,1,0,0,0,0,0,0,0,0,74,12,1,4
+phonon,values-2-1-phonon,pipecat,10,1,True,444,8.394,0,9.177,9.997,5260,10.565958,3398,12.928291,0,0,0,2037,1,0,0,0,0,0,0,0,0,79,15,3,7
+values,values-2-1-values,livekit,10,1,True,451,3.992,0,8.515,9.913,5149,10.018708,3012,15.672875,0,0,0,2074,1,0,0,0,0,0,0,0,0,72,12,3,3
+values,values-2-1-values,pipecat,10,1,True,434,3.017,0,9.788,10.735,5078,43.864958,2984,49.824459,0,0,0,1527,1,0,0,0,0,0,0,0,0,74,13,1,4

@@ -1,0 +1,9 @@
+script,arm,offered,unrecorded,ambiguous_final,logged_hint,changed_evidence,eligible
+1,combined,20,0,0,2,0,18
+1,local-values,20,0,0,2,0,18
+1,phonon,20,0,0,1,0,19
+1,values,20,0,0,1,0,19
+2,combined,20,0,0,2,0,18
+2,local-values,20,0,0,2,0,18
+2,phonon,20,0,0,1,0,19
+2,values,20,0,0,2,0,18

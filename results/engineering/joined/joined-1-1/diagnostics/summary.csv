@@ -1,0 +1,7 @@
+arm,worker,offered,useful_in_time,useful_late,boundary_uncertain,content_or_playout,pipeline_or_eligibility,premature,no_valid_alignment_or_start,no_recording,measured_transcript,exact,exact_correct,exact_hit,nonexact_correct,nonexact_hit,measured_edits,measured_words,all_edits,all_reference,last_prerequisite
+combined,both,20,2,18,0,0,0,0,0,0,20,19,19,2,1,0,1,180,1,180,"{""voice"": 17, ""permission"": 2, ""hold"": 1}"
+combined,livekit,10,1,9,0,0,0,0,0,0,10,10,10,1,0,0,0,90,0,90,"{""voice"": 9, ""permission"": 1}"
+combined,pipecat,10,1,9,0,0,0,0,0,0,10,9,9,1,1,0,1,90,1,90,"{""voice"": 8, ""permission"": 1, ""hold"": 1}"
+joined,both,20,0,16,0,4,0,0,0,0,20,17,14,0,2,0,3,180,3,180,"{""voice"": 19, ""hold"": 1}"
+joined,livekit,10,0,8,0,2,0,0,0,0,10,8,7,0,1,0,2,90,2,90,"{""voice"": 9, ""hold"": 1}"
+joined,pipecat,10,0,8,0,2,0,0,0,0,10,9,7,0,1,0,1,90,1,90,"{""voice"": 10}"

@@ -1,0 +1,2465 @@
+id,band,evaluations,detected,sample_age_ms,decoder_ms,group,word
+test/00_000.wav,linear,1,False,610,15.509,other,Mm.
+test/00_000.wav,PCMU,1,False,610,13.713,other,Mm.
+test/00_001.wav,linear,1,False,790,13.299,other,Mmm
+test/00_001.wav,PCMU,1,False,790,13.413,other,Mmm
+test/00_002.wav,linear,1,False,950,15.838,other,Mhm
+test/00_002.wav,PCMU,1,False,950,15.728,other,Mhm
+test/00_003.wav,linear,1,False,590,13.27,other,Mm hmm.
+test/00_003.wav,PCMU,1,False,590,13.061,other,Mm hmm.
+test/00_004.wav,linear,1,False,380,10.642,other,Hmm!
+test/00_004.wav,PCMU,1,False,380,10.643,other,Hmm!
+test/00_005.wav,linear,1,False,630,13.1,other,Mm-hmm
+test/00_005.wav,PCMU,1,False,630,13.046,other,Mm-hmm
+test/00_006.wav,linear,1,False,310,10.45,other,Mmmm.
+test/00_006.wav,PCMU,1,False,310,10.425,other,Mmmm.
+test/00_007.wav,linear,1,False,530,10.634,other,Mmm-hmm.
+test/00_007.wav,PCMU,1,False,530,10.578,other,Mmm-hmm.
+test/00_008.wav,linear,1,False,510,10.601,other,No!
+test/00_008.wav,PCMU,1,False,510,10.554,other,No!
+test/00_009.wav,linear,1,False,890,15.498,other,Not now!
+test/00_009.wav,PCMU,1,False,890,15.583,other,Not now!
+test/00_010.wav,linear,1,False,630,13.036,other,Negative.
+test/00_010.wav,PCMU,1,False,630,13.079,other,Negative.
+test/00_011.wav,linear,2,False,590,26.024,other,"No, no."
+test/00_011.wav,PCMU,2,False,590,26.049,other,"No, no."
+test/00_012.wav,linear,2,False,740,26.05,other,"No, thanks."
+test/00_012.wav,PCMU,2,False,590,26.072,other,"No, thanks."
+test/00_013.wav,linear,1,False,550,10.556,other,None.
+test/00_013.wav,PCMU,1,False,550,10.506,other,None.
+test/00_014.wav,linear,1,False,910,15.49,other,Not yet.
+test/00_014.wav,PCMU,1,False,910,15.351,other,Not yet.
+test/00_015.wav,linear,1,False,590,12.887,other,Nein.
+test/00_015.wav,PCMU,1,False,590,12.899,other,Nein.
+test/00_016.wav,linear,1,False,610,13.505,other,Can't.
+test/00_016.wav,PCMU,1,False,610,13.601,other,Can't.
+test/00_017.wav,linear,1,False,750,13.048,other,Nuh uh.
+test/00_017.wav,PCMU,1,False,750,13.051,other,Nuh uh.
+test/00_018.wav,linear,1,False,810,13.105,other,Mm mm.
+test/00_018.wav,PCMU,1,False,810,12.97,other,Mm mm.
+test/00_019.wav,linear,1,False,620,13.582,other,Halt!
+test/00_019.wav,PCMU,1,False,620,13.474,other,Halt!
+test/00_020.wav,linear,1,True,570,8.429,command,Wait!
+test/00_020.wav,PCMU,1,True,570,8.334,command,Wait!
+test/00_021.wav,linear,1,True,640,8.578,command,Stop.
+test/00_021.wav,PCMU,1,True,590,8.606,command,Stop.
+test/00_022.wav,linear,1,False,880,15.401,other,Slow down.
+test/00_022.wav,PCMU,1,False,810,13.093,other,Slow down.
+test/00_023.wav,linear,1,True,650,8.662,command,Cancel!
+test/00_023.wav,PCMU,1,True,650,8.704,command,Cancel!
+test/00_024.wav,linear,1,True,880,8.819,command,Hold on.
+test/00_024.wav,PCMU,1,True,880,8.664,command,Hold on.
+test/00_025.wav,linear,1,False,600,13.075,other,Hang up!
+test/00_025.wav,PCMU,1,False,600,12.936,other,Hang up!
+test/00_026.wav,linear,1,False,530,10.492,other,Go.
+test/00_026.wav,PCMU,1,False,530,10.624,other,Go.
+test/00_027.wav,linear,1,False,570,12.948,other,Done.
+test/00_027.wav,PCMU,1,False,570,12.754,other,Done.
+test/00_028.wav,linear,1,False,470,10.569,other,Leave.
+test/00_028.wav,PCMU,1,False,470,10.541,other,Leave.
+test/00_029.wav,linear,1,False,590,12.905,other,Read!
+test/00_029.wav,PCMU,1,False,590,12.886,other,Read!
+test/00_030.wav,linear,1,False,540,10.749,other,Skip.
+test/00_030.wav,PCMU,0,False,,0.0,other,Skip.
+test/00_031.wav,linear,1,False,530,10.519,other,Quit.
+test/00_031.wav,PCMU,1,False,530,10.511,other,Quit.
+test/00_032.wav,linear,1,False,650,12.941,other,Undo.
+test/00_032.wav,PCMU,1,False,650,12.979,other,Undo.
+test/00_033.wav,linear,1,False,320,10.386,other,Shh.
+test/00_033.wav,PCMU,1,False,320,10.352,other,Shh.
+test/00_034.wav,linear,1,False,530,10.612,other,Emma.
+test/00_034.wav,PCMU,1,False,530,10.52,other,Emma.
+test/00_035.wav,linear,1,False,510,10.552,other,Amir.
+test/00_035.wav,PCMU,1,False,510,10.522,other,Amir.
+test/00_036.wav,linear,1,False,530,10.514,other,Uma.
+test/00_036.wav,PCMU,1,False,530,10.556,other,Uma.
+test/00_037.wav,linear,1,False,520,10.566,other,Hugh.
+test/00_037.wav,PCMU,1,False,520,10.541,other,Hugh.
+test/00_038.wav,linear,1,False,530,10.453,other,Mark.
+test/00_038.wav,PCMU,1,False,530,10.528,other,Mark.
+test/00_039.wav,linear,1,False,590,12.969,other,Nina.
+test/00_039.wav,PCMU,1,False,590,12.841,other,Nina.
+test/00_040.wav,linear,1,False,510,10.594,other,Tim.
+test/00_040.wav,PCMU,1,False,510,10.582,other,Tim.
+test/00_041.wav,linear,1,False,570,12.897,other,Moe.
+test/00_041.wav,PCMU,1,False,570,12.861,other,Moe.
+test/00_042.wav,linear,1,False,610,12.997,other,Jane.
+test/00_042.wav,PCMU,1,False,600,12.868,other,Jane.
+test/00_043.wav,linear,1,False,430,10.424,other,Lou.
+test/00_043.wav,PCMU,1,False,430,10.52,other,Lou.
+test/00_044.wav,linear,1,False,540,10.547,other,Finn.
+test/00_044.wav,PCMU,1,False,530,10.497,other,Finn.
+test/00_045.wav,linear,1,False,530,10.542,other,May.
+test/00_045.wav,PCMU,1,False,530,10.593,other,May.
+test/00_046.wav,linear,1,False,670,13.027,other,Min.
+test/00_046.wav,PCMU,1,False,670,12.94,other,Min.
+test/00_047.wav,linear,1,False,530,10.521,other,Owen.
+test/00_047.wav,PCMU,1,False,530,10.512,other,Owen.
+test/00_048.wav,linear,1,False,470,10.458,other,Aah.
+test/00_048.wav,PCMU,1,False,470,10.542,other,Aah.
+test/00_049.wav,linear,1,False,550,10.563,other,Uh!
+test/00_049.wav,PCMU,1,False,550,10.545,other,Uh!
+test/00_050.wav,linear,1,False,490,10.54,other,Oh!
+test/00_050.wav,PCMU,1,False,490,10.472,other,Oh!
+test/00_051.wav,linear,1,False,530,10.531,other,Ah!
+test/00_051.wav,PCMU,1,False,530,10.586,other,Ah!
+test/00_052.wav,linear,1,False,490,10.489,other,Ooh!
+test/00_052.wav,PCMU,1,False,490,10.525,other,Ooh!
+test/00_053.wav,linear,1,False,520,10.524,other,Huh!
+test/00_053.wav,PCMU,1,False,520,10.576,other,Huh!
+test/00_054.wav,linear,1,False,470,10.373,other,Er.
+test/00_054.wav,PCMU,1,False,470,10.481,other,Er.
+test/00_055.wav,linear,1,False,470,10.526,other,Umm.
+test/00_055.wav,PCMU,1,False,490,10.5,other,Umm.
+test/00_056.wav,linear,1,False,690,13.844,other,Oho.
+test/00_056.wav,PCMU,1,False,690,13.775,other,Oho.
+test/00_057.wav,linear,1,False,510,10.437,other,Oooo.
+test/00_057.wav,PCMU,1,False,510,10.577,other,Oooo.
+test/00_058.wav,linear,1,False,460,10.571,other,Oof.
+test/00_058.wav,PCMU,1,False,460,10.751,other,Oof.
+test/00_059.wav,linear,1,False,570,12.907,other,Aye.
+test/00_059.wav,PCMU,1,False,570,12.847,other,Aye.
+test/00_060.wav,linear,1,False,490,10.555,other,Ow.
+test/00_060.wav,PCMU,1,False,490,10.515,other,Ow.
+test/00_061.wav,linear,1,False,490,10.436,other,Ew.
+test/00_061.wav,PCMU,1,False,490,10.571,other,Ew.
+test/00_062.wav,linear,1,False,360,10.416,other,Hm?
+test/00_062.wav,PCMU,1,False,360,10.424,other,Hm?
+test/00_063.wav,linear,1,False,570,12.931,other,Mm?
+test/00_063.wav,PCMU,1,False,570,12.937,other,Mm?
+test/00_064.wav,linear,1,False,1030,15.55,other,Mhm?
+test/00_064.wav,PCMU,1,False,1030,15.444,other,Mhm?
+test/00_065.wav,linear,1,False,650,13.05,other,Mm hmm?
+test/00_065.wav,PCMU,1,False,650,12.979,other,Mm hmm?
+test/00_066.wav,linear,1,False,310,10.35,other,Mmmm?
+test/00_066.wav,PCMU,1,False,310,10.367,other,Mmmm?
+test/00_067.wav,linear,1,False,610,12.91,other,Why?
+test/00_067.wav,PCMU,1,False,610,12.919,other,Why?
+test/00_068.wav,linear,1,False,470,10.487,other,Oh?
+test/00_068.wav,PCMU,1,False,470,10.455,other,Oh?
+test/00_069.wav,linear,1,False,510,10.522,other,He?
+test/00_069.wav,PCMU,1,False,510,10.518,other,He?
+test/00_070.wav,linear,1,False,490,10.486,other,Me?
+test/00_070.wav,PCMU,1,False,490,10.423,other,Me?
+test/00_071.wav,linear,1,False,550,10.647,other,Where?
+test/00_071.wav,PCMU,1,False,550,10.481,other,Where?
+test/00_072.wav,linear,1,False,730,12.905,other,Okay?
+test/00_072.wav,PCMU,1,False,730,13.114,other,Okay?
+test/00_073.wav,linear,1,False,610,12.982,other,All good?
+test/00_073.wav,PCMU,1,False,610,12.96,other,All good?
+test/00_074.wav,linear,1,False,630,12.94,other,Mean.
+test/00_074.wav,PCMU,1,False,630,13.038,other,Mean.
+test/00_075.wav,linear,1,False,530,10.508,other,More.
+test/00_075.wav,PCMU,1,False,530,10.509,other,More.
+test/00_076.wav,linear,1,False,530,10.58,other,Two!
+test/00_076.wav,PCMU,1,False,530,10.483,other,Two!
+test/00_077.wav,linear,1,False,490,10.541,other,You.
+test/00_077.wav,PCMU,1,False,490,10.535,other,You.
+test/00_078.wav,linear,1,False,470,10.549,other,We.
+test/00_078.wav,PCMU,1,False,470,10.573,other,We.
+test/00_079.wav,linear,1,False,570,13.216,other,Whom.
+test/00_079.wav,PCMU,1,False,570,13.129,other,Whom.
+test/00_080.wav,linear,2,False,540,21.03,other,"Hmm, right."
+test/00_080.wav,PCMU,2,False,540,20.88,other,"Hmm, right."
+test/00_081.wav,linear,1,False,550,10.614,other,Rain.
+test/00_081.wav,PCMU,1,False,550,10.512,other,Rain.
+test/00_082.wav,linear,1,False,550,10.506,other,Yup.
+test/00_082.wav,PCMU,1,False,550,10.477,other,Yup.
+test/00_083.wav,linear,1,False,490,10.571,other,True.
+test/00_083.wav,PCMU,1,False,490,10.489,other,True.
+test/00_084.wav,linear,1,False,670,12.988,other,Yeah.
+test/00_084.wav,PCMU,1,False,670,13.001,other,Yeah.
+test/00_085.wav,linear,1,False,570,12.864,other,My.
+test/00_085.wav,PCMU,1,False,570,12.87,other,My.
+test/00_086.wav,linear,1,False,610,12.895,other,Name.
+test/00_086.wav,PCMU,1,False,610,12.906,other,Name.
+test/00_087.wav,linear,1,False,510,10.511,other,Near.
+test/00_087.wav,PCMU,1,False,510,10.598,other,Near.
+test/00_088.wav,linear,1,False,450,10.452,other,In.
+test/00_088.wav,PCMU,1,False,450,10.446,other,In.
+test/00_089.wav,linear,1,False,630,12.997,other,Man.
+test/00_089.wav,PCMU,1,False,630,12.983,other,Man.
+test/00_090.wav,linear,1,False,530,10.473,other,Men.
+test/00_090.wav,PCMU,1,False,530,10.566,other,Men.
+test/00_091.wav,linear,1,False,590,12.935,other,Mom.
+test/00_091.wav,PCMU,1,False,590,12.91,other,Mom.
+test/00_092.wav,linear,1,False,550,10.503,other,Room.
+test/00_092.wav,PCMU,1,False,550,10.603,other,Room.
+test/00_093.wav,linear,1,False,450,10.507,other,Red.
+test/00_093.wav,PCMU,1,False,450,10.466,other,Red.
+test/00_094.wav,linear,1,False,430,10.433,other,It.
+test/00_094.wav,PCMU,1,False,410,10.446,other,It.
+test/00_095.wav,linear,1,False,540,10.471,other,Ham.
+test/00_095.wav,PCMU,1,False,540,10.555,other,Ham.
+test/00_096.wav,linear,1,False,530,10.56,other,Hey!
+test/00_096.wav,PCMU,1,False,530,10.576,other,Hey!
+test/00_097.wav,linear,1,False,490,10.549,other,Him.
+test/00_097.wav,PCMU,1,False,490,10.479,other,Him.
+test/00_098.wav,linear,1,False,540,10.784,other,Hum.
+test/00_098.wav,PCMU,1,False,540,10.669,other,Hum.
+test/00_099.wav,linear,1,False,530,10.438,other,Em.
+test/00_099.wav,PCMU,1,False,530,10.564,other,Em.
+test/00_100.wav,linear,1,False,470,10.469,other,M.
+test/00_100.wav,PCMU,1,False,470,10.438,other,M.
+test/00_101.wav,linear,3,False,350,31.316,other,"Hmm, hmm, hmm."
+test/00_101.wav,PCMU,3,False,350,31.33,other,"Hmm, hmm, hmm."
+test/00_102.wav,linear,2,True,640,21.471,command,"Mmm, stop!"
+test/00_102.wav,PCMU,2,True,570,21.618,command,"Mmm, stop!"
+test/00_103.wav,linear,2,False,670,23.422,other,Hmm. Go on.
+test/00_103.wav,PCMU,2,False,670,23.348,other,Hmm. Go on.
+test/00_104.wav,linear,2,False,720,25.848,other,"Mm, could you?"
+test/00_104.wav,PCMU,2,False,720,26.12,other,"Mm, could you?"
+test/00_105.wav,linear,2,False,540,23.457,other,"Mm-hmm, no."
+test/00_105.wav,PCMU,2,False,540,23.391,other,"Mm-hmm, no."
+test/00_106.wav,linear,2,False,810,23.441,other,"Hmm, not that."
+test/00_106.wav,PCMU,2,False,810,23.475,other,"Hmm, not that."
+test/00_107.wav,linear,2,False,540,23.803,other,"Mmm, who?"
+test/00_107.wav,PCMU,2,False,540,24.01,other,"Mmm, who?"
+test/00_108.wav,linear,1,True,900,6.254,command,"Mmm, wait a second."
+test/00_108.wav,PCMU,1,True,900,6.279,command,"Mmm, wait a second."
+test/00_109.wav,linear,2,False,500,20.969,other,"Hmm, Lou."
+test/00_109.wav,PCMU,2,False,500,20.951,other,"Hmm, Lou."
+test/00_110.wav,linear,1,False,840,13.123,other,"Mm, a question."
+test/00_110.wav,PCMU,1,False,840,13.138,other,"Mm, a question."
+test/00_111.wav,linear,1,False,360,10.476,other,hmm.
+test/00_111.wav,PCMU,1,False,360,10.428,other,hmm.
+test/00_112.wav,linear,1,False,360,10.336,other,Hmm...
+test/00_112.wav,PCMU,1,False,360,10.463,other,Hmm...
+test/00_113.wav,linear,1,False,340,10.467,other,Hm.
+test/00_113.wav,PCMU,1,False,340,10.365,other,Hm.
+test/00_114.wav,linear,1,False,380,10.425,other,Hmmm.
+test/00_114.wav,PCMU,1,False,380,10.424,other,Hmmm.
+test/00_115.wav,linear,1,False,340,10.442,other,Hmmm!
+test/00_115.wav,PCMU,1,False,340,10.39,other,Hmmm!
+test/00_116.wav,linear,1,False,360,10.416,other,Hmm
+test/00_116.wav,PCMU,1,False,360,10.431,other,Hmm
+test/00_117.wav,linear,1,False,360,10.365,other,hmmm...
+test/00_117.wav,PCMU,1,False,360,10.405,other,hmmm...
+test/00_118.wav,linear,1,False,290,10.313,other,Mmmm
+test/00_118.wav,PCMU,1,False,290,10.383,other,Mmmm
+test/00_119.wav,linear,1,False,460,10.422,other,hmmmm.
+test/00_119.wav,PCMU,1,False,460,10.44,other,hmmmm.
+test/00_120.wav,linear,1,False,460,10.514,other,Hmmm hmm.
+test/00_120.wav,PCMU,1,False,460,10.503,other,Hmmm hmm.
+test/00_121.wav,linear,1,False,480,10.401,other,Hmm-hmm.
+test/00_121.wav,PCMU,1,False,480,10.553,other,Hmm-hmm.
+test/00_122.wav,linear,1,False,1090,15.611,other,Mmhm
+test/00_122.wav,PCMU,1,False,1090,15.647,other,Mmhm
+test/00_123.wav,linear,1,False,510,10.469,other,No.
+test/00_123.wav,PCMU,1,False,510,10.554,other,No.
+test/00_124.wav,linear,1,False,610,12.957,other,No?
+test/00_124.wav,PCMU,1,False,610,12.938,other,No?
+test/00_125.wav,linear,1,False,490,10.489,other,Nope!
+test/00_125.wav,PCMU,1,False,490,10.555,other,Nope!
+test/00_126.wav,linear,1,False,360,10.328,other,Hmmm?
+test/00_126.wav,PCMU,1,False,360,10.424,other,Hmmm?
+test/00_127.wav,linear,1,False,360,10.4,other,Hmm?
+test/00_127.wav,PCMU,1,False,360,10.325,other,Hmm?
+test/00_128.wav,linear,1,False,340,10.769,other,HMM?
+test/00_128.wav,PCMU,1,False,340,10.682,other,HMM?
+test/00_129.wav,linear,1,False,690,13.017,other,Ahem.
+test/00_129.wav,PCMU,1,False,690,13.048,other,Ahem.
+test/00_130.wav,linear,1,False,590,13.002,other,Mum.
+test/00_130.wav,PCMU,1,False,590,12.954,other,Mum.
+test/00_131.wav,linear,1,False,550,10.555,other,Moon!
+test/00_131.wav,PCMU,1,False,550,10.491,other,Moon!
+test/00_132.wav,linear,1,False,550,10.51,other,Room!
+test/00_132.wav,PCMU,1,False,550,10.47,other,Room!
+test/00_133.wav,linear,1,False,450,10.537,other,Ooh.
+test/00_133.wav,PCMU,1,False,450,10.474,other,Ooh.
+test/00_134.wav,linear,1,False,510,10.56,other,Ooh?
+test/00_134.wav,PCMU,1,False,510,10.392,other,Ooh?
+test/00_135.wav,linear,1,False,520,10.852,other,Who.
+test/00_135.wav,PCMU,1,False,520,10.861,other,Who.
+test/00_136.wav,linear,1,False,490,10.535,other,You?
+test/00_136.wav,PCMU,1,False,490,10.425,other,You?
+test/00_137.wav,linear,1,False,510,10.479,other,Do.
+test/00_137.wav,PCMU,1,False,510,10.571,other,Do.
+test/00_138.wav,linear,1,False,490,10.508,other,Don't!
+test/00_138.wav,PCMU,1,False,490,10.438,other,Don't!
+test/00_139.wav,linear,1,False,670,13.056,other,Mine!
+test/00_139.wav,PCMU,1,False,670,13.007,other,Mine!
+test/00_140.wav,linear,1,False,590,12.921,other,Mute!
+test/00_140.wav,PCMU,1,False,590,12.905,other,Mute!
+test/00_141.wav,linear,1,False,510,10.515,other,Move.
+test/00_141.wav,PCMU,1,False,510,10.455,other,Move.
+test/00_142.wav,linear,1,False,530,10.47,other,Two.
+test/00_142.wav,PCMU,1,False,530,10.467,other,Two.
+test/00_143.wav,linear,1,False,490,10.508,other,new.
+test/00_143.wav,PCMU,1,False,490,10.541,other,new.
+test/00_144.wav,linear,1,False,550,10.629,other,Blue.
+test/00_144.wav,PCMU,1,False,550,10.664,other,Blue.
+test/00_145.wav,linear,1,False,540,10.516,other,See.
+test/00_145.wav,PCMU,1,False,460,10.484,other,See.
+test/00_146.wav,linear,1,False,490,10.588,other,He.
+test/00_146.wav,PCMU,1,False,490,10.536,other,He.
+test/00_147.wav,linear,1,False,470,10.519,other,Eve.
+test/00_147.wav,PCMU,1,False,470,10.498,other,Eve.
+test/00_148.wav,linear,1,False,690,12.986,other,Mmm?
+test/00_148.wav,PCMU,1,False,690,13.016,other,Mmm?
+test/00_149.wav,linear,1,False,690,12.943,other,Oo.
+test/00_149.wav,PCMU,1,False,690,13.066,other,Oo.
+test/00_150.wav,linear,1,False,470,10.567,other,Um.
+test/00_150.wav,PCMU,1,False,490,10.493,other,Um.
+test/00_151.wav,linear,1,False,930,15.444,other,Mm-mm!
+test/00_151.wav,PCMU,1,False,930,15.557,other,Mm-mm!
+test/00_152.wav,linear,1,False,730,13.064,other,Uh-huh.
+test/00_152.wav,PCMU,1,False,730,13.018,other,Uh-huh.
+test/00_153.wav,linear,1,False,650,13.012,other,Uh-uh.
+test/00_153.wav,PCMU,1,False,650,12.975,other,Uh-uh.
+test/01_000.wav,linear,1,False,590,12.869,other,Mm.
+test/01_000.wav,PCMU,1,False,590,12.89,other,Mm.
+test/01_001.wav,linear,1,False,530,10.526,other,Mmm
+test/01_001.wav,PCMU,1,False,530,10.554,other,Mmm
+test/01_002.wav,linear,1,False,870,13.042,other,Mhm
+test/01_002.wav,PCMU,1,False,870,13.127,other,Mhm
+test/01_003.wav,linear,1,False,890,15.505,other,Mm hmm.
+test/01_003.wav,PCMU,1,False,890,15.417,other,Mm hmm.
+test/01_004.wav,linear,1,False,630,12.961,other,Hmm!
+test/01_004.wav,PCMU,1,False,630,13.012,other,Hmm!
+test/01_005.wav,linear,1,False,770,12.943,other,Mm-hmm
+test/01_005.wav,PCMU,1,False,770,13.019,other,Mm-hmm
+test/01_006.wav,linear,1,False,430,10.466,other,Mmmm.
+test/01_006.wav,PCMU,1,False,430,10.493,other,Mmmm.
+test/01_007.wav,linear,1,False,690,12.97,other,Mmm-hmm.
+test/01_007.wav,PCMU,1,False,690,13.009,other,Mmm-hmm.
+test/01_008.wav,linear,1,False,630,13.024,other,No!
+test/01_008.wav,PCMU,1,False,630,12.939,other,No!
+test/01_009.wav,linear,1,False,830,13.151,other,Not now!
+test/01_009.wav,PCMU,1,False,830,13.113,other,Not now!
+test/01_010.wav,linear,1,False,710,13.002,other,Negative.
+test/01_010.wav,PCMU,1,False,710,12.998,other,Negative.
+test/01_011.wav,linear,2,False,670,26.058,other,"No, no."
+test/01_011.wav,PCMU,2,False,670,26.586,other,"No, no."
+test/01_012.wav,linear,2,False,780,29.636,other,"No, thanks."
+test/01_012.wav,PCMU,2,False,780,26.584,other,"No, thanks."
+test/01_013.wav,linear,1,False,610,13.031,other,None.
+test/01_013.wav,PCMU,1,False,610,13.06,other,None.
+test/01_014.wav,linear,1,False,810,13.151,other,Not yet.
+test/01_014.wav,PCMU,1,False,810,13.17,other,Not yet.
+test/01_015.wav,linear,1,False,570,12.897,other,Nein.
+test/01_015.wav,PCMU,1,False,570,13.039,other,Nein.
+test/01_016.wav,linear,1,False,670,13.243,other,Can't.
+test/01_016.wav,PCMU,1,False,670,13.246,other,Can't.
+test/01_017.wav,linear,1,False,590,12.986,other,Nuh uh.
+test/01_017.wav,PCMU,1,False,590,12.89,other,Nuh uh.
+test/01_018.wav,linear,1,False,930,15.481,other,Mm mm.
+test/01_018.wav,PCMU,1,False,930,15.574,other,Mm mm.
+test/01_019.wav,linear,1,False,690,13.365,other,Halt!
+test/01_019.wav,PCMU,1,False,690,13.484,other,Halt!
+test/01_020.wav,linear,1,False,570,13.362,command,Wait!
+test/01_020.wav,PCMU,1,True,570,8.422,command,Wait!
+test/01_021.wav,linear,1,True,780,8.644,command,Stop.
+test/01_021.wav,PCMU,1,False,580,13.173,command,Stop.
+test/01_022.wav,linear,1,False,950,15.297,other,Slow down.
+test/01_022.wav,PCMU,1,False,830,13.127,other,Slow down.
+test/01_023.wav,linear,1,True,790,8.855,command,Cancel!
+test/01_023.wav,PCMU,1,True,790,8.732,command,Cancel!
+test/01_024.wav,linear,1,True,870,8.564,command,Hold on.
+test/01_024.wav,PCMU,1,True,870,8.83,command,Hold on.
+test/01_025.wav,linear,1,False,600,12.947,other,Hang up!
+test/01_025.wav,PCMU,1,False,600,12.952,other,Hang up!
+test/01_026.wav,linear,1,False,610,12.955,other,Go.
+test/01_026.wav,PCMU,1,False,610,12.919,other,Go.
+test/01_027.wav,linear,1,False,530,10.569,other,Done.
+test/01_027.wav,PCMU,1,False,530,10.489,other,Done.
+test/01_028.wav,linear,1,False,510,10.507,other,Leave.
+test/01_028.wav,PCMU,1,False,510,10.656,other,Leave.
+test/01_029.wav,linear,1,False,590,12.912,other,Read!
+test/01_029.wav,PCMU,1,False,590,12.961,other,Read!
+test/01_030.wav,linear,1,False,650,13.036,other,Skip.
+test/01_030.wav,PCMU,0,False,,0.0,other,Skip.
+test/01_031.wav,linear,1,False,650,13.047,other,Quit.
+test/01_031.wav,PCMU,1,False,650,13.037,other,Quit.
+test/01_032.wav,linear,1,False,670,13.013,other,Undo.
+test/01_032.wav,PCMU,1,False,670,13.039,other,Undo.
+test/01_033.wav,linear,1,False,320,10.512,other,Shh.
+test/01_033.wav,PCMU,1,False,320,10.377,other,Shh.
+test/01_034.wav,linear,1,False,530,10.518,other,Emma.
+test/01_034.wav,PCMU,1,False,530,10.518,other,Emma.
+test/01_035.wav,linear,1,False,550,10.644,other,Amir.
+test/01_035.wav,PCMU,1,False,550,10.594,other,Amir.
+test/01_036.wav,linear,1,False,650,12.93,other,Uma.
+test/01_036.wav,PCMU,1,False,650,13.047,other,Uma.
+test/01_037.wav,linear,1,False,650,13.024,other,Hugh.
+test/01_037.wav,PCMU,1,False,650,12.976,other,Hugh.
+test/01_038.wav,linear,1,False,550,10.572,other,Mark.
+test/01_038.wav,PCMU,1,False,550,10.473,other,Mark.
+test/01_039.wav,linear,1,False,610,12.972,other,Nina.
+test/01_039.wav,PCMU,1,False,610,12.963,other,Nina.
+test/01_040.wav,linear,1,False,530,10.527,other,Tim.
+test/01_040.wav,PCMU,1,False,530,10.631,other,Tim.
+test/01_041.wav,linear,1,False,650,12.914,other,Moe.
+test/01_041.wav,PCMU,1,False,650,12.92,other,Moe.
+test/01_042.wav,linear,1,False,610,12.927,other,Jane.
+test/01_042.wav,PCMU,1,False,610,12.923,other,Jane.
+test/01_043.wav,linear,1,False,570,14.596,other,Lou.
+test/01_043.wav,PCMU,1,False,570,13.106,other,Lou.
+test/01_044.wav,linear,1,False,640,13.129,other,Finn.
+test/01_044.wav,PCMU,1,False,630,13.118,other,Finn.
+test/01_045.wav,linear,1,False,550,10.681,other,May.
+test/01_045.wav,PCMU,1,False,550,10.704,other,May.
+test/01_046.wav,linear,1,False,770,13.231,other,Min.
+test/01_046.wav,PCMU,1,False,770,13.187,other,Min.
+test/01_047.wav,linear,1,False,640,12.989,other,Owen.
+test/01_047.wav,PCMU,1,False,640,13.279,other,Owen.
+test/01_048.wav,linear,1,False,490,10.799,other,Aah.
+test/01_048.wav,PCMU,1,False,490,10.73,other,Aah.
+test/01_049.wav,linear,1,False,490,10.687,other,Uh!
+test/01_049.wav,PCMU,1,False,490,10.604,other,Uh!
+test/01_050.wav,linear,1,False,490,10.546,other,Oh!
+test/01_050.wav,PCMU,1,False,490,10.513,other,Oh!
+test/01_051.wav,linear,1,False,530,10.575,other,Ah!
+test/01_051.wav,PCMU,1,False,530,10.543,other,Ah!
+test/01_052.wav,linear,1,False,470,10.502,other,Ooh!
+test/01_052.wav,PCMU,1,False,470,10.402,other,Ooh!
+test/01_053.wav,linear,1,False,630,13.148,other,Huh!
+test/01_053.wav,PCMU,1,False,630,12.939,other,Huh!
+test/01_054.wav,linear,1,False,490,10.526,other,Er.
+test/01_054.wav,PCMU,1,False,490,10.508,other,Er.
+test/01_055.wav,linear,1,False,450,10.46,other,Umm.
+test/01_055.wav,PCMU,1,False,450,10.464,other,Umm.
+test/01_056.wav,linear,1,False,790,13.344,other,Oho.
+test/01_056.wav,PCMU,1,False,790,13.013,other,Oho.
+test/01_057.wav,linear,1,False,620,13.012,other,Oooo.
+test/01_057.wav,PCMU,1,False,620,12.905,other,Oooo.
+test/01_058.wav,linear,1,False,550,10.621,other,Oof.
+test/01_058.wav,PCMU,1,False,550,10.59,other,Oof.
+test/01_059.wav,linear,1,False,530,10.428,other,Aye.
+test/01_059.wav,PCMU,1,False,530,10.549,other,Aye.
+test/01_060.wav,linear,1,False,470,10.477,other,Ow.
+test/01_060.wav,PCMU,1,False,470,10.549,other,Ow.
+test/01_061.wav,linear,1,False,630,12.928,other,Ew.
+test/01_061.wav,PCMU,1,False,630,12.996,other,Ew.
+test/01_062.wav,linear,1,False,590,12.977,other,Hm?
+test/01_062.wav,PCMU,1,False,590,12.909,other,Hm?
+test/01_063.wav,linear,1,False,650,12.989,other,Mm?
+test/01_063.wav,PCMU,1,False,650,12.972,other,Mm?
+test/01_064.wav,linear,1,False,930,15.427,other,Mhm?
+test/01_064.wav,PCMU,1,False,930,15.521,other,Mhm?
+test/01_065.wav,linear,1,False,770,13.061,other,Mm hmm?
+test/01_065.wav,PCMU,1,False,770,13.038,other,Mm hmm?
+test/01_066.wav,linear,1,False,430,10.451,other,Mmmm?
+test/01_066.wav,PCMU,1,False,430,10.462,other,Mmmm?
+test/01_067.wav,linear,1,False,590,12.857,other,Why?
+test/01_067.wav,PCMU,1,False,590,12.955,other,Why?
+test/01_068.wav,linear,1,False,530,10.565,other,Oh?
+test/01_068.wav,PCMU,1,False,530,10.54,other,Oh?
+test/01_069.wav,linear,1,False,630,12.864,other,He?
+test/01_069.wav,PCMU,1,False,630,13.024,other,He?
+test/01_070.wav,linear,1,False,510,10.578,other,Me?
+test/01_070.wav,PCMU,1,False,510,10.54,other,Me?
+test/01_071.wav,linear,1,False,640,12.898,other,Where?
+test/01_071.wav,PCMU,1,False,640,13.033,other,Where?
+test/01_072.wav,linear,1,False,700,12.948,other,Okay?
+test/01_072.wav,PCMU,1,False,700,13.105,other,Okay?
+test/01_073.wav,linear,1,False,710,13.081,other,All good?
+test/01_073.wav,PCMU,1,False,730,12.876,other,All good?
+test/01_074.wav,linear,1,False,630,13.029,other,Mean.
+test/01_074.wav,PCMU,1,False,630,13.061,other,Mean.
+test/01_075.wav,linear,1,False,510,10.466,other,More.
+test/01_075.wav,PCMU,1,False,510,10.577,other,More.
+test/01_076.wav,linear,1,False,630,12.827,other,Two!
+test/01_076.wav,PCMU,1,False,630,13.009,other,Two!
+test/01_077.wav,linear,1,False,570,12.9,other,You.
+test/01_077.wav,PCMU,1,False,570,12.896,other,You.
+test/01_078.wav,linear,1,False,580,13.348,other,We.
+test/01_078.wav,PCMU,1,False,580,12.942,other,We.
+test/01_079.wav,linear,1,False,660,13.157,other,Whom.
+test/01_079.wav,PCMU,1,False,660,13.031,other,Whom.
+test/01_080.wav,linear,1,False,580,12.974,other,"Hmm, right."
+test/01_080.wav,PCMU,1,False,580,12.902,other,"Hmm, right."
+test/01_081.wav,linear,1,False,710,13.06,other,Rain.
+test/01_081.wav,PCMU,1,False,710,13.016,other,Rain.
+test/01_082.wav,linear,1,False,570,12.885,other,Yup.
+test/01_082.wav,PCMU,1,False,570,12.762,other,Yup.
+test/01_083.wav,linear,1,False,650,13.009,other,True.
+test/01_083.wav,PCMU,1,False,650,12.953,other,True.
+test/01_084.wav,linear,1,False,630,13.178,other,Yeah.
+test/01_084.wav,PCMU,1,False,630,12.945,other,Yeah.
+test/01_085.wav,linear,1,False,550,10.592,other,My.
+test/01_085.wav,PCMU,1,False,550,10.599,other,My.
+test/01_086.wav,linear,1,False,670,13.023,other,Name.
+test/01_086.wav,PCMU,1,False,670,12.983,other,Name.
+test/01_087.wav,linear,1,False,550,10.596,other,Near.
+test/01_087.wav,PCMU,1,False,550,10.621,other,Near.
+test/01_088.wav,linear,1,False,510,10.419,other,In.
+test/01_088.wav,PCMU,1,False,510,10.585,other,In.
+test/01_089.wav,linear,1,False,650,12.832,other,Man.
+test/01_089.wav,PCMU,1,False,650,13.023,other,Man.
+test/01_090.wav,linear,1,False,530,10.603,other,Men.
+test/01_090.wav,PCMU,1,False,530,10.561,other,Men.
+test/01_091.wav,linear,1,False,630,13.005,other,Mom.
+test/01_091.wav,PCMU,1,False,630,12.948,other,Mom.
+test/01_092.wav,linear,1,False,630,13.01,other,Room.
+test/01_092.wav,PCMU,1,False,630,12.923,other,Room.
+test/01_093.wav,linear,1,False,590,12.853,other,Red.
+test/01_093.wav,PCMU,1,False,590,12.964,other,Red.
+test/01_094.wav,linear,1,False,510,10.426,other,It.
+test/01_094.wav,PCMU,1,False,510,10.58,other,It.
+test/01_095.wav,linear,1,False,610,12.984,other,Ham.
+test/01_095.wav,PCMU,1,False,610,13.011,other,Ham.
+test/01_096.wav,linear,1,False,700,13.077,other,Hey!
+test/01_096.wav,PCMU,1,False,700,12.896,other,Hey!
+test/01_097.wav,linear,1,False,590,12.97,other,Him.
+test/01_097.wav,PCMU,1,False,590,12.902,other,Him.
+test/01_098.wav,linear,1,False,630,12.935,other,Hum.
+test/01_098.wav,PCMU,1,False,630,12.896,other,Hum.
+test/01_099.wav,linear,1,False,510,10.557,other,Em.
+test/01_099.wav,PCMU,1,False,510,10.516,other,Em.
+test/01_100.wav,linear,1,False,450,10.472,other,M.
+test/01_100.wav,PCMU,1,False,450,10.477,other,M.
+test/01_101.wav,linear,3,False,670,39.068,other,"Hmm, hmm, hmm."
+test/01_101.wav,PCMU,3,False,670,38.947,other,"Hmm, hmm, hmm."
+test/01_102.wav,linear,1,True,680,8.515,command,"Mmm, stop!"
+test/01_102.wav,PCMU,2,True,510,19.101,command,"Mmm, stop!"
+test/01_103.wav,linear,2,False,740,25.966,other,Hmm. Go on.
+test/01_103.wav,PCMU,2,False,740,26.113,other,Hmm. Go on.
+test/01_104.wav,linear,1,False,680,13.003,other,"Mm, could you?"
+test/01_104.wav,PCMU,1,False,680,13.195,other,"Mm, could you?"
+test/01_105.wav,linear,1,False,560,12.876,other,"Mm-hmm, no."
+test/01_105.wav,PCMU,1,False,560,12.963,other,"Mm-hmm, no."
+test/01_106.wav,linear,1,False,900,15.593,other,"Hmm, not that."
+test/01_106.wav,PCMU,1,False,900,15.565,other,"Hmm, not that."
+test/01_107.wav,linear,2,False,580,23.664,other,"Mmm, who?"
+test/01_107.wav,PCMU,2,False,580,23.48,other,"Mmm, who?"
+test/01_108.wav,linear,1,True,1020,6.201,command,"Mmm, wait a second."
+test/01_108.wav,PCMU,1,False,1020,15.686,command,"Mmm, wait a second."
+test/01_109.wav,linear,2,False,570,25.953,other,"Hmm, Lou."
+test/01_109.wav,PCMU,2,False,570,25.926,other,"Hmm, Lou."
+test/01_110.wav,linear,1,False,800,13.048,other,"Mm, a question."
+test/01_110.wav,PCMU,1,False,800,13.056,other,"Mm, a question."
+test/01_111.wav,linear,1,False,660,12.979,other,hmm.
+test/01_111.wav,PCMU,1,False,660,12.761,other,hmm.
+test/01_112.wav,linear,1,False,610,13.019,other,Hmm...
+test/01_112.wav,PCMU,1,False,610,13.005,other,Hmm...
+test/01_113.wav,linear,1,False,630,12.937,other,Hm.
+test/01_113.wav,PCMU,1,False,630,12.84,other,Hm.
+test/01_114.wav,linear,1,False,630,12.909,other,Hmmm.
+test/01_114.wav,PCMU,1,False,630,12.921,other,Hmmm.
+test/01_115.wav,linear,1,False,570,12.781,other,Hmmm!
+test/01_115.wav,PCMU,1,False,570,12.912,other,Hmmm!
+test/01_116.wav,linear,1,False,660,12.835,other,Hmm
+test/01_116.wav,PCMU,1,False,660,12.916,other,Hmm
+test/01_117.wav,linear,1,False,610,12.971,other,hmmm...
+test/01_117.wav,PCMU,1,False,610,12.811,other,hmmm...
+test/01_118.wav,linear,1,False,410,10.447,other,Mmmm
+test/01_118.wav,PCMU,1,False,410,10.534,other,Mmmm
+test/01_119.wav,linear,1,False,630,12.914,other,hmmmm.
+test/01_119.wav,PCMU,1,False,630,12.84,other,hmmmm.
+test/01_120.wav,linear,1,False,720,13.01,other,Hmmm hmm.
+test/01_120.wav,PCMU,1,False,720,12.832,other,Hmmm hmm.
+test/01_121.wav,linear,1,False,870,13.22,other,Hmm-hmm.
+test/01_121.wav,PCMU,1,False,870,13.089,other,Hmm-hmm.
+test/01_122.wav,linear,1,False,1010,15.56,other,Mmhm
+test/01_122.wav,PCMU,1,False,1010,15.53,other,Mmhm
+test/01_123.wav,linear,1,False,630,12.978,other,No.
+test/01_123.wav,PCMU,1,False,630,12.813,other,No.
+test/01_124.wav,linear,1,False,630,12.909,other,No?
+test/01_124.wav,PCMU,1,False,630,12.955,other,No?
+test/01_125.wav,linear,1,False,570,12.929,other,Nope!
+test/01_125.wav,PCMU,1,False,570,12.765,other,Nope!
+test/01_126.wav,linear,1,False,660,13.052,other,Hmmm?
+test/01_126.wav,PCMU,1,False,660,12.99,other,Hmmm?
+test/01_127.wav,linear,1,False,590,12.883,other,Hmm?
+test/01_127.wav,PCMU,1,False,590,12.682,other,Hmm?
+test/01_128.wav,linear,1,False,630,13.283,other,HMM?
+test/01_128.wav,PCMU,1,False,630,13.355,other,HMM?
+test/01_129.wav,linear,1,False,650,13.313,other,Ahem.
+test/01_129.wav,PCMU,1,False,650,14.516,other,Ahem.
+test/01_130.wav,linear,1,False,530,10.751,other,Mum.
+test/01_130.wav,PCMU,1,False,530,10.696,other,Mum.
+test/01_131.wav,linear,1,False,670,13.034,other,Moon!
+test/01_131.wav,PCMU,1,False,670,12.937,other,Moon!
+test/01_132.wav,linear,1,False,630,13.033,other,Room!
+test/01_132.wav,PCMU,1,False,630,12.909,other,Room!
+test/01_133.wav,linear,1,False,490,10.697,other,Ooh.
+test/01_133.wav,PCMU,1,False,490,10.488,other,Ooh.
+test/01_134.wav,linear,1,False,490,10.455,other,Ooh?
+test/01_134.wav,PCMU,1,False,490,10.623,other,Ooh?
+test/01_135.wav,linear,1,False,540,11.176,other,Who.
+test/01_135.wav,PCMU,1,False,540,10.816,other,Who.
+test/01_136.wav,linear,1,False,630,13.045,other,You?
+test/01_136.wav,PCMU,1,False,630,12.92,other,You?
+test/01_137.wav,linear,1,False,510,10.427,other,Do.
+test/01_137.wav,PCMU,1,False,510,10.366,other,Do.
+test/01_138.wav,linear,1,False,610,12.964,other,Don't!
+test/01_138.wav,PCMU,1,False,610,12.738,other,Don't!
+test/01_139.wav,linear,1,False,670,13.052,other,Mine!
+test/01_139.wav,PCMU,1,False,670,13.055,other,Mine!
+test/01_140.wav,linear,1,False,570,12.806,other,Mute!
+test/01_140.wav,PCMU,1,False,570,12.976,other,Mute!
+test/01_141.wav,linear,1,False,590,13.18,other,Move.
+test/01_141.wav,PCMU,1,False,590,12.846,other,Move.
+test/01_142.wav,linear,1,False,550,10.611,other,Two.
+test/01_142.wav,PCMU,1,False,550,10.654,other,Two.
+test/01_143.wav,linear,1,False,650,12.808,other,new.
+test/01_143.wav,PCMU,1,False,650,12.879,other,new.
+test/01_144.wav,linear,1,False,590,12.898,other,Blue.
+test/01_144.wav,PCMU,1,False,590,12.955,other,Blue.
+test/01_145.wav,linear,1,False,590,12.956,other,See.
+test/01_145.wav,PCMU,1,False,470,10.504,other,See.
+test/01_146.wav,linear,1,False,660,12.974,other,He.
+test/01_146.wav,PCMU,1,False,660,12.927,other,He.
+test/01_147.wav,linear,1,False,450,10.544,other,Eve.
+test/01_147.wav,PCMU,1,False,450,10.358,other,Eve.
+test/01_148.wav,linear,1,False,510,10.467,other,Mmm?
+test/01_148.wav,PCMU,1,False,510,10.381,other,Mmm?
+test/01_149.wav,linear,1,False,660,12.809,other,Oo.
+test/01_149.wav,PCMU,1,False,660,12.836,other,Oo.
+test/01_150.wav,linear,1,False,450,10.539,other,Um.
+test/01_150.wav,PCMU,1,False,450,10.268,other,Um.
+test/01_151.wav,linear,1,False,1000,15.548,other,Mm-mm!
+test/01_151.wav,PCMU,1,False,1000,15.546,other,Mm-mm!
+test/01_152.wav,linear,1,False,610,12.787,other,Uh-huh.
+test/01_152.wav,PCMU,1,False,610,12.951,other,Uh-huh.
+test/01_153.wav,linear,1,False,550,10.561,other,Uh-uh.
+test/01_153.wav,PCMU,1,False,550,10.435,other,Uh-uh.
+test/02_000.wav,linear,1,False,670,12.862,other,Mm.
+test/02_000.wav,PCMU,1,False,670,12.824,other,Mm.
+test/02_001.wav,linear,1,False,810,13.146,other,Mmm
+test/02_001.wav,PCMU,1,False,810,12.874,other,Mmm
+test/02_002.wav,linear,1,False,870,13.014,other,Mhm
+test/02_002.wav,PCMU,1,False,870,13.111,other,Mhm
+test/02_003.wav,linear,1,False,860,13.082,other,Mm hmm.
+test/02_003.wav,PCMU,1,False,860,13.007,other,Mm hmm.
+test/02_004.wav,linear,1,False,450,10.838,other,Hmm!
+test/02_004.wav,PCMU,1,False,450,10.644,other,Hmm!
+test/02_005.wav,linear,1,False,800,12.941,other,Mm-hmm
+test/02_005.wav,PCMU,1,False,800,13.113,other,Mm-hmm
+test/02_006.wav,linear,1,False,950,15.627,other,Mmmm.
+test/02_006.wav,PCMU,1,False,950,15.486,other,Mmmm.
+test/02_007.wav,linear,1,False,550,10.422,other,Mmm-hmm.
+test/02_007.wav,PCMU,1,False,550,10.504,other,Mmm-hmm.
+test/02_008.wav,linear,1,False,530,10.472,other,No!
+test/02_008.wav,PCMU,1,False,530,10.543,other,No!
+test/02_009.wav,linear,1,False,750,12.923,other,Not now!
+test/02_009.wav,PCMU,1,False,750,12.921,other,Not now!
+test/02_010.wav,linear,1,False,790,12.934,other,Negative.
+test/02_010.wav,PCMU,1,False,790,13.102,other,Negative.
+test/02_011.wav,linear,2,False,490,20.909,other,"No, no."
+test/02_011.wav,PCMU,2,False,490,20.765,other,"No, no."
+test/02_012.wav,linear,2,False,820,23.402,other,"No, thanks."
+test/02_012.wav,PCMU,2,False,810,23.484,other,"No, thanks."
+test/02_013.wav,linear,1,False,630,12.826,other,None.
+test/02_013.wav,PCMU,1,False,630,12.784,other,None.
+test/02_014.wav,linear,1,False,870,13.084,other,Not yet.
+test/02_014.wav,PCMU,1,False,870,13.17,other,Not yet.
+test/02_015.wav,linear,1,False,590,12.806,other,Nein.
+test/02_015.wav,PCMU,1,False,590,12.904,other,Nein.
+test/02_016.wav,linear,1,False,690,13.205,other,Can't.
+test/02_016.wav,PCMU,1,False,690,12.849,other,Can't.
+test/02_017.wav,linear,1,False,470,10.377,other,Nuh uh.
+test/02_017.wav,PCMU,1,False,470,10.558,other,Nuh uh.
+test/02_018.wav,linear,1,False,1120,15.476,other,Mm mm.
+test/02_018.wav,PCMU,1,False,1120,15.433,other,Mm mm.
+test/02_019.wav,linear,1,False,710,13.666,other,Halt!
+test/02_019.wav,PCMU,1,False,710,13.715,other,Halt!
+test/02_020.wav,linear,1,False,610,13.527,command,Wait!
+test/02_020.wav,PCMU,1,True,610,8.279,command,Wait!
+test/02_021.wav,linear,1,True,640,8.479,command,Stop.
+test/02_021.wav,PCMU,1,True,620,8.622,command,Stop.
+test/02_022.wav,linear,1,False,820,13.099,other,Slow down.
+test/02_022.wav,PCMU,1,False,800,13.119,other,Slow down.
+test/02_023.wav,linear,1,True,770,8.617,command,Cancel!
+test/02_023.wav,PCMU,1,True,770,8.652,command,Cancel!
+test/02_024.wav,linear,1,True,760,8.595,command,Hold on.
+test/02_024.wav,PCMU,1,True,760,8.754,command,Hold on.
+test/02_025.wav,linear,1,False,680,13.095,other,Hang up!
+test/02_025.wav,PCMU,1,False,680,13.025,other,Hang up!
+test/02_026.wav,linear,1,False,510,10.561,other,Go.
+test/02_026.wav,PCMU,1,False,510,10.381,other,Go.
+test/02_027.wav,linear,1,False,490,10.417,other,Done.
+test/02_027.wav,PCMU,1,False,490,10.332,other,Done.
+test/02_028.wav,linear,1,False,610,12.829,other,Leave.
+test/02_028.wav,PCMU,1,False,610,12.81,other,Leave.
+test/02_029.wav,linear,1,False,570,12.975,other,Read!
+test/02_029.wav,PCMU,1,False,570,13.188,other,Read!
+test/02_030.wav,linear,1,False,620,17.744,other,Skip.
+test/02_030.wav,PCMU,1,False,600,13.611,other,Skip.
+test/02_031.wav,linear,1,False,610,15.389,other,Quit.
+test/02_031.wav,PCMU,1,False,610,25.151,other,Quit.
+test/02_032.wav,linear,1,False,650,21.88,other,Undo.
+test/02_032.wav,PCMU,1,False,650,22.475,other,Undo.
+test/02_033.wav,linear,1,False,420,10.928,other,Shh.
+test/02_033.wav,PCMU,1,False,420,11.019,other,Shh.
+test/02_034.wav,linear,1,False,500,10.764,other,Emma.
+test/02_034.wav,PCMU,1,False,500,10.658,other,Emma.
+test/02_035.wav,linear,1,False,630,13.302,other,Amir.
+test/02_035.wav,PCMU,1,False,630,13.075,other,Amir.
+test/02_036.wav,linear,1,False,550,10.753,other,Uma.
+test/02_036.wav,PCMU,1,False,550,10.691,other,Uma.
+test/02_037.wav,linear,1,False,590,13.128,other,Hugh.
+test/02_037.wav,PCMU,1,False,590,13.379,other,Hugh.
+test/02_038.wav,linear,1,False,710,13.273,other,Mark.
+test/02_038.wav,PCMU,1,False,710,13.186,other,Mark.
+test/02_039.wav,linear,1,False,570,13.082,other,Nina.
+test/02_039.wav,PCMU,1,False,570,12.976,other,Nina.
+test/02_040.wav,linear,1,False,510,10.632,other,Tim.
+test/02_040.wav,PCMU,1,False,510,10.601,other,Tim.
+test/02_041.wav,linear,1,False,550,10.577,other,Moe.
+test/02_041.wav,PCMU,1,False,550,10.551,other,Moe.
+test/02_042.wav,linear,1,False,530,10.553,other,Jane.
+test/02_042.wav,PCMU,1,False,530,10.551,other,Jane.
+test/02_043.wav,linear,1,False,590,13.627,other,Lou.
+test/02_043.wav,PCMU,1,False,590,13.728,other,Lou.
+test/02_044.wav,linear,1,False,530,10.625,other,Finn.
+test/02_044.wav,PCMU,1,False,530,10.62,other,Finn.
+test/02_045.wav,linear,1,False,550,10.472,other,May.
+test/02_045.wav,PCMU,1,False,550,10.606,other,May.
+test/02_046.wav,linear,1,False,710,12.98,other,Min.
+test/02_046.wav,PCMU,1,False,710,12.956,other,Min.
+test/02_047.wav,linear,1,False,480,10.485,other,Owen.
+test/02_047.wav,PCMU,1,False,480,10.468,other,Owen.
+test/02_048.wav,linear,1,False,1030,15.66,other,Aah.
+test/02_048.wav,PCMU,1,False,1030,15.77,other,Aah.
+test/02_049.wav,linear,1,False,330,10.422,other,Uh!
+test/02_049.wav,PCMU,1,False,330,10.509,other,Uh!
+test/02_050.wav,linear,1,False,490,10.567,other,Oh!
+test/02_050.wav,PCMU,1,False,490,10.541,other,Oh!
+test/02_051.wav,linear,1,False,490,10.513,other,Ah!
+test/02_051.wav,PCMU,1,False,490,10.524,other,Ah!
+test/02_052.wav,linear,1,False,450,10.434,other,Ooh!
+test/02_052.wav,PCMU,1,False,450,10.4,other,Ooh!
+test/02_053.wav,linear,1,False,430,10.48,other,Huh!
+test/02_053.wav,PCMU,1,False,430,10.523,other,Huh!
+test/02_054.wav,linear,1,False,470,10.403,other,Er.
+test/02_054.wav,PCMU,1,False,470,10.431,other,Er.
+test/02_055.wav,linear,1,False,530,10.585,other,Umm.
+test/02_055.wav,PCMU,1,False,530,10.565,other,Umm.
+test/02_056.wav,linear,1,False,710,13.546,other,Oho.
+test/02_056.wav,PCMU,1,False,710,13.576,other,Oho.
+test/02_057.wav,linear,1,False,670,12.986,other,Oooo.
+test/02_057.wav,PCMU,1,False,670,12.92,other,Oooo.
+test/02_058.wav,linear,1,False,650,12.944,other,Oof.
+test/02_058.wav,PCMU,1,False,650,13.106,other,Oof.
+test/02_059.wav,linear,1,False,510,10.604,other,Aye.
+test/02_059.wav,PCMU,1,False,510,10.506,other,Aye.
+test/02_060.wav,linear,1,False,490,10.397,other,Ow.
+test/02_060.wav,PCMU,1,False,490,10.447,other,Ow.
+test/02_061.wav,linear,1,False,590,13.035,other,Ew.
+test/02_061.wav,PCMU,1,False,590,12.936,other,Ew.
+test/02_062.wav,linear,1,False,510,10.619,other,Hm?
+test/02_062.wav,PCMU,1,False,510,10.585,other,Hm?
+test/02_063.wav,linear,1,False,700,13.005,other,Mm?
+test/02_063.wav,PCMU,1,False,700,13.137,other,Mm?
+test/02_064.wav,linear,1,False,910,16.221,other,Mhm?
+test/02_064.wav,PCMU,1,False,910,15.847,other,Mhm?
+test/02_065.wav,linear,1,False,900,15.727,other,Mm hmm?
+test/02_065.wav,PCMU,1,False,900,15.771,other,Mm hmm?
+test/02_066.wav,linear,1,False,930,17.298,other,Mmmm?
+test/02_066.wav,PCMU,1,False,930,15.745,other,Mmmm?
+test/02_067.wav,linear,1,False,550,10.733,other,Why?
+test/02_067.wav,PCMU,1,False,550,10.738,other,Why?
+test/02_068.wav,linear,1,False,510,10.719,other,Oh?
+test/02_068.wav,PCMU,1,False,510,10.605,other,Oh?
+test/02_069.wav,linear,1,False,490,10.589,other,He?
+test/02_069.wav,PCMU,1,False,490,10.517,other,He?
+test/02_070.wav,linear,1,False,450,10.631,other,Me?
+test/02_070.wav,PCMU,1,False,450,10.632,other,Me?
+test/02_071.wav,linear,1,False,610,13.285,other,Where?
+test/02_071.wav,PCMU,1,False,610,13.157,other,Where?
+test/02_072.wav,linear,1,False,650,13.338,other,Okay?
+test/02_072.wav,PCMU,1,False,650,13.057,other,Okay?
+test/02_073.wav,linear,1,False,770,12.947,other,All good?
+test/02_073.wav,PCMU,1,False,770,13.147,other,All good?
+test/02_074.wav,linear,1,False,550,10.414,other,Mean.
+test/02_074.wav,PCMU,1,False,550,10.568,other,Mean.
+test/02_075.wav,linear,1,False,590,12.761,other,More.
+test/02_075.wav,PCMU,1,False,590,12.906,other,More.
+test/02_076.wav,linear,1,False,550,10.505,other,Two!
+test/02_076.wav,PCMU,1,False,550,10.56,other,Two!
+test/02_077.wav,linear,1,False,410,10.514,other,You.
+test/02_077.wav,PCMU,1,False,410,10.495,other,You.
+test/02_078.wav,linear,1,False,510,10.526,other,We.
+test/02_078.wav,PCMU,1,False,510,10.59,other,We.
+test/02_079.wav,linear,1,False,570,13.094,other,Whom.
+test/02_079.wav,PCMU,1,False,570,12.773,other,Whom.
+test/02_080.wav,linear,2,False,650,25.955,other,"Hmm, right."
+test/02_080.wav,PCMU,2,False,650,25.984,other,"Hmm, right."
+test/02_081.wav,linear,1,False,570,13.004,other,Rain.
+test/02_081.wav,PCMU,1,False,570,12.829,other,Rain.
+test/02_082.wav,linear,1,False,490,10.442,other,Yup.
+test/02_082.wav,PCMU,1,False,490,10.548,other,Yup.
+test/02_083.wav,linear,1,False,670,12.788,other,True.
+test/02_083.wav,PCMU,1,False,670,12.828,other,True.
+test/02_084.wav,linear,1,False,550,10.415,other,Yeah.
+test/02_084.wav,PCMU,1,False,550,10.535,other,Yeah.
+test/02_085.wav,linear,1,False,490,10.302,other,My.
+test/02_085.wav,PCMU,1,False,490,10.331,other,My.
+test/02_086.wav,linear,1,False,590,12.962,other,Name.
+test/02_086.wav,PCMU,1,False,590,12.736,other,Name.
+test/02_087.wav,linear,1,False,510,10.354,other,Near.
+test/02_087.wav,PCMU,1,False,510,10.509,other,Near.
+test/02_088.wav,linear,1,False,470,10.532,other,In.
+test/02_088.wav,PCMU,1,False,470,10.351,other,In.
+test/02_089.wav,linear,1,False,550,10.391,other,Man.
+test/02_089.wav,PCMU,1,False,550,10.379,other,Man.
+test/02_090.wav,linear,1,False,570,12.75,other,Men.
+test/02_090.wav,PCMU,1,False,570,12.912,other,Men.
+test/02_091.wav,linear,1,False,590,13.001,other,Mom.
+test/02_091.wav,PCMU,1,False,590,12.929,other,Mom.
+test/02_092.wav,linear,1,False,510,10.516,other,Room.
+test/02_092.wav,PCMU,1,False,510,10.552,other,Room.
+test/02_093.wav,linear,1,False,590,12.752,other,Red.
+test/02_093.wav,PCMU,1,False,590,12.755,other,Red.
+test/02_094.wav,linear,1,False,430,10.51,other,It.
+test/02_094.wav,PCMU,1,False,430,10.383,other,It.
+test/02_095.wav,linear,1,False,590,12.941,other,Ham.
+test/02_095.wav,PCMU,1,False,590,12.962,other,Ham.
+test/02_096.wav,linear,1,False,550,10.74,other,Hey!
+test/02_096.wav,PCMU,1,False,550,10.808,other,Hey!
+test/02_097.wav,linear,1,False,470,10.531,other,Him.
+test/02_097.wav,PCMU,1,False,470,10.326,other,Him.
+test/02_098.wav,linear,1,False,630,12.76,other,Hum.
+test/02_098.wav,PCMU,1,False,630,12.902,other,Hum.
+test/02_099.wav,linear,1,False,510,10.488,other,Em.
+test/02_099.wav,PCMU,1,False,510,10.587,other,Em.
+test/02_100.wav,linear,1,False,530,10.39,other,M.
+test/02_100.wav,PCMU,1,False,530,10.552,other,M.
+test/02_101.wav,linear,3,False,600,38.528,other,"Hmm, hmm, hmm."
+test/02_101.wav,PCMU,3,False,600,38.813,other,"Hmm, hmm, hmm."
+test/02_102.wav,linear,2,True,570,18.79,command,"Mmm, stop!"
+test/02_102.wav,PCMU,2,True,550,18.816,command,"Mmm, stop!"
+test/02_103.wav,linear,2,False,730,25.932,other,Hmm. Go on.
+test/02_103.wav,PCMU,2,False,730,25.951,other,Hmm. Go on.
+test/02_104.wav,linear,2,False,630,25.786,other,"Mm, could you?"
+test/02_104.wav,PCMU,2,False,630,25.603,other,"Mm, could you?"
+test/02_105.wav,linear,2,False,490,23.616,other,"Mm-hmm, no."
+test/02_105.wav,PCMU,2,False,490,23.274,other,"Mm-hmm, no."
+test/02_106.wav,linear,2,False,820,25.56,other,"Hmm, not that."
+test/02_106.wav,PCMU,2,False,820,25.922,other,"Hmm, not that."
+test/02_107.wav,linear,2,False,490,20.969,other,"Mmm, who?"
+test/02_107.wav,PCMU,2,False,490,20.951,other,"Mmm, who?"
+test/02_108.wav,linear,2,True,1230,17.045,command,"Mmm, wait a second."
+test/02_108.wav,PCMU,2,True,1230,16.895,command,"Mmm, wait a second."
+test/02_109.wav,linear,2,False,530,23.31,other,"Hmm, Lou."
+test/02_109.wav,PCMU,2,False,530,23.068,other,"Hmm, Lou."
+test/02_110.wav,linear,2,False,940,28.332,other,"Mm, a question."
+test/02_110.wav,PCMU,2,False,940,28.518,other,"Mm, a question."
+test/02_111.wav,linear,1,False,590,12.733,other,hmm.
+test/02_111.wav,PCMU,1,False,590,12.871,other,hmm.
+test/02_112.wav,linear,1,False,530,10.465,other,Hmm...
+test/02_112.wav,PCMU,1,False,530,10.719,other,Hmm...
+test/02_113.wav,linear,1,False,630,13.077,other,Hm.
+test/02_113.wav,PCMU,1,False,630,13.009,other,Hm.
+test/02_114.wav,linear,1,False,450,10.767,other,Hmmm.
+test/02_114.wav,PCMU,1,False,450,10.77,other,Hmmm.
+test/02_115.wav,linear,1,False,470,10.755,other,Hmmm!
+test/02_115.wav,PCMU,1,False,470,10.789,other,Hmmm!
+test/02_116.wav,linear,1,False,590,12.889,other,Hmm
+test/02_116.wav,PCMU,1,False,590,12.874,other,Hmm
+test/02_117.wav,linear,1,False,430,10.856,other,hmmm...
+test/02_117.wav,PCMU,1,False,430,10.687,other,hmmm...
+test/02_118.wav,linear,1,False,1030,15.533,other,Mmmm
+test/02_118.wav,PCMU,1,False,1030,15.39,other,Mmmm
+test/02_119.wav,linear,1,False,450,10.791,other,hmmmm.
+test/02_119.wav,PCMU,1,False,450,10.637,other,hmmmm.
+test/02_120.wav,linear,1,False,760,12.902,other,Hmmm hmm.
+test/02_120.wav,PCMU,1,False,760,13.016,other,Hmmm hmm.
+test/02_121.wav,linear,1,False,640,12.969,other,Hmm-hmm.
+test/02_121.wav,PCMU,1,False,640,12.828,other,Hmm-hmm.
+test/02_122.wav,linear,1,False,990,15.372,other,Mmhm
+test/02_122.wav,PCMU,1,False,990,15.458,other,Mmhm
+test/02_123.wav,linear,1,False,530,10.375,other,No.
+test/02_123.wav,PCMU,1,False,530,10.47,other,No.
+test/02_124.wav,linear,1,False,470,10.327,other,No?
+test/02_124.wav,PCMU,1,False,470,10.345,other,No?
+test/02_125.wav,linear,1,False,510,10.482,other,Nope!
+test/02_125.wav,PCMU,1,False,510,10.345,other,Nope!
+test/02_126.wav,linear,1,False,430,10.283,other,Hmmm?
+test/02_126.wav,PCMU,1,False,430,10.28,other,Hmmm?
+test/02_127.wav,linear,1,False,510,10.543,other,Hmm?
+test/02_127.wav,PCMU,1,False,510,10.307,other,Hmm?
+test/02_128.wav,linear,1,False,590,12.778,other,HMM?
+test/02_128.wav,PCMU,1,False,590,12.793,other,HMM?
+test/02_129.wav,linear,1,False,510,10.489,other,Ahem.
+test/02_129.wav,PCMU,1,False,510,10.371,other,Ahem.
+test/02_130.wav,linear,1,False,590,12.815,other,Mum.
+test/02_130.wav,PCMU,1,False,590,12.739,other,Mum.
+test/02_131.wav,linear,1,False,590,12.79,other,Moon!
+test/02_131.wav,PCMU,1,False,590,12.944,other,Moon!
+test/02_132.wav,linear,1,False,510,10.493,other,Room!
+test/02_132.wav,PCMU,1,False,510,10.483,other,Room!
+test/02_133.wav,linear,1,False,510,10.606,other,Ooh.
+test/02_133.wav,PCMU,1,False,510,10.557,other,Ooh.
+test/02_134.wav,linear,1,False,470,10.522,other,Ooh?
+test/02_134.wav,PCMU,1,False,470,10.583,other,Ooh?
+test/02_135.wav,linear,1,False,550,10.796,other,Who.
+test/02_135.wav,PCMU,1,False,550,10.532,other,Who.
+test/02_136.wav,linear,1,False,450,10.503,other,You?
+test/02_136.wav,PCMU,1,False,450,10.457,other,You?
+test/02_137.wav,linear,1,False,470,10.521,other,Do.
+test/02_137.wav,PCMU,1,False,470,10.349,other,Do.
+test/02_138.wav,linear,1,False,690,12.927,other,Don't!
+test/02_138.wav,PCMU,1,False,690,13.01,other,Don't!
+test/02_139.wav,linear,1,False,610,12.989,other,Mine!
+test/02_139.wav,PCMU,1,False,610,12.883,other,Mine!
+test/02_140.wav,linear,1,False,690,12.941,other,Mute!
+test/02_140.wav,PCMU,1,False,690,12.957,other,Mute!
+test/02_141.wav,linear,1,False,590,12.918,other,Move.
+test/02_141.wav,PCMU,1,False,590,12.84,other,Move.
+test/02_142.wav,linear,1,False,490,10.514,other,Two.
+test/02_142.wav,PCMU,1,False,490,10.502,other,Two.
+test/02_143.wav,linear,1,False,710,12.937,other,new.
+test/02_143.wav,PCMU,1,False,710,12.927,other,new.
+test/02_144.wav,linear,1,False,550,10.514,other,Blue.
+test/02_144.wav,PCMU,1,False,550,10.494,other,Blue.
+test/02_145.wav,linear,1,False,560,12.745,other,See.
+test/02_145.wav,PCMU,1,False,540,10.378,other,See.
+test/02_146.wav,linear,1,False,500,10.371,other,He.
+test/02_146.wav,PCMU,1,False,500,10.482,other,He.
+test/02_147.wav,linear,1,False,490,10.333,other,Eve.
+test/02_147.wav,PCMU,1,False,490,10.357,other,Eve.
+test/02_148.wav,linear,1,False,490,10.538,other,Mmm?
+test/02_148.wav,PCMU,1,False,490,10.5,other,Mmm?
+test/02_149.wav,linear,1,False,470,10.508,other,Oo.
+test/02_149.wav,PCMU,1,False,470,10.396,other,Oo.
+test/02_150.wav,linear,1,False,530,10.364,other,Um.
+test/02_150.wav,PCMU,1,False,530,10.485,other,Um.
+test/02_151.wav,linear,1,False,1040,15.538,other,Mm-mm!
+test/02_151.wav,PCMU,1,False,1040,15.493,other,Mm-mm!
+test/02_152.wav,linear,1,False,450,10.345,other,Uh-huh.
+test/02_152.wav,PCMU,1,False,450,10.436,other,Uh-huh.
+test/02_153.wav,linear,1,False,450,10.331,other,Uh-uh.
+test/02_153.wav,PCMU,1,False,450,10.453,other,Uh-uh.
+test/03_000.wav,linear,1,False,730,12.906,other,Mm.
+test/03_000.wav,PCMU,1,False,730,12.925,other,Mm.
+test/03_001.wav,linear,1,False,850,12.955,other,Mmm
+test/03_001.wav,PCMU,1,False,850,13.06,other,Mmm
+test/03_002.wav,linear,1,False,1010,15.456,other,Mhm
+test/03_002.wav,PCMU,1,False,1010,15.508,other,Mhm
+test/03_003.wav,linear,1,False,990,15.432,other,Mm hmm.
+test/03_003.wav,PCMU,1,False,990,15.444,other,Mm hmm.
+test/03_004.wav,linear,1,False,520,10.422,other,Hmm!
+test/03_004.wav,PCMU,1,False,520,10.498,other,Hmm!
+test/03_005.wav,linear,1,False,1070,15.633,other,Mm-hmm
+test/03_005.wav,PCMU,1,False,1070,15.494,other,Mm-hmm
+test/03_006.wav,linear,1,False,1070,15.522,other,Mmmm.
+test/03_006.wav,PCMU,1,False,1070,15.546,other,Mmmm.
+test/03_007.wav,linear,1,False,810,13.031,other,Mmm-hmm.
+test/03_007.wav,PCMU,1,False,810,13.132,other,Mmm-hmm.
+test/03_008.wav,linear,1,False,610,12.875,other,No!
+test/03_008.wav,PCMU,1,False,610,12.838,other,No!
+test/03_009.wav,linear,1,False,810,13.057,other,Not now!
+test/03_009.wav,PCMU,1,False,810,12.972,other,Not now!
+test/03_010.wav,linear,1,False,830,13.039,other,Negative.
+test/03_010.wav,PCMU,1,False,830,13.126,other,Negative.
+test/03_011.wav,linear,2,False,590,25.661,other,"No, no."
+test/03_011.wav,PCMU,2,False,590,25.65,other,"No, no."
+test/03_012.wav,linear,2,False,730,25.86,other,"No, thanks."
+test/03_012.wav,PCMU,2,False,650,25.61,other,"No, thanks."
+test/03_013.wav,linear,1,False,590,12.764,other,None.
+test/03_013.wav,PCMU,1,False,590,12.861,other,None.
+test/03_014.wav,linear,1,False,810,13.076,other,Not yet.
+test/03_014.wav,PCMU,1,False,790,12.945,other,Not yet.
+test/03_015.wav,linear,1,False,690,12.845,other,Nein.
+test/03_015.wav,PCMU,1,False,690,12.822,other,Nein.
+test/03_016.wav,linear,1,False,570,13.066,other,Can't.
+test/03_016.wav,PCMU,1,False,570,13.131,other,Can't.
+test/03_017.wav,linear,1,False,770,12.935,other,Nuh uh.
+test/03_017.wav,PCMU,1,False,770,12.908,other,Nuh uh.
+test/03_018.wav,linear,1,False,1130,15.465,other,Mm mm.
+test/03_018.wav,PCMU,1,False,1130,15.641,other,Mm mm.
+test/03_019.wav,linear,1,False,580,13.364,other,Halt!
+test/03_019.wav,PCMU,1,False,580,13.478,other,Halt!
+test/03_020.wav,linear,1,True,650,8.484,command,Wait!
+test/03_020.wav,PCMU,1,False,630,13.469,command,Wait!
+test/03_021.wav,linear,1,True,510,8.438,command,Stop.
+test/03_021.wav,PCMU,1,True,510,8.518,command,Stop.
+test/03_022.wav,linear,1,False,1010,15.498,other,Slow down.
+test/03_022.wav,PCMU,1,False,1010,15.458,other,Slow down.
+test/03_023.wav,linear,1,False,770,13.74,command,Cancel!
+test/03_023.wav,PCMU,1,True,770,8.709,command,Cancel!
+test/03_024.wav,linear,1,True,680,8.578,command,Hold on.
+test/03_024.wav,PCMU,1,True,680,8.533,command,Hold on.
+test/03_025.wav,linear,1,False,700,13.088,other,Hang up!
+test/03_025.wav,PCMU,1,False,700,12.861,other,Hang up!
+test/03_026.wav,linear,1,False,530,10.516,other,Go.
+test/03_026.wav,PCMU,1,False,530,10.467,other,Go.
+test/03_027.wav,linear,1,False,520,10.457,other,Done.
+test/03_027.wav,PCMU,1,False,520,10.451,other,Done.
+test/03_028.wav,linear,1,False,590,12.728,other,Leave.
+test/03_028.wav,PCMU,1,False,590,12.79,other,Leave.
+test/03_029.wav,linear,1,False,570,12.777,other,Read!
+test/03_029.wav,PCMU,1,False,570,12.93,other,Read!
+test/03_030.wav,linear,1,False,570,12.926,other,Skip.
+test/03_030.wav,PCMU,1,False,570,13.027,other,Skip.
+test/03_031.wav,linear,1,False,510,10.387,other,Quit.
+test/03_031.wav,PCMU,1,False,510,10.405,other,Quit.
+test/03_032.wav,linear,1,False,770,12.901,other,Undo.
+test/03_032.wav,PCMU,1,False,770,12.975,other,Undo.
+test/03_033.wav,linear,1,False,400,10.412,other,Shh.
+test/03_033.wav,PCMU,1,False,400,10.454,other,Shh.
+test/03_034.wav,linear,1,False,510,10.439,other,Emma.
+test/03_034.wav,PCMU,1,False,510,10.552,other,Emma.
+test/03_035.wav,linear,1,False,750,13.016,other,Amir.
+test/03_035.wav,PCMU,1,False,750,12.895,other,Amir.
+test/03_036.wav,linear,1,False,570,12.851,other,Uma.
+test/03_036.wav,PCMU,1,False,570,12.93,other,Uma.
+test/03_037.wav,linear,1,False,680,13.076,other,Hugh.
+test/03_037.wav,PCMU,1,False,680,12.988,other,Hugh.
+test/03_038.wav,linear,1,False,590,12.818,other,Mark.
+test/03_038.wav,PCMU,1,False,590,12.984,other,Mark.
+test/03_039.wav,linear,1,False,610,12.861,other,Nina.
+test/03_039.wav,PCMU,1,False,610,12.976,other,Nina.
+test/03_040.wav,linear,1,False,570,12.945,other,Tim.
+test/03_040.wav,PCMU,1,False,570,12.812,other,Tim.
+test/03_041.wav,linear,1,False,590,12.859,other,Moe.
+test/03_041.wav,PCMU,1,False,590,12.833,other,Moe.
+test/03_042.wav,linear,1,False,680,12.95,other,Jane.
+test/03_042.wav,PCMU,1,False,680,13.022,other,Jane.
+test/03_043.wav,linear,1,False,630,12.953,other,Lou.
+test/03_043.wav,PCMU,1,False,630,12.837,other,Lou.
+test/03_044.wav,linear,1,False,510,10.56,other,Finn.
+test/03_044.wav,PCMU,1,False,490,10.548,other,Finn.
+test/03_045.wav,linear,1,False,650,12.915,other,May.
+test/03_045.wav,PCMU,1,False,650,13.012,other,May.
+test/03_046.wav,linear,1,False,710,12.913,other,Min.
+test/03_046.wav,PCMU,1,False,710,12.988,other,Min.
+test/03_047.wav,linear,1,False,550,10.542,other,Owen.
+test/03_047.wav,PCMU,1,False,550,10.399,other,Owen.
+test/03_048.wav,linear,1,False,570,12.832,other,Aah.
+test/03_048.wav,PCMU,1,False,570,12.859,other,Aah.
+test/03_049.wav,linear,1,False,510,10.388,other,Uh!
+test/03_049.wav,PCMU,1,False,530,10.571,other,Uh!
+test/03_050.wav,linear,1,False,610,12.888,other,Oh!
+test/03_050.wav,PCMU,1,False,610,12.854,other,Oh!
+test/03_051.wav,linear,1,False,550,10.394,other,Ah!
+test/03_051.wav,PCMU,1,False,550,10.417,other,Ah!
+test/03_052.wav,linear,1,False,570,12.885,other,Ooh!
+test/03_052.wav,PCMU,1,False,570,12.955,other,Ooh!
+test/03_053.wav,linear,1,False,600,12.967,other,Huh!
+test/03_053.wav,PCMU,1,False,600,13.001,other,Huh!
+test/03_054.wav,linear,1,False,510,10.562,other,Er.
+test/03_054.wav,PCMU,1,False,510,10.528,other,Er.
+test/03_055.wav,linear,1,False,510,10.423,other,Umm.
+test/03_055.wav,PCMU,1,False,510,10.554,other,Umm.
+test/03_056.wav,linear,1,False,690,13.185,other,Oho.
+test/03_056.wav,PCMU,1,False,690,13.348,other,Oho.
+test/03_057.wav,linear,1,False,1090,15.484,other,Oooo.
+test/03_057.wav,PCMU,1,False,1090,15.543,other,Oooo.
+test/03_058.wav,linear,1,False,510,10.546,other,Oof.
+test/03_058.wav,PCMU,1,False,510,10.445,other,Oof.
+test/03_059.wav,linear,1,False,510,10.409,other,Aye.
+test/03_059.wav,PCMU,1,False,510,10.378,other,Aye.
+test/03_060.wav,linear,1,False,610,12.899,other,Ow.
+test/03_060.wav,PCMU,1,False,610,12.946,other,Ow.
+test/03_061.wav,linear,1,False,610,12.953,other,Ew.
+test/03_061.wav,PCMU,1,False,610,12.883,other,Ew.
+test/03_062.wav,linear,1,False,520,10.6,other,Hm?
+test/03_062.wav,PCMU,1,False,520,10.448,other,Hm?
+test/03_063.wav,linear,1,False,690,13.18,other,Mm?
+test/03_063.wav,PCMU,1,False,690,13.02,other,Mm?
+test/03_064.wav,linear,1,False,890,15.331,other,Mhm?
+test/03_064.wav,PCMU,1,False,890,15.461,other,Mhm?
+test/03_065.wav,linear,1,False,870,13.102,other,Mm hmm?
+test/03_065.wav,PCMU,1,False,870,12.946,other,Mm hmm?
+test/03_066.wav,linear,1,False,1070,15.471,other,Mmmm?
+test/03_066.wav,PCMU,1,False,1070,15.497,other,Mmmm?
+test/03_067.wav,linear,1,False,610,12.787,other,Why?
+test/03_067.wav,PCMU,1,False,610,12.821,other,Why?
+test/03_068.wav,linear,1,False,570,12.945,other,Oh?
+test/03_068.wav,PCMU,1,False,570,12.792,other,Oh?
+test/03_069.wav,linear,1,False,520,10.474,other,He?
+test/03_069.wav,PCMU,1,False,520,10.561,other,He?
+test/03_070.wav,linear,1,False,650,12.799,other,Me?
+test/03_070.wav,PCMU,1,False,650,12.833,other,Me?
+test/03_071.wav,linear,1,False,590,12.83,other,Where?
+test/03_071.wav,PCMU,1,False,590,12.926,other,Where?
+test/03_072.wav,linear,1,False,750,12.941,other,Okay?
+test/03_072.wav,PCMU,1,False,750,13.035,other,Okay?
+test/03_073.wav,linear,1,False,690,12.972,other,All good?
+test/03_073.wav,PCMU,1,False,690,13.045,other,All good?
+test/03_074.wav,linear,1,False,570,12.884,other,Mean.
+test/03_074.wav,PCMU,1,False,570,12.885,other,Mean.
+test/03_075.wav,linear,1,False,670,12.903,other,More.
+test/03_075.wav,PCMU,1,False,670,12.957,other,More.
+test/03_076.wav,linear,1,False,550,10.398,other,Two!
+test/03_076.wav,PCMU,1,False,550,10.524,other,Two!
+test/03_077.wav,linear,1,False,650,12.787,other,You.
+test/03_077.wav,PCMU,1,False,650,12.81,other,You.
+test/03_078.wav,linear,1,False,590,12.893,other,We.
+test/03_078.wav,PCMU,1,False,590,12.922,other,We.
+test/03_079.wav,linear,1,False,580,12.892,other,Whom.
+test/03_079.wav,PCMU,1,False,580,13.027,other,Whom.
+test/03_080.wav,linear,1,False,680,13.045,other,"Hmm, right."
+test/03_080.wav,PCMU,1,False,640,12.915,other,"Hmm, right."
+test/03_081.wav,linear,1,False,630,12.917,other,Rain.
+test/03_081.wav,PCMU,1,False,630,12.96,other,Rain.
+test/03_082.wav,linear,1,False,430,10.305,other,Yup.
+test/03_082.wav,PCMU,1,False,430,10.485,other,Yup.
+test/03_083.wav,linear,1,False,630,12.987,other,True.
+test/03_083.wav,PCMU,1,False,630,12.99,other,True.
+test/03_084.wav,linear,1,False,570,12.903,other,Yeah.
+test/03_084.wav,PCMU,1,False,570,12.807,other,Yeah.
+test/03_085.wav,linear,1,False,650,12.811,other,My.
+test/03_085.wav,PCMU,1,False,650,12.958,other,My.
+test/03_086.wav,linear,1,False,670,12.919,other,Name.
+test/03_086.wav,PCMU,1,False,670,12.909,other,Name.
+test/03_087.wav,linear,1,False,610,12.958,other,Near.
+test/03_087.wav,PCMU,1,False,610,12.818,other,Near.
+test/03_088.wav,linear,1,False,430,10.391,other,In.
+test/03_088.wav,PCMU,1,False,430,10.375,other,In.
+test/03_089.wav,linear,1,False,570,12.777,other,Man.
+test/03_089.wav,PCMU,1,False,570,12.871,other,Man.
+test/03_090.wav,linear,1,False,610,12.932,other,Men.
+test/03_090.wav,PCMU,1,False,610,12.835,other,Men.
+test/03_091.wav,linear,1,False,530,10.519,other,Mom.
+test/03_091.wav,PCMU,1,False,530,10.369,other,Mom.
+test/03_092.wav,linear,1,False,670,12.98,other,Room.
+test/03_092.wav,PCMU,1,False,670,12.945,other,Room.
+test/03_093.wav,linear,1,False,550,10.388,other,Red.
+test/03_093.wav,PCMU,1,False,530,10.375,other,Red.
+test/03_094.wav,linear,1,False,390,10.282,other,It.
+test/03_094.wav,PCMU,1,False,390,10.32,other,It.
+test/03_095.wav,linear,1,False,700,12.971,other,Ham.
+test/03_095.wav,PCMU,1,False,700,12.991,other,Ham.
+test/03_096.wav,linear,1,False,560,12.857,other,Hey!
+test/03_096.wav,PCMU,1,False,560,12.93,other,Hey!
+test/03_097.wav,linear,1,False,510,10.553,other,Him.
+test/03_097.wav,PCMU,1,False,510,10.476,other,Him.
+test/03_098.wav,linear,1,False,580,12.975,other,Hum.
+test/03_098.wav,PCMU,1,False,580,12.922,other,Hum.
+test/03_099.wav,linear,1,False,410,10.356,other,Em.
+test/03_099.wav,PCMU,1,False,410,10.356,other,Em.
+test/03_100.wav,linear,1,False,490,10.325,other,M.
+test/03_100.wav,PCMU,1,False,490,10.497,other,M.
+test/03_101.wav,linear,1,False,410,10.322,other,"Hmm, hmm, hmm."
+test/03_101.wav,PCMU,1,False,410,10.343,other,"Hmm, hmm, hmm."
+test/03_102.wav,linear,2,True,530,18.978,command,"Mmm, stop!"
+test/03_102.wav,PCMU,2,True,530,18.952,command,"Mmm, stop!"
+test/03_103.wav,linear,2,False,610,23.409,other,Hmm. Go on.
+test/03_103.wav,PCMU,2,False,610,23.355,other,Hmm. Go on.
+test/03_104.wav,linear,2,False,720,25.795,other,"Mm, could you?"
+test/03_104.wav,PCMU,2,False,720,25.708,other,"Mm, could you?"
+test/03_105.wav,linear,1,False,660,12.993,other,"Mm-hmm, no."
+test/03_105.wav,PCMU,1,False,660,13.015,other,"Mm-hmm, no."
+test/03_106.wav,linear,1,False,1180,15.611,other,"Hmm, not that."
+test/03_106.wav,PCMU,1,False,1180,15.434,other,"Hmm, not that."
+test/03_107.wav,linear,2,False,590,23.275,other,"Mmm, who?"
+test/03_107.wav,PCMU,2,False,590,23.101,other,"Mmm, who?"
+test/03_108.wav,linear,2,False,1110,26.162,command,"Mmm, wait a second."
+test/03_108.wav,PCMU,2,False,1110,26.07,command,"Mmm, wait a second."
+test/03_109.wav,linear,1,False,900,15.308,other,"Hmm, Lou."
+test/03_109.wav,PCMU,1,False,900,15.377,other,"Hmm, Lou."
+test/03_110.wav,linear,2,False,1000,29.278,other,"Mm, a question."
+test/03_110.wav,PCMU,2,False,1000,29.243,other,"Mm, a question."
+test/03_111.wav,linear,1,False,400,10.556,other,hmm.
+test/03_111.wav,PCMU,1,False,400,10.704,other,hmm.
+test/03_112.wav,linear,1,False,420,10.566,other,Hmm...
+test/03_112.wav,PCMU,1,False,420,10.563,other,Hmm...
+test/03_113.wav,linear,1,False,520,10.643,other,Hm.
+test/03_113.wav,PCMU,1,False,520,10.65,other,Hm.
+test/03_114.wav,linear,1,False,460,10.618,other,Hmmm.
+test/03_114.wav,PCMU,1,False,460,10.55,other,Hmmm.
+test/03_115.wav,linear,1,False,540,10.853,other,Hmmm!
+test/03_115.wav,PCMU,1,False,540,10.638,other,Hmmm!
+test/03_116.wav,linear,1,False,400,10.788,other,Hmm
+test/03_116.wav,PCMU,1,False,400,10.485,other,Hmm
+test/03_117.wav,linear,1,False,520,10.615,other,hmmm...
+test/03_117.wav,PCMU,1,False,520,10.647,other,hmmm...
+test/03_118.wav,linear,1,False,1130,15.752,other,Mmmm
+test/03_118.wav,PCMU,1,False,1130,15.768,other,Mmmm
+test/03_119.wav,linear,1,False,460,10.621,other,hmmmm.
+test/03_119.wav,PCMU,1,False,460,10.664,other,hmmmm.
+test/03_120.wav,linear,1,False,440,10.617,other,Hmmm hmm.
+test/03_120.wav,PCMU,1,False,440,10.627,other,Hmmm hmm.
+test/03_121.wav,linear,1,False,780,13.22,other,Hmm-hmm.
+test/03_121.wav,PCMU,1,False,780,13.243,other,Hmm-hmm.
+test/03_122.wav,linear,1,False,1250,18.269,other,Mmhm
+test/03_122.wav,PCMU,1,False,1250,18.174,other,Mmhm
+test/03_123.wav,linear,1,False,610,13.035,other,No.
+test/03_123.wav,PCMU,1,False,610,12.935,other,No.
+test/03_124.wav,linear,1,False,550,10.562,other,No?
+test/03_124.wav,PCMU,1,False,550,10.621,other,No?
+test/03_125.wav,linear,1,False,550,10.62,other,Nope!
+test/03_125.wav,PCMU,1,False,550,10.667,other,Nope!
+test/03_126.wav,linear,1,False,480,10.752,other,Hmmm?
+test/03_126.wav,PCMU,1,False,480,10.714,other,Hmmm?
+test/03_127.wav,linear,1,False,420,10.488,other,Hmm?
+test/03_127.wav,PCMU,1,False,420,10.685,other,Hmm?
+test/03_128.wav,linear,1,False,420,10.645,other,HMM?
+test/03_128.wav,PCMU,1,False,420,10.626,other,HMM?
+test/03_129.wav,linear,1,False,590,13.111,other,Ahem.
+test/03_129.wav,PCMU,1,False,590,14.173,other,Ahem.
+test/03_130.wav,linear,1,False,630,13.016,other,Mum.
+test/03_130.wav,PCMU,1,False,630,13.162,other,Mum.
+test/03_131.wav,linear,1,False,610,12.78,other,Moon!
+test/03_131.wav,PCMU,1,False,610,13.043,other,Moon!
+test/03_132.wav,linear,1,False,670,12.937,other,Room!
+test/03_132.wav,PCMU,1,False,670,12.888,other,Room!
+test/03_133.wav,linear,1,False,570,12.882,other,Ooh.
+test/03_133.wav,PCMU,1,False,570,12.679,other,Ooh.
+test/03_134.wav,linear,1,False,510,10.533,other,Ooh?
+test/03_134.wav,PCMU,1,False,510,10.68,other,Ooh?
+test/03_135.wav,linear,1,False,640,13.103,other,Who.
+test/03_135.wav,PCMU,1,False,640,13.033,other,Who.
+test/03_136.wav,linear,1,False,610,13.067,other,You?
+test/03_136.wav,PCMU,1,False,610,12.926,other,You?
+test/03_137.wav,linear,1,False,560,12.874,other,Do.
+test/03_137.wav,PCMU,1,False,560,12.885,other,Do.
+test/03_138.wav,linear,1,False,600,12.801,other,Don't!
+test/03_138.wav,PCMU,1,False,600,12.861,other,Don't!
+test/03_139.wav,linear,1,False,490,10.45,other,Mine!
+test/03_139.wav,PCMU,1,False,490,10.462,other,Mine!
+test/03_140.wav,linear,1,False,750,12.937,other,Mute!
+test/03_140.wav,PCMU,1,False,750,13.069,other,Mute!
+test/03_141.wav,linear,1,False,550,10.523,other,Move.
+test/03_141.wav,PCMU,1,False,550,10.435,other,Move.
+test/03_142.wav,linear,1,False,590,13.013,other,Two.
+test/03_142.wav,PCMU,1,False,590,13.175,other,Two.
+test/03_143.wav,linear,1,False,710,13.352,other,new.
+test/03_143.wav,PCMU,1,False,710,13.044,other,new.
+test/03_144.wav,linear,1,False,540,10.605,other,Blue.
+test/03_144.wav,PCMU,1,False,540,10.608,other,Blue.
+test/03_145.wav,linear,1,False,650,13.008,other,See.
+test/03_145.wav,PCMU,1,False,650,13.017,other,See.
+test/03_146.wav,linear,1,False,560,12.951,other,He.
+test/03_146.wav,PCMU,1,False,560,13.377,other,He.
+test/03_147.wav,linear,1,False,390,10.329,other,Eve.
+test/03_147.wav,PCMU,1,False,390,10.187,other,Eve.
+test/03_148.wav,linear,1,False,490,10.226,other,Mmm?
+test/03_148.wav,PCMU,1,False,490,10.249,other,Mmm?
+test/03_149.wav,linear,1,False,630,12.595,other,Oo.
+test/03_149.wav,PCMU,1,False,630,12.512,other,Oo.
+test/03_150.wav,linear,1,False,510,10.368,other,Um.
+test/03_150.wav,PCMU,1,False,510,10.213,other,Um.
+test/03_151.wav,linear,1,False,1070,15.036,other,Mm-mm!
+test/03_151.wav,PCMU,1,False,1070,15.706,other,Mm-mm!
+test/03_152.wav,linear,1,False,750,13.481,other,Uh-huh.
+test/03_152.wav,PCMU,1,False,750,13.075,other,Uh-huh.
+test/03_153.wav,linear,1,False,710,13.207,other,Uh-uh.
+test/03_153.wav,PCMU,1,False,710,12.879,other,Uh-uh.
+test/04_000.wav,linear,1,False,750,12.834,other,Mm.
+test/04_000.wav,PCMU,1,False,750,13.252,other,Mm.
+test/04_001.wav,linear,1,False,510,10.407,other,Mmm
+test/04_001.wav,PCMU,1,False,510,10.695,other,Mmm
+test/04_002.wav,linear,1,False,1130,16.22,other,Mhm
+test/04_002.wav,PCMU,1,False,1130,15.523,other,Mhm
+test/04_003.wav,linear,1,False,910,15.118,other,Mm hmm.
+test/04_003.wav,PCMU,1,False,910,15.849,other,Mm hmm.
+test/04_004.wav,linear,1,False,620,12.792,other,Hmm!
+test/04_004.wav,PCMU,1,False,620,12.901,other,Hmm!
+test/04_005.wav,linear,1,False,970,16.764,other,Mm-hmm
+test/04_005.wav,PCMU,1,False,970,19.557,other,Mm-hmm
+test/04_006.wav,linear,1,False,990,17.292,other,Mmmm.
+test/04_006.wav,PCMU,1,False,990,16.389,other,Mmmm.
+test/04_007.wav,linear,1,False,870,15.409,other,Mmm-hmm.
+test/04_007.wav,PCMU,1,False,870,12.922,other,Mmm-hmm.
+test/04_008.wav,linear,1,False,530,10.52,other,No!
+test/04_008.wav,PCMU,1,False,530,10.278,other,No!
+test/04_009.wav,linear,1,False,870,13.341,other,Not now!
+test/04_009.wav,PCMU,1,False,870,14.187,other,Not now!
+test/04_010.wav,linear,1,False,770,14.34,other,Negative.
+test/04_010.wav,PCMU,1,False,770,13.13,other,Negative.
+test/04_011.wav,linear,1,False,510,11.289,other,"No, no."
+test/04_011.wav,PCMU,1,False,510,11.085,other,"No, no."
+test/04_012.wav,linear,2,False,890,31.191,other,"No, thanks."
+test/04_012.wav,PCMU,2,False,890,29.667,other,"No, thanks."
+test/04_013.wav,linear,1,False,650,14.01,other,None.
+test/04_013.wav,PCMU,1,False,650,15.454,other,None.
+test/04_014.wav,linear,1,False,850,16.877,other,Not yet.
+test/04_014.wav,PCMU,1,False,850,13.628,other,Not yet.
+test/04_015.wav,linear,1,False,670,13.254,other,Nein.
+test/04_015.wav,PCMU,1,False,670,13.061,other,Nein.
+test/04_016.wav,linear,1,False,570,17.844,other,Can't.
+test/04_016.wav,PCMU,1,False,570,15.015,other,Can't.
+test/04_017.wav,linear,1,False,790,13.372,other,Nuh uh.
+test/04_017.wav,PCMU,1,False,790,13.35,other,Nuh uh.
+test/04_018.wav,linear,1,False,1070,15.774,other,Mm mm.
+test/04_018.wav,PCMU,1,False,1070,15.773,other,Mm mm.
+test/04_019.wav,linear,1,False,720,13.64,other,Halt!
+test/04_019.wav,PCMU,1,False,720,13.743,other,Halt!
+test/04_020.wav,linear,1,True,610,8.52,command,Wait!
+test/04_020.wav,PCMU,1,True,610,8.521,command,Wait!
+test/04_021.wav,linear,1,False,530,11.175,command,Stop.
+test/04_021.wav,PCMU,1,True,520,8.543,command,Stop.
+test/04_022.wav,linear,1,False,1040,15.792,other,Slow down.
+test/04_022.wav,PCMU,1,False,1020,15.661,other,Slow down.
+test/04_023.wav,linear,1,False,750,13.489,command,Cancel!
+test/04_023.wav,PCMU,1,False,750,13.338,command,Cancel!
+test/04_024.wav,linear,1,True,880,9.074,command,Hold on.
+test/04_024.wav,PCMU,1,True,880,9.013,command,Hold on.
+test/04_025.wav,linear,1,False,700,13.408,other,Hang up!
+test/04_025.wav,PCMU,1,False,700,13.189,other,Hang up!
+test/04_026.wav,linear,1,False,510,10.571,other,Go.
+test/04_026.wav,PCMU,1,False,510,10.789,other,Go.
+test/04_027.wav,linear,1,False,730,13.067,other,Done.
+test/04_027.wav,PCMU,1,False,730,13.339,other,Done.
+test/04_028.wav,linear,1,False,570,13.072,other,Leave.
+test/04_028.wav,PCMU,1,False,570,13.111,other,Leave.
+test/04_029.wav,linear,1,False,570,13.134,other,Read!
+test/04_029.wav,PCMU,1,False,570,13.033,other,Read!
+test/04_030.wav,linear,1,False,510,10.74,other,Skip.
+test/04_030.wav,PCMU,1,False,500,10.743,other,Skip.
+test/04_031.wav,linear,1,False,470,10.684,other,Quit.
+test/04_031.wav,PCMU,1,False,470,10.677,other,Quit.
+test/04_032.wav,linear,1,False,710,13.37,other,Undo.
+test/04_032.wav,PCMU,1,False,710,13.763,other,Undo.
+test/04_033.wav,linear,1,False,480,11.494,other,Shh.
+test/04_033.wav,PCMU,1,False,480,14.474,other,Shh.
+test/04_034.wav,linear,1,False,650,13.882,other,Emma.
+test/04_034.wav,PCMU,1,False,650,13.996,other,Emma.
+test/04_035.wav,linear,1,False,570,13.805,other,Amir.
+test/04_035.wav,PCMU,1,False,570,14.118,other,Amir.
+test/04_036.wav,linear,1,False,490,10.914,other,Uma.
+test/04_036.wav,PCMU,1,False,490,10.838,other,Uma.
+test/04_037.wav,linear,1,False,700,13.315,other,Hugh.
+test/04_037.wav,PCMU,1,False,700,13.379,other,Hugh.
+test/04_038.wav,linear,1,False,590,13.409,other,Mark.
+test/04_038.wav,PCMU,1,False,590,13.353,other,Mark.
+test/04_039.wav,linear,1,False,630,13.307,other,Nina.
+test/04_039.wav,PCMU,1,False,630,13.364,other,Nina.
+test/04_040.wav,linear,1,False,510,11.003,other,Tim.
+test/04_040.wav,PCMU,1,False,510,10.933,other,Tim.
+test/04_041.wav,linear,1,False,510,10.782,other,Moe.
+test/04_041.wav,PCMU,1,False,510,10.92,other,Moe.
+test/04_042.wav,linear,1,False,730,13.274,other,Jane.
+test/04_042.wav,PCMU,1,False,730,13.16,other,Jane.
+test/04_043.wav,linear,1,False,550,10.647,other,Lou.
+test/04_043.wav,PCMU,1,False,550,10.678,other,Lou.
+test/04_044.wav,linear,1,False,600,12.97,other,Finn.
+test/04_044.wav,PCMU,1,False,600,13.077,other,Finn.
+test/04_045.wav,linear,1,False,510,10.482,other,May.
+test/04_045.wav,PCMU,1,False,510,10.722,other,May.
+test/04_046.wav,linear,1,False,530,10.55,other,Min.
+test/04_046.wav,PCMU,1,False,530,10.608,other,Min.
+test/04_047.wav,linear,1,False,810,13.082,other,Owen.
+test/04_047.wav,PCMU,1,False,810,13.132,other,Owen.
+test/04_048.wav,linear,1,False,490,10.6,other,Aah.
+test/04_048.wav,PCMU,1,False,490,10.521,other,Aah.
+test/04_049.wav,linear,1,False,550,10.565,other,Uh!
+test/04_049.wav,PCMU,1,False,550,10.57,other,Uh!
+test/04_050.wav,linear,1,False,530,10.707,other,Oh!
+test/04_050.wav,PCMU,1,False,530,10.689,other,Oh!
+test/04_051.wav,linear,1,False,470,10.473,other,Ah!
+test/04_051.wav,PCMU,1,False,470,10.486,other,Ah!
+test/04_052.wav,linear,1,False,570,13.048,other,Ooh!
+test/04_052.wav,PCMU,1,False,570,13.058,other,Ooh!
+test/04_053.wav,linear,1,False,440,10.686,other,Huh!
+test/04_053.wav,PCMU,1,False,440,10.701,other,Huh!
+test/04_054.wav,linear,1,False,550,10.678,other,Er.
+test/04_054.wav,PCMU,1,False,550,10.693,other,Er.
+test/04_055.wav,linear,1,False,570,12.872,other,Umm.
+test/04_055.wav,PCMU,1,False,570,13.101,other,Umm.
+test/04_056.wav,linear,1,False,590,13.58,other,Oho.
+test/04_056.wav,PCMU,1,False,590,13.497,other,Oho.
+test/04_057.wav,linear,1,False,950,15.5,other,Oooo.
+test/04_057.wav,PCMU,1,False,950,15.587,other,Oooo.
+test/04_058.wav,linear,1,False,590,13.005,other,Oof.
+test/04_058.wav,PCMU,1,False,590,13.065,other,Oof.
+test/04_059.wav,linear,1,False,590,13.023,other,Aye.
+test/04_059.wav,PCMU,1,False,590,13.068,other,Aye.
+test/04_060.wav,linear,1,False,550,10.758,other,Ow.
+test/04_060.wav,PCMU,1,False,550,10.659,other,Ow.
+test/04_061.wav,linear,1,False,530,10.473,other,Ew.
+test/04_061.wav,PCMU,1,False,530,10.484,other,Ew.
+test/04_062.wav,linear,1,False,640,13.059,other,Hm?
+test/04_062.wav,PCMU,1,False,640,12.996,other,Hm?
+test/04_063.wav,linear,1,False,610,13.019,other,Mm?
+test/04_063.wav,PCMU,1,False,610,13.047,other,Mm?
+test/04_064.wav,linear,1,False,950,15.612,other,Mhm?
+test/04_064.wav,PCMU,1,False,950,15.609,other,Mhm?
+test/04_065.wav,linear,1,False,970,15.678,other,Mm hmm?
+test/04_065.wav,PCMU,1,False,970,15.656,other,Mm hmm?
+test/04_066.wav,linear,1,False,910,15.427,other,Mmmm?
+test/04_066.wav,PCMU,1,False,910,15.607,other,Mmmm?
+test/04_067.wav,linear,1,False,610,12.936,other,Why?
+test/04_067.wav,PCMU,1,False,610,12.874,other,Why?
+test/04_068.wav,linear,1,False,490,10.431,other,Oh?
+test/04_068.wav,PCMU,1,False,510,10.718,other,Oh?
+test/04_069.wav,linear,1,False,390,10.362,other,He?
+test/04_069.wav,PCMU,1,False,390,10.455,other,He?
+test/04_070.wav,linear,1,False,450,10.576,other,Me?
+test/04_070.wav,PCMU,1,False,450,10.406,other,Me?
+test/04_071.wav,linear,1,False,690,12.945,other,Where?
+test/04_071.wav,PCMU,1,False,690,13.092,other,Where?
+test/04_072.wav,linear,1,False,650,12.985,other,Okay?
+test/04_072.wav,PCMU,1,False,650,13.111,other,Okay?
+test/04_073.wav,linear,1,False,670,13.286,other,All good?
+test/04_073.wav,PCMU,1,False,670,13.507,other,All good?
+test/04_074.wav,linear,1,False,670,13.512,other,Mean.
+test/04_074.wav,PCMU,1,False,670,14.689,other,Mean.
+test/04_075.wav,linear,1,False,450,10.907,other,More.
+test/04_075.wav,PCMU,1,False,450,10.771,other,More.
+test/04_076.wav,linear,1,False,350,10.844,other,Two!
+test/04_076.wav,PCMU,1,False,350,10.682,other,Two!
+test/04_077.wav,linear,1,False,610,13.173,other,You.
+test/04_077.wav,PCMU,1,False,610,13.187,other,You.
+test/04_078.wav,linear,1,False,470,10.782,other,We.
+test/04_078.wav,PCMU,1,False,470,10.742,other,We.
+test/04_079.wav,linear,1,False,600,13.366,other,Whom.
+test/04_079.wav,PCMU,1,False,600,13.604,other,Whom.
+test/04_080.wav,linear,2,False,630,26.791,other,"Hmm, right."
+test/04_080.wav,PCMU,2,False,630,25.973,other,"Hmm, right."
+test/04_081.wav,linear,1,False,570,12.976,other,Rain.
+test/04_081.wav,PCMU,1,False,570,12.908,other,Rain.
+test/04_082.wav,linear,1,False,590,13.013,other,Yup.
+test/04_082.wav,PCMU,1,False,590,12.885,other,Yup.
+test/04_083.wav,linear,1,False,490,10.572,other,True.
+test/04_083.wav,PCMU,1,False,490,10.577,other,True.
+test/04_084.wav,linear,1,False,650,13.098,other,Yeah.
+test/04_084.wav,PCMU,1,False,650,13.081,other,Yeah.
+test/04_085.wav,linear,1,False,610,12.954,other,My.
+test/04_085.wav,PCMU,1,False,610,12.975,other,My.
+test/04_086.wav,linear,1,False,590,13.004,other,Name.
+test/04_086.wav,PCMU,1,False,590,13.048,other,Name.
+test/04_087.wav,linear,1,False,770,13.097,other,Near.
+test/04_087.wav,PCMU,1,False,770,13.118,other,Near.
+test/04_088.wav,linear,1,False,530,10.596,other,In.
+test/04_088.wav,PCMU,1,False,530,10.59,other,In.
+test/04_089.wav,linear,1,False,690,13.093,other,Man.
+test/04_089.wav,PCMU,1,False,690,13.085,other,Man.
+test/04_090.wav,linear,1,False,610,12.974,other,Men.
+test/04_090.wav,PCMU,1,False,610,13.038,other,Men.
+test/04_091.wav,linear,1,False,610,12.958,other,Mom.
+test/04_091.wav,PCMU,1,False,610,12.985,other,Mom.
+test/04_092.wav,linear,1,False,670,13.051,other,Room.
+test/04_092.wav,PCMU,1,False,670,13.026,other,Room.
+test/04_093.wav,linear,1,False,490,10.998,other,Red.
+test/04_093.wav,PCMU,1,False,490,10.381,other,Red.
+test/04_094.wav,linear,1,False,390,10.129,other,It.
+test/04_094.wav,PCMU,1,False,390,10.24,other,It.
+test/04_095.wav,linear,1,False,660,13.005,other,Ham.
+test/04_095.wav,PCMU,1,False,660,13.044,other,Ham.
+test/04_096.wav,linear,1,False,410,10.509,other,Hey!
+test/04_096.wav,PCMU,1,False,410,10.572,other,Hey!
+test/04_097.wav,linear,1,False,570,12.957,other,Him.
+test/04_097.wav,PCMU,1,False,570,12.99,other,Him.
+test/04_098.wav,linear,1,False,600,12.918,other,Hum.
+test/04_098.wav,PCMU,1,False,600,13.006,other,Hum.
+test/04_099.wav,linear,1,False,550,10.604,other,Em.
+test/04_099.wav,PCMU,1,False,550,10.569,other,Em.
+test/04_100.wav,linear,1,False,550,10.501,other,M.
+test/04_100.wav,PCMU,1,False,550,10.605,other,M.
+test/04_101.wav,linear,1,False,570,13.024,other,"Hmm, hmm, hmm."
+test/04_101.wav,PCMU,1,False,570,12.92,other,"Hmm, hmm, hmm."
+test/04_102.wav,linear,2,True,610,21.504,command,"Mmm, stop!"
+test/04_102.wav,PCMU,2,True,580,21.618,command,"Mmm, stop!"
+test/04_103.wav,linear,2,False,760,26.114,other,Hmm. Go on.
+test/04_103.wav,PCMU,2,False,760,26.044,other,Hmm. Go on.
+test/04_104.wav,linear,2,False,580,26.085,other,"Mm, could you?"
+test/04_104.wav,PCMU,2,False,580,26.007,other,"Mm, could you?"
+test/04_105.wav,linear,2,False,570,28.518,other,"Mm-hmm, no."
+test/04_105.wav,PCMU,2,False,570,28.479,other,"Mm-hmm, no."
+test/04_106.wav,linear,1,False,690,13.082,other,"Hmm, not that."
+test/04_106.wav,PCMU,1,False,690,13.192,other,"Hmm, not that."
+test/04_107.wav,linear,2,False,420,23.87,other,"Mmm, who?"
+test/04_107.wav,PCMU,2,False,420,23.807,other,"Mmm, who?"
+test/04_108.wav,linear,1,True,1080,6.345,command,"Mmm, wait a second."
+test/04_108.wav,PCMU,1,True,1080,6.276,command,"Mmm, wait a second."
+test/04_109.wav,linear,2,False,490,23.62,other,"Hmm, Lou."
+test/04_109.wav,PCMU,2,False,490,23.587,other,"Hmm, Lou."
+test/04_110.wav,linear,2,False,840,26.223,other,"Mm, a question."
+test/04_110.wav,PCMU,2,False,840,26.272,other,"Mm, a question."
+test/04_111.wav,linear,1,False,560,12.933,other,hmm.
+test/04_111.wav,PCMU,1,False,560,12.938,other,hmm.
+test/04_112.wav,linear,1,False,660,13.025,other,Hmm...
+test/04_112.wav,PCMU,1,False,660,13.074,other,Hmm...
+test/04_113.wav,linear,1,False,600,13.045,other,Hm.
+test/04_113.wav,PCMU,1,False,600,12.953,other,Hm.
+test/04_114.wav,linear,1,False,620,13.046,other,Hmmm.
+test/04_114.wav,PCMU,1,False,620,13.025,other,Hmmm.
+test/04_115.wav,linear,1,False,620,12.939,other,Hmmm!
+test/04_115.wav,PCMU,1,False,620,12.868,other,Hmmm!
+test/04_116.wav,linear,1,False,560,12.901,other,Hmm
+test/04_116.wav,PCMU,1,False,560,12.922,other,Hmm
+test/04_117.wav,linear,1,False,660,12.971,other,hmmm...
+test/04_117.wav,PCMU,1,False,660,12.964,other,hmmm...
+test/04_118.wav,linear,1,False,1070,15.736,other,Mmmm
+test/04_118.wav,PCMU,1,False,1070,15.945,other,Mmmm
+test/04_119.wav,linear,1,False,620,13.455,other,hmmmm.
+test/04_119.wav,PCMU,1,False,620,13.411,other,hmmmm.
+test/04_120.wav,linear,1,False,860,13.241,other,Hmmm hmm.
+test/04_120.wav,PCMU,1,False,860,13.216,other,Hmmm hmm.
+test/04_121.wav,linear,1,False,770,13.203,other,Hmm-hmm.
+test/04_121.wav,PCMU,1,False,770,13.634,other,Hmm-hmm.
+test/04_122.wav,linear,1,False,1350,18.132,other,Mmhm
+test/04_122.wav,PCMU,1,False,1350,17.963,other,Mmhm
+test/04_123.wav,linear,1,False,530,10.537,other,No.
+test/04_123.wav,PCMU,1,False,530,10.546,other,No.
+test/04_124.wav,linear,1,False,570,12.994,other,No?
+test/04_124.wav,PCMU,1,False,570,13.069,other,No?
+test/04_125.wav,linear,1,False,550,10.592,other,Nope!
+test/04_125.wav,PCMU,1,False,550,10.563,other,Nope!
+test/04_126.wav,linear,1,False,540,11.083,other,Hmmm?
+test/04_126.wav,PCMU,1,False,540,10.463,other,Hmmm?
+test/04_127.wav,linear,1,False,640,12.63,other,Hmm?
+test/04_127.wav,PCMU,1,False,640,12.777,other,Hmm?
+test/04_128.wav,linear,1,False,560,12.843,other,HMM?
+test/04_128.wav,PCMU,1,False,560,12.965,other,HMM?
+test/04_129.wav,linear,1,False,650,13.126,other,Ahem.
+test/04_129.wav,PCMU,1,False,650,12.955,other,Ahem.
+test/04_130.wav,linear,1,False,670,12.916,other,Mum.
+test/04_130.wav,PCMU,1,False,670,13.023,other,Mum.
+test/04_131.wav,linear,1,False,590,12.792,other,Moon!
+test/04_131.wav,PCMU,1,False,590,12.823,other,Moon!
+test/04_132.wav,linear,1,False,670,12.858,other,Room!
+test/04_132.wav,PCMU,1,False,670,12.896,other,Room!
+test/04_133.wav,linear,1,False,510,10.514,other,Ooh.
+test/04_133.wav,PCMU,1,False,510,10.551,other,Ooh.
+test/04_134.wav,linear,1,False,530,10.512,other,Ooh?
+test/04_134.wav,PCMU,1,False,530,10.421,other,Ooh?
+test/04_135.wav,linear,1,False,520,10.83,other,Who.
+test/04_135.wav,PCMU,1,False,520,10.967,other,Who.
+test/04_136.wav,linear,1,False,390,10.383,other,You?
+test/04_136.wav,PCMU,1,False,390,10.38,other,You?
+test/04_137.wav,linear,1,False,610,13.333,other,Do.
+test/04_137.wav,PCMU,1,False,610,13.487,other,Do.
+test/04_138.wav,linear,1,False,690,12.848,other,Don't!
+test/04_138.wav,PCMU,1,False,690,12.873,other,Don't!
+test/04_139.wav,linear,1,False,730,12.8,other,Mine!
+test/04_139.wav,PCMU,1,False,730,13.14,other,Mine!
+test/04_140.wav,linear,1,False,790,12.895,other,Mute!
+test/04_140.wav,PCMU,1,False,810,12.875,other,Mute!
+test/04_141.wav,linear,1,False,530,10.598,other,Move.
+test/04_141.wav,PCMU,1,False,530,10.729,other,Move.
+test/04_142.wav,linear,1,False,390,10.793,other,Two.
+test/04_142.wav,PCMU,1,False,390,10.391,other,Two.
+test/04_143.wav,linear,1,False,650,12.921,other,new.
+test/04_143.wav,PCMU,1,False,650,12.855,other,new.
+test/04_144.wav,linear,1,False,570,12.876,other,Blue.
+test/04_144.wav,PCMU,1,False,570,12.785,other,Blue.
+test/04_145.wav,linear,1,False,580,12.642,other,See.
+test/04_145.wav,PCMU,1,False,550,10.434,other,See.
+test/04_146.wav,linear,1,False,430,10.355,other,He.
+test/04_146.wav,PCMU,1,False,430,10.625,other,He.
+test/04_147.wav,linear,1,False,610,13.809,other,Eve.
+test/04_147.wav,PCMU,1,False,610,13.358,other,Eve.
+test/04_148.wav,linear,1,False,610,13.003,other,Mmm?
+test/04_148.wav,PCMU,1,False,610,13.028,other,Mmm?
+test/04_149.wav,linear,1,False,390,10.42,other,Oo.
+test/04_149.wav,PCMU,1,False,390,10.438,other,Oo.
+test/04_150.wav,linear,1,False,570,12.629,other,Um.
+test/04_150.wav,PCMU,1,False,570,12.745,other,Um.
+test/04_151.wav,linear,1,False,990,15.496,other,Mm-mm!
+test/04_151.wav,PCMU,1,False,990,15.365,other,Mm-mm!
+test/04_152.wav,linear,1,False,590,12.98,other,Uh-huh.
+test/04_152.wav,PCMU,1,False,590,12.842,other,Uh-huh.
+test/04_153.wav,linear,1,False,430,10.46,other,Uh-uh.
+test/04_153.wav,PCMU,1,False,430,10.7,other,Uh-uh.
+test/05_000.wav,linear,1,False,610,13.35,other,Mm.
+test/05_000.wav,PCMU,1,False,610,13.714,other,Mm.
+test/05_001.wav,linear,1,False,570,13.495,other,Mmm
+test/05_001.wav,PCMU,1,False,570,12.7,other,Mmm
+test/05_002.wav,linear,1,False,690,12.75,other,Mhm
+test/05_002.wav,PCMU,1,False,690,12.845,other,Mhm
+test/05_003.wav,linear,1,False,750,13.418,other,Mm hmm.
+test/05_003.wav,PCMU,1,False,750,13.565,other,Mm hmm.
+test/05_004.wav,linear,1,False,550,10.905,other,Hmm!
+test/05_004.wav,PCMU,1,False,550,10.744,other,Hmm!
+test/05_005.wav,linear,1,False,810,13.314,other,Mm-hmm
+test/05_005.wav,PCMU,1,False,810,13.227,other,Mm-hmm
+test/05_006.wav,linear,1,False,590,13.116,other,Mmmm.
+test/05_006.wav,PCMU,1,False,590,13.068,other,Mmmm.
+test/05_007.wav,linear,1,False,710,13.341,other,Mmm-hmm.
+test/05_007.wav,PCMU,1,False,710,13.405,other,Mmm-hmm.
+test/05_008.wav,linear,1,False,510,10.738,other,No!
+test/05_008.wav,PCMU,1,False,510,10.755,other,No!
+test/05_009.wav,linear,1,False,790,13.266,other,Not now!
+test/05_009.wav,PCMU,1,False,790,13.236,other,Not now!
+test/05_010.wav,linear,1,False,710,13.315,other,Negative.
+test/05_010.wav,PCMU,1,False,710,13.161,other,Negative.
+test/05_011.wav,linear,1,False,1050,15.714,other,"No, no."
+test/05_011.wav,PCMU,1,False,1050,16.015,other,"No, no."
+test/05_012.wav,linear,1,False,1070,15.952,other,"No, thanks."
+test/05_012.wav,PCMU,1,False,1070,15.986,other,"No, thanks."
+test/05_013.wav,linear,1,False,550,10.833,other,None.
+test/05_013.wav,PCMU,1,False,550,10.714,other,None.
+test/05_014.wav,linear,1,False,790,13.249,other,Not yet.
+test/05_014.wav,PCMU,1,False,790,13.421,other,Not yet.
+test/05_015.wav,linear,1,False,630,13.271,other,Nein.
+test/05_015.wav,PCMU,1,False,630,13.323,other,Nein.
+test/05_016.wav,linear,1,False,630,14.142,other,Can't.
+test/05_016.wav,PCMU,1,False,630,14.963,other,Can't.
+test/05_017.wav,linear,1,False,630,14.906,other,Nuh uh.
+test/05_017.wav,PCMU,1,False,630,14.792,other,Nuh uh.
+test/05_018.wav,linear,1,False,670,15.094,other,Mm mm.
+test/05_018.wav,PCMU,1,False,670,14.46,other,Mm mm.
+test/05_019.wav,linear,1,False,570,13.959,other,Halt!
+test/05_019.wav,PCMU,1,False,570,14.066,other,Halt!
+test/05_020.wav,linear,1,True,510,6.518,command,Wait!
+test/05_020.wav,PCMU,1,True,510,6.532,command,Wait!
+test/05_021.wav,linear,1,True,660,9.113,command,Stop.
+test/05_021.wav,PCMU,1,True,650,9.265,command,Stop.
+test/05_022.wav,linear,1,False,860,13.872,other,Slow down.
+test/05_022.wav,PCMU,1,False,860,13.565,other,Slow down.
+test/05_023.wav,linear,1,True,610,8.903,command,Cancel!
+test/05_023.wav,PCMU,1,True,610,8.787,command,Cancel!
+test/05_024.wav,linear,1,True,900,9.025,command,Hold on.
+test/05_024.wav,PCMU,1,True,900,9.084,command,Hold on.
+test/05_025.wav,linear,1,False,570,13.134,other,Hang up!
+test/05_025.wav,PCMU,1,False,570,13.148,other,Hang up!
+test/05_026.wav,linear,1,False,630,13.236,other,Go.
+test/05_026.wav,PCMU,1,False,630,13.29,other,Go.
+test/05_027.wav,linear,1,False,670,13.155,other,Done.
+test/05_027.wav,PCMU,1,False,670,13.025,other,Done.
+test/05_028.wav,linear,1,False,570,12.92,other,Leave.
+test/05_028.wav,PCMU,1,False,570,12.892,other,Leave.
+test/05_029.wav,linear,1,False,640,12.938,other,Read!
+test/05_029.wav,PCMU,1,False,640,12.94,other,Read!
+test/05_030.wav,linear,1,False,580,13.072,other,Skip.
+test/05_030.wav,PCMU,1,False,570,13.059,other,Skip.
+test/05_031.wav,linear,1,False,550,10.643,other,Quit.
+test/05_031.wav,PCMU,1,False,550,10.561,other,Quit.
+test/05_032.wav,linear,1,False,690,13.007,other,Undo.
+test/05_032.wav,PCMU,1,False,690,13.003,other,Undo.
+test/05_033.wav,linear,1,False,420,10.552,other,Shh.
+test/05_033.wav,PCMU,1,False,420,10.505,other,Shh.
+test/05_034.wav,linear,1,False,630,12.991,other,Emma.
+test/05_034.wav,PCMU,1,False,630,12.965,other,Emma.
+test/05_035.wav,linear,1,False,590,12.984,other,Amir.
+test/05_035.wav,PCMU,1,False,590,13.333,other,Amir.
+test/05_036.wav,linear,1,False,570,14.545,other,Uma.
+test/05_036.wav,PCMU,1,False,570,13.581,other,Uma.
+test/05_037.wav,linear,1,False,540,12.591,other,Hugh.
+test/05_037.wav,PCMU,1,False,530,11.293,other,Hugh.
+test/05_038.wav,linear,1,False,550,11.341,other,Mark.
+test/05_038.wav,PCMU,1,False,550,11.593,other,Mark.
+test/05_039.wav,linear,1,False,710,14.696,other,Nina.
+test/05_039.wav,PCMU,1,False,710,14.075,other,Nina.
+test/05_040.wav,linear,1,False,550,11.354,other,Tim.
+test/05_040.wav,PCMU,1,False,550,11.307,other,Tim.
+test/05_041.wav,linear,1,False,700,13.612,other,Moe.
+test/05_041.wav,PCMU,1,False,700,13.63,other,Moe.
+test/05_042.wav,linear,1,False,740,14.277,other,Jane.
+test/05_042.wav,PCMU,1,False,740,14.436,other,Jane.
+test/05_043.wav,linear,1,False,450,11.364,other,Lou.
+test/05_043.wav,PCMU,1,False,450,11.241,other,Lou.
+test/05_044.wav,linear,1,False,690,13.786,other,Finn.
+test/05_044.wav,PCMU,1,False,690,14.383,other,Finn.
+test/05_045.wav,linear,1,False,470,11.474,other,May.
+test/05_045.wav,PCMU,1,False,470,11.711,other,May.
+test/05_046.wav,linear,1,False,650,13.902,other,Min.
+test/05_046.wav,PCMU,1,False,650,14.178,other,Min.
+test/05_047.wav,linear,1,False,530,11.506,other,Owen.
+test/05_047.wav,PCMU,1,False,530,11.298,other,Owen.
+test/05_048.wav,linear,1,False,350,10.712,other,Aah.
+test/05_048.wav,PCMU,1,False,350,10.884,other,Aah.
+test/05_049.wav,linear,1,False,360,10.953,other,Uh!
+test/05_049.wav,PCMU,1,False,360,10.728,other,Uh!
+test/05_050.wav,linear,1,False,370,10.666,other,Oh!
+test/05_050.wav,PCMU,1,False,370,10.563,other,Oh!
+test/05_051.wav,linear,1,False,430,10.579,other,Ah!
+test/05_051.wav,PCMU,1,False,430,11.392,other,Ah!
+test/05_052.wav,linear,1,False,430,10.988,other,Ooh!
+test/05_052.wav,PCMU,1,False,430,11.049,other,Ooh!
+test/05_053.wav,linear,1,False,460,11.281,other,Huh!
+test/05_053.wav,PCMU,1,False,460,13.533,other,Huh!
+test/05_054.wav,linear,1,False,410,12.558,other,Er.
+test/05_054.wav,PCMU,1,False,410,11.757,other,Er.
+test/05_055.wav,linear,1,False,530,14.59,other,Umm.
+test/05_055.wav,PCMU,1,False,530,16.734,other,Umm.
+test/05_056.wav,linear,1,False,630,14.86,other,Oho.
+test/05_056.wav,PCMU,1,False,630,13.86,other,Oho.
+test/05_057.wav,linear,1,False,460,10.86,other,Oooo.
+test/05_057.wav,PCMU,1,False,460,10.641,other,Oooo.
+test/05_058.wav,linear,1,False,470,11.32,other,Oof.
+test/05_058.wav,PCMU,1,False,470,10.942,other,Oof.
+test/05_059.wav,linear,1,False,480,11.101,other,Aye.
+test/05_059.wav,PCMU,1,False,480,10.977,other,Aye.
+test/05_060.wav,linear,1,False,380,10.781,other,Ow.
+test/05_060.wav,PCMU,1,False,380,10.68,other,Ow.
+test/05_061.wav,linear,1,False,540,10.75,other,Ew.
+test/05_061.wav,PCMU,1,False,540,10.823,other,Ew.
+test/05_062.wav,linear,1,False,470,10.93,other,Hm?
+test/05_062.wav,PCMU,1,False,470,10.696,other,Hm?
+test/05_063.wav,linear,1,False,530,10.759,other,Mm?
+test/05_063.wav,PCMU,1,False,530,10.875,other,Mm?
+test/05_064.wav,linear,1,False,650,13.174,other,Mhm?
+test/05_064.wav,PCMU,1,False,650,13.281,other,Mhm?
+test/05_065.wav,linear,1,False,770,13.271,other,Mm hmm?
+test/05_065.wav,PCMU,1,False,770,13.27,other,Mm hmm?
+test/05_066.wav,linear,1,False,530,10.712,other,Mmmm?
+test/05_066.wav,PCMU,1,False,530,10.707,other,Mmmm?
+test/05_067.wav,linear,1,False,580,13.104,other,Why?
+test/05_067.wav,PCMU,1,False,580,13.439,other,Why?
+test/05_068.wav,linear,1,False,370,10.737,other,Oh?
+test/05_068.wav,PCMU,1,False,370,10.626,other,Oh?
+test/05_069.wav,linear,1,False,510,10.66,other,He?
+test/05_069.wav,PCMU,1,False,510,10.772,other,He?
+test/05_070.wav,linear,1,False,450,10.737,other,Me?
+test/05_070.wav,PCMU,1,False,450,10.545,other,Me?
+test/05_071.wav,linear,1,False,590,13.116,other,Where?
+test/05_071.wav,PCMU,1,False,590,13.113,other,Where?
+test/05_072.wav,linear,1,False,610,13.133,other,Okay?
+test/05_072.wav,PCMU,1,False,610,13.148,other,Okay?
+test/05_073.wav,linear,1,False,590,13.063,other,All good?
+test/05_073.wav,PCMU,1,False,590,13.173,other,All good?
+test/05_074.wav,linear,1,False,730,13.182,other,Mean.
+test/05_074.wav,PCMU,1,False,730,13.26,other,Mean.
+test/05_075.wav,linear,1,False,530,10.677,other,More.
+test/05_075.wav,PCMU,1,False,530,10.742,other,More.
+test/05_076.wav,linear,1,False,510,10.573,other,Two!
+test/05_076.wav,PCMU,1,False,510,10.703,other,Two!
+test/05_077.wav,linear,1,False,520,10.975,other,You.
+test/05_077.wav,PCMU,1,False,520,10.514,other,You.
+test/05_078.wav,linear,1,False,470,10.87,other,We.
+test/05_078.wav,PCMU,1,False,470,10.644,other,We.
+test/05_079.wav,linear,1,False,640,13.447,other,Whom.
+test/05_079.wav,PCMU,1,False,640,13.606,other,Whom.
+test/05_080.wav,linear,1,False,870,13.273,other,"Hmm, right."
+test/05_080.wav,PCMU,1,False,870,13.3,other,"Hmm, right."
+test/05_081.wav,linear,1,False,680,13.215,other,Rain.
+test/05_081.wav,PCMU,1,False,680,13.268,other,Rain.
+test/05_082.wav,linear,1,False,550,10.696,other,Yup.
+test/05_082.wav,PCMU,1,False,550,10.773,other,Yup.
+test/05_083.wav,linear,1,False,470,10.946,other,True.
+test/05_083.wav,PCMU,1,False,470,10.81,other,True.
+test/05_084.wav,linear,1,False,540,10.8,other,Yeah.
+test/05_084.wav,PCMU,1,False,540,10.714,other,Yeah.
+test/05_085.wav,linear,1,False,490,10.611,other,My.
+test/05_085.wav,PCMU,1,False,490,10.732,other,My.
+test/05_086.wav,linear,1,False,710,13.295,other,Name.
+test/05_086.wav,PCMU,1,False,730,13.169,other,Name.
+test/05_087.wav,linear,1,False,610,13.313,other,Near.
+test/05_087.wav,PCMU,1,False,610,13.2,other,Near.
+test/05_088.wav,linear,1,False,450,10.624,other,In.
+test/05_088.wav,PCMU,1,False,450,10.698,other,In.
+test/05_089.wav,linear,1,False,670,13.312,other,Man.
+test/05_089.wav,PCMU,1,False,670,13.146,other,Man.
+test/05_090.wav,linear,1,False,590,13.143,other,Men.
+test/05_090.wav,PCMU,1,False,590,13.205,other,Men.
+test/05_091.wav,linear,1,False,670,13.189,other,Mom.
+test/05_091.wav,PCMU,1,False,670,13.189,other,Mom.
+test/05_092.wav,linear,1,False,610,13.15,other,Room.
+test/05_092.wav,PCMU,1,False,610,13.166,other,Room.
+test/05_093.wav,linear,1,False,490,10.706,other,Red.
+test/05_093.wav,PCMU,1,False,490,10.694,other,Red.
+test/05_094.wav,linear,1,False,450,10.666,other,It.
+test/05_094.wav,PCMU,1,False,450,10.9,other,It.
+test/05_095.wav,linear,1,False,530,10.674,other,Ham.
+test/05_095.wav,PCMU,1,False,530,10.774,other,Ham.
+test/05_096.wav,linear,1,False,520,10.738,other,Hey!
+test/05_096.wav,PCMU,1,False,520,10.726,other,Hey!
+test/05_097.wav,linear,1,False,560,13.117,other,Him.
+test/05_097.wav,PCMU,1,False,560,13.172,other,Him.
+test/05_098.wav,linear,1,False,460,10.658,other,Hum.
+test/05_098.wav,PCMU,1,False,460,10.878,other,Hum.
+test/05_099.wav,linear,1,False,590,13.163,other,Em.
+test/05_099.wav,PCMU,1,False,590,13.143,other,Em.
+test/05_100.wav,linear,1,False,530,10.707,other,M.
+test/05_100.wav,PCMU,1,False,530,10.711,other,M.
+test/05_101.wav,linear,1,False,830,13.498,other,"Hmm, hmm, hmm."
+test/05_101.wav,PCMU,1,False,830,13.293,other,"Hmm, hmm, hmm."
+test/05_102.wav,linear,1,True,1020,11.51,command,"Mmm, stop!"
+test/05_102.wav,PCMU,1,True,1020,11.512,command,"Mmm, stop!"
+test/05_103.wav,linear,2,False,660,23.855,other,Hmm. Go on.
+test/05_103.wav,PCMU,2,False,660,24.099,other,Hmm. Go on.
+test/05_104.wav,linear,2,False,660,26.332,other,"Mm, could you?"
+test/05_104.wav,PCMU,2,False,660,26.871,other,"Mm, could you?"
+test/05_105.wav,linear,2,False,560,26.472,other,"Mm-hmm, no."
+test/05_105.wav,PCMU,2,False,560,26.375,other,"Mm-hmm, no."
+test/05_106.wav,linear,1,False,1060,16.07,other,"Hmm, not that."
+test/05_106.wav,PCMU,1,False,1060,15.937,other,"Hmm, not that."
+test/05_107.wav,linear,1,False,880,15.588,other,"Mmm, who?"
+test/05_107.wav,PCMU,1,False,880,15.653,other,"Mmm, who?"
+test/05_108.wav,linear,1,True,930,6.305,command,"Mmm, wait a second."
+test/05_108.wav,PCMU,1,True,930,6.308,command,"Mmm, wait a second."
+test/05_109.wav,linear,1,False,860,13.498,other,"Hmm, Lou."
+test/05_109.wav,PCMU,1,False,860,13.592,other,"Hmm, Lou."
+test/05_110.wav,linear,2,False,840,24.217,other,"Mm, a question."
+test/05_110.wav,PCMU,2,False,840,24.013,other,"Mm, a question."
+test/05_111.wav,linear,1,False,560,13.183,other,hmm.
+test/05_111.wav,PCMU,1,False,560,13.229,other,hmm.
+test/05_112.wav,linear,1,False,490,10.805,other,Hmm...
+test/05_112.wav,PCMU,1,False,490,10.608,other,Hmm...
+test/05_113.wav,linear,1,False,450,10.689,other,Hm.
+test/05_113.wav,PCMU,1,False,450,10.718,other,Hm.
+test/05_114.wav,linear,1,False,560,13.079,other,Hmmm.
+test/05_114.wav,PCMU,1,False,560,13.346,other,Hmmm.
+test/05_115.wav,linear,1,False,460,10.691,other,Hmmm!
+test/05_115.wav,PCMU,1,False,460,10.739,other,Hmmm!
+test/05_116.wav,linear,1,False,520,10.73,other,Hmm
+test/05_116.wav,PCMU,1,False,520,10.756,other,Hmm
+test/05_117.wav,linear,1,False,560,13.276,other,hmmm...
+test/05_117.wav,PCMU,1,False,560,13.18,other,hmmm...
+test/05_118.wav,linear,1,False,470,10.652,other,Mmmm
+test/05_118.wav,PCMU,1,False,470,10.687,other,Mmmm
+test/05_119.wav,linear,1,False,540,10.801,other,hmmmm.
+test/05_119.wav,PCMU,1,False,540,10.739,other,hmmmm.
+test/05_120.wav,linear,1,False,580,13.192,other,Hmmm hmm.
+test/05_120.wav,PCMU,1,False,580,13.179,other,Hmmm hmm.
+test/05_121.wav,linear,1,False,640,13.302,other,Hmm-hmm.
+test/05_121.wav,PCMU,1,False,640,13.308,other,Hmm-hmm.
+test/05_122.wav,linear,1,False,900,15.745,other,Mmhm
+test/05_122.wav,PCMU,1,False,900,15.678,other,Mmhm
+test/05_123.wav,linear,1,False,510,10.812,other,No.
+test/05_123.wav,PCMU,1,False,510,10.607,other,No.
+test/05_124.wav,linear,1,False,590,13.429,other,No?
+test/05_124.wav,PCMU,1,False,590,13.256,other,No?
+test/05_125.wav,linear,1,False,410,10.629,other,Nope!
+test/05_125.wav,PCMU,1,False,410,10.659,other,Nope!
+test/05_126.wav,linear,1,False,480,10.938,other,Hmmm?
+test/05_126.wav,PCMU,1,False,480,10.867,other,Hmmm?
+test/05_127.wav,linear,1,False,460,10.94,other,Hmm?
+test/05_127.wav,PCMU,1,False,460,10.874,other,Hmm?
+test/05_128.wav,linear,1,False,410,10.622,other,HMM?
+test/05_128.wav,PCMU,1,False,410,10.78,other,HMM?
+test/05_129.wav,linear,1,False,650,13.18,other,Ahem.
+test/05_129.wav,PCMU,1,False,650,13.197,other,Ahem.
+test/05_130.wav,linear,1,False,530,10.72,other,Mum.
+test/05_130.wav,PCMU,1,False,530,10.742,other,Mum.
+test/05_131.wav,linear,1,False,610,13.088,other,Moon!
+test/05_131.wav,PCMU,1,False,610,13.218,other,Moon!
+test/05_132.wav,linear,1,False,550,10.717,other,Room!
+test/05_132.wav,PCMU,1,False,550,10.741,other,Room!
+test/05_133.wav,linear,1,False,380,10.834,other,Ooh.
+test/05_133.wav,PCMU,1,False,380,10.762,other,Ooh.
+test/05_134.wav,linear,1,False,470,10.718,other,Ooh?
+test/05_134.wav,PCMU,1,False,470,10.623,other,Ooh?
+test/05_135.wav,linear,1,False,430,10.861,other,Who.
+test/05_135.wav,PCMU,1,False,430,10.697,other,Who.
+test/05_136.wav,linear,1,False,510,10.717,other,You?
+test/05_136.wav,PCMU,1,False,510,10.783,other,You?
+test/05_137.wav,linear,1,False,590,13.31,other,Do.
+test/05_137.wav,PCMU,1,False,590,13.095,other,Do.
+test/05_138.wav,linear,1,False,470,10.735,other,Don't!
+test/05_138.wav,PCMU,1,False,470,10.771,other,Don't!
+test/05_139.wav,linear,1,False,610,13.149,other,Mine!
+test/05_139.wav,PCMU,1,False,610,13.118,other,Mine!
+test/05_140.wav,linear,1,False,510,11.157,other,Mute!
+test/05_140.wav,PCMU,1,False,490,10.8,other,Mute!
+test/05_141.wav,linear,1,False,610,13.211,other,Move.
+test/05_141.wav,PCMU,1,False,610,13.148,other,Move.
+test/05_142.wav,linear,1,False,570,13.102,other,Two.
+test/05_142.wav,PCMU,1,False,570,13.106,other,Two.
+test/05_143.wav,linear,1,False,490,10.716,other,new.
+test/05_143.wav,PCMU,1,False,490,10.709,other,new.
+test/05_144.wav,linear,1,False,670,13.292,other,Blue.
+test/05_144.wav,PCMU,1,False,670,13.179,other,Blue.
+test/05_145.wav,linear,1,False,470,10.661,other,See.
+test/05_145.wav,PCMU,1,False,460,10.692,other,See.
+test/05_146.wav,linear,1,False,530,10.708,other,He.
+test/05_146.wav,PCMU,1,False,530,10.721,other,He.
+test/05_147.wav,linear,1,False,550,10.967,other,Eve.
+test/05_147.wav,PCMU,1,False,550,11.15,other,Eve.
+test/05_148.wav,linear,1,False,450,11.164,other,Mmm?
+test/05_148.wav,PCMU,1,False,450,11.309,other,Mmm?
+test/05_149.wav,linear,1,False,460,10.557,other,Oo.
+test/05_149.wav,PCMU,1,False,460,10.383,other,Oo.
+test/05_150.wav,linear,1,False,650,12.948,other,Um.
+test/05_150.wav,PCMU,1,False,650,13.045,other,Um.
+test/05_151.wav,linear,1,False,870,13.077,other,Mm-mm!
+test/05_151.wav,PCMU,1,False,870,13.251,other,Mm-mm!
+test/05_152.wav,linear,1,False,490,10.809,other,Uh-huh.
+test/05_152.wav,PCMU,1,False,490,10.903,other,Uh-huh.
+test/05_153.wav,linear,1,False,500,10.906,other,Uh-uh.
+test/05_153.wav,PCMU,1,False,500,10.89,other,Uh-uh.
+test/06_000.wav,linear,1,False,690,13.629,other,Mm.
+test/06_000.wav,PCMU,1,False,690,13.355,other,Mm.
+test/06_001.wav,linear,1,False,1130,16.093,other,Mmm
+test/06_001.wav,PCMU,1,False,1130,16.258,other,Mmm
+test/06_002.wav,linear,1,False,990,16.067,other,Mhm
+test/06_002.wav,PCMU,1,False,990,16.101,other,Mhm
+test/06_003.wav,linear,1,False,1050,16.226,other,Mm hmm.
+test/06_003.wav,PCMU,1,False,1050,15.627,other,Mm hmm.
+test/06_004.wav,linear,1,False,590,13.235,other,Hmm!
+test/06_004.wav,PCMU,1,False,590,13.386,other,Hmm!
+test/06_005.wav,linear,1,False,870,13.673,other,Mm-hmm
+test/06_005.wav,PCMU,1,False,870,13.556,other,Mm-hmm
+test/06_006.wav,linear,0,False,,0.0,other,Mmmm.
+test/06_006.wav,PCMU,0,False,,0.0,other,Mmmm.
+test/06_007.wav,linear,1,False,1170,16.046,other,Mmm-hmm.
+test/06_007.wav,PCMU,1,False,1170,16.602,other,Mmm-hmm.
+test/06_008.wav,linear,1,False,590,13.146,other,No!
+test/06_008.wav,PCMU,1,False,590,14.363,other,No!
+test/06_009.wav,linear,1,False,890,15.876,other,Not now!
+test/06_009.wav,PCMU,1,False,890,15.723,other,Not now!
+test/06_010.wav,linear,1,False,670,13.459,other,Negative.
+test/06_010.wav,PCMU,1,False,670,13.669,other,Negative.
+test/06_011.wav,linear,1,False,620,13.113,other,"No, no."
+test/06_011.wav,PCMU,1,False,620,13.417,other,"No, no."
+test/06_012.wav,linear,1,False,740,13.872,other,"No, thanks."
+test/06_012.wav,PCMU,1,False,720,13.5,other,"No, thanks."
+test/06_013.wav,linear,1,False,670,13.369,other,None.
+test/06_013.wav,PCMU,1,False,670,13.259,other,None.
+test/06_014.wav,linear,1,False,830,13.51,other,Not yet.
+test/06_014.wav,PCMU,1,False,830,14.058,other,Not yet.
+test/06_015.wav,linear,1,False,630,13.616,other,Nein.
+test/06_015.wav,PCMU,1,False,630,13.804,other,Nein.
+test/06_016.wav,linear,1,False,710,14.355,other,Can't.
+test/06_016.wav,PCMU,1,False,710,13.995,other,Can't.
+test/06_017.wav,linear,1,False,670,13.536,other,Nuh uh.
+test/06_017.wav,PCMU,1,False,670,13.611,other,Nuh uh.
+test/06_018.wav,linear,0,False,,0.0,other,Mm mm.
+test/06_018.wav,PCMU,0,False,,0.0,other,Mm mm.
+test/06_019.wav,linear,1,False,710,15.176,other,Halt!
+test/06_019.wav,PCMU,1,False,710,14.296,other,Halt!
+test/06_020.wav,linear,1,False,530,11.442,command,Wait!
+test/06_020.wav,PCMU,1,True,530,6.49,command,Wait!
+test/06_021.wav,linear,0,False,,0.0,command,Stop.
+test/06_021.wav,PCMU,0,False,,0.0,command,Stop.
+test/06_022.wav,linear,1,False,1030,16.459,other,Slow down.
+test/06_022.wav,PCMU,1,False,1030,16.414,other,Slow down.
+test/06_023.wav,linear,1,False,790,14.062,command,Cancel!
+test/06_023.wav,PCMU,1,True,790,8.98,command,Cancel!
+test/06_024.wav,linear,1,True,990,9.458,command,Hold on.
+test/06_024.wav,PCMU,1,True,990,11.91,command,Hold on.
+test/06_025.wav,linear,1,False,750,13.708,other,Hang up!
+test/06_025.wav,PCMU,1,False,750,13.906,other,Hang up!
+test/06_026.wav,linear,1,False,630,14.122,other,Go.
+test/06_026.wav,PCMU,1,False,630,14.774,other,Go.
+test/06_027.wav,linear,1,False,630,14.072,other,Done.
+test/06_027.wav,PCMU,1,False,630,13.626,other,Done.
+test/06_028.wav,linear,1,False,690,13.584,other,Leave.
+test/06_028.wav,PCMU,1,False,690,13.754,other,Leave.
+test/06_029.wav,linear,1,False,590,13.786,other,Read!
+test/06_029.wav,PCMU,1,False,590,16.424,other,Read!
+test/06_030.wav,linear,1,False,590,13.964,other,Skip.
+test/06_030.wav,PCMU,1,False,590,14.358,other,Skip.
+test/06_031.wav,linear,1,False,650,13.417,other,Quit.
+test/06_031.wav,PCMU,1,False,650,13.696,other,Quit.
+test/06_032.wav,linear,1,False,610,14.142,other,Undo.
+test/06_032.wav,PCMU,1,False,610,13.862,other,Undo.
+test/06_033.wav,linear,1,False,1070,17.112,other,Shh.
+test/06_033.wav,PCMU,1,False,1070,16.898,other,Shh.
+test/06_034.wav,linear,1,False,530,11.155,other,Emma.
+test/06_034.wav,PCMU,1,False,530,10.994,other,Emma.
+test/06_035.wav,linear,1,False,590,13.613,other,Amir.
+test/06_035.wav,PCMU,1,False,590,13.387,other,Amir.
+test/06_036.wav,linear,1,False,650,13.511,other,Uma.
+test/06_036.wav,PCMU,1,False,650,13.471,other,Uma.
+test/06_037.wav,linear,1,False,570,13.319,other,Hugh.
+test/06_037.wav,PCMU,1,False,570,13.419,other,Hugh.
+test/06_038.wav,linear,1,False,730,13.396,other,Mark.
+test/06_038.wav,PCMU,1,False,730,13.724,other,Mark.
+test/06_039.wav,linear,1,False,590,13.448,other,Nina.
+test/06_039.wav,PCMU,1,False,590,13.831,other,Nina.
+test/06_040.wav,linear,1,False,530,11.495,other,Tim.
+test/06_040.wav,PCMU,1,False,530,11.187,other,Tim.
+test/06_041.wav,linear,1,False,650,13.315,other,Moe.
+test/06_041.wav,PCMU,1,False,650,13.627,other,Moe.
+test/06_042.wav,linear,1,False,630,13.52,other,Jane.
+test/06_042.wav,PCMU,1,False,630,13.754,other,Jane.
+test/06_043.wav,linear,1,False,510,11.301,other,Lou.
+test/06_043.wav,PCMU,1,False,510,10.841,other,Lou.
+test/06_044.wav,linear,1,False,650,13.318,other,Finn.
+test/06_044.wav,PCMU,1,False,650,13.348,other,Finn.
+test/06_045.wav,linear,1,False,530,10.831,other,May.
+test/06_045.wav,PCMU,1,False,530,10.967,other,May.
+test/06_046.wav,linear,1,False,690,14.043,other,Min.
+test/06_046.wav,PCMU,1,False,690,13.389,other,Min.
+test/06_047.wav,linear,1,False,590,13.712,other,Owen.
+test/06_047.wav,PCMU,1,False,590,13.235,other,Owen.
+test/06_048.wav,linear,1,False,550,10.828,other,Aah.
+test/06_048.wav,PCMU,1,False,550,10.867,other,Aah.
+test/06_049.wav,linear,1,False,490,10.793,other,Uh!
+test/06_049.wav,PCMU,1,False,490,10.725,other,Uh!
+test/06_050.wav,linear,1,False,450,10.851,other,Oh!
+test/06_050.wav,PCMU,1,False,450,10.713,other,Oh!
+test/06_051.wav,linear,1,False,570,13.183,other,Ah!
+test/06_051.wav,PCMU,1,False,570,13.161,other,Ah!
+test/06_052.wav,linear,1,False,430,10.786,other,Ooh!
+test/06_052.wav,PCMU,1,False,430,10.755,other,Ooh!
+test/06_053.wav,linear,1,False,570,13.415,other,Huh!
+test/06_053.wav,PCMU,1,False,570,13.135,other,Huh!
+test/06_054.wav,linear,1,False,510,10.951,other,Er.
+test/06_054.wav,PCMU,1,False,510,10.654,other,Er.
+test/06_055.wav,linear,1,False,510,10.954,other,Umm.
+test/06_055.wav,PCMU,1,False,510,10.906,other,Umm.
+test/06_056.wav,linear,1,False,730,13.49,other,Oho.
+test/06_056.wav,PCMU,1,False,730,13.393,other,Oho.
+test/06_057.wav,linear,1,False,550,10.851,other,Oooo.
+test/06_057.wav,PCMU,1,False,550,10.836,other,Oooo.
+test/06_058.wav,linear,1,False,530,11.196,other,Oof.
+test/06_058.wav,PCMU,1,False,530,10.839,other,Oof.
+test/06_059.wav,linear,1,False,490,10.868,other,Aye.
+test/06_059.wav,PCMU,1,False,490,11.003,other,Aye.
+test/06_060.wav,linear,1,False,470,10.637,other,Ow.
+test/06_060.wav,PCMU,1,False,470,10.762,other,Ow.
+test/06_061.wav,linear,1,False,530,10.758,other,Ew.
+test/06_061.wav,PCMU,1,False,530,13.952,other,Ew.
+test/06_062.wav,linear,1,False,770,14.736,other,Hm?
+test/06_062.wav,PCMU,1,False,770,15.592,other,Hm?
+test/06_063.wav,linear,1,False,810,15.166,other,Mm?
+test/06_063.wav,PCMU,1,False,810,13.442,other,Mm?
+test/06_064.wav,linear,1,False,1050,15.918,other,Mhm?
+test/06_064.wav,PCMU,1,False,1050,15.891,other,Mhm?
+test/06_065.wav,linear,1,False,870,13.451,other,Mm hmm?
+test/06_065.wav,PCMU,1,False,870,13.522,other,Mm hmm?
+test/06_066.wav,linear,0,False,,0.0,other,Mmmm?
+test/06_066.wav,PCMU,0,False,,0.0,other,Mmmm?
+test/06_067.wav,linear,1,False,530,11.618,other,Why?
+test/06_067.wav,PCMU,1,False,530,11.635,other,Why?
+test/06_068.wav,linear,1,False,510,10.998,other,Oh?
+test/06_068.wav,PCMU,1,False,510,10.824,other,Oh?
+test/06_069.wav,linear,1,False,550,10.778,other,He?
+test/06_069.wav,PCMU,1,False,550,10.903,other,He?
+test/06_070.wav,linear,1,False,490,10.711,other,Me?
+test/06_070.wav,PCMU,1,False,490,10.822,other,Me?
+test/06_071.wav,linear,1,False,650,13.5,other,Where?
+test/06_071.wav,PCMU,1,False,650,14.129,other,Where?
+test/06_072.wav,linear,1,False,750,13.79,other,Okay?
+test/06_072.wav,PCMU,1,False,750,13.514,other,Okay?
+test/06_073.wav,linear,1,False,830,13.892,other,All good?
+test/06_073.wav,PCMU,1,False,830,13.551,other,All good?
+test/06_074.wav,linear,1,False,690,13.176,other,Mean.
+test/06_074.wav,PCMU,1,False,690,13.373,other,Mean.
+test/06_075.wav,linear,1,False,530,10.751,other,More.
+test/06_075.wav,PCMU,1,False,530,10.8,other,More.
+test/06_076.wav,linear,1,False,550,11.155,other,Two!
+test/06_076.wav,PCMU,1,False,550,11.193,other,Two!
+test/06_077.wav,linear,1,False,470,12.291,other,You.
+test/06_077.wav,PCMU,1,False,470,10.838,other,You.
+test/06_078.wav,linear,1,False,530,10.83,other,We.
+test/06_078.wav,PCMU,1,False,530,10.903,other,We.
+test/06_079.wav,linear,1,False,670,13.497,other,Whom.
+test/06_079.wav,PCMU,1,False,670,13.487,other,Whom.
+test/06_080.wav,linear,1,False,560,13.232,other,"Hmm, right."
+test/06_080.wav,PCMU,1,False,560,14.021,other,"Hmm, right."
+test/06_081.wav,linear,1,False,710,14.436,other,Rain.
+test/06_081.wav,PCMU,1,False,710,15.023,other,Rain.
+test/06_082.wav,linear,1,False,550,10.892,other,Yup.
+test/06_082.wav,PCMU,1,False,550,11.208,other,Yup.
+test/06_083.wav,linear,1,False,570,13.215,other,True.
+test/06_083.wav,PCMU,1,False,570,13.264,other,True.
+test/06_084.wav,linear,1,False,550,10.763,other,Yeah.
+test/06_084.wav,PCMU,1,False,550,11.36,other,Yeah.
+test/06_085.wav,linear,1,False,530,11.044,other,My.
+test/06_085.wav,PCMU,1,False,530,11.707,other,My.
+test/06_086.wav,linear,1,False,750,14.109,other,Name.
+test/06_086.wav,PCMU,1,False,750,13.371,other,Name.
+test/06_087.wav,linear,1,False,550,10.789,other,Near.
+test/06_087.wav,PCMU,1,False,550,11.004,other,Near.
+test/06_088.wav,linear,1,False,550,10.921,other,In.
+test/06_088.wav,PCMU,1,False,550,10.822,other,In.
+test/06_089.wav,linear,1,False,730,13.379,other,Man.
+test/06_089.wav,PCMU,1,False,730,13.771,other,Man.
+test/06_090.wav,linear,1,False,590,13.967,other,Men.
+test/06_090.wav,PCMU,1,False,590,14.324,other,Men.
+test/06_091.wav,linear,1,False,810,14.234,other,Mom.
+test/06_091.wav,PCMU,1,False,810,13.42,other,Mom.
+test/06_092.wav,linear,1,False,610,13.391,other,Room.
+test/06_092.wav,PCMU,1,False,610,13.384,other,Room.
+test/06_093.wav,linear,1,False,590,13.262,other,Red.
+test/06_093.wav,PCMU,1,False,590,13.733,other,Red.
+test/06_094.wav,linear,1,False,490,11.356,other,It.
+test/06_094.wav,PCMU,1,False,490,10.998,other,It.
+test/06_095.wav,linear,1,False,630,15.417,other,Ham.
+test/06_095.wav,PCMU,1,False,630,13.835,other,Ham.
+test/06_096.wav,linear,1,False,630,13.628,other,Hey!
+test/06_096.wav,PCMU,1,False,630,13.673,other,Hey!
+test/06_097.wav,linear,1,False,590,13.547,other,Him.
+test/06_097.wav,PCMU,1,False,590,13.266,other,Him.
+test/06_098.wav,linear,1,False,670,13.516,other,Hum.
+test/06_098.wav,PCMU,1,False,670,13.832,other,Hum.
+test/06_099.wav,linear,1,False,570,13.721,other,Em.
+test/06_099.wav,PCMU,1,False,570,13.669,other,Em.
+test/06_100.wav,linear,1,False,510,10.935,other,M.
+test/06_100.wav,PCMU,1,False,510,10.877,other,M.
+test/06_101.wav,linear,1,False,640,13.737,other,"Hmm, hmm, hmm."
+test/06_101.wav,PCMU,1,False,640,13.371,other,"Hmm, hmm, hmm."
+test/06_102.wav,linear,1,True,710,8.98,command,"Mmm, stop!"
+test/06_102.wav,PCMU,1,True,710,9.254,command,"Mmm, stop!"
+test/06_103.wav,linear,2,False,920,30.574,other,Hmm. Go on.
+test/06_103.wav,PCMU,2,False,920,34.573,other,Hmm. Go on.
+test/06_104.wav,linear,2,False,750,27.495,other,"Mm, could you?"
+test/06_104.wav,PCMU,2,False,750,28.097,other,"Mm, could you?"
+test/06_105.wav,linear,1,False,510,10.882,other,"Mm-hmm, no."
+test/06_105.wav,PCMU,1,False,510,11.345,other,"Mm-hmm, no."
+test/06_106.wav,linear,1,False,1020,16.919,other,"Hmm, not that."
+test/06_106.wav,PCMU,1,False,1020,16.021,other,"Hmm, not that."
+test/06_107.wav,linear,1,False,500,10.926,other,"Mmm, who?"
+test/06_107.wav,PCMU,1,False,500,11.087,other,"Mmm, who?"
+test/06_108.wav,linear,1,False,1130,16.415,command,"Mmm, wait a second."
+test/06_108.wav,PCMU,1,True,1130,6.563,command,"Mmm, wait a second."
+test/06_109.wav,linear,1,False,500,11.349,other,"Hmm, Lou."
+test/06_109.wav,PCMU,1,False,500,11.233,other,"Hmm, Lou."
+test/06_110.wav,linear,1,False,870,14.66,other,"Mm, a question."
+test/06_110.wav,PCMU,1,False,870,13.842,other,"Mm, a question."
+test/06_111.wav,linear,1,False,630,14.081,other,hmm.
+test/06_111.wav,PCMU,1,False,630,13.825,other,hmm.
+test/06_112.wav,linear,1,False,550,11.438,other,Hmm...
+test/06_112.wav,PCMU,1,False,550,11.695,other,Hmm...
+test/06_113.wav,linear,1,False,850,13.668,other,Hm.
+test/06_113.wav,PCMU,1,False,850,13.548,other,Hm.
+test/06_114.wav,linear,1,False,590,13.341,other,Hmmm.
+test/06_114.wav,PCMU,1,False,590,13.22,other,Hmmm.
+test/06_115.wav,linear,1,False,510,10.813,other,Hmmm!
+test/06_115.wav,PCMU,1,False,510,10.857,other,Hmmm!
+test/06_116.wav,linear,1,False,630,13.264,other,Hmm
+test/06_116.wav,PCMU,1,False,630,13.644,other,Hmm
+test/06_117.wav,linear,1,False,550,11.905,other,hmmm...
+test/06_117.wav,PCMU,1,False,550,11.03,other,hmmm...
+test/06_118.wav,linear,1,False,1270,18.561,other,Mmmm
+test/06_118.wav,PCMU,1,False,1270,19.823,other,Mmmm
+test/06_119.wav,linear,0,False,,0.0,other,hmmmm.
+test/06_119.wav,PCMU,0,False,,0.0,other,hmmmm.
+test/06_120.wav,linear,1,False,670,13.97,other,Hmmm hmm.
+test/06_120.wav,PCMU,1,False,670,13.703,other,Hmmm hmm.
+test/06_121.wav,linear,1,False,830,13.389,other,Hmm-hmm.
+test/06_121.wav,PCMU,1,False,830,14.06,other,Hmm-hmm.
+test/06_122.wav,linear,1,False,1190,16.196,other,Mmhm
+test/06_122.wav,PCMU,1,False,1190,16.559,other,Mmhm
+test/06_123.wav,linear,1,False,590,13.561,other,No.
+test/06_123.wav,PCMU,1,False,590,13.088,other,No.
+test/06_124.wav,linear,1,False,570,13.357,other,No?
+test/06_124.wav,PCMU,1,False,570,15.39,other,No?
+test/06_125.wav,linear,1,False,550,10.999,other,Nope!
+test/06_125.wav,PCMU,1,False,550,11.107,other,Nope!
+test/06_126.wav,linear,1,False,630,13.576,other,Hmmm?
+test/06_126.wav,PCMU,1,False,630,14.046,other,Hmmm?
+test/06_127.wav,linear,1,False,550,13.371,other,Hmm?
+test/06_127.wav,PCMU,1,False,550,10.841,other,Hmm?
+test/06_128.wav,linear,1,False,590,13.305,other,HMM?
+test/06_128.wav,PCMU,1,False,590,13.175,other,HMM?
+test/06_129.wav,linear,1,False,730,13.466,other,Ahem.
+test/06_129.wav,PCMU,1,False,730,13.468,other,Ahem.
+test/06_130.wav,linear,1,False,590,13.386,other,Mum.
+test/06_130.wav,PCMU,1,False,590,13.373,other,Mum.
+test/06_131.wav,linear,1,False,750,14.145,other,Moon!
+test/06_131.wav,PCMU,1,False,750,14.369,other,Moon!
+test/06_132.wav,linear,1,False,610,13.718,other,Room!
+test/06_132.wav,PCMU,1,False,610,13.171,other,Room!
+test/06_133.wav,linear,1,False,450,11.057,other,Ooh.
+test/06_133.wav,PCMU,1,False,450,10.958,other,Ooh.
+test/06_134.wav,linear,1,False,450,10.709,other,Ooh?
+test/06_134.wav,PCMU,1,False,450,11.639,other,Ooh?
+test/06_135.wav,linear,1,False,470,11.346,other,Who.
+test/06_135.wav,PCMU,1,False,470,11.158,other,Who.
+test/06_136.wav,linear,1,False,550,11.071,other,You?
+test/06_136.wav,PCMU,1,False,550,12.494,other,You?
+test/06_137.wav,linear,1,False,510,12.914,other,Do.
+test/06_137.wav,PCMU,1,False,510,13.589,other,Do.
+test/06_138.wav,linear,1,False,670,13.374,other,Don't!
+test/06_138.wav,PCMU,1,False,670,13.196,other,Don't!
+test/06_139.wav,linear,1,False,730,13.518,other,Mine!
+test/06_139.wav,PCMU,1,False,730,13.33,other,Mine!
+test/06_140.wav,linear,1,False,590,13.759,other,Mute!
+test/06_140.wav,PCMU,1,False,590,14.555,other,Mute!
+test/06_141.wav,linear,1,False,790,13.65,other,Move.
+test/06_141.wav,PCMU,1,False,790,13.887,other,Move.
+test/06_142.wav,linear,1,False,490,11.152,other,Two.
+test/06_142.wav,PCMU,1,False,490,11.842,other,Two.
+test/06_143.wav,linear,1,False,530,11.767,other,new.
+test/06_143.wav,PCMU,1,False,530,11.326,other,new.
+test/06_144.wav,linear,1,False,590,13.63,other,Blue.
+test/06_144.wav,PCMU,1,False,590,13.543,other,Blue.
+test/06_145.wav,linear,1,False,510,10.915,other,See.
+test/06_145.wav,PCMU,1,False,510,11.125,other,See.
+test/06_146.wav,linear,1,False,590,13.412,other,He.
+test/06_146.wav,PCMU,1,False,590,13.313,other,He.
+test/06_147.wav,linear,1,False,590,13.434,other,Eve.
+test/06_147.wav,PCMU,1,False,590,13.284,other,Eve.
+test/06_148.wav,linear,1,False,1030,16.444,other,Mmm?
+test/06_148.wav,PCMU,1,False,1030,17.995,other,Mmm?
+test/06_149.wav,linear,1,False,450,11.593,other,Oo.
+test/06_149.wav,PCMU,1,False,450,11.019,other,Oo.
+test/06_150.wav,linear,1,False,510,11.091,other,Um.
+test/06_150.wav,PCMU,1,False,510,11.011,other,Um.
+test/06_151.wav,linear,0,False,,0.0,other,Mm-mm!
+test/06_151.wav,PCMU,0,False,,0.0,other,Mm-mm!
+test/06_152.wav,linear,1,False,610,13.577,other,Uh-huh.
+test/06_152.wav,PCMU,1,False,610,13.317,other,Uh-huh.
+test/06_153.wav,linear,1,False,650,13.307,other,Uh-uh.
+test/06_153.wav,PCMU,1,False,650,13.372,other,Uh-uh.
+test/07_000.wav,linear,1,False,810,14.329,other,Mm.
+test/07_000.wav,PCMU,1,False,810,13.922,other,Mm.
+test/07_001.wav,linear,1,False,530,11.366,other,Mmm
+test/07_001.wav,PCMU,1,False,530,11.065,other,Mmm
+test/07_002.wav,linear,1,False,830,13.815,other,Mhm
+test/07_002.wav,PCMU,1,False,830,14.032,other,Mhm
+test/07_003.wav,linear,1,False,990,16.952,other,Mm hmm.
+test/07_003.wav,PCMU,1,False,990,15.98,other,Mm hmm.
+test/07_004.wav,linear,1,False,710,14.322,other,Hmm!
+test/07_004.wav,PCMU,1,False,710,13.525,other,Hmm!
+test/07_005.wav,linear,1,False,870,13.929,other,Mm-hmm
+test/07_005.wav,PCMU,1,False,870,13.865,other,Mm-hmm
+test/07_006.wav,linear,1,False,1010,16.293,other,Mmmm.
+test/07_006.wav,PCMU,1,False,1010,16.405,other,Mmmm.
+test/07_007.wav,linear,1,False,690,13.615,other,Mmm-hmm.
+test/07_007.wav,PCMU,1,False,690,13.485,other,Mmm-hmm.
+test/07_008.wav,linear,1,False,690,13.971,other,No!
+test/07_008.wav,PCMU,1,False,710,13.866,other,No!
+test/07_009.wav,linear,1,False,950,16.419,other,Not now!
+test/07_009.wav,PCMU,1,False,950,15.971,other,Not now!
+test/07_010.wav,linear,1,False,990,16.206,other,Negative.
+test/07_010.wav,PCMU,1,False,990,16.129,other,Negative.
+test/07_011.wav,linear,1,False,1190,16.276,other,"No, no."
+test/07_011.wav,PCMU,1,False,1190,17.093,other,"No, no."
+test/07_012.wav,linear,1,False,1210,19.171,other,"No, thanks."
+test/07_012.wav,PCMU,1,False,1150,16.318,other,"No, thanks."
+test/07_013.wav,linear,1,False,710,14.507,other,None.
+test/07_013.wav,PCMU,1,False,710,14.352,other,None.
+test/07_014.wav,linear,1,False,890,16.421,other,Not yet.
+test/07_014.wav,PCMU,1,False,890,16.716,other,Not yet.
+test/07_015.wav,linear,1,False,790,14.163,other,Nein.
+test/07_015.wav,PCMU,1,False,790,13.637,other,Nein.
+test/07_016.wav,linear,1,False,730,14.471,other,Can't.
+test/07_016.wav,PCMU,1,False,730,14.397,other,Can't.
+test/07_017.wav,linear,1,False,690,13.41,other,Nuh uh.
+test/07_017.wav,PCMU,1,False,690,13.577,other,Nuh uh.
+test/07_018.wav,linear,1,False,1070,16.937,other,Mm mm.
+test/07_018.wav,PCMU,1,False,1070,16.517,other,Mm mm.
+test/07_019.wav,linear,1,False,790,14.271,other,Halt!
+test/07_019.wav,PCMU,1,False,790,14.301,other,Halt!
+test/07_020.wav,linear,1,True,750,9.453,command,Wait!
+test/07_020.wav,PCMU,1,False,750,13.353,command,Wait!
+test/07_021.wav,linear,1,False,850,14.295,command,Stop.
+test/07_021.wav,PCMU,1,True,840,9.953,command,Stop.
+test/07_022.wav,linear,1,False,950,15.935,other,Slow down.
+test/07_022.wav,PCMU,1,False,940,17.036,other,Slow down.
+test/07_023.wav,linear,1,False,910,16.737,command,Cancel!
+test/07_023.wav,PCMU,1,False,910,16.737,command,Cancel!
+test/07_024.wav,linear,1,False,950,17.073,command,Hold on.
+test/07_024.wav,PCMU,1,True,950,10.263,command,Hold on.
+test/07_025.wav,linear,1,False,950,16.054,other,Hang up!
+test/07_025.wav,PCMU,1,False,950,16.344,other,Hang up!
+test/07_026.wav,linear,1,False,610,13.407,other,Go.
+test/07_026.wav,PCMU,1,False,610,13.156,other,Go.
+test/07_027.wav,linear,1,False,550,10.951,other,Done.
+test/07_027.wav,PCMU,1,False,550,10.783,other,Done.
+test/07_028.wav,linear,1,False,830,13.584,other,Leave.
+test/07_028.wav,PCMU,1,False,830,13.53,other,Leave.
+test/07_029.wav,linear,1,False,710,13.255,other,Read!
+test/07_029.wav,PCMU,1,False,710,13.332,other,Read!
+test/07_030.wav,linear,1,False,810,13.659,other,Skip.
+test/07_030.wav,PCMU,1,False,810,13.498,other,Skip.
+test/07_031.wav,linear,1,False,670,13.449,other,Quit.
+test/07_031.wav,PCMU,1,False,670,13.409,other,Quit.
+test/07_032.wav,linear,1,False,670,13.37,other,Undo.
+test/07_032.wav,PCMU,1,False,670,13.302,other,Undo.
+test/07_033.wav,linear,1,False,830,13.341,other,Shh.
+test/07_033.wav,PCMU,1,False,810,13.462,other,Shh.
+test/07_034.wav,linear,1,False,590,13.256,other,Emma.
+test/07_034.wav,PCMU,1,False,590,13.101,other,Emma.
+test/07_035.wav,linear,1,False,730,13.245,other,Amir.
+test/07_035.wav,PCMU,1,False,730,13.331,other,Amir.
+test/07_036.wav,linear,1,False,650,13.091,other,Uma.
+test/07_036.wav,PCMU,1,False,650,13.227,other,Uma.
+test/07_037.wav,linear,1,False,590,13.163,other,Hugh.
+test/07_037.wav,PCMU,1,False,590,13.254,other,Hugh.
+test/07_038.wav,linear,1,False,810,13.392,other,Mark.
+test/07_038.wav,PCMU,1,False,810,13.378,other,Mark.
+test/07_039.wav,linear,1,False,630,13.297,other,Nina.
+test/07_039.wav,PCMU,1,False,630,13.176,other,Nina.
+test/07_040.wav,linear,1,False,670,13.284,other,Tim.
+test/07_040.wav,PCMU,1,False,670,13.411,other,Tim.
+test/07_041.wav,linear,1,False,670,13.4,other,Moe.
+test/07_041.wav,PCMU,1,False,670,13.233,other,Moe.
+test/07_042.wav,linear,1,False,630,13.193,other,Jane.
+test/07_042.wav,PCMU,1,False,630,13.363,other,Jane.
+test/07_043.wav,linear,1,False,690,13.283,other,Lou.
+test/07_043.wav,PCMU,1,False,690,13.375,other,Lou.
+test/07_044.wav,linear,1,False,690,13.301,other,Finn.
+test/07_044.wav,PCMU,1,False,690,13.289,other,Finn.
+test/07_045.wav,linear,1,False,650,13.162,other,May.
+test/07_045.wav,PCMU,1,False,650,13.297,other,May.
+test/07_046.wav,linear,1,False,690,13.438,other,Min.
+test/07_046.wav,PCMU,1,False,690,13.372,other,Min.
+test/07_047.wav,linear,1,False,650,13.366,other,Owen.
+test/07_047.wav,PCMU,1,False,650,13.345,other,Owen.
+test/07_048.wav,linear,1,False,630,13.293,other,Aah.
+test/07_048.wav,PCMU,1,False,630,13.232,other,Aah.
+test/07_049.wav,linear,1,False,490,10.869,other,Uh!
+test/07_049.wav,PCMU,1,False,490,10.85,other,Uh!
+test/07_050.wav,linear,1,False,590,13.372,other,Oh!
+test/07_050.wav,PCMU,1,False,590,13.353,other,Oh!
+test/07_051.wav,linear,1,False,590,13.126,other,Ah!
+test/07_051.wav,PCMU,1,False,590,13.223,other,Ah!
+test/07_052.wav,linear,1,False,490,10.66,other,Ooh!
+test/07_052.wav,PCMU,1,False,490,11.0,other,Ooh!
+test/07_053.wav,linear,1,False,650,13.474,other,Huh!
+test/07_053.wav,PCMU,1,False,650,13.402,other,Huh!
+test/07_054.wav,linear,1,False,510,10.905,other,Er.
+test/07_054.wav,PCMU,1,False,510,10.842,other,Er.
+test/07_055.wav,linear,1,False,630,13.257,other,Umm.
+test/07_055.wav,PCMU,1,False,630,13.251,other,Umm.
+test/07_056.wav,linear,1,False,730,13.916,other,Oho.
+test/07_056.wav,PCMU,1,False,730,13.604,other,Oho.
+test/07_057.wav,linear,1,False,510,10.898,other,Oooo.
+test/07_057.wav,PCMU,1,False,510,10.776,other,Oooo.
+test/07_058.wav,linear,1,False,710,13.606,other,Oof.
+test/07_058.wav,PCMU,1,False,650,13.273,other,Oof.
+test/07_059.wav,linear,1,False,590,13.304,other,Aye.
+test/07_059.wav,PCMU,1,False,590,13.31,other,Aye.
+test/07_060.wav,linear,1,False,630,13.364,other,Ow.
+test/07_060.wav,PCMU,1,False,650,13.338,other,Ow.
+test/07_061.wav,linear,1,False,570,13.268,other,Ew.
+test/07_061.wav,PCMU,1,False,570,13.233,other,Ew.
+test/07_062.wav,linear,1,False,810,13.412,other,Hm?
+test/07_062.wav,PCMU,1,False,810,13.73,other,Hm?
+test/07_063.wav,linear,1,False,830,13.427,other,Mm?
+test/07_063.wav,PCMU,1,False,830,13.794,other,Mm?
+test/07_064.wav,linear,1,False,970,16.001,other,Mhm?
+test/07_064.wav,PCMU,1,False,970,16.0,other,Mhm?
+test/07_065.wav,linear,1,False,970,16.002,other,Mm hmm?
+test/07_065.wav,PCMU,1,False,970,16.509,other,Mm hmm?
+test/07_066.wav,linear,1,False,1010,17.869,other,Mmmm?
+test/07_066.wav,PCMU,1,False,1010,17.583,other,Mmmm?
+test/07_067.wav,linear,1,False,610,14.069,other,Why?
+test/07_067.wav,PCMU,1,False,610,13.955,other,Why?
+test/07_068.wav,linear,1,False,610,14.986,other,Oh?
+test/07_068.wav,PCMU,1,False,610,14.084,other,Oh?
+test/07_069.wav,linear,1,False,590,14.955,other,He?
+test/07_069.wav,PCMU,1,False,590,13.328,other,He?
+test/07_070.wav,linear,1,False,630,13.333,other,Me?
+test/07_070.wav,PCMU,1,False,630,13.275,other,Me?
+test/07_071.wav,linear,1,False,690,13.435,other,Where?
+test/07_071.wav,PCMU,1,False,690,13.521,other,Where?
+test/07_072.wav,linear,1,False,670,13.573,other,Okay?
+test/07_072.wav,PCMU,1,False,670,13.577,other,Okay?
+test/07_073.wav,linear,1,False,1010,15.934,other,All good?
+test/07_073.wav,PCMU,1,False,1010,16.293,other,All good?
+test/07_074.wav,linear,1,False,670,13.68,other,Mean.
+test/07_074.wav,PCMU,1,False,670,13.829,other,Mean.
+test/07_075.wav,linear,1,False,710,13.529,other,More.
+test/07_075.wav,PCMU,1,False,710,13.346,other,More.
+test/07_076.wav,linear,1,False,600,13.217,other,Two!
+test/07_076.wav,PCMU,1,False,600,13.224,other,Two!
+test/07_077.wav,linear,1,False,530,10.882,other,You.
+test/07_077.wav,PCMU,1,False,530,10.786,other,You.
+test/07_078.wav,linear,1,False,630,13.524,other,We.
+test/07_078.wav,PCMU,1,False,630,13.236,other,We.
+test/07_079.wav,linear,1,False,710,13.75,other,Whom.
+test/07_079.wav,PCMU,1,False,710,13.309,other,Whom.
+test/07_080.wav,linear,1,False,1310,18.4,other,"Hmm, right."
+test/07_080.wav,PCMU,1,False,1310,18.672,other,"Hmm, right."
+test/07_081.wav,linear,1,False,730,13.412,other,Rain.
+test/07_081.wav,PCMU,1,False,730,13.369,other,Rain.
+test/07_082.wav,linear,1,False,610,13.241,other,Yup.
+test/07_082.wav,PCMU,1,False,610,13.413,other,Yup.
+test/07_083.wav,linear,1,False,690,13.429,other,True.
+test/07_083.wav,PCMU,1,False,690,13.376,other,True.
+test/07_084.wav,linear,1,False,610,13.174,other,Yeah.
+test/07_084.wav,PCMU,1,False,610,13.196,other,Yeah.
+test/07_085.wav,linear,1,False,710,13.315,other,My.
+test/07_085.wav,PCMU,1,False,710,13.587,other,My.
+test/07_086.wav,linear,1,False,750,13.529,other,Name.
+test/07_086.wav,PCMU,1,False,750,13.294,other,Name.
+test/07_087.wav,linear,1,False,590,13.029,other,Near.
+test/07_087.wav,PCMU,1,False,590,13.18,other,Near.
+test/07_088.wav,linear,1,False,630,13.247,other,In.
+test/07_088.wav,PCMU,1,False,630,13.219,other,In.
+test/07_089.wav,linear,1,False,710,13.285,other,Man.
+test/07_089.wav,PCMU,1,False,710,13.325,other,Man.
+test/07_090.wav,linear,1,False,710,13.411,other,Men.
+test/07_090.wav,PCMU,1,False,710,13.248,other,Men.
+test/07_091.wav,linear,1,False,770,13.27,other,Mom.
+test/07_091.wav,PCMU,1,False,770,13.434,other,Mom.
+test/07_092.wav,linear,1,False,650,13.41,other,Room.
+test/07_092.wav,PCMU,1,False,650,13.182,other,Room.
+test/07_093.wav,linear,1,False,750,13.471,other,Red.
+test/07_093.wav,PCMU,1,False,750,13.467,other,Red.
+test/07_094.wav,linear,1,False,570,13.141,other,It.
+test/07_094.wav,PCMU,1,False,570,13.202,other,It.
+test/07_095.wav,linear,1,False,790,13.326,other,Ham.
+test/07_095.wav,PCMU,1,False,790,13.666,other,Ham.
+test/07_096.wav,linear,1,False,650,13.32,other,Hey!
+test/07_096.wav,PCMU,1,False,650,13.295,other,Hey!
+test/07_097.wav,linear,1,False,630,13.488,other,Him.
+test/07_097.wav,PCMU,1,False,630,13.664,other,Him.
+test/07_098.wav,linear,1,False,730,13.372,other,Hum.
+test/07_098.wav,PCMU,1,False,730,13.68,other,Hum.
+test/07_099.wav,linear,1,False,590,13.938,other,Em.
+test/07_099.wav,PCMU,1,False,590,13.448,other,Em.
+test/07_100.wav,linear,1,False,630,13.171,other,M.
+test/07_100.wav,PCMU,1,False,630,13.537,other,M.
+test/07_101.wav,linear,0,False,,0.0,other,"Hmm, hmm, hmm."
+test/07_101.wav,PCMU,0,False,,0.0,other,"Hmm, hmm, hmm."
+test/07_102.wav,linear,1,True,1130,11.461,command,"Mmm, stop!"
+test/07_102.wav,PCMU,1,True,1130,11.513,command,"Mmm, stop!"
+test/07_103.wav,linear,2,False,960,29.55,other,Hmm. Go on.
+test/07_103.wav,PCMU,2,False,960,29.43,other,Hmm. Go on.
+test/07_104.wav,linear,2,False,780,27.014,other,"Mm, could you?"
+test/07_104.wav,PCMU,2,False,780,27.122,other,"Mm, could you?"
+test/07_105.wav,linear,0,False,,0.0,other,"Mm-hmm, no."
+test/07_105.wav,PCMU,0,False,,0.0,other,"Mm-hmm, no."
+test/07_106.wav,linear,2,False,990,29.18,other,"Hmm, not that."
+test/07_106.wav,PCMU,2,False,990,29.341,other,"Hmm, not that."
+test/07_107.wav,linear,1,False,930,16.025,other,"Mmm, who?"
+test/07_107.wav,PCMU,1,False,930,16.013,other,"Mmm, who?"
+test/07_108.wav,linear,2,False,1330,32.182,command,"Mmm, wait a second."
+test/07_108.wav,PCMU,2,False,1330,32.998,command,"Mmm, wait a second."
+test/07_109.wav,linear,1,False,1090,16.095,other,"Hmm, Lou."
+test/07_109.wav,PCMU,1,False,1090,15.97,other,"Hmm, Lou."
+test/07_110.wav,linear,2,False,990,29.557,other,"Mm, a question."
+test/07_110.wav,PCMU,2,False,990,29.557,other,"Mm, a question."
+test/07_111.wav,linear,1,False,650,14.193,other,hmm.
+test/07_111.wav,PCMU,1,False,650,13.679,other,hmm.
+test/07_112.wav,linear,1,False,570,14.063,other,Hmm...
+test/07_112.wav,PCMU,1,False,570,13.489,other,Hmm...
+test/07_113.wav,linear,1,False,970,16.0,other,Hm.
+test/07_113.wav,PCMU,1,False,970,15.879,other,Hm.
+test/07_114.wav,linear,1,False,610,13.347,other,Hmmm.
+test/07_114.wav,PCMU,1,False,610,13.384,other,Hmmm.
+test/07_115.wav,linear,1,False,770,13.312,other,Hmmm!
+test/07_115.wav,PCMU,1,False,770,13.402,other,Hmmm!
+test/07_116.wav,linear,1,False,670,13.641,other,Hmm
+test/07_116.wav,PCMU,1,False,670,13.724,other,Hmm
+test/07_117.wav,linear,1,False,570,13.122,other,hmmm...
+test/07_117.wav,PCMU,1,False,570,13.166,other,hmmm...
+test/07_118.wav,linear,1,False,1010,15.998,other,Mmmm
+test/07_118.wav,PCMU,1,False,1010,15.822,other,Mmmm
+test/07_119.wav,linear,1,False,610,13.179,other,hmmmm.
+test/07_119.wav,PCMU,1,False,610,13.255,other,hmmmm.
+test/07_120.wav,linear,1,False,810,13.301,other,Hmmm hmm.
+test/07_120.wav,PCMU,1,False,810,13.498,other,Hmmm hmm.
+test/07_121.wav,linear,1,False,790,13.463,other,Hmm-hmm.
+test/07_121.wav,PCMU,1,False,790,13.35,other,Hmm-hmm.
+test/07_122.wav,linear,1,False,970,15.835,other,Mmhm
+test/07_122.wav,PCMU,1,False,970,15.962,other,Mmhm
+test/07_123.wav,linear,1,False,690,13.313,other,No.
+test/07_123.wav,PCMU,1,False,690,13.478,other,No.
+test/07_124.wav,linear,1,False,630,13.156,other,No?
+test/07_124.wav,PCMU,1,False,630,13.254,other,No?
+test/07_125.wav,linear,1,False,790,13.46,other,Nope!
+test/07_125.wav,PCMU,1,False,790,13.382,other,Nope!
+test/07_126.wav,linear,1,False,650,13.241,other,Hmmm?
+test/07_126.wav,PCMU,1,False,650,13.408,other,Hmmm?
+test/07_127.wav,linear,1,False,570,13.392,other,Hmm?
+test/07_127.wav,PCMU,1,False,570,13.274,other,Hmm?
+test/07_128.wav,linear,1,False,670,13.285,other,HMM?
+test/07_128.wav,PCMU,1,False,670,13.33,other,HMM?
+test/07_129.wav,linear,1,False,690,13.418,other,Ahem.
+test/07_129.wav,PCMU,1,False,690,13.277,other,Ahem.
+test/07_130.wav,linear,1,False,710,13.411,other,Mum.
+test/07_130.wav,PCMU,1,False,710,13.404,other,Mum.
+test/07_131.wav,linear,1,False,750,13.248,other,Moon!
+test/07_131.wav,PCMU,1,False,750,13.385,other,Moon!
+test/07_132.wav,linear,1,False,650,13.317,other,Room!
+test/07_132.wav,PCMU,1,False,650,13.377,other,Room!
+test/07_133.wav,linear,1,False,590,14.299,other,Ooh.
+test/07_133.wav,PCMU,1,False,590,14.042,other,Ooh.
+test/07_134.wav,linear,1,False,550,13.186,other,Ooh?
+test/07_134.wav,PCMU,1,False,550,11.336,other,Ooh?
+test/07_135.wav,linear,1,False,670,13.636,other,Who.
+test/07_135.wav,PCMU,1,False,670,13.708,other,Who.
+test/07_136.wav,linear,1,False,590,13.578,other,You?
+test/07_136.wav,PCMU,1,False,590,13.612,other,You?
+test/07_137.wav,linear,1,False,510,11.018,other,Do.
+test/07_137.wav,PCMU,1,False,510,11.195,other,Do.
+test/07_138.wav,linear,1,False,760,13.823,other,Don't!
+test/07_138.wav,PCMU,1,False,740,13.437,other,Don't!
+test/07_139.wav,linear,1,False,750,13.538,other,Mine!
+test/07_139.wav,PCMU,1,False,750,13.363,other,Mine!
+test/07_140.wav,linear,1,False,750,13.454,other,Mute!
+test/07_140.wav,PCMU,1,False,750,13.617,other,Mute!
+test/07_141.wav,linear,1,False,830,13.511,other,Move.
+test/07_141.wav,PCMU,1,False,830,13.456,other,Move.
+test/07_142.wav,linear,1,False,530,10.961,other,Two.
+test/07_142.wav,PCMU,1,False,530,10.797,other,Two.
+test/07_143.wav,linear,1,False,670,13.315,other,new.
+test/07_143.wav,PCMU,1,False,670,13.525,other,new.
+test/07_144.wav,linear,1,False,610,13.285,other,Blue.
+test/07_144.wav,PCMU,1,False,610,13.384,other,Blue.
+test/07_145.wav,linear,1,False,690,13.557,other,See.
+test/07_145.wav,PCMU,1,False,680,13.353,other,See.
+test/07_146.wav,linear,1,False,630,13.337,other,He.
+test/07_146.wav,PCMU,1,False,630,13.378,other,He.
+test/07_147.wav,linear,1,False,610,13.325,other,Eve.
+test/07_147.wav,PCMU,1,False,610,13.405,other,Eve.
+test/07_148.wav,linear,1,False,610,13.186,other,Mmm?
+test/07_148.wav,PCMU,1,False,610,13.193,other,Mmm?
+test/07_149.wav,linear,1,False,550,10.995,other,Oo.
+test/07_149.wav,PCMU,1,False,550,10.943,other,Oo.
+test/07_150.wav,linear,1,False,630,13.255,other,Um.
+test/07_150.wav,PCMU,1,False,630,13.368,other,Um.
+test/07_151.wav,linear,1,False,1050,16.083,other,Mm-mm!
+test/07_151.wav,PCMU,1,False,1050,16.086,other,Mm-mm!
+test/07_152.wav,linear,1,False,590,13.457,other,Uh-huh.
+test/07_152.wav,PCMU,1,False,590,13.252,other,Uh-huh.
+test/07_153.wav,linear,1,False,690,13.427,other,Uh-uh.
+test/07_153.wav,PCMU,1,False,690,13.367,other,Uh-uh.

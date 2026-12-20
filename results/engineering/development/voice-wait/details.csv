@@ -1,0 +1,209 @@
+uid,run,index,arm,worker,correct,success,caller_ms,reason,permission,submission,voice,voice_wait,return_residual,extra_minus25,extra_200,extra_100,extra_40,extra_15,extra_0
+e4e4a3a64cd50fc9,joined-1-1-combined,1,combined,livekit,True,False,1083.667,eligible,422.738,822.62,1066.694,244.074,16.973,0,0,0,0,0,0
+943406066922f389,joined-1-1-combined,2,combined,livekit,True,False,599.0,eligible,283.887,402.602,578.074,175.472,14.792,0,0,0,1,1,1
+fa8cb4b21f887a2d,joined-1-1-combined,3,combined,livekit,True,False,685.0,eligible,288.994,444.28,663.14,218.86,15.235,0,0,0,0,1,1
+1bb382ea6e8aa242,joined-1-1-combined,4,combined,livekit,True,False,643.667,eligible,262.18,420.654,606.883,186.229,32.334,0,0,0,1,1,1
+5ca146b409a7e6d3,joined-1-1-combined,5,combined,livekit,True,False,624.0,eligible,502.267,400.383,585.669,185.286,33.308,0,0,0,0,0,0
+1c447afb24557c18,joined-1-1-combined,6,combined,livekit,True,True,429.0,other outcome,330.758,211.981,403.423,191.442,21.67,0,0,0,0,0,0
+62aa9a8d3332f25d,joined-1-1-combined,7,combined,livekit,True,False,772.333,eligible,344.631,565.628,744.861,179.233,24.143,0,0,0,0,0,0
+8a8a426da897d334,joined-1-1-combined,8,combined,livekit,True,False,1097.333,eligible,1049.387,696.125,886.588,190.463,43.43,0,0,0,0,0,0
+2a06c9a36ffc131e,joined-1-1-combined,9,combined,livekit,True,False,945.333,eligible,576.073,741.51,915.565,174.055,29.768,0,0,0,0,0,0
+dd5af22c5e7a46fb,joined-1-1-combined,10,combined,livekit,True,False,664.0,eligible,542.763,437.376,624.96,187.583,33.909,0,0,0,0,0,0
+b6839a9e4463d37b,joined-1-1-combined,1,combined,pipecat,True,False,1278.333,eligible,394.899,953.494,1240.573,287.079,37.76,0,0,0,0,0,0
+b895c1fcc15376e0,joined-1-1-combined,2,combined,pipecat,True,False,645.667,eligible,279.194,382.755,615.541,232.786,29.216,0,0,0,1,1,1
+214e42114e2947ff,joined-1-1-combined,3,combined,pipecat,True,False,822.667,eligible,257.134,558.706,787.729,229.023,34.938,0,0,0,0,0,0
+d0a37bca9b52d07b,joined-1-1-combined,4,combined,pipecat,True,False,690.333,eligible,261.368,470.115,659.587,189.472,28.382,0,0,0,0,0,0
+6d4a1988b530a900,joined-1-1-combined,5,combined,pipecat,True,False,560.667,eligible,377.32,327.918,516.185,188.268,43.343,0,0,1,1,1,1
+0cd543cd6459373b,joined-1-1-combined,6,combined,pipecat,True,True,405.667,other outcome,359.898,103.145,282.707,179.562,44.061,0,0,0,0,0,0
+249dfe3d15505cd4,joined-1-1-combined,7,combined,pipecat,True,False,629.0,eligible,354.634,414.4,582.535,168.135,44.029,0,0,0,0,1,1
+b52345c2e8942d7e,joined-1-1-combined,8,combined,pipecat,True,False,999.0,eligible,475.055,765.62,953.023,187.403,45.977,0,0,0,0,0,0
+ef5b776cd1174676,joined-1-1-combined,9,combined,pipecat,True,False,973.0,eligible,532.852,749.574,938.876,189.302,34.124,0,0,0,0,0,0
+ed9b8253e70531f4,joined-1-1-combined,10,combined,pipecat,True,False,1099.667,held,307.738,544.694,729.646,184.951,33.709,0,0,0,0,0,0
+5826c9409cfa6faa,joined-1-1-joined,1,joined,livekit,True,False,815.333,eligible,590.588,557.82,780.687,222.867,30.211,0,0,0,0,0,0
+8e26c16abdcdb4b1,joined-1-1-joined,2,joined,livekit,False,False,1099.667,other outcome,442.636,466.892,655.8,188.909,40.3,0,0,0,0,0,0
+e943fadebe7edb04,joined-1-1-joined,3,joined,livekit,True,False,966.667,eligible,309.074,759.508,933.077,173.569,33.59,0,0,0,0,0,0
+b13cbc8c2cc6c91d,joined-1-1-joined,4,joined,livekit,True,False,665.333,eligible,262.152,449.453,631.173,181.72,27.812,0,0,0,0,1,1
+e3056a9a8c689167,joined-1-1-joined,5,joined,livekit,True,False,645.667,eligible,424.218,402.28,597.59,195.31,44.462,0,0,0,1,1,1
+c91383560d9c225e,joined-1-1-joined,6,joined,livekit,True,False,680.667,eligible,294.73,462.845,644.009,181.164,32.608,0,0,0,0,0,1
+ec9b777b5e8a5c87,joined-1-1-joined,7,joined,livekit,False,False,534.0,other outcome,313.085,315.894,497.944,182.05,31.942,0,0,0,0,0,0
+2dbcd3cced6f6c03,joined-1-1-joined,8,joined,livekit,True,False,683.0,eligible,589.239,464.504,647.931,183.427,31.891,0,0,0,0,0,0
+1482ba48af9d69dc,joined-1-1-joined,9,joined,livekit,True,False,707.0,eligible,454.838,476.672,656.756,180.085,45.26,0,0,0,0,0,0
+a4b0fe76b1b79c73,joined-1-1-joined,10,joined,livekit,True,False,902.667,eligible,346.858,686.71,873.18,186.47,29.487,0,0,0,0,0,0
+8181c2d9a18a6d5a,joined-1-1-joined,1,joined,pipecat,True,False,1482.333,eligible,592.767,1145.757,1460.529,314.772,21.804,0,0,0,0,0,0
+a7f93de63248e890,joined-1-1-joined,2,joined,pipecat,False,False,753.667,other outcome,289.121,466.725,752.317,285.593,0.217,0,0,0,0,0,0
+a6428161b54677ae,joined-1-1-joined,3,joined,pipecat,False,False,913.667,other outcome,267.132,675.181,881.306,206.125,32.361,0,0,0,0,0,0
+3cfce5b5e487a151,joined-1-1-joined,4,joined,pipecat,True,False,1024.333,eligible,317.897,805.12,1007.125,202.005,17.208,0,0,0,0,0,0
+7e36963b2fd03b29,joined-1-1-joined,5,joined,pipecat,True,False,657.667,eligible,419.045,417.851,613.131,195.28,43.058,0,0,0,0,1,1
+a47b1da38740dda5,joined-1-1-joined,6,joined,pipecat,True,False,817.667,eligible,581.993,585.046,785.199,200.153,32.468,0,0,0,0,0,0
+7ba289e142472fbc,joined-1-1-joined,7,joined,pipecat,True,False,594.0,eligible,335.448,346.968,549.669,202.701,41.751,0,0,1,1,1,1
+5344d4cf6724f0bd,joined-1-1-joined,8,joined,pipecat,True,False,670.0,eligible,334.482,426.887,634.88,207.994,34.323,0,0,0,0,1,1
+08863d7ac1cda16b,joined-1-1-joined,9,joined,pipecat,True,False,774.0,eligible,482.081,537.317,750.495,213.178,22.408,0,0,0,0,0,0
+0dcda83529427da5,joined-1-1-joined,10,joined,pipecat,True,False,805.667,eligible,631.744,572.86,769.691,196.831,34.688,0,0,0,0,0,0
+6e18079e3ebc01d9,joined-2-1-combined,1,combined,livekit,True,False,1030.333,eligible,456.152,466.656,1004.178,537.523,26.155,0,0,0,0,0,1
+e80845fd8aac7a2d,joined-2-1-combined,2,combined,livekit,False,False,1098.0,other outcome,281.781,617.989,807.639,189.651,34.916,0,0,0,0,0,0
+a30a9c6061d8329a,joined-2-1-combined,3,combined,livekit,True,True,393.0,other outcome,347.126,-1032.914,-842.261,190.653,39.073,0,0,0,0,0,0
+b385ed1de0a23732,joined-2-1-combined,4,combined,livekit,True,False,545.667,eligible,414.836,348.1,522.887,174.787,19.528,0,0,1,1,1,1
+399c9a271663fbe6,joined-2-1-combined,5,combined,livekit,True,False,543.0,eligible,417.38,302.016,492.775,190.76,44.016,0,0,1,1,1,1
+09bc7a84f594af50,joined-2-1-combined,6,combined,livekit,True,False,1104.667,held,396.292,308.356,501.813,193.458,24.838,0,0,0,0,0,0
+9a3eadd815c0ff03,joined-2-1-combined,7,combined,livekit,True,False,549.333,eligible,269.762,338.78,509.698,170.918,32.163,0,0,1,1,1,1
+5372acf0b5cfa6fb,joined-2-1-combined,8,combined,livekit,True,False,662.333,eligible,274.471,443.25,626.61,183.36,32.375,0,0,0,0,1,1
+802d8cbe5c393c5f,joined-2-1-combined,9,combined,livekit,True,True,415.667,other outcome,269.671,197.891,385.637,187.746,25.986,0,0,0,0,0,0
+f6aa77c34652d96a,joined-2-1-combined,10,combined,livekit,True,False,846.0,eligible,605.483,607.813,810.24,202.427,30.328,0,0,0,0,0,0
+445f4528a865adbb,joined-2-1-combined,1,combined,pipecat,True,False,1012.333,eligible,522.824,797.714,989.477,191.763,22.856,0,0,0,0,0,0
+b48f932acbda982f,joined-2-1-combined,2,combined,pipecat,True,False,749.0,eligible,285.442,478.454,726.94,248.486,20.821,0,0,0,0,0,0
+95898885d7ab165c,joined-2-1-combined,3,combined,pipecat,True,False,1092.0,held,355.815,344.877,615.152,270.275,23.434,0,0,0,0,0,0
+a17a7d7a53bd8861,joined-2-1-combined,4,combined,pipecat,False,False,825.667,other outcome,469.753,637.164,820.602,183.438,5.065,0,0,0,0,0,0
+e8be686fe29bdb2b,joined-2-1-combined,5,combined,pipecat,True,False,1022.0,eligible,787.456,792.306,982.439,190.133,39.561,0,0,0,0,0,0
+e43de289c0f26175,joined-2-1-combined,6,combined,pipecat,True,False,1089.667,held,470.886,473.899,654.018,180.119,8.759,0,0,0,0,0,0
+2186121c416494f5,joined-2-1-combined,7,combined,pipecat,True,False,744.333,eligible,298.447,477.449,726.062,248.613,16.173,0,0,0,0,0,1
+7a01d0ddad3abf6d,joined-2-1-combined,8,combined,pipecat,True,False,842.333,eligible,285.794,617.278,813.448,196.17,28.885,0,0,0,0,0,0
+7655a381c50c581a,joined-2-1-combined,9,combined,pipecat,True,False,706.667,eligible,331.867,491.427,673.854,182.426,31.316,0,0,0,0,0,0
+b70b6fa749e4481c,joined-2-1-combined,10,combined,pipecat,False,False,1315.0,other outcome,1103.736,1107.269,1288.055,180.786,26.945,0,0,0,0,0,0
+60c0d103130df9c3,joined-2-1-joined,1,joined,livekit,True,False,737.0,eligible,436.156,478.899,696.831,217.931,26.396,0,0,0,0,0,0
+5fb3a4d1de8b2df5,joined-2-1-joined,2,joined,livekit,False,False,772.667,other outcome,366.818,433.71,733.432,299.722,33.962,0,0,0,0,0,0
+f5a8faa7916a54e7,joined-2-1-joined,3,joined,livekit,True,False,647.667,eligible,400.422,416.866,607.822,190.956,34.275,0,0,0,1,1,1
+64e83931349e62fc,joined-2-1-joined,4,joined,livekit,False,False,655.333,other outcome,577.184,456.049,664.688,208.639,-15.812,0,0,0,0,0,0
+67f92bf8db66e0ee,joined-2-1-joined,5,joined,livekit,True,False,799.667,eligible,574.06,578.151,758.894,180.744,35.315,0,0,0,0,0,0
+7d29c92ed02875a6,joined-2-1-joined,6,joined,livekit,True,False,1103.333,held,499.075,303.339,494.575,191.236,11.353,0,0,0,0,0,0
+af3c0fdde88500a2,joined-2-1-joined,7,joined,livekit,True,False,742.0,eligible,271.462,513.125,701.57,188.445,35.416,0,0,0,0,0,0
+b2d315ebdbf20fb9,joined-2-1-joined,8,joined,livekit,True,False,577.0,eligible,331.46,334.144,529.062,194.918,44.23,0,0,1,1,1,1
+8a93d128317efc6b,joined-2-1-joined,9,joined,livekit,True,False,815.333,eligible,283.894,579.802,779.604,199.802,31.245,0,0,0,0,0,0
+8e1f4a94cbc20a1a,joined-2-1-joined,10,joined,livekit,False,False,973.667,other outcome,767.346,770.751,954.337,183.586,19.33,0,0,0,0,0,0
+0361d2c7e436203d,joined-2-1-joined,1,joined,pipecat,True,False,919.0,eligible,326.741,658.436,872.099,213.663,46.901,0,0,0,0,0,0
+e1a47b6b23ac2266,joined-2-1-joined,2,joined,pipecat,False,False,1086.667,other outcome,268.608,599.191,791.213,192.022,30.272,0,0,0,0,0,0
+28418f08c9264343,joined-2-1-joined,3,joined,pipecat,True,True,490.667,other outcome,381.345,275.641,465.167,189.526,24.551,0,0,0,0,0,0
+887b060119757d0e,joined-2-1-joined,4,joined,pipecat,False,False,843.333,other outcome,353.66,355.966,845.217,489.25,-1.884,0,0,0,0,0,0
+e5944aba584e56d8,joined-2-1-joined,5,joined,pipecat,True,False,630.667,eligible,405.411,408.608,592.268,183.661,37.587,0,0,0,1,1,1
+431015af086a0e1d,joined-2-1-joined,6,joined,pipecat,True,False,1099.333,held,349.349,719.746,889.608,169.862,13.237,0,0,0,0,0,0
+0ab5d38db766fd91,joined-2-1-joined,7,joined,pipecat,True,False,963.0,eligible,346.909,774.904,939.643,164.738,23.357,0,0,0,0,0,0
+fdd88316ca14d8ca,joined-2-1-joined,8,joined,pipecat,True,True,367.0,other outcome,269.306,144.249,323.776,179.526,42.085,0,0,0,0,0,0
+0b8953ba56187542,joined-2-1-joined,9,joined,pipecat,True,False,924.333,eligible,273.637,440.198,891.595,451.397,32.738,0,0,0,0,1,1
+59313d50468b8274,joined-2-1-joined,10,joined,pipecat,False,False,972.667,other outcome,761.532,763.949,945.77,181.821,26.897,0,0,0,0,0,0
+be2250a2b0085d5f,guarded-1-1-combined,1,combined,livekit,True,False,1117.0,eligible,419.286,828.109,1090.804,262.696,26.196,0,0,0,0,0,0
+589a568fcc96cde7,guarded-1-1-combined,2,combined,livekit,True,False,554.0,eligible,287.208,317.725,514.665,196.94,33.467,0,0,1,1,1,1
+4ffe1a9169d2902a,guarded-1-1-combined,3,combined,livekit,True,False,793.667,eligible,290.858,560.679,751.072,190.392,37.408,0,0,0,0,0,0
+e041e38bcbefefdd,guarded-1-1-combined,4,combined,livekit,True,True,346.0,other outcome,271.009,92.905,291.091,198.186,50.148,0,0,0,0,0,0
+ca7645b083a8b5d7,guarded-1-1-combined,5,combined,livekit,True,False,1002.333,eligible,431.912,783.103,974.176,191.073,28.157,0,0,0,0,0,0
+fa1fa7201c22d670,guarded-1-1-combined,6,combined,livekit,True,False,1094.0,held,403.324,625.344,787.715,162.371,33.34,0,0,0,0,0,0
+f50bbbb3a02ad889,guarded-1-1-combined,7,combined,livekit,True,False,1297.667,eligible,1095.368,1099.943,1289.576,189.632,8.091,0,0,0,0,0,0
+6566eecd67387f2c,guarded-1-1-combined,8,combined,livekit,True,False,687.667,eligible,318.953,451.942,645.559,193.617,39.136,0,0,0,0,0,1
+2bd942ca5f7ed588,guarded-1-1-combined,9,combined,livekit,False,False,645.0,other outcome,415.405,420.002,597.455,177.453,34.844,0,0,0,0,0,0
+381cd400707f0d35,guarded-1-1-combined,10,combined,livekit,True,False,808.333,eligible,504.754,349.48,538.931,189.451,33.042,0,0,0,0,0,0
+fbe6365d02cb79c7,guarded-1-1-combined,1,combined,pipecat,True,False,999.667,eligible,491.56,765.898,979.671,213.772,19.996,0,0,0,0,0,0
+132267aa7af3aefe,guarded-1-1-combined,2,combined,pipecat,True,False,595.667,eligible,289.662,378.97,565.153,186.182,29.573,0,0,0,1,1,1
+4a19e8a2df94af1a,guarded-1-1-combined,3,combined,pipecat,True,False,901.333,eligible,381.332,411.278,854.654,443.375,46.679,0,0,0,1,1,1
+ef892cb1a45afc88,guarded-1-1-combined,4,combined,pipecat,True,False,802.667,eligible,301.901,266.914,751.009,484.094,50.636,0,0,1,1,1,1
+945b130dfd9bb59c,guarded-1-1-combined,5,combined,pipecat,True,False,1276.0,held,382.455,729.25,1251.401,522.15,24.599,0,0,0,0,0,0
+fbe775ecef506e9e,guarded-1-1-combined,6,combined,pipecat,True,False,1088.667,held,396.062,499.543,750.771,251.228,27.504,0,0,0,0,0,0
+870a02a5da31ecbc,guarded-1-1-combined,7,combined,pipecat,True,False,964.333,inconsistent clocks,774.067,778.162,964.348,186.186,-0.015,0,0,0,0,0,0
+06059ec6ba8ed547,guarded-1-1-combined,8,combined,pipecat,True,False,1057.333,eligible,272.146,753.798,1007.141,253.344,50.192,0,0,0,0,0,0
+057d653009e723df,guarded-1-1-combined,9,combined,pipecat,True,False,583.667,eligible,345.062,358.561,539.375,180.814,43.041,0,0,0,1,1,1
+a02f19733e938a19,guarded-1-1-combined,10,combined,pipecat,True,False,836.0,eligible,394.845,102.091,295.523,193.432,28.819,0,0,0,0,0,0
+4dff8db583b7dc26,guarded-1-1-guarded,1,guarded,livekit,True,False,1371.667,eligible,695.873,1142.927,1358.451,215.524,13.216,0,0,0,0,0,0
+08ca9f7448a282e1,guarded-1-1-guarded,2,guarded,livekit,True,True,456.667,other outcome,278.795,219.642,412.506,192.864,40.346,0,0,0,0,0,0
+aec64aea407de5c8,guarded-1-1-guarded,3,guarded,livekit,True,True,453.333,other outcome,394.744,-284.24,-101.67,182.57,20.022,0,0,0,0,0,0
+f3f1e09a7cd3176a,guarded-1-1-guarded,4,guarded,livekit,True,True,489.667,other outcome,439.115,206.631,387.627,180.996,47.043,0,0,0,0,0,0
+01be9afff22b1fd6,guarded-1-1-guarded,5,guarded,livekit,True,False,1086.0,held,539.371,735.701,910.084,174.383,18.226,0,0,0,0,0,0
+633c99a86e160a36,guarded-1-1-guarded,6,guarded,livekit,True,False,1102.667,held,408.586,565.467,744.119,178.651,24.874,0,0,0,0,0,0
+7073b8b46902e4a9,guarded-1-1-guarded,7,guarded,livekit,True,False,1165.333,inconsistent clocks,958.487,962.978,1165.887,202.908,-0.554,0,0,0,0,0,0
+4dede99da9e4d2ae,guarded-1-1-guarded,8,guarded,livekit,True,False,616.333,eligible,264.593,387.851,577.845,189.994,33.665,0,0,0,1,1,1
+e1b063a3d30c2fb7,guarded-1-1-guarded,9,guarded,livekit,True,False,1894.667,eligible,258.94,1185.119,1844.508,659.39,50.159,0,0,0,0,0,0
+d6031c83ff3a1008,guarded-1-1-guarded,10,guarded,livekit,True,False,1133.0,eligible,371.661,718.795,1107.377,388.582,25.623,0,0,0,0,0,0
+a770683c1274f279,guarded-1-1-guarded,1,guarded,pipecat,True,False,1462.0,eligible,721.281,1250.281,1434.744,184.464,27.256,0,0,0,0,0,0
+cc1fe7cc3aed9afb,guarded-1-1-guarded,2,guarded,pipecat,True,False,554.0,eligible,339.415,323.555,508.458,184.903,41.221,0,0,1,1,1,1
+68c0a3b6adfff79a,guarded-1-1-guarded,3,guarded,pipecat,True,False,805.667,eligible,323.582,564.764,750.581,185.817,48.046,0,0,0,0,0,0
+6d7e077c8048b92f,guarded-1-1-guarded,4,guarded,pipecat,True,False,556.0,eligible,507.47,91.724,281.859,190.135,47.75,0,0,0,0,0,0
+b94911ba0bfcaae3,guarded-1-1-guarded,5,guarded,pipecat,True,False,1094.333,held,449.696,599.436,1015.414,415.978,26.476,0,0,0,0,0,0
+3278183ca9ba3ec9,guarded-1-1-guarded,6,guarded,pipecat,True,False,1086.0,held,433.154,551.578,733.665,182.087,29.515,0,0,0,0,0,0
+6b00e169dd756e3a,guarded-1-1-guarded,7,guarded,pipecat,True,False,948.667,eligible,745.552,751.498,939.733,188.235,8.934,0,0,0,0,0,0
+9d5abaac420b6612,guarded-1-1-guarded,8,guarded,pipecat,True,False,613.667,eligible,346.9,389.28,571.416,182.136,41.1,0,0,0,1,1,1
+74a40bdd5a8c5d9e,guarded-1-1-guarded,9,guarded,pipecat,True,False,1228.0,eligible,284.591,527.282,1188.271,660.99,39.729,0,0,0,0,0,0
+2bb0d5c33b0f450c,guarded-1-1-guarded,10,guarded,pipecat,True,False,720.333,eligible,534.984,505.38,693.052,187.673,26.32,0,0,0,0,0,0
+a7e2409ea83273f5,guarded-2-1-combined,1,combined,livekit,True,False,623.0,eligible,439.466,376.806,591.391,214.586,23.325,0,0,0,1,1,1
+2e726ac3338fb650,guarded-2-1-combined,2,combined,livekit,True,True,368.667,other outcome,265.885,131.542,315.338,183.796,47.096,0,0,0,0,0,0
+00084cdba7095d44,guarded-2-1-combined,3,combined,livekit,False,False,,other outcome,,,,,,0,0,0,0,0,0
+bc8cd583aa7034fd,guarded-2-1-combined,4,combined,livekit,False,False,654.333,other outcome,267.351,129.358,582.379,453.021,62.464,0,0,0,0,0,0
+7d672430bbedfeec,guarded-2-1-combined,5,combined,livekit,True,False,1118.333,held,467.821,487.817,647.447,159.63,29.596,0,0,0,0,0,0
+c6037b822241982b,guarded-2-1-combined,6,combined,livekit,True,False,1112.333,held,597.195,602.924,766.336,163.412,38.183,0,0,0,0,0,0
+11fda7686ce0af95,guarded-2-1-combined,7,combined,livekit,True,False,1185.0,eligible,1002.635,1005.241,1183.396,178.155,1.604,0,0,0,0,0,0
+5116dd7bef462bb3,guarded-2-1-combined,8,combined,livekit,True,True,323.0,other outcome,273.595,65.566,251.661,186.095,45.05,0,0,0,0,0,0
+9734d69e658cfb6a,guarded-2-1-combined,9,combined,livekit,True,False,717.333,eligible,270.987,475.153,663.053,187.9,47.039,0,0,0,0,0,0
+9afb089c4593748f,guarded-2-1-combined,10,combined,livekit,True,True,325.667,other outcome,267.487,-45.117,191.522,236.639,53.692,0,0,0,0,0,0
+07e4228aa697b1e8,guarded-2-1-combined,1,combined,pipecat,True,True,497.0,other outcome,468.291,213.463,433.203,219.74,26.334,0,0,0,0,0,0
+44d0717f2ca35eba,guarded-2-1-combined,2,combined,pipecat,True,True,368.667,other outcome,273.109,152.13,330.228,178.098,37.327,0,0,0,0,0,0
+fccdfec1eb94cde1,guarded-2-1-combined,3,combined,pipecat,True,False,577.667,eligible,277.536,379.627,551.019,171.392,25.869,0,0,0,1,1,1
+7edd03beb81513c8,guarded-2-1-combined,4,combined,pipecat,True,True,378.333,other outcome,270.706,152.832,333.525,180.694,43.176,0,0,0,0,0,0
+c108fa6561c813ba,guarded-2-1-combined,5,combined,pipecat,True,False,1077.333,held,357.219,557.876,825.271,267.395,24.321,0,0,0,0,0,0
+72fea10002739723,guarded-2-1-combined,6,combined,pipecat,True,False,1090.333,held,364.558,616.989,792.419,175.43,7.385,0,0,0,0,0,0
+146eb71e7ca96e76,guarded-2-1-combined,7,combined,pipecat,True,False,966.0,eligible,776.08,778.181,960.863,182.681,5.137,0,0,0,0,0,0
+e7dcae8ec69b2ced,guarded-2-1-combined,8,combined,pipecat,True,True,317.0,other outcome,272.385,-40.789,142.276,183.065,43.775,0,0,0,0,0,0
+aaa8e49d2809fd58,guarded-2-1-combined,9,combined,pipecat,True,False,1074.333,held,262.002,271.354,754.397,483.043,35.975,0,0,0,0,0,0
+984f780e1ce2dafb,guarded-2-1-combined,10,combined,pipecat,True,True,313.333,other outcome,282.479,111.701,287.835,176.134,24.871,0,0,0,0,0,0
+dfb4a7cc3b3f4238,guarded-2-1-guarded,1,guarded,livekit,True,False,598.667,eligible,557.797,254.741,557.479,302.738,33.193,0,0,0,0,0,0
+22099e1c88dbf897,guarded-2-1-guarded,2,guarded,livekit,True,True,387.333,other outcome,272.48,150.8,339.63,188.83,40.799,0,0,0,0,0,0
+3e4257908baf4bc1,guarded-2-1-guarded,3,guarded,livekit,False,False,,other outcome,,,,,,0,0,0,0,0,0
+f690513863400661,guarded-2-1-guarded,4,guarded,livekit,False,False,814.0,other outcome,284.142,317.928,772.526,454.598,37.561,0,0,0,0,0,0
+14bb285c44155690,guarded-2-1-guarded,5,guarded,livekit,True,False,1078.0,held,406.284,410.46,578.034,167.574,18.921,0,0,0,0,0,0
+373cd880463b5e1d,guarded-2-1-guarded,6,guarded,livekit,True,False,1090.0,held,413.376,416.379,584.007,167.628,27.283,0,0,0,0,0,0
+1e6a9920c97a7fdf,guarded-2-1-guarded,7,guarded,livekit,True,False,983.667,inconsistent clocks,768.443,773.724,997.299,223.575,-13.632,0,0,0,0,0,0
+8d4202619cdaa6a0,guarded-2-1-guarded,8,guarded,livekit,True,True,324.667,other outcome,276.347,-35.091,147.728,182.819,42.857,0,0,0,0,0,0
+16b915f6150806cc,guarded-2-1-guarded,9,guarded,livekit,False,False,,other outcome,,,,,,0,0,0,0,0,0
+33774ecaa2a3d7a3,guarded-2-1-guarded,10,guarded,livekit,False,False,,other outcome,,,,,,0,0,0,0,0,0
+7673e384f0d3009a,guarded-2-1-guarded,1,guarded,pipecat,True,False,720.333,eligible,458.319,369.192,690.687,321.495,27.01,0,0,1,1,1,1
+25a733f734d70cbf,guarded-2-1-guarded,2,guarded,pipecat,True,True,467.0,other outcome,260.693,227.349,422.3,194.95,42.871,0,0,0,0,0,0
+1ced329277d7efa6,guarded-2-1-guarded,3,guarded,pipecat,False,False,,other outcome,,,,,,0,0,0,0,0,0
+a4f433c6cefbbf37,guarded-2-1-guarded,4,guarded,pipecat,False,False,433.667,other outcome,267.621,189.302,387.185,197.883,44.443,0,0,0,0,0,0
+6c00c2ec6f840b6b,guarded-2-1-guarded,5,guarded,pipecat,True,False,1088.667,held,380.251,673.591,844.878,171.287,24.75,0,0,0,0,0,0
+b4a3eb871a574f33,guarded-2-1-guarded,6,guarded,pipecat,True,False,1095.667,held,348.488,535.204,699.864,164.66,21.36,0,0,0,0,0,0
+f154495ebafbc8eb,guarded-2-1-guarded,7,guarded,pipecat,True,False,984.333,inconsistent clocks,803.495,807.403,988.896,181.493,-4.563,0,0,0,0,0,0
+0202a9fccb7f7686,guarded-2-1-guarded,8,guarded,pipecat,True,True,307.333,other outcome,261.934,-47.253,144.042,191.295,43.725,0,0,0,0,0,0
+763074b3c302c462,guarded-2-1-guarded,9,guarded,pipecat,True,True,416.667,other outcome,268.727,200.869,386.652,185.783,25.25,0,0,0,0,0,0
+645bebfa54d86440,guarded-2-1-guarded,10,guarded,pipecat,False,False,,other outcome,,,,,,0,0,0,0,0,0
+8f2d331ea6d7c63f,clarify-luna-1-clarify,1,clarify,livekit,False,False,1017.333,other outcome,378.371,752.082,974.079,221.997,43.254,0,0,0,0,0,0
+2f714d3a61747b3c,clarify-luna-1-clarify,2,clarify,livekit,False,False,1111.0,other outcome,852.755,855.083,1055.084,200.002,55.916,0,0,0,0,0,0
+ad82c96e9df7186c,clarify-luna-1-clarify,3,clarify,livekit,True,False,991.333,eligible,506.231,704.839,951.728,246.889,39.605,0,0,0,0,0,0
+1fbcf211a6b6a917,clarify-luna-1-clarify,4,clarify,livekit,True,False,574.333,eligible,378.828,338.34,521.42,183.08,48.043,0,0,1,1,1,1
+fef5c067a3b88e34,clarify-luna-1-clarify,5,clarify,livekit,False,False,1109.0,other outcome,276.063,290.058,458.558,168.5,42.6,0,0,0,0,0,0
+0f3fbf62036ab5b6,clarify-luna-1-clarify,6,clarify,livekit,True,False,636.0,eligible,259.635,314.96,590.32,275.361,42.076,0,0,1,1,1,1
+2d35c2c65df772f4,clarify-luna-1-clarify,1,clarify,pipecat,False,False,984.667,other outcome,423.618,738.439,943.417,204.978,41.25,0,0,0,0,0,0
+b953cec4302d12a7,clarify-luna-1-clarify,2,clarify,pipecat,False,False,795.333,other outcome,574.837,578.486,755.684,177.198,38.854,0,0,0,0,0,0
+c952d93ad00548b8,clarify-luna-1-clarify,3,clarify,pipecat,True,False,786.667,eligible,427.007,571.421,757.217,185.796,26.394,0,0,0,0,0,0
+35345e4d2f965bf1,clarify-luna-1-clarify,4,clarify,pipecat,True,False,516.667,eligible,469.061,294.131,474.5,180.369,41.258,0,0,0,0,0,0
+9a2cc00b9fa6262f,clarify-luna-1-clarify,5,clarify,pipecat,False,False,1073.333,other outcome,260.244,399.843,569.133,169.29,33.198,0,0,0,0,0,0
+7ad040f1fe4710fe,clarify-luna-1-clarify,6,clarify,pipecat,True,False,1091.333,held,267.773,355.99,539.22,183.231,45.587,0,0,0,0,0,0
+593c3e639ae52a1e,clarify-luna-1-combined,1,combined,livekit,False,False,829.333,other outcome,350.037,353.441,799.179,445.738,28.205,0,0,0,0,0,0
+95bf295044302629,clarify-luna-1-combined,2,combined,livekit,False,False,1174.0,other outcome,961.986,965.422,1140.668,175.246,33.332,0,0,0,0,0,0
+c099b2c0e49d48e7,clarify-luna-1-combined,3,combined,livekit,True,False,1021.333,eligible,818.862,825.328,996.193,170.865,25.14,0,0,0,0,0,0
+b6521c569ce6b97d,clarify-luna-1-combined,4,combined,livekit,True,False,792.333,eligible,313.359,522.589,756.155,233.567,30.687,0,0,0,0,0,0
+61ae29d63d178d80,clarify-luna-1-combined,5,combined,livekit,False,False,1083.0,other outcome,347.226,226.139,393.51,167.371,37.464,0,0,0,0,0,0
+58f804572ee6c41c,clarify-luna-1-combined,6,combined,livekit,True,False,1097.0,held,381.087,428.347,735.582,307.235,32.123,0,0,0,0,0,0
+77f975b0c42be0fc,clarify-luna-1-combined,1,combined,pipecat,False,False,1093.0,other outcome,550.075,483.538,860.944,377.406,37.035,0,0,0,0,0,0
+71e6016ac18f4764,clarify-luna-1-combined,2,combined,pipecat,False,False,717.667,other outcome,465.162,469.061,670.535,201.474,45.726,0,0,0,0,0,0
+9eb2a393479d0359,clarify-luna-1-combined,3,combined,pipecat,True,False,1087.0,eligible,490.775,494.016,697.179,203.164,25.898,0,0,0,0,0,0
+dce6192e3f89b7df,clarify-luna-1-combined,4,combined,pipecat,False,False,,other outcome,,,,,,0,0,0,0,0,0
+450c846be29e76d0,clarify-luna-1-combined,5,combined,pipecat,False,False,1084.667,other outcome,265.388,101.323,275.519,174.196,33.359,0,0,0,0,0,0
+a634279a96f966d5,clarify-luna-1-combined,6,combined,pipecat,True,True,412.667,other outcome,255.668,177.181,366.408,189.227,44.937,0,0,0,0,0,0
+7544183983c471c1,clarify-sol-1-clarify,1,clarify,livekit,True,False,1283.667,eligible,332.869,793.636,1244.726,451.09,38.941,0,0,0,0,0,0
+0cc1e73e51cebfe1,clarify-sol-1-clarify,2,clarify,livekit,False,False,1000.333,other outcome,614.391,755.231,958.591,203.36,41.742,0,0,0,0,0,0
+98b298c2c598c8d7,clarify-sol-1-clarify,3,clarify,livekit,True,False,920.667,eligible,494.154,679.674,885.894,206.221,34.773,0,0,0,0,0,0
+daa108f89fde559c,clarify-sol-1-clarify,4,clarify,livekit,True,False,1618.667,eligible,427.513,1376.523,1574.216,197.693,44.451,0,0,0,0,0,0
+1ecffe96c8365e61,clarify-sol-1-clarify,5,clarify,livekit,False,False,,other outcome,,,,,,0,0,0,0,0,0
+3a83ab90e33ac3f3,clarify-sol-1-clarify,6,clarify,livekit,True,False,904.333,eligible,265.813,670.841,856.169,185.328,48.164,0,0,0,0,0,0
+cc9fcab6eff317f0,clarify-sol-1-clarify,1,clarify,pipecat,True,False,917.333,eligible,454.863,581.71,889.902,308.192,27.431,0,0,0,0,0,0
+2843ec91c4d5b8ab,clarify-sol-1-clarify,2,clarify,pipecat,False,False,1318.0,other outcome,1009.355,1088.818,1282.118,193.299,35.882,0,0,0,0,0,0
+8376eef875b63749,clarify-sol-1-clarify,3,clarify,pipecat,True,False,961.333,eligible,464.164,750.025,939.749,189.724,21.584,0,0,0,0,0,0
+55978dad2a768849,clarify-sol-1-clarify,4,clarify,pipecat,False,False,962.333,other outcome,611.43,737.279,930.548,193.269,31.785,0,0,0,0,0,0
+d15a6b7309f8a57b,clarify-sol-1-clarify,5,clarify,pipecat,True,False,1069.0,held,261.731,705.667,883.168,177.501,31.926,0,0,0,0,0,0
+5d7e25cb473c35d2,clarify-sol-1-clarify,6,clarify,pipecat,True,False,1017.0,eligible,269.224,811.735,986.734,174.999,30.266,0,0,0,0,0,0
+925d421dbb819986,clarify-sol-1-combined,1,combined,livekit,False,False,858.333,other outcome,465.911,526.48,831.739,305.258,26.594,0,0,0,0,0,0
+a953840b15294e20,clarify-sol-1-combined,2,combined,livekit,False,False,783.0,other outcome,729.132,190.055,382.894,192.84,44.394,0,0,0,0,0,0
+7e50d9cb1bd13ea2,clarify-sol-1-combined,3,combined,livekit,True,False,1103.333,eligible,1070.742,665.183,865.086,199.902,28.848,0,0,0,0,0,0
+18b83c749ace53fb,clarify-sol-1-combined,4,combined,livekit,True,False,624.333,eligible,279.864,314.702,578.209,263.507,41.229,0,0,1,1,1,1
+99b7ed1c7ebce806,clarify-sol-1-combined,5,combined,livekit,False,False,891.0,other outcome,266.237,660.542,850.261,189.719,40.739,0,0,0,0,0,0
+83ed25f92c47283b,clarify-sol-1-combined,6,combined,livekit,True,False,1098.0,held,365.621,259.206,473.366,214.16,53.579,0,0,0,0,0,0
+a097951f4718472f,clarify-sol-1-combined,1,combined,pipecat,False,False,903.667,other outcome,432.287,644.775,858.456,213.681,45.211,0,0,0,0,0,0
+21611f1b73f88d89,clarify-sol-1-combined,2,combined,pipecat,False,False,1071.333,other outcome,851.313,849.541,1036.174,186.633,35.159,0,0,0,0,0,0
+03a0533c74d08d05,clarify-sol-1-combined,3,combined,pipecat,True,False,730.667,eligible,444.31,516.531,703.548,187.017,25.861,0,0,0,0,0,0
+49f4bf83faa535b3,clarify-sol-1-combined,4,combined,pipecat,True,False,630.667,eligible,449.729,393.87,582.387,188.517,46.61,0,0,0,1,1,1
+e79c04ec25cccf22,clarify-sol-1-combined,5,combined,pipecat,False,False,1068.333,other outcome,258.612,313.96,503.886,189.926,32.004,0,0,0,0,0,0
+08e20a642b9a7c06,clarify-sol-1-combined,6,combined,pipecat,True,False,1096.333,held,283.666,483.388,672.957,189.569,36.757,0,0,0,0,0,0

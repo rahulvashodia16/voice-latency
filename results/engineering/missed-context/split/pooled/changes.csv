@@ -1,0 +1,10 @@
+script,worker,base,candidate,pairs,correct_gained,correct_lost,success_gained,success_lost,both_20_gained,both_20_lost,louder_success_gained,louder_success_lost,early_gained,early_lost,timed_pairs,faster,paired_median
+all,both,ask,verified,40,6,2,0,2,0,2,0,2,0,1,38,6,837.5
+all,livekit,ask,verified,20,4,1,0,2,0,2,0,2,0,0,19,4,770.67
+all,pipecat,ask,verified,20,2,1,0,0,0,0,0,0,0,1,19,2,857.0
+checked-2-2,both,ask,verified,20,1,1,0,2,0,2,0,2,0,1,19,3,857.0
+checked-2-2,livekit,ask,verified,10,1,1,0,2,0,2,0,2,0,0,10,2,994.17
+checked-2-2,pipecat,ask,verified,10,0,0,0,0,0,0,0,0,0,1,9,1,818.0
+checked-3-1,both,ask,verified,20,5,1,0,0,0,0,0,0,0,0,19,3,713.67
+checked-3-1,livekit,ask,verified,10,3,0,0,0,0,0,0,0,0,0,9,2,711.33
+checked-3-1,pipecat,ask,verified,10,2,1,0,0,0,0,0,0,0,0,10,1,926.5

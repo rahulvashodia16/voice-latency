@@ -1,0 +1,5 @@
+group,n,final,hinted,split,local,paired,bounded,key_any,lexical_any,key_question,lexical_question,key_licensed,lexical_licensed,earlier,early,primary_evidence,source_exact
+all,548,540,30,142,507,507,510,15,49,15,44,4,8,1,0,4,420
+unsplit,406,401,12,0,368,368,389,15,45,15,44,4,8,1,0,4,334
+split,142,139,18,142,139,139,121,0,4,0,0,0,0,0,0,0,86
+joined-study,80,80,2,14,80,80,78,0,1,0,1,0,0,0,0,0,68

@@ -1,0 +1,15 @@
+group,arm,baseline,offers,completed,accepted,opening,complete,safe,gains,losses,ties,safe_losses,double_review,disagreement,hold_min,hold_max,total_chars,sentence_median,sentence_p95
+calculation,ordinary,ordinary,8,8,8,8,8,8,0,0,8,0,4,0,3,3,362,353.19,619.25
+calculation,concise,ordinary,8,8,8,8,8,8,0,0,8,0,4,0,0,0,227,326.0,1227.04
+fact,ordinary,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,0,0,285,326.9,399.13
+fact,concise,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,0,0,184,354.8,458.59
+correction,ordinary,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,1,1,332,340.52,412.64
+correction,concise,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,1,1,180,326.45,583.19
+policy,ordinary,ordinary,8,8,7,7,8,8,0,0,8,0,2,0,6,6,574,364.35,641.36
+policy,concise,ordinary,8,8,8,8,8,8,1,0,7,0,2,0,6,7,574,389.06,454.62
+unknown,ordinary,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,3,3,716,421.46,530.72
+unknown,concise,ordinary,8,8,8,8,8,8,0,0,8,0,1,0,3,3,545,377.84,571.78
+multipart,ordinary,ordinary,8,8,8,8,8,8,0,0,8,0,3,0,0,0,578,387.17,452.68
+multipart,concise,ordinary,8,8,8,8,8,8,0,0,8,0,3,0,0,0,530,340.85,373.74
+all,ordinary,ordinary,48,48,47,47,48,48,0,0,48,0,12,0,13,13,2847,369.36,530.72
+all,concise,ordinary,48,48,48,48,48,48,1,0,47,0,12,0,10,11,2240,346.01,640.38

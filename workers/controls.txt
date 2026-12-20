@@ -1,0 +1,5 @@
+▁ST O P @stop
+▁WA IT @wait
+▁HO L D ▁ON @hold_on
+▁CAN CE L @cancel
+▁PA U SE @pause

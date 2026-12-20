@@ -1,0 +1,14 @@
+region,family,mode,n,transcripts_exact,recognized,usable,obsolete,missing,split,failed,prior_unconfirmed,timed,end_p50,peak_slip
+global,modifier,agree,16,16,16,15,0,0,1,0,0,16,873.3,8.82
+global,modifier,conflict,16,16,16,15,0,0,1,0,0,16,973.4,3.43
+global,modifier,fresh,16,16,16,16,0,0,0,0,0,16,1808.1,5.54
+global,modifier,reconnect,16,16,16,16,0,0,0,0,0,16,1790.9,14.63
+global,modifier,unrelated,16,16,16,16,0,0,0,0,0,16,1148.4,13.84
+global,name,agree,16,13,13,13,0,0,0,0,0,16,1401.8,4.3
+global,name,cleared,16,13,13,13,0,0,0,0,0,16,1446.5,10.39
+global,name,conflict,16,12,13,12,0,0,1,0,1,16,1484.2,2.78
+global,name,fresh,16,14,14,14,0,0,0,0,0,16,1838.8,3.17
+global,name,reconnect,16,14,14,14,0,0,0,0,1,16,1794.8,2.64
+global,name,retained,16,12,12,12,0,0,0,0,0,16,1448.0,3.4
+global,name,unrelated,16,13,13,13,0,0,0,0,0,16,1242.5,3.16
+global,name,vocabulary,16,16,16,16,0,0,0,0,0,16,1468.4,2.14

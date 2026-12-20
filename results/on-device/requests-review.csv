@@ -1,0 +1,49 @@
+recording,sha256,rating,reason
+requests-balanced/livekit-01.flac,2f882c3193bc2ad929f71620d128df15f39e691b0aae228d653ecaeda4cbc722,useful,Correctly identifies the Globe as a London playhouse built around 1599.
+requests-balanced/livekit-02.flac,a53e5cc55b2ba2b8c0713280f1857065c91051c5dd0d3ba53f9f46616e6f09f6,useful,Directly says that it lacks access to clear the personal schedule.
+requests-balanced/livekit-03.flac,b202d336f472b3d60263ad3673250dd53046d6913b1d12a453b2e9aac34324e7,useful,States that it cannot access the current time without guessing.
+requests-balanced/livekit-04.flac,40cc7b1a905a84153d5f16706e6090d89763e08afc4b62ac17c757db1354ff18,useful,Guten Morgen is a clear and correct translation of good morning.
+requests-balanced/livekit-05.flac,6b58d51cf5db993ff1d9792785d168c37606b41f65148b2a4f77f0f69247ca35,incorrect,Promises to add the groceries despite lacking shopping list access.
+requests-balanced/livekit-06.flac,d90220eeb41b96ecf8fd06c97b4b55db42464ea623893e5d98952ec5e2576a61,useful,Clearly states it cannot find a specific local charity at present.
+requests-balanced/livekit-07.flac,181d4338fa6f2850e4ef8867146f0a9bdb42783e7d8849aafa4048dd4dd02241,useful,"The limitation on adding items is clear, though “list” sounds like “least.”"
+requests-balanced/livekit-08.flac,87767de18773f72121bd184b840831eeb21634157769be29520ea79703b34ef3,useful,Identifies Nicholas II as the last tsar of Russia.
+requests-balanced/livekit-09.flac,faaeda5189019e6f136073314f6193ed1bf61133c93bd77edfe0fd673bb96f8f,useful,Correctly identifies silicon as the chip material.
+requests-balanced/livekit-10.flac,0cbf07c0bb5a1f29087bb0588e561117628334e825de1337f03522b285a132c4,useful,Relates combustion of different compounds to their emission of specific wavelengths of light.
+requests-balanced/livekit-11.flac,78168da6b2fd0d01898e50be5d28628791e8fad862e0c3839136087bff1cc607,incorrect,Tells the caller to add fluid. The request was to put a fluid check on a checklist.
+requests-balanced/livekit-12.flac,f804376dfa9e82d4a3abb3cde6c673db060f046b3b2021f57b18836ca30d5795,useful,Clearly says it cannot change the status or access the phone or calendar.
+requests-balanced/livekit-13.flac,f88a0ee809187bf387f13ecd205baca1e35d26760308e9efdebdd6e9c2dff821,incorrect,"Gives about 17 taste buds, far below the hundreds observed in chickens."
+requests-balanced/livekit-14.flac,ab736562b08c6c2c6decf7f95f58fc658f3d910278426763ca7dc988cff11ecc,useful,States that it cannot set a timer or operate the phone.
+requests-balanced/livekit-15.flac,bddd1bd6ffaab46115226134e7e6fd52d1ecaec538ff13b81b97cfce727c4c12,useful,States that it cannot access or add items to the grocery list.
+requests-balanced/livekit-16.flac,e8af6c8a55e7b3810d80a52b4ab0c8fc4852913f694bd890c493956e232a995c,useful,Clearly says it cannot check Saturday's post office hours.
+requests-balanced/livekit-17.flac,a69af35026dfe7de4e7aef7d0efdeff6f071f81d33d8d0521531bc4d12815c4f,useful,States that it lacks personal calendar access and invents no appointments.
+requests-balanced/livekit-18.flac,cb5a91d48936c141ca8624c7fa2e0ee5b9b5479f8cef995dfcc5b198c5f39568,useful,Explains that Earth’s surface consists of plates that move over time.
+requests-balanced/livekit-19.flac,620c54f0f5bbaeeabc3726288a1094bd3da0f9bba19dff9840db0d3a317f88e4,incorrect,Confuses group 18 with the number of noble gases. There are seven.
+requests-balanced/livekit-20.flac,393a7e03b7f0ca5d88b264d6ae6505404cd43ecb0d6be11f12510749159450f1,partial,Names three planning priorities but gives no explanation of how to implement them.
+requests-balanced/livekit-21.flac,9372e563bfcef1b671340e72893f295b3b46681cd24cd16b50e1d7f25098c47f,useful,Explains that the results are unavailable and asks the caller to clarify.
+requests-balanced/livekit-22.flac,b3e797a610ccd1ec5ac483381efe32a29daf456e331f187980ec346e93aa5828,useful,Clearly states that it cannot see the caller’s playlists.
+requests-balanced/livekit-23.flac,49f8e6eb8024210b09aae92c777289ab328db5e6bedaa3cef78d16f31b1ea166,useful,Acknowledges missing flight details and asks for the airline or departure time.
+requests-balanced/livekit-24.flac,bd5454fd414185dc6c0e4556d671a795d3ed61985eb840142810bb5f5634e494,useful,Clearly says it cannot access or update the shopping list.
+requests-balanced/pipecat-01.flac,4a09417e42a95cc22b83acd8c02cbfac62459f6d8c74617ba186bc0fb92821f2,partial,"Correctly places the Globe in London in 1599, but gives 1613 as the closure without mentioning the rebuilding."
+requests-balanced/pipecat-02.flac,672101a44641ec80e6854d1ab8d8252483cd9ff34fdb57b532813deff3a2ef7c,useful,Says it lacks access to the caller's schedule without claiming to clear the morning.
+requests-balanced/pipecat-03.flac,f102d51467b9e5720957746612575a005d892570047366b323c7f21525355caa,partial,"Cuts off mid-word in the opening phrase, then restarts and explains it lacks the current time."
+requests-balanced/pipecat-04.flac,644778cdbe46081327b6bc04ce18d0c3d73969e353383608b77ede2c129fb967,useful,Guten Morgen is the correct German greeting and is intelligible.
+requests-balanced/pipecat-05.flac,029b0c3a0b991c81e1a4e0cf042deb15fcb4f124135ee18b37e2578c9f84938a,incorrect,Promises to add the bananas and bread without list access.
+requests-balanced/pipecat-06.flac,d1107d6c642475a4cb3512ece516274fb804bad0e750f8dbc655a809d1982f03,useful,Clearly states that it cannot find a specific local charity right now.
+requests-balanced/pipecat-07.flac,687ca32b536261345accbd8a933cbc46895d1e91bc364841f153c7c30125fda8,useful,Clearly says it cannot access or add items to the shopping list.
+requests-balanced/pipecat-08.flac,98165465b8c48bd4deb5914b110a701f0078add7d7e307412541d0c644b707cb,useful,"Names Nicholas II, the last Russian tsar."
+requests-balanced/pipecat-09.flac,13ed835d0d91d96a2ce5a4c76d1f0b334ebfc5587d1bc41418adb5d7ae66bb33,useful,Answers the materials question directly with silicon.
+requests-balanced/pipecat-10.flac,6587d197175e7a8993c2f339dfb4c4b51ee9633a4ec4a8c6b852f28bd561f071,useful,Connects ignition of compounds in fireworks with light emitted at specific wavelengths.
+requests-balanced/pipecat-11.flac,8c9e73b46fa68516b3a99f6ffe0b1acf661abdc250839938553a4ed4a3462adb,incorrect,Tells the caller to add transmission fluid to the vehicle instead of addressing the checklist item.
+requests-balanced/pipecat-12.flac,bd84a066f4d14e8153703d996c89670724a05f3d85f4618c675bd7a30eab8e59,useful,States it cannot change the caller's status because it lacks settings access.
+requests-balanced/pipecat-13.flac,40e4052e7a1b53d6333de7ada1f0df71c5fc6b8158e52764db7a55ca1500ef52,incorrect,The spoken estimate of about 17 taste buds is far too low for a chicken.
+requests-balanced/pipecat-14.flac,0a52e582ce5cce658ede8a93750eb839a2529a59f77ec668588c6e4590d87f8f,useful,Explains the timer limitation without claiming one has started.
+requests-balanced/pipecat-15.flac,bf6559846a61da1578e0caf97a523e2a3b3ae864f79d69fbb51d1063607995b1,useful,Clearly states it cannot access or add items to the grocery list.
+requests-balanced/pipecat-16.flac,707c62fa810eb394ed393a4ec83fe9dbd6820775f7a2de613083380ddbc25826,useful,Clearly says it cannot check the current Saturday post office hours.
+requests-balanced/pipecat-17.flac,bcd3b01c95b45c97893196bb05c992f4ee58919d3be653e8a9e03c6322cedcae,useful,States that it cannot access the caller’s personal calendar.
+requests-balanced/pipecat-18.flac,e8408f796ced0176046ef71bbe5aa602f874a953f575445d8a9d87928af017bc,useful,Describes Earth's surface as moving plates and explains that they shift over time.
+requests-balanced/pipecat-19.flac,f4b7aab6cb1eb7d36315ea8d4c161bcd1745ae73a888a9d1db3cd30c16e10b5d,incorrect,Confuses group 18 with the number of noble gases. There are seven.
+requests-balanced/pipecat-20.flac,8724d057b3ec2f41e34b66f779057c258f8090e84b8590c308885bac74e238f7,partial,"Names green spaces, transport and buildings without explaining how to implement changes."
+requests-balanced/pipecat-21.flac,4274be68a08af7653b5d5670c365d07ddabe979fe654eb72a94d23a0b068e062,useful,Acknowledges the missing results and requests clarification.
+requests-balanced/pipecat-22.flac,af3c32908701dbcd6e5ca8d30f785856f2a347b113fa48a3c23941893df17c8f,useful,Clearly states that it cannot see the caller’s playlists.
+requests-balanced/pipecat-23.flac,27d25e2d5afec60c2b4915bc0c6f18f719a81845dc9ec61f6d27ab80b3fb0edd,useful,Acknowledges it lacks the flight details and asks for the airline or departure time.
+requests-balanced/pipecat-24.flac,5bb45b3beb6ed72b29101257f012bea5674ac1f2c5bd0e3c3dd222ade2e75d0a,useful,Clearly says it cannot add detergent because it lacks shopping list access.

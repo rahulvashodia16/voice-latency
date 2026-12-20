@@ -1,0 +1,142 @@
+{
+  "gallery/livekit": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 329.3,
+    "p95": 347.3,
+    "aligned_returns": 10
+  },
+  "gallery/pipecat": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 324.7,
+    "p95": 336.3,
+    "aligned_returns": 10
+  },
+  "aquarium/livekit": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 326.0,
+    "p95": 370.7,
+    "aligned_returns": 10
+  },
+  "aquarium/pipecat": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 329.3,
+    "p95": 394.3,
+    "aligned_returns": 10
+  },
+  "changed/livekit": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 343.5,
+    "p95": 368.7,
+    "aligned_returns": 10
+  },
+  "changed/pipecat": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 320.3,
+    "p95": 359.7,
+    "aligned_returns": 10
+  },
+  "harbor/livekit": {
+    "n": 10,
+    "timely": 8,
+    "early": 1,
+    "robust": 8,
+    "passed": false,
+    "median": 358.7,
+    "p95": 407.0,
+    "aligned_returns": 9
+  },
+  "harbor/pipecat": {
+    "n": 10,
+    "timely": 8,
+    "early": 1,
+    "robust": 8,
+    "passed": false,
+    "median": 367.3,
+    "p95": 405.7,
+    "aligned_returns": 9
+  },
+  "railway/livekit": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 363.2,
+    "p95": 388.0,
+    "aligned_returns": 10
+  },
+  "railway/pipecat": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 350.5,
+    "p95": 405.0,
+    "aligned_returns": 10
+  },
+  "harbor-replay/livekit": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 326.8,
+    "p95": 342.0,
+    "aligned_returns": 10
+  },
+  "harbor-replay/pipecat": {
+    "n": 10,
+    "timely": 10,
+    "early": 0,
+    "robust": 10,
+    "passed": true,
+    "median": 336.2,
+    "p95": 381.3,
+    "aligned_returns": 10
+  },
+  "railway-replay/livekit": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 316.5,
+    "p95": 331.7,
+    "aligned_returns": 10
+  },
+  "railway-replay/pipecat": {
+    "n": 10,
+    "timely": 9,
+    "early": 0,
+    "robust": 9,
+    "passed": true,
+    "median": 325.8,
+    "p95": 348.0,
+    "aligned_returns": 10
+  }
+}

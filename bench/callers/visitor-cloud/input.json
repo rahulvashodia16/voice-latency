@@ -1,0 +1,20 @@
+{
+  "turns": [
+    {
+      "file": "1.flac",
+      "text": "Hey, I\u2019ve been really into growing houseplants lately, but my fiddle-leaf fig\u2019s leaves are turning brown at the edges. What should I do?",
+      "end_ms": 8196.0
+    },
+    {
+      "file": "2.flac",
+      "text": "Got it. How often do you usually water your fiddle-leaf fig right now?",
+      "end_ms": 4858.0
+    },
+    {
+      "file": "3.flac",
+      "text": "That makes sense. What kind of pot is your fiddle-leaf fig in\u2014plastic, ceramic, or something else?",
+      "end_ms": 6155.0
+    }
+  ],
+  "notes": ""
+}

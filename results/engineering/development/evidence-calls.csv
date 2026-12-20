@@ -1,0 +1,7 @@
+run,worker,turns,preview_unavailable,preview_events,preview_dropped,preview_disconnected_after_stop_ms,submitted_minus_observed_ms,old_preview_off,new_preview_off,median_receiver_residence_ms,concealed_samples,lost_packets,failures,provider_ends,confirmed,speech_starts,answers,completed,history_commits,history_skips,repeated_openings
+assisted-pilot3,livekit,10,,160,0,1.862,,1,0,37.834,0,0,0,10,10,10,10,1,0,0,2
+assisted-pilot3,pipecat,10,,169,0,,,0,0,30.0,0,0,0,10,10,10,10,1,0,0,4
+local-voice-02,livekit,10,,96,0,3.308,2000.0,1,0,19.936,0,0,0,10,10,10,10,1,0,0,3
+local-voice-02,pipecat,10,,96,0,,0.0,0,0,30.0,0,0,0,10,10,10,10,1,0,0,3
+assisted-pilot4,livekit,10,,60,7,65.044,1990.0,1,0,71.764,14616,0,0,10,10,10,10,1,0,0,2
+assisted-pilot4,pipecat,10,TimeoutError,0,0,,-10.0,0,10,219.13,17849,0,0,10,10,10,10,1,0,0,0

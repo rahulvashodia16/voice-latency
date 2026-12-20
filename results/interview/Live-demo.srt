@@ -1,0 +1,54 @@
+1
+00:00:00,600 --> 00:00:04,500
+Pipecat with a synthetic caller
+One continuous on-device conversation
+
+2
+00:00:05,482 --> 00:00:07,496
+[Caller] When does the garden open on weekdays?
+
+3
+00:00:08,309 --> 00:00:10,250
+[Agent] It opens at nine in the morning.
+
+4
+00:00:12,581 --> 00:00:14,594
+[Caller] When does the garden open on weekdays?
+
+5
+00:00:14,978 --> 00:00:16,940
+[Agent] It opens at nine in the morning.
+
+6
+00:00:19,274 --> 00:00:21,288
+[Caller] When does the garden open on weekdays?
+
+7
+00:00:21,608 --> 00:00:23,570
+[Agent] It opens at nine in the morning.
+
+8
+00:00:25,895 --> 00:00:29,429
+[Caller] Could you explain everything I should know
+before visiting the city garden?
+
+9
+00:00:29,759 --> 00:00:30,973
+[Agent] The entrance is on Oak...
+
+10
+00:00:30,973 --> 00:00:33,494
+[Caller interrupts] Wait, where is the entrance
+to the city garden?
+
+11
+00:00:33,830 --> 00:00:35,087
+[Agent] It is on Oak Street.
+
+12
+00:00:36,636 --> 00:00:38,424
+[Caller] Do children have to pay to get in?
+
+13
+00:00:38,750 --> 00:00:39,850
+[Agent] Children enter free.

@@ -1,0 +1,3 @@
+target,paired_observations,recordings,both,earlier75,later75,matched_original,matched_refresh,matched_added,matched_removed,before200_original,before200_refresh,before200_added,before200_removed,early_original,early_refresh,early_added,early_removed,before120_original,before120_refresh,before120_added,before120_removed,final_exact_original,final_exact_refresh,final_exact_added,final_exact_removed,lost_original,lost_refresh,lost_added,lost_removed
+identity,20,10,6,1,1,6,6,0,0,0,0,0,0,4,4,1,1,5,4,0,1,6,6,0,0,0,0,0,0
+words,20,10,6,1,1,6,6,0,0,0,0,0,0,4,4,1,1,5,4,0,1,6,6,0,0,0,0,0,0

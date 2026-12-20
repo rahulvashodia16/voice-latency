@@ -1,0 +1,48 @@
+{
+  "nemotron": {
+    "repo": "csukuangfj2/sherpa-onnx-nemotron-speech-streaming-en-0.6b-160ms-int8-2026-04-25",
+    "revision": "237e551abd7a411ef92d3595454d9f6ab5fe7d6c",
+    "files": {
+      "decoder.int8.onnx": {
+        "sha256": "0be9702c2f427a2b6bb241d298e0d3836a558de1f5b9fd3018f1cce6e2b3fa98",
+        "bytes": 7257753
+      },
+      "encoder.int8.onnx": {
+        "sha256": "71111f61b18e1e65e01e369434a5c0434868d2f44892742ae54240600c681209",
+        "bytes": 652916849
+      },
+      "joiner.int8.onnx": {
+        "sha256": "a35eac38a22ebceb04d230ed7afe0d68f446ba6914a036b97f14fece95967e23",
+        "bytes": 1735862
+      },
+      "tokens.txt": {
+        "sha256": "dc0b4584ab2e4ddbf888425c076c61b736e7356a015250db7d307e6f1a8188ff",
+        "bytes": 8952
+      }
+    },
+    "feature_dim": 128
+  },
+  "zipformer": {
+    "repo": "csukuangfj/sherpa-onnx-streaming-zipformer-en-2023-06-26",
+    "revision": "672fbf1b30579d6585301139bb363f42a0ad4a24",
+    "files": {
+      "decoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx": {
+        "sha256": "98da299f471e38bb4e1a8df579b8cc9122d6039576a77e357b3c60f17dd83b02",
+        "bytes": 1307236
+      },
+      "encoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx": {
+        "sha256": "563fde436d16cf7607cf408cd6b30909819d03162652ef389c2450ced3f45ac1",
+        "bytes": 71083163
+      },
+      "joiner-epoch-99-avg-1-chunk-16-left-128.int8.onnx": {
+        "sha256": "d944208d660d67c8d72cd2acaeac971fa5ceb8c80e76c1968148846fedd6e297",
+        "bytes": 259335
+      },
+      "tokens.txt": {
+        "sha256": "49e3c2646595fd907228b3c6787069658f67b17377c60aeb8619c4551b2316fb",
+        "bytes": 5048
+      }
+    },
+    "feature_dim": 80
+  }
+}

@@ -1,0 +1,5 @@
+arm,worker,model,offers,recorded,preview,preview_unavailable,preview_dropped,joined_preview,matched_selection,matched_confirmation,manual_end_deferred,manual_end_requested,continuation,resumed,flux_trigger,confirmed,endpoint_abandoned,conditional_hold,draft_request,draft_error,draft_retry,speech_retry,synthesis_input,synthesis_skipped,permit_uncertain,cancelled,history_skipped,mic_backlog,dispute_requests,joint_requests
+clarify,livekit,sol-fast,6,True,52,0,0,0,0,0,0,2,0,5,6,5,1,1,33,0,0,0,6,0,0,0,0,0,0,0
+clarify,pipecat,sol-fast,6,True,50,0,0,0,0,0,0,4,1,4,7,5,1,0,31,0,0,0,6,0,0,0,0,0,0,0
+hearing,livekit,sol-fast,6,True,50,0,0,0,0,0,0,3,0,3,6,5,1,0,23,0,0,0,6,0,0,0,0,0,2,1
+hearing,pipecat,sol-fast,6,True,54,0,0,0,0,0,0,3,1,4,7,6,0,0,24,0,0,0,7,0,0,0,0,0,2,1

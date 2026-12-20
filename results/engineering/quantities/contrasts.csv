@@ -1,0 +1,10 @@
+reference,alternative,metric,paired,wins,losses,ties
+in phone,in wide,exact,48,3,2,43
+in phone,in wide,same_numbers,48,3,1,44
+in phone,in wide,same_critical_sequence,48,3,2,43
+in phone,in dither,exact,48,2,2,44
+in phone,in dither,same_numbers,48,1,2,45
+in phone,in dither,same_critical_sequence,48,2,2,44
+in phone,global phone,exact,48,1,4,43
+in phone,global phone,same_numbers,48,2,4,42
+in phone,global phone,same_critical_sequence,48,2,4,42

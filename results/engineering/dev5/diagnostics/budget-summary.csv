@@ -1,0 +1,6 @@
+arm,offers,accepted_late,traced,missing,positive_budget,permission_late,submission_late,both_late,rounding,gap_excess_median,voice_wait_median,exposed_median,slack_median,near_27,near_100
+combined,20,17,17,0,5,1,7,4,0,293.67,208.98,196.19,-60.35,1,2
+confirmed,20,17,17,0,0,0,10,7,0,711.33,197.59,197.59,-481.9,0,0
+early,20,18,18,0,6,0,7,5,0,342.0,200.03,200.03,-35.95,1,3
+private,20,19,19,0,7,4,3,5,0,332.67,197.84,194.91,-90.89,0,0
+text,20,19,19,0,6,0,6,7,0,481.0,259.43,259.43,-175.03,1,1

@@ -1,0 +1,41 @@
+block,threads,gap,load,id,mode,enabled,first,early,available_120,final,exact,raw_errors,canonical_errors,slip_ms,events,drops,redecodes,recovered
+1,3,176,6.02,1,v2-retry,True,,False,False,How much is museum a domission?,False,9,9,2.61,18,0,0,0
+1,3,176,6.58,2,v2-retry,True,,False,False,What time do I go?,False,5,5,2.78,14,0,0,0
+1,3,176,6.29,3,v2-retry,True,,False,False,What time is that one?,False,4,4,2.48,12,0,0,0
+1,3,176,5.95,4,v2-retry,True,-128.53,True,True,Which day did I settle on?,True,0,0,2.18,10,0,0,0
+1,3,176,6.75,5,v2-retry,True,,False,False,Is a bookend necessary to walk in the gardens?,False,6,6,3.65,22,0,0,0
+1,3,176,6.45,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.4,19,0,0,0
+1,3,176,6.27,7,v2-retry,True,,False,False,Read the new code back one digit at a time.,False,11,11,4.43,29,0,0,0
+1,3,176,6.33,8,v2-retry,True,,False,False,Could you cancel a bookend for me right now?,False,1,1,2.83,13,0,0,0
+1,3,176,6.55,9,v2-retry,True,18.4,False,True,What time does the museum close today?,True,0,0,4.58,14,0,0,0
+1,3,176,6.42,10,v2-retry,True,-286.48,True,True,How many minutes are in two and a half hours?,True,0,0,2.73,14,0,0,0
+2,3,560,6.39,1,v2-retry,True,,False,False,I have two adults and one child. How much is Museum A Domission?,False,2,2,3.77,24,0,0,0
+2,3,560,6.04,2,v2-retry,True,-100.16,True,True,"My tour is on Tuesday, what time do I go?",True,0,0,2.36,16,0,0,0
+2,3,560,6.67,3,v2-retry,True,,False,False,What time is that one?,False,4,4,3.15,12,0,0,0
+2,3,560,6.38,4,v2-retry,True,-116.42,True,True,Which day did I settle on?,True,0,0,2.47,10,0,0,0
+2,3,560,6.11,5,v2-retry,True,,False,False,I don't want the two up. Is a book in necessary to walk in the gardens?,False,4,4,2.64,28,0,0,0
+2,3,560,6.26,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.2,18,0,0,0
+2,3,560,7.2,7,v2-retry,True,,False,False,"No, 049, read the new code back one digit at a time.",False,10,7,2.68,39,0,0,0
+2,3,560,7.02,8,v2-retry,True,,False,False,Could you cancel a bookend for me right now?,False,1,1,2.22,13,0,0,0
+2,3,560,6.86,9,v2-retry,True,7.45,False,True,What time does the museum close today?,True,0,0,2.3,14,0,0,0
+2,3,560,7.03,10,v2-retry,True,-290.01,True,True,How many minutes are in two and a half hours?,True,0,0,3.18,14,0,0,0
+3,3,560,7.03,10,v2-retry,True,-306.18,True,True,How many minutes are in two and a half hours?,True,0,0,2.81,14,0,0,0
+3,3,560,7.03,9,v2-retry,True,8.74,False,True,What time does the museum close today?,True,0,0,2.4,13,0,0,0
+3,3,560,7.03,8,v2-retry,True,,False,False,Could you cancel a bookend for me right now?,False,1,1,3.76,12,0,0,0
+3,3,560,7.59,7,v2-retry,True,,False,False,"No, 049, read the new code back one digit at a time.",False,10,7,2.66,39,0,0,0
+3,3,560,7.62,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.23,19,0,0,0
+3,3,560,6.76,5,v2-retry,True,,False,False,I don't want the two up. Is a book in necessary to walk in the gardens?,False,4,4,2.68,26,0,0,0
+3,3,560,6.76,4,v2-retry,True,-148.84,True,True,Which day did I settle on?,True,0,0,2.71,10,0,0,0
+3,3,560,6.62,3,v2-retry,True,,False,False,What time is that one?,False,4,4,2.64,14,0,0,0
+3,3,560,7.77,2,v2-retry,True,-38.76,True,True,"My tour is on Tuesday, what time do I go?",True,0,0,2.24,14,0,0,0
+3,3,560,8.25,1,v2-retry,True,,False,False,I have two adults and one child. How much is Museum A Domission?,False,2,2,6.75,23,0,0,0
+4,3,176,8.87,10,v2-retry,True,-308.82,True,True,How many minutes are in two and a half hours?,True,0,0,2.34,14,0,0,0
+4,3,176,8.87,9,v2-retry,True,13.2,False,True,What time does the museum close today?,True,0,0,2.56,13,0,0,0
+4,3,176,8.64,8,v2-retry,True,,False,False,Could you cancel a bookend for me right now?,False,1,1,3.15,12,0,0,0
+4,3,176,8.08,7,v2-retry,True,,False,False,Read the new code back one digit at a time.,False,11,11,3.55,29,0,0,0
+4,3,176,7.99,6,v2-retry,True,,False,False,I mean a service dog.,False,8,8,2.34,19,0,0,0
+4,3,176,7.99,5,v2-retry,True,,False,False,Is a bookend necessary to walk in the gardens?,False,6,6,2.52,23,0,0,0
+4,3,176,8.07,4,v2-retry,True,-145.01,True,True,Which day did I settle on?,True,0,0,2.38,10,0,0,0
+4,3,176,7.91,3,v2-retry,True,,False,False,What time is that one?,False,4,4,3.09,12,0,0,0
+4,3,176,9.35,2,v2-retry,True,,False,False,What time do I go?,False,5,5,2.43,14,0,0,0
+4,3,176,8.68,1,v2-retry,True,,False,False,How much is museum a domission?,False,9,9,2.41,19,0,0,0

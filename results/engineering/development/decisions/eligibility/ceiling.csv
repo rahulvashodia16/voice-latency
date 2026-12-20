@@ -1,0 +1,3 @@
+group,n,starts,at_end,prior,before200,withhint,admission_gap,ever_exact,ever_exact_before_end,case,case_atleast75,edges,edges_atleast75,alnum,alnum_atleast75
+dev,181,837,9,99,32,0,45,177,132,8,7,0,0,0,0
+public,31,147,0,26,9,1,3,31,27,3,1,4,1,1,1

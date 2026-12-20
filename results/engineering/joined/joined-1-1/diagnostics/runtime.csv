@@ -1,0 +1,5 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+combined,joined-1-1-combined,livekit,10,1,True,334,2.556,0,10.267,11.234,3738,11.597959,2759,26.974125,0,0,0,1494,1,0,0,0,0,0,0,0,0,57,9,0,2
+combined,joined-1-1-combined,pipecat,10,1,True,335,2.253,0,9.287,10.096,3852,9.277708,2888,15.899041,0,0,0,1611,1,0,0,0,0,0,0,0,0,57,11,1,2
+joined,joined-1-1-joined,livekit,10,1,True,356,4.347,0,12.404,13.962,3983,6.366625,3242,18.842667,0,0,0,1498,1,0,0,0,0,0,0,0,0,51,10,1,1
+joined,joined-1-1-joined,pipecat,10,1,True,352,3.904,0,11.188,13.962,4082,4.07725,3332,15.902208,0,0,0,1511,1,0,0,0,0,0,0,0,0,55,12,0,2

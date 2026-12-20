@@ -115,8 +115,8 @@ def dialogue(row, path, start):
     yield f"{stamp(start + first / rate)} --> {stamp(start + reply[-1][1] / rate)}\nAgent  ·  {row['answer']}"
 
 
-def encode_clip(num, frames, wave, begin, duration):
-    source = MEDIA / f"{num:02}.png"
+def encode_clip(num, frames, wave, begin, duration, *, image=None):
+    source = image or MEDIA / f"{num:02}.png"
     target = MEDIA / f"part-{num:02}.mp4"
     cmd = [
         "ffmpeg",

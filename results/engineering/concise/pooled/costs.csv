@@ -1,0 +1,9 @@
+script,arm,deepgram,elevenlabs,openai
+values-1-1,combined,80000,240480,8451
+values-1-1,local-values,80000,0,10027
+values-1-1,phonon,80000,0,8747
+values-1-1,values,80000,205020,9416
+values-2-1,combined,80000,206100,9401
+values-2-1,local-values,80000,0,10480
+values-2-1,phonon,80000,0,9164
+values-2-1,values,80000,262440,10219

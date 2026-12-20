@@ -1,0 +1,41 @@
+text,kind,tags,direct
+Make me a sandwich.,command,Verb Pronoun Determiner Noun,True
+Pay the bill by the end of the day.,command,Verb Determiner Noun Preposition,True
+Take me to Kyoto.,command,Verb Pronoun Preposition Noun,True
+Calculate the area of a circle with radius three.,command,Verb Determiner Noun Preposition,True
+Remind my sister about her birthday.,command,Verb Determiner Noun Preposition,True
+Write down a list of ideas.,command,Verb Particle Determiner Noun,True
+Open the big green door.,command,Verb Determiner Adjective Adjective,True
+"Order a coffee, thanks.",command,Verb Determiner Noun Noun,True
+Correct that last part for me.,command,Adjective Preposition Adjective Noun,False
+Turn on the radio.,command,Verb Preposition Determiner Noun,True
+Please lower your voice a little.,command,Interjection Adverb Determiner Noun,False
+Please arrange a taxi for the station.,command,Interjection Verb Determiner Noun,True
+Print my receipt again.,command,Verb Determiner Noun Adverb,True
+Book a place for someone else.,command,Verb Determiner Noun Preposition,True
+Start with the first topic.,command,Verb Preposition Determiner Adjective,True
+Read back what I just said.,command,Verb Particle Pronoun Pronoun,True
+Change my phone number.,command,Verb Determiner Noun Noun,True
+Suggest a new way to practice drawing.,command,Verb Determiner Adjective Noun,True
+Thank you.,statement,Verb Pronoun,False
+"Right, I've got a new job.",statement,Interjection Pronoun Verb Verb,False
+I'm going away for a bit.,statement,Pronoun Verb Verb Adverb,False
+"Actually, I want the yellow one.",statement,Adverb Pronoun Verb Determiner,False
+I need to take a bus.,statement,Pronoun Verb Particle Verb,False
+My name is Jordan.,statement,Determiner Noun Verb Noun,False
+We went to school together.,statement,Pronoun Verb Preposition Noun,False
+My car is making a noise.,statement,Determiner Noun Verb Verb,False
+I'm hoping to book a flight.,statement,Pronoun Verb Verb Particle,False
+My street has been closed.,statement,Determiner Noun Verb Verb,False
+You're the third person I've called.,statement,Pronoun Verb Determiner Adjective,False
+Just a moment.,statement,Adverb Determiner Noun,False
+Could you explain.,fragment,Verb Pronoun Verb,False
+Can you tell me.,fragment,Verb Pronoun Verb Pronoun,False
+The food.,fragment,Determiner Noun,False
+I have decided to.,fragment,Pronoun Verb Verb Preposition,False
+It costs.,fragment,Pronoun Verb,False
+Do you remember.,fragment,Verb Pronoun Verb,False
+Tell me.,fragment,Verb Pronoun,False
+She said it would be.,fragment,Pronoun Verb Pronoun Verb,False
+From the.,fragment,Preposition Determiner,False
+First of all.,fragment,Adjective Preposition Determiner,False

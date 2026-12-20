@@ -5,6 +5,7 @@ class Duplex extends AudioWorkletProcessor {
     this.capture = false
     this.port.onmessage = ({data}) => {
       if (data.stop) {
+        this.pending = null
         this.capture = false
         this.flush()
         this.port.postMessage({done:true,end:currentFrame})
@@ -34,6 +35,9 @@ class Duplex extends AudioWorkletProcessor {
       this.start=this.next=currentFrame
       this.at=this.start+data.preRoll
       this.pcm=data.pcm
+      this.sendPCM=data.sendPCM
+      this.sequence=0
+      this.voice=null
       this.reply=data.reply
       this.replyAt=this.at+data.replyOffset
       this.interrupt=data.interrupt
@@ -63,9 +67,22 @@ class Duplex extends AudioWorkletProcessor {
       }
       const incoming = this.interrupt?.[frame-this.interruptAt] || caller
       speaker[i] = returned
-      publish[i] = incoming
+      publish[i] = this.capture ? incoming : 0
       if (!this.capture) continue
       this.buf[this.cursor++]=Math.min(32767,Math.max(-32768,Math.round(32768*incoming)))
+      if(this.sendPCM){
+        // Exactly 10 ms of the recorded microphone, independent of the recorder's flush size.
+        if(!this.voice){
+          this.voice=new Int16Array(484)
+          new Uint32Array(this.voice.buffer,0,2).set([0x314d4350,this.sequence++])
+          this.used=4
+        }
+        this.voice[this.used++]=this.buf[this.cursor-1]
+        if(this.used===this.voice.length){
+          this.port.postMessage({voice:this.voice.buffer},[this.voice.buffer])
+          this.voice=null
+        }
+      }
       this.buf[this.cursor++]=Math.min(32767,Math.max(-32768,Math.round(32768*returned)))
       if(this.cursor===this.buf.length) this.flush()
     }

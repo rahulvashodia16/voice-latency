@@ -31,3 +31,15 @@ def test_flapping_punctuation_has_a_per_turn_limit():
     assert draft.update("Where?")[0] == "pass"
     assert draft.final("Where?") == "Where?"
     assert draft.update("Where?")[0] == "prepare"
+
+
+def test_live_draft_accepts_a_provider_hint_but_never_changes_confirmed_words():
+    draft = GeneralDraft(Mock())
+    assert draft.update("My dog is called Mango.", eager=False)[0] == "pass"
+    early = "What keeps a plane in the air"
+    assert draft.update(early, eager=False)[0] == "pass"
+    assert draft.update(early, eager=True) == ("prepare", early)
+    assert draft.update(early, eager=True)[0] == "hold"
+    changed = early + " during a storm?"
+    assert draft.update(changed) == ("cancel", changed)
+    assert draft.final(changed) == changed

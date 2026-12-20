@@ -1,0 +1,273 @@
+{
+  "worker": "pipecat",
+  "recording": "pipecat.flac",
+  "sha256": "7a4d592f61e49e3edcddb773bd553a54478ea779c19b941ba6931d426c95dc5b",
+  "turns": [
+    {
+      "switch": "low",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-01.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7",
+      "confirmed": {
+        "level": "low",
+        "pause_ms": 640
+      },
+      "ns": 80290824188625,
+      "end": 147312,
+      "aligned": true,
+      "start": 40800,
+      "first": 185568,
+      "ms": 797.0,
+      "heard": [
+        "When does the garden open on weekdays?"
+      ],
+      "answers": [
+        "It opens at nine in the morning on weekdays."
+      ]
+    },
+    {
+      "switch": "medium",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-02.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7",
+      "confirmed": {
+        "level": "medium",
+        "pause_ms": 248
+      },
+      "ns": 80297921135000,
+      "end": 488048,
+      "aligned": true,
+      "start": 381536,
+      "first": 507120,
+      "ms": 397.333,
+      "heard": [
+        "When does the garden open on weekdays?"
+      ],
+      "answers": [
+        "It opens at nine in the morning on weekdays."
+      ]
+    },
+    {
+      "switch": "high",
+      "question": "When does the garden open on weekdays?",
+      "file": "caller-03.flac",
+      "end_ms": 2219.0,
+      "sha256": "1bec3361b95affe87401dc34a1cf254a35093e1c77b7370a1a7723d357c17da7",
+      "confirmed": {
+        "level": "high",
+        "pause_ms": 176
+      },
+      "ns": 80304670478208,
+      "end": 811888,
+      "aligned": true,
+      "start": 705376,
+      "first": 829200,
+      "ms": 360.667,
+      "heard": [
+        "When does the garden open on weekdays?"
+      ],
+      "answers": [
+        "It opens at nine in the morning on weekdays."
+      ]
+    },
+    {
+      "question": "Could you explain in detail how to start a vegetable garden from scratch?",
+      "interrupt": true,
+      "file": "caller-04.flac",
+      "end_ms": 4021.0,
+      "sha256": "1e7603cda45304c3672f6b7dc9f4851fa63000edff06face7260bc8706e5de62",
+      "ns": 80311299512125,
+      "end": 1217616,
+      "aligned": true,
+      "start": 1024608,
+      "first": 1236720,
+      "ms": 398.0,
+      "heard": [
+        "Could you explain in detail how to start a vegetable garden from scratch?"
+      ],
+      "answers": []
+    },
+    {
+      "question": "Wait, where is the entrance to the city garden?",
+      "file": "caller-05.flac",
+      "end_ms": 2724.0,
+      "sha256": "af287f9ea8dd7899f3880873402d37a7a592227d84a535afdd2ee8728fdea781",
+      "ns": 80316792099500,
+      "end": 1417504,
+      "aligned": true,
+      "start": 1286752,
+      "first": 1435920,
+      "ms": 383.667,
+      "heard": [
+        "Wait.",
+        "Where is the entrance to the city garden?"
+      ],
+      "answers": [
+        "It's on Oak Street."
+      ]
+    },
+    {
+      "question": "Do children have to pay to get in?",
+      "file": "caller-06.flac",
+      "end_ms": 1997.0,
+      "sha256": "bde53d5f3d33e43eef858f4176ec942b47583a99fc220652fc2c6ed52c499ce5",
+      "ns": 80322380364000,
+      "end": 1651152,
+      "aligned": true,
+      "start": 1555296,
+      "first": 1668816,
+      "ms": 368.0,
+      "heard": [
+        "Do children have to pay to get in?"
+      ],
+      "answers": [
+        "Children enter free."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "ns": 80289608720958,
+      "event": "ready"
+    },
+    {
+      "ns": 80290798158291,
+      "event": "pause_applied",
+      "level": "low",
+      "pause_ms": 640
+    },
+    {
+      "ns": 80291179748750,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80293798850708,
+      "event": "final",
+      "text": "When does the garden open on weekdays?"
+    },
+    {
+      "ns": 80296516254208,
+      "event": "answer",
+      "text": "It opens at nine in the morning on weekdays.",
+      "interrupted": false
+    },
+    {
+      "ns": 80297898938750,
+      "event": "pause_applied",
+      "level": "medium",
+      "pause_ms": 248
+    },
+    {
+      "ns": 80298279722666,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80300516095333,
+      "event": "final",
+      "text": "When does the garden open on weekdays?"
+    },
+    {
+      "ns": 80303238424541,
+      "event": "answer",
+      "text": "It opens at nine in the morning on weekdays.",
+      "interrupted": false
+    },
+    {
+      "ns": 80304648418166,
+      "event": "pause_applied",
+      "level": "high",
+      "pause_ms": 176
+    },
+    {
+      "ns": 80305037475541,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80307177258250,
+      "event": "final",
+      "text": "When does the garden open on weekdays?"
+    },
+    {
+      "ns": 80309948361791,
+      "event": "answer",
+      "text": "It opens at nine in the morning on weekdays.",
+      "interrupted": false
+    },
+    {
+      "ns": 80311717295916,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80315627308833,
+      "event": "final",
+      "text": "Could you explain in detail how to start a vegetable garden from scratch?"
+    },
+    {
+      "ns": 80317127643541,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80317131741208,
+      "event": "answer",
+      "text": "I can't provide",
+      "interrupted": true
+    },
+    {
+      "ns": 80317678897333,
+      "event": "final",
+      "text": "Wait."
+    },
+    {
+      "ns": 80317737735458,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80317739978125,
+      "event": "answer",
+      "text": "",
+      "interrupted": true
+    },
+    {
+      "ns": 80319816496583,
+      "event": "final",
+      "text": "Where is the entrance to the city garden?"
+    },
+    {
+      "ns": 80321048957458,
+      "event": "answer",
+      "text": "It's on Oak Street.",
+      "interrupted": false
+    },
+    {
+      "ns": 80322727339833,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80324676764916,
+      "event": "final",
+      "text": "Do children have to pay to get in?"
+    },
+    {
+      "ns": 80325696184791,
+      "event": "answer",
+      "text": "Children enter free.",
+      "interrupted": false
+    },
+    {
+      "ns": 80327143151708,
+      "event": "done"
+    }
+  ],
+  "offsets": [
+    36864,
+    378880,
+    702464,
+    1021952,
+    1284096,
+    1552384
+  ],
+  "gaps": [],
+  "chromium": "160.0.8195.19"
+}

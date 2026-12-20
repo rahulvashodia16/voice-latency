@@ -1,17 +1,47 @@
-"""Pre-authorize bounded sessions. The ledger deliberately never returns unused amounts."""
+"""Pre-authorize the fixed trials and check voice credit for interactive calls."""
 
 from __future__ import annotations
 
 import math
+import os
 import sqlite3
 import time
 from pathlib import Path
 
+import aiohttp
+
 LIMITS = {"deepgram": 3000, "elevenlabs": 3000, "openai": 5000}  # cents, exclusive
+# Separate cloud ledger. Amounts include outstanding reservations, in cents.
+CLOUD_LIMITS = {"deepgram": 5000, "elevenlabs": 5000, "openai": 7000}
 CASCADE = {"deepgram": 2, "elevenlabs": 4, "openai": 2}
 REALTIME = {"deepgram": 0, "elevenlabs": 0, "openai": 25}
 # The same conservative rate as a 240-character, four-cent session.
 CHARS_PER_CENT = 60
+
+
+async def check_voice_credit():
+    """Read only the balance signal. Some synthesis keys cannot read subscription data."""
+    unknown = "Voice credit could not be verified. Provider charges may apply."
+    try:
+        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=4)) as client:
+            async with client.get(
+                "https://api.elevenlabs.io/v1/user/subscription",
+                headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
+                allow_redirects=False,
+            ) as response:
+                if response.status != 200:
+                    return unknown
+                data = await response.json()
+                remaining = int(data["character_limit"]) - int(data["character_count"])
+    except (aiohttp.ClientError, TimeoutError, KeyError, TypeError, ValueError):
+        return unknown
+    if remaining <= 0 and not data.get("can_extend_character_limit"):
+        raise RuntimeError(
+            "No ElevenLabs speech credits remaining. Check billing before starting a call."
+        )
+    if remaining < 1000:
+        return "ElevenLabs credit is low. Longer calls may incur overages or stop."
+    return ""
 
 
 class Budget:
@@ -74,6 +104,49 @@ class Budget:
             if cents:
                 self._insert(f"speech-{new}", dict(deepgram=0, elevenlabs=cents, openai=0))
             self.db.execute("INSERT OR REPLACE INTO speech_units VALUES (1, ?)", (new,))
+
+    def close(self):
+        self.db.close()
+
+
+class CloudMeter:
+    """Separate authorization for the three-provider experiment, in millionths of a dollar."""
+
+    def __init__(self, path):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self.db = sqlite3.connect(path, timeout=5)
+        self.db.execute("CREATE TABLE IF NOT EXISTS fees (provider TEXT, micros INTEGER, detail TEXT, stamp REAL)")
+
+    def total(self):
+        return dict(self.db.execute("SELECT provider, sum(micros) FROM fees GROUP BY provider"))
+
+    def reserve(self, provider, micros, detail):
+        if type(micros) is not int or micros <= 0:
+            raise ValueError("Expected a positive reservation")
+        with self.db:
+            self.db.execute("BEGIN IMMEDIATE")
+            # Hold the same writer lock across the check and insert, but
+            # aggregate only this provider. Do not sort all historical fees
+            # or reuse any total from a previous transaction.
+            row = self.db.execute(
+                "SELECT sum(micros) FROM fees WHERE provider=? GROUP BY provider", (provider,)
+            ).fetchone()
+            used = row[0] if row is not None else 0
+            if used + micros >= CLOUD_LIMITS[provider] * 10000:
+                raise RuntimeError(f"{provider} spending limit")
+            return self.db.execute(
+                "INSERT INTO fees VALUES (?,?,?,?)", (provider, micros, detail, time.time())
+            ).lastrowid
+
+    def settle_openai(self, row, held, used):
+        # Only a completed response with metered usage can release its own excess reservation.
+        if type(used) is not int or not 0 < used < held:
+            return
+        with self.db:
+            self.db.execute(
+                "UPDATE fees SET micros=? WHERE rowid=? AND provider='openai' AND micros=?",
+                (used, row, held),
+            )
 
     def close(self):
         self.db.close()

@@ -1,0 +1,150 @@
+batch,q,model,mode,tier,actual,reported,status,first,phrase,sentence,elapsed
+first,What is a baby kangaroo called?,gpt-4.1-mini,ws,priority,priority,gpt-4.1-mini-2025-04-14,200,712,769,770,1129
+first,What is a baby kangaroo called?,gpt-6.2-sol,ws,ultrafast,,,400,,,,29
+first,What is a baby kangaroo called?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,246,401,401,401
+first,What is a baby kangaroo called?,gpt-realtime-2.1-mini,rt,default,,,200,492,504,530,563
+first,What is a baby kangaroo called?,gpt-6-luna,ws,default,default,gpt-6-luna,200,376,376,376,399
+first,What is a baby kangaroo called?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,686,734,734,764
+first,What is a baby kangaroo called?,gpt-realtime-mini,rt,default,,,200,420,438,466,500
+first,What is a baby kangaroo called?,gpt-6.1-terra,ws,priority,fast,gpt-6.1-terra,200,677,677,677,692
+first,What is a baby kangaroo called?,gpt-6-luna,http,priority,fast,gpt-6-luna,200,1442,1450,1450,1698
+first,What is a baby kangaroo called?,gpt-4.1-mini,chat,priority,priority,gpt-4.1-mini-2025-04-14,200,779,1100,1100,1512
+first,What is a baby kangaroo called?,gpt-5.4-nano,chat,default,default,gpt-5.4-nano-2026-03-17,200,584,584,601,634
+first,What is a baby kangaroo called?,gpt-realtime-2.1,rt,default,,,200,764,765,765,765
+first,What is a baby kangaroo called?,gpt-realtime,rt,default,,,200,386,419,462,553
+first,What is a baby kangaroo called?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,334,338,338,378
+first,What can I cook with chickpeas and spinach?,gpt-realtime-2.1,rt,default,,,200,782,800,1056,1218
+first,What can I cook with chickpeas and spinach?,gpt-6-luna,http,priority,fast,gpt-6-luna,200,734,844,845,1138
+first,What can I cook with chickpeas and spinach?,gpt-4.1-mini,ws,priority,priority,gpt-4.1-mini-2025-04-14,200,363,467,467,800
+first,What can I cook with chickpeas and spinach?,gpt-4.1-mini,chat,priority,priority,gpt-4.1-mini-2025-04-14,200,1074,1074,1085,1338
+first,What can I cook with chickpeas and spinach?,gpt-realtime-mini,rt,default,,,200,706,997,6224,6225
+first,What can I cook with chickpeas and spinach?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,333,438,438,935
+first,What can I cook with chickpeas and spinach?,gpt-6.1-terra,ws,priority,fast,gpt-6.1-terra,200,470,596,596,926
+first,What can I cook with chickpeas and spinach?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,243,355,355,533
+first,What can I cook with chickpeas and spinach?,gpt-6-luna,ws,default,default,gpt-6-luna,200,291,511,511,627
+first,What can I cook with chickpeas and spinach?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,437,437,437,667
+first,What can I cook with chickpeas and spinach?,gpt-5.4-nano,chat,default,default,gpt-5.4-nano-2026-03-17,200,622,842,851,1021
+first,What can I cook with chickpeas and spinach?,gpt-realtime,rt,default,,,200,426,444,495,1129
+first,What can I cook with chickpeas and spinach?,gpt-realtime-2.1-mini,rt,default,,,200,506,512,550,1078
+first,Which direction does the sun set in?,gpt-6.1-terra,ws,priority,fast,gpt-6.1-terra,200,507,507,516,800
+first,Which direction does the sun set in?,gpt-4.1-mini,chat,priority,priority,gpt-4.1-mini-2025-04-14,200,549,577,587,768
+first,Which direction does the sun set in?,gpt-5.4-nano,chat,default,default,gpt-5.4-nano-2026-03-17,200,654,654,654,698
+first,Which direction does the sun set in?,gpt-realtime-mini,rt,default,,,200,490,500,507,540
+first,Which direction does the sun set in?,gpt-4.1-mini,ws,priority,priority,gpt-4.1-mini-2025-04-14,200,248,285,285,590
+first,Which direction does the sun set in?,gpt-realtime,rt,default,,,200,384,392,449,469
+first,Which direction does the sun set in?,gpt-realtime-2.1,rt,default,,,200,758,763,763,965
+first,Which direction does the sun set in?,gpt-6-luna,http,priority,fast,gpt-6-luna,200,414,656,656,656
+first,Which direction does the sun set in?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,388,397,397,398
+first,Which direction does the sun set in?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,129,177,177,209
+first,Which direction does the sun set in?,gpt-realtime-2.1-mini,rt,default,,,200,560,576,583,701
+first,Which direction does the sun set in?,gpt-6-luna,ws,default,default,gpt-6-luna,200,258,307,307,341
+first,Which direction does the sun set in?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,310,317,317,327
+first,Can you help me get directions?,gpt-5.4-nano,chat,default,default,gpt-5.4-nano-2026-03-17,200,679,679,679,858
+first,Can you help me get directions?,gpt-realtime-2.1-mini,rt,default,,,200,464,489,514,536
+first,Can you help me get directions?,gpt-6-luna,http,priority,fast,gpt-6-luna,200,422,457,457,511
+first,Can you help me get directions?,gpt-realtime-mini,rt,default,,,200,511,516,516,1089
+first,Can you help me get directions?,gpt-6-luna,ws,default,default,gpt-6-luna,200,282,320,320,363
+first,Can you help me get directions?,gpt-6.1-terra,ws,priority,fast,gpt-6.1-terra,200,587,587,587,684
+first,Can you help me get directions?,gpt-realtime-2.1,rt,default,,,200,759,780,780,1055
+first,Can you help me get directions?,gpt-4.1-mini,chat,priority,priority,gpt-4.1-mini-2025-04-14,200,663,668,1316,1317
+first,Can you help me get directions?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,224,224,224,487
+first,Can you help me get directions?,gpt-realtime,rt,default,,,200,390,390,390,443
+first,Can you help me get directions?,gpt-4.1-mini,ws,priority,priority,gpt-4.1-mini-2025-04-14,200,275,630,630,728
+first,Can you help me get directions?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,358,590,590,621
+first,Can you help me get directions?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,278,278,278,360
+second,What is a baby kangaroo called?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,570,579,579,579
+second,What is a baby kangaroo called?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,268,402,402,422
+second,What is a baby kangaroo called?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,531,624,624,657
+second,What is a baby kangaroo called?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,986,1012,1012,1042
+second,What is a baby kangaroo called?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,415,415,442,704
+second,What is a baby kangaroo called?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,392,434,434,470
+second,What is a baby kangaroo called?,gpt-6-luna,ws,default,default,gpt-6-luna,200,391,396,396,426
+second,What is a baby kangaroo called?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,350,361,361,361
+second,What can I cook with chickpeas and spinach?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,279,380,381,578
+second,What can I cook with chickpeas and spinach?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,494,494,494,718
+second,What can I cook with chickpeas and spinach?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,388,485,582,926
+second,What can I cook with chickpeas and spinach?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,268,372,454,728
+second,What can I cook with chickpeas and spinach?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,322,432,432,863
+second,What can I cook with chickpeas and spinach?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,611,737,737,895
+second,What can I cook with chickpeas and spinach?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,609,609,610,1190
+second,What can I cook with chickpeas and spinach?,gpt-6-luna,ws,default,default,gpt-6-luna,200,399,399,399,578
+second,Which direction does the sun set in?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,114,173,173,457
+second,Which direction does the sun set in?,gpt-6-luna,ws,default,default,gpt-6-luna,200,238,263,263,538
+second,Which direction does the sun set in?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,767,767,767,1048
+second,Which direction does the sun set in?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,438,483,483,520
+second,Which direction does the sun set in?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,375,375,375,390
+second,Which direction does the sun set in?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,201,201,201,224
+second,Which direction does the sun set in?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,332,332,332,377
+second,Which direction does the sun set in?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,299,580,580,649
+second,Can you help me get directions?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,402,502,592,621
+second,Can you help me get directions?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,290,372,425,888
+second,Can you help me get directions?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,350,350,350,353
+second,Can you help me get directions?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,250,288,288,318
+second,Can you help me get directions?,gpt-6-luna,ws,default,default,gpt-6-luna,200,277,277,277,381
+second,Can you help me get directions?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,711,711,760,1044
+second,Can you help me get directions?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,365,467,467,558
+second,Can you help me get directions?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,464,464,464,588
+second,What's twenty three plus seventeen?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,353,360,360,392
+second,What's twenty three plus seventeen?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,529,,,576
+second,What's twenty three plus seventeen?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,473,,,480
+second,What's twenty three plus seventeen?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,558,558,558,665
+second,What's twenty three plus seventeen?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,346,346,346,384
+second,What's twenty three plus seventeen?,gpt-6-luna,ws,default,default,gpt-6-luna,200,385,385,385,385
+second,What's twenty three plus seventeen?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,258,271,271,299
+second,What's twenty three plus seventeen?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,340,340,340,890
+second,How do bees make honey?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,213,436,436,607
+second,How do bees make honey?,gpt-6-luna,ws,default,default,gpt-6-luna,200,276,383,383,951
+second,How do bees make honey?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,432,432,539,760
+second,How do bees make honey?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,265,347,347,825
+second,How do bees make honey?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,381,381,381,704
+second,How do bees make honey?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,487,772,772,1122
+second,How do bees make honey?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,279,390,390,649
+second,How do bees make honey?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,606,606,733,850
+second,How do I stop water from boiling over?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,263,369,369,732
+second,How do I stop water from boiling over?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,308,512,512,1149
+second,How do I stop water from boiling over?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,598,598,731,949
+second,How do I stop water from boiling over?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,362,546,546,662
+second,How do I stop water from boiling over?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,447,572,572,1060
+second,How do I stop water from boiling over?,gpt-6-luna,ws,default,default,gpt-6-luna,200,394,394,394,602
+second,How do I stop water from boiling over?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,382,469,469,676
+second,How do I stop water from boiling over?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,370,462,462,647
+second,Where would I find the Louvre?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,382,525,525,653
+second,Where would I find the Louvre?,gpt-6-luna,ws,default,default,gpt-6-luna,200,496,505,505,505
+second,Where would I find the Louvre?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,478,479,479,551
+second,Where would I find the Louvre?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,998,1079,1079,1214
+second,Where would I find the Louvre?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,490,837,837,846
+second,Where would I find the Louvre?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,523,530,530,532
+second,Where would I find the Louvre?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,558,565,565,660
+second,Where would I find the Louvre?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,439,444,444,462
+second,What language is spoken in Brazil?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,323,323,323,376
+second,What language is spoken in Brazil?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,269,276,276,313
+second,What language is spoken in Brazil?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,705,753,754,783
+second,What language is spoken in Brazil?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,280,296,296,615
+second,What language is spoken in Brazil?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,321,321,321,329
+second,What language is spoken in Brazil?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,265,319,319,350
+second,What language is spoken in Brazil?,gpt-6-luna,ws,default,default,gpt-6-luna,200,309,318,318,353
+second,What language is spoken in Brazil?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,493,510,510,541
+second,Is my appointment tomorrow confirmed?,gpt-6-luna,ws,default,default,gpt-6-luna,200,297,387,387,416
+second,Is my appointment tomorrow confirmed?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,275,428,428,725
+second,Is my appointment tomorrow confirmed?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,257,338,338,443
+second,Is my appointment tomorrow confirmed?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,295,372,372,403
+second,Is my appointment tomorrow confirmed?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,399,510,511,554
+second,Is my appointment tomorrow confirmed?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,408,409,411,450
+second,Is my appointment tomorrow confirmed?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,534,655,655,709
+second,Is my appointment tomorrow confirmed?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,582,582,584,637
+second,Why is the ocean salty?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,356,386,386,806
+second,Why is the ocean salty?,gpt-6-luna,ws,default,default,gpt-6-luna,200,421,421,421,541
+second,Why is the ocean salty?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,174,383,383,487
+second,Why is the ocean salty?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,447,447,447,544
+second,Why is the ocean salty?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,447,570,786,1141
+second,Why is the ocean salty?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,600,793,793,825
+second,Why is the ocean salty?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,368,502,582,1051
+second,Why is the ocean salty?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,254,277,471,664
+second,Can I get there by bus?,gpt-5.4-nano,ws,default,default,gpt-5.4-nano-2026-03-17,200,183,485,485,493
+second,Can I get there by bus?,gpt-5.6-luna,ws,priority,priority,gpt-5.6-luna,200,379,379,379,409
+second,Can I get there by bus?,gpt-5.6-luna,ws,default,default,gpt-5.6-luna,200,583,583,583,632
+second,Can I get there by bus?,gpt-5.4-nano,ws,priority,default,gpt-5.4-nano-2026-03-17,200,221,225,227,250
+second,Can I get there by bus?,gpt-4o-mini,ws,priority,priority,gpt-4o-mini-2024-07-18,200,267,310,310,709
+second,Can I get there by bus?,gpt-6-luna,ws,default,default,gpt-6-luna,200,308,580,580,581
+second,Can I get there by bus?,gpt-6.2-sol,ws,ultrafast,ultrafast,gpt-6.2-sol,200,591,591,591,1078
+second,Can I get there by bus?,gpt-6-luna,ws,priority,fast,gpt-6-luna,200,398,398,398,422

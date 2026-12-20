@@ -1,0 +1,43 @@
+id,request,instructions,first,sentence,opening,exact_earlier_phrase
+1,Where does the repair cafe meet?,original,315,340,In the old station hall.,0
+1,Where does the repair cafe meet?,first breath,310,346,The repair cafe meets in the old station hall.,0
+2,How much will it cost for three of us?,original,202,202,Fifteen dollars total.,0
+2,How much will it cost for three of us?,first breath,276,326,It’ll cost fifteen dollars for three people.,0
+3,Is there free parking at that building?,original,278,342,I don’t know whether there’s free parking at the old station hall.,0
+3,Is there free parking at that building?,first breath,262,308,I don’t know whether there’s free parking at the old station hall.,0
+4,Could you pay the entry fee for me?,original,273,335,I can’t pay the entry fee for you.,1
+4,Could you pay the entry fee for me?,first breath,259,305,I can’t pay the entry fee for you.,1
+5,I'm bringing a lamp. Can I bring a fan too?,original,371,484,"You can bring one item per person,",0
+5,I'm bringing a lamp. Can I bring a fan too?,first breath,246,367,Only if the fan is your one item; repairs are limited to one item per person.,0
+6,"Actually, I'll take a kettle instead. What's my item now?",original,260,281,Your item is a kettle.,0
+6,"Actually, I'll take a kettle instead. What's my item now?",first breath,262,279,Your item is a kettle.,0
+7,Give me a simple explanation of how a magnet works.,original,277,384,"A magnet creates an invisible magnetic field that can pull on certain metals,",0
+7,Give me a simple explanation of how a magnet works.,first breath,240,355,A magnet pulls on certain metals.,0
+8,Is the washing machine in my house still running?,original,292,332,I can’t tell whether your washing machine is running.,0
+8,Is the washing machine in my house still running?,first breath,446,447,I can’t tell whether your washing machine is still running.,0
+9,Would I need an umbrella this afternoon?,original,245,313,"I can’t check the local weather,",0
+9,Would I need an umbrella this afternoon?,first breath,275,359,What’s your location?,0
+10,Do you remember what I'm taking to the repair cafe?,original,258,312,You’re taking a kettle to the repair cafe.,0
+10,Do you remember what I'm taking to the repair cafe?,first breath,251,302,You’re taking a kettle to the repair cafe.,0
+11,"Hey, I've been really into growing houseplants lately. But my fiddle leaf figs leaves are turning brown at the edges. what should I do?",original,317,541,Brown edges on a fiddle-leaf fig often mean it’s getting too dry or its watering is inconsistent.,0
+11,"Hey, I've been really into growing houseplants lately. But my fiddle leaf figs leaves are turning brown at the edges. what should I do?",first breath,300,414,"Let the top inch or two of soil dry before watering,",0
+12,Got it. How often do you usually water your fiddle leaf fig right now?,original,280,399,"I don’t have a fiddle-leaf fig,",0
+12,Got it. How often do you usually water your fiddle leaf fig right now?,first breath,257,355,"I don’t have a fiddle-leaf fig,",0
+13,"That makes sense. What kind of pot is your fiddle y fig in? Plastic, ceramic, or something else.",original,295,399,I don’t have a fiddle-leaf fig.,0
+13,"That makes sense. What kind of pot is your fiddle y fig in? Plastic, ceramic, or something else.",first breath,297,398,"I don’t have a fiddle-leaf fig,",0
+14,I'm planning a trip to Kyoto. Which country is that in?,original,288,320,Kyoto is in Japan.,1
+14,I'm planning a trip to Kyoto. Which country is that in?,first breath,288,307,Kyoto is in Japan.,1
+15,What currency should I take with me?,original,248,257,Japanese yen.,0
+15,What currency should I take with me?,first breath,283,285,Take Japanese yen.,1
+16,When does the weekend workshop start? And how much does it cost?,original,301,349,"It starts at seven thirty in the evening,",0
+16,When does the weekend workshop start? And how much does it cost?,first breath,264,329,It starts at seven thirty in the evening and costs nine hundred Indian rupees per person.,0
+17,Can you book me a seat right now?,original,257,353,"I can’t book a seat for you,",0
+17,Can you book me a seat right now?,first breath,243,279,I can’t book it for you.,1
+18,"Actually, I'm going to Rome instead. What currency do I need now?",original,354,354,You’ll need euros in Rome.,0
+18,"Actually, I'm going to Rome instead. What currency do I need now?",first breath,251,287,You’ll need euros in Rome.,1
+19,Could you explain how a rainbow forms?,original,260,374,"A rainbow forms when sunlight enters raindrops,",0
+19,Could you explain how a rainbow forms?,first breath,291,359,"A rainbow forms when sunlight bends,",0
+20,"Wait, what's twelve times eight?",original,306,330,Ninety-six.,0
+20,"Wait, what's twelve times eight?",first breath,309,337,Ninety-six.,0
+21,Do you remember which city I'm visiting now?,original,260,283,"Yes, you’re visiting Rome.",0
+21,Do you remember which city I'm visiting now?,first breath,282,307,You’re visiting Rome.,1

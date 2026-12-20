@@ -1,5 +1,6 @@
 """Exercise the browser audio path against known gaps before spending money."""
 
+import argparse
 import asyncio
 import json
 from pathlib import Path
@@ -12,9 +13,12 @@ from bench.fixtures import FIXTURES
 from bench.scoring import on_time, render_ms, speech_regions
 
 
-async def calibrate():
-    out = Path("runs/calibration")
-    out.mkdir(exist_ok=True, parents=True)
+async def calibrate(out=None):
+    if out is None:
+        out = Path("runs/calibration")
+        out.mkdir(exist_ok=True, parents=True)
+    else:
+        out.mkdir(exist_ok=False, parents=True)
     fixture = json.loads((FIXTURES / "index.json").read_text())["dev-short-01"]
     results = []
     async with Browser() as b:
@@ -43,4 +47,6 @@ async def calibrate():
 
 
 if __name__ == "__main__":
-    asyncio.run(calibrate())
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--out", type=Path, help="Save a new check without replacing earlier evidence")
+    asyncio.run(calibrate(cli.parse_args().out))

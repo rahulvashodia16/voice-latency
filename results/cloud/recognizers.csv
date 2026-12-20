@@ -1,0 +1,22 @@
+scene,turn,question,english_last,english_same_words,english_ends,english_available_ms,multi_last,multi_same_words,multi_ends,multi_available_ms
+conversation,1,I'm planning a trip to Kyoto. Which country is that in?,"i'm planning a trip to kyoto, which country is that in",True,1,5,i'm planning a trip to kyoto. which country is that in,True,1,-80
+conversation,2,What currency should I take with me?,what currency should i take with me,True,1,-30,what currency should i take with me,True,1,-110
+conversation,3,"When does the weekend workshop start, and how much does it cost?",and how much does it cost,False,2,-106,and how much does it cost,False,2,-187
+conversation,4,Can you book me a seat right now?,can you book me a seat right now,True,1,-68,can you book me a seat right now,True,1,-150
+conversation,5,"Actually, I'm going to Rome instead. What currency do I need now?","actually, i'm going to rome instead, what currency do i need now",True,1,-73,"actually, i'm going to rome instead. what currency do i need now",True,1,4
+conversation,6,Could you explain how a rainbow forms?,could you explain how a rainbow forms,True,1,-14,could you explain how a rainbow forms,True,1,-39
+conversation,7,"Wait, what's twelve times eight?","wait, what's twelve times eight",True,1,-43,wait. what's twelve times eight,True,1,117
+conversation,8,Do you remember which city I'm visiting now?,do you remember which city i'm visiting now,True,1,-132,do you remember which city i'm visiting now,True,1,-132
+transfer,1,Where does the repair cafe meet?,where does the repair cafe meet,True,1,91,where does the repair cafe meet,True,1,-69
+transfer,2,How much will it cost for three of us?,how much will it cost for the three of us,False,1,228,how much will it cost for three of us,True,1,-130
+transfer,3,Is there free parking at that building?,is there free parking at that building,True,1,-21,is there free parking at that building,True,1,-18
+transfer,4,Could you pay the entry fee for me?,could you pay the entry fee for me,True,1,-118,could you pay the entry fee for me,True,1,-118
+transfer,5,I'm bringing a lamp. Can I bring a fan too?,i'm bringing a lamb can i bring a fan too,False,1,268,i'm bringing a lamb. can i bring a fan too,False,1,-11
+transfer,6,"Actually, I'll take a kettle instead. What's my item now?","actually, i'll take a kettle instead. what's my item now",True,1,-123,"actually, i'll take a kettle instead. what's my item now",True,1,-124
+transfer,7,Give me a simple explanation of how a magnet works.,give me a simple explanation of how a magnet works,True,1,-233,give me a simple explanation of how a magnet works,True,1,-190
+transfer,8,Is the washing machine in my house still running?,is the washing machine in my house still running,True,1,-102,is the washing machine in my house still running,True,1,-130
+transfer,9,Would I need an umbrella this afternoon?,would i need an umbrella this afternoon,True,1,-171,would i need an umbrella this afternoon,True,1,-409
+transfer,10,Do you remember what I'm taking to the repair cafe?,do you remember what i'm taking to the repair cafe,True,1,84,do you remember what i'm taking to the repair cafe,True,1,-200
+visitor-cloud,1,"Hey, I’ve been really into growing houseplants lately, but my fiddle-leaf fig’s leaves are turning brown at the edges. What should I do?","hey. i've been really into growing houseplants lately, but my fiddle leaf figs leaves are turning brown at the edges. what should i do",True,1,30,"hey. i've been really into growing houseplants lately, but my fiddle leaf figs leaves are turning brown at the edges. what should i do",True,1,65
+visitor-cloud,2,Got it. How often do you usually water your fiddle-leaf fig right now?,got it. how often do you usually water your fiddle leaf fig right now,True,1,-143,got it. how often do you usually water your fiddle leaf fig right now,True,1,-143
+visitor-cloud,3,"That makes sense. What kind of pot is your fiddle-leaf fig in—plastic, ceramic, or something else?","that makes sense. what kind of pot is your fiddle leaf dig in? plastic, ceramic, or something else",False,1,75,"that makes sense. what kind of pot is your fiddle leaf fig in? plastic, ceramic, or something else",True,1,35

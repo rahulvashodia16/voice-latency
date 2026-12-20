@@ -1,0 +1,13 @@
+voice,reason,count
+Karen,insufficient_or_protected,11
+Karen,no_comparison,18
+Karen,quantity,5
+Karen,self_correction,2
+Rishi,insufficient_or_protected,10
+Rishi,no_comparison,16
+Rishi,quantity,9
+Rishi,self_correction,1
+both,insufficient_or_protected,21
+both,no_comparison,34
+both,quantity,14
+both,self_correction,3

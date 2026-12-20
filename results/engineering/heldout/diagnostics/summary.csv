@@ -1,0 +1,7 @@
+arm,worker,offered,useful_in_time,useful_late,boundary_uncertain,content_or_playout,pipeline_or_eligibility,premature,no_valid_alignment_or_start,no_recording,measured_transcript,exact,exact_correct,exact_hit,nonexact_correct,nonexact_hit,measured_edits,measured_words,all_edits,all_reference,last_prerequisite
+combined,both,48,2,35,0,1,2,0,5,3,40,28,26,2,11,0,30,404,94,468,"{""voice"": 32, ""permission"": 8, ""unobserved"": 8}"
+combined,livekit,24,0,18,0,1,1,0,2,2,20,14,13,0,5,0,16,197,53,234,"{""voice"": 15, ""permission"": 5, ""unobserved"": 4}"
+combined,pipecat,24,2,17,0,0,1,0,3,1,20,14,13,2,6,0,14,207,41,234,"{""voice"": 17, ""unobserved"": 4, ""permission"": 3}"
+text,both,48,0,26,0,4,7,0,7,4,38,27,19,0,7,0,30,381,117,468,"{""voice"": 35, ""hold"": 2, ""unobserved"": 11}"
+text,livekit,24,0,11,0,3,2,0,4,4,17,13,9,0,2,0,11,175,70,234,"{""voice"": 15, ""hold"": 1, ""unobserved"": 8}"
+text,pipecat,24,0,15,0,1,5,0,3,0,21,14,10,0,5,0,19,206,47,234,"{""voice"": 20, ""hold"": 1, ""unobserved"": 3}"

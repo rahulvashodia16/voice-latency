@@ -9,6 +9,7 @@ import json
 import os
 import secrets
 from datetime import datetime, timezone
+from functools import partial
 
 import aiohttp
 import numpy as np
@@ -28,6 +29,10 @@ Ask one short English question, at most seven words. Stay in character as the pa
 No greetings, filler, personal details, actual bookings or invented facts. """
 OPEN = "Start by asking me when I can fit you in."
 FOLLOW = "Use a specific detail you heard in my last answer to ask a new, relevant follow-up."
+VISITOR = """You are a caller seeking practical advice about an everyday hobby.
+Ask one natural, short spoken question in English. No greeting or role labels.
+Never speak for the other person. Avoid real personal data or requests for live information. """
+BEGIN = "Choose the hobby and a specific problem yourself. Ask for help."
 
 
 async def event(ws):
@@ -37,16 +42,16 @@ async def event(ws):
     return msg
 
 
-async def setup(ws):
+async def setup(ws, goal=GOAL):
     codec = {"type": "audio/pcmu"}
     await ws.send_json(
         dict(
             type="session.update",
             session=dict(
                 type="realtime",
-                instructions=GOAL,
+                instructions=goal,
                 output_modalities=["audio"],
-                max_output_tokens=128,
+                max_output_tokens=512 if goal == VISITOR else 128,
                 audio=dict(
                     input=dict(format=codec, turn_detection=None),
                     output=dict(format=codec, voice="coral"),
@@ -70,13 +75,13 @@ def wire(pcm):
     return audioop.lin2ulaw(pcm.tobytes(), 2)
 
 
-async def ask(ws, heard, final=False):
+async def ask(ws, heard, final=False, *, goal=GOAL, opening=OPEN):
     if heard:
         await ws.send_json(
             dict(type="input_audio_buffer.append", audio=base64.b64encode(heard).decode())
         )
         await ws.send_json(dict(type="input_audio_buffer.commit"))
-    instructions = GOAL + (FOLLOW if heard else OPEN)
+    instructions = goal + (FOLLOW if heard else opening)
     await ws.send_json(dict(type="response.create", response={"instructions": instructions}))
     audio = bytearray()
     text = ""
@@ -84,31 +89,34 @@ async def ask(ws, heard, final=False):
         msg = await event(ws)
         if msg["type"] == "response.output_audio.delta":
             audio.extend(base64.b64decode(msg["delta"], validate=True))
-            if len(audio) > 6 * RATE:
-                raise ValueError("Caller exceeded six seconds")
+            if len(audio) > (16 if goal == VISITOR else 6) * RATE:
+                raise ValueError("Caller audio exceeded its limit")
         elif msg["type"] == "response.output_audio_transcript.done":
             text = msg["transcript"]
         elif msg["type"] == "response.done":
             reply = msg["response"]
             if reply["status"] != "completed" or not audio or not text:
-                raise RuntimeError("Incomplete caller audio")
+                reason = (reply.get("status_details") or {}).get("reason", "unknown")
+                raise RuntimeError(f"Incomplete caller audio ({reply['status']}, {reason}, {len(audio)} bytes)")
             samples = np.frombuffer(audioop.ulaw2lin(audio, 2), "<i2")
             if final:
                 await ws.close()
             return samples, text, reply.get("usage")
 
 
-async def converse(call, ws, turns, pcm, deadline):
-    pending = asyncio.create_task(ask(ws, None))
+async def converse(call, ws, turns, pcm, deadline, *, request=ask, session=None, reply_limit=None):
+    pending = asyncio.create_task(request(ws, None))
     end = None
 
     def advance(now, last):
         nonlocal pending, end
+        if session is not None:
+            session["heartbeat"] = asyncio.get_running_loop().time()
         if pending is not None:
             if not pending.done():
                 return False
             samples, question, usage = pending.result()
-            if len(turns) == 2:
+            if len(turns) == 2 and deadline is not None:
                 # The caller socket has closed. Let the receptionist finish on the SIP connection.
                 deadline.reschedule(None)
             pending = None
@@ -122,10 +130,13 @@ async def converse(call, ws, turns, pcm, deadline):
             end = start - 800 + regions[-1][1]
             turns.append(dict(question=question, caller_usage=usage, start_frame=start, end_frame=end))
         # Wait for the agent's returned speech to end before giving it to the caller.
-        if last <= end or now - last < 5600:
+        if reply_limit is not None and now - end > RATE * reply_limit and last <= end:
+            raise TimeoutError("No receiver speech within the visitor's response window")
+        if last <= end or now - last < (10000 if session is not None else 5600):
             return False
         turn = turns[-1]
-        left = max(0, end - 800)
+        # Start before the question, so talking over the caller cannot appear as a quick reply.
+        left = max(0, turn["start_frame"] - 800)
         right = min(now, last + 1600)
         region = pcm[left:right, 1]
         speech = speech_regions(region, RATE)
@@ -137,9 +148,10 @@ async def converse(call, ws, turns, pcm, deadline):
         )
         if len(turns) == 3:
             return True
-        heard = wire(region)
+        left = max(0, min(end, onset) - 800)
+        heard = wire(pcm[left:right, 1])
         turn.update(sent_frames=[left, right], sent_pcmu_sha256=hashlib.sha256(heard).hexdigest())
-        pending = asyncio.create_task(ask(ws, heard, final=len(turns) == 2))
+        pending = asyncio.create_task(request(ws, heard, final=len(turns) == 2))
         return False
 
     try:
@@ -185,35 +197,51 @@ def check(pcm, record):
 
 async def run(lab, bridge, worker, root):
     root.mkdir(parents=True, exist_ok=False)
+    cloud = lab.cloud
+    goal, opening = (VISITOR, BEGIN) if cloud else (GOAL, OPEN)
     record = dict(
         utc=datetime.now(timezone.utc).isoformat(),
         synthetic=True,
         worker=worker,
-        condition="H",
+        condition="live" if cloud else "H",
+        cloud=cloud,
         route="sip",
-        goal=GOAL,
-        opening_objective=OPEN,
+        goal=goal,
+        opening_objective=opening,
         followup_objective=FOLLOW,
         turns=[],
     )
     events = []
-    pcm = np.zeros((29 * RATE, 2), "<i2")
+    pcm = np.zeros(((180 if cloud else 29) * RATE, 2), "<i2")
     headers = {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]}
     try:
-        info = await lab.start(worker, "H")
-        lab.budget.reserve("caller-" + secrets.token_hex(8), "livekit_realtime")
+        if cloud:
+            from control.budget import CloudMeter
+            from workers.cloud import LEDGER
+            meter = CloudMeter(LEDGER)
+            try:
+                # Three capped, audio-only caller replies. The agent meters its own work separately.
+                meter.reserve("openai", 500_000, "realtime-caller")
+            finally:
+                meter.close()
+            info = await lab.start(worker, "live", eagerness="high")
+        else:
+            info = await lab.start(worker, "H")
+            lab.budget.reserve("caller-" + secrets.token_hex(8), "livekit_realtime")
         async with (
-            asyncio.timeout(32),
-            asyncio.timeout(RT_SECONDS) as deadline,
+            asyncio.timeout(182 if cloud else 32),
+            asyncio.timeout(150 if cloud else RT_SECONDS) as deadline,
             aiohttp.ClientSession() as client,
             client.ws_connect(
                 "wss://api.openai.com/v1/realtime?model=" + CALLER_MODEL, headers=headers
             ) as ws,
         ):
-            record["caller"] = await setup(ws)
+            record["caller"] = await setup(ws, goal)
             async with bridge.connect(info) as call:
                 record["network"] = call.stats
-                data = await converse(call, ws, record["turns"], pcm, deadline)
+                data = await converse(call, ws, record["turns"], pcm, deadline,
+                    request=partial(ask, goal=goal, opening=opening),
+                    session=lab.active_info if cloud else None)
         sf.write(root / "call.wav", data, RATE, subtype="PCM_16")
         record.update(recording_sha256=digest(root / "call.wav"), samples=len(data))
         events = await lab.stop()
@@ -237,18 +265,21 @@ async def run(lab, bridge, worker, root):
 
 
 async def main(args):
+    folder = "cloud/visitor" if args.cloud else "dialogue"
     async with (
         database() as redis,
-        Lab(paid=True, redis=redis, meter_speech=True) as lab,
-        Bridge(lab) as bridge,
+        Lab(paid=True, redis=redis, meter_speech=not args.cloud,
+            cloud=args.cloud, interactive=args.cloud, pcm=args.cloud) as lab,
+        Bridge(lab, short_buffer=args.cloud) as bridge,
     ):
         for worker in args.workers:
-            await run(lab, bridge, worker, OUT / "dialogue" / (worker + args.suffix))
+            await run(lab, bridge, worker, OUT / folder / (worker + args.suffix))
 
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--paid", required=True, action="store_true")
+    cli.add_argument("--cloud", action="store_true", help="Open-ended SIP visitor on the cloud-only agent")
     cli.add_argument(
         "--workers", nargs="+", choices=["livekit", "pipecat"], default=["livekit", "pipecat"]
     )

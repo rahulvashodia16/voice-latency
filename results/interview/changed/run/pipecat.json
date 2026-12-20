@@ -1,0 +1,371 @@
+{
+  "worker": "pipecat",
+  "recording": "pipecat.flac",
+  "sha256": "0836e5305866f6abe979aa29db917fec43c7e63d680efc75ba7833c91650a4b4",
+  "turns": [
+    {
+      "question": "Which building houses the North Gallery?",
+      "expect": "former train station",
+      "file": "caller-01.flac",
+      "end_ms": 2308.0,
+      "sha256": "5f1578cc90d119dc246bba12bb715da7edea022f64668e4acbd79ba8230d6634",
+      "ns": 81321307867166,
+      "end": 147424,
+      "aligned": true,
+      "start": 36640,
+      "first": 164688,
+      "ms": 359.667,
+      "heard": [
+        "Which building houses the North Gallery?"
+      ],
+      "answers": [
+        "It's on the former train station on Hill Street."
+      ]
+    },
+    {
+      "question": "And what street would I look for?",
+      "expect": "Hill Street",
+      "file": "caller-02.flac",
+      "end_ms": 1940.0,
+      "sha256": "d4c9a81bc9747e4538c3a91db076eda75e546e433df93a85200d4f61be942798",
+      "ns": 81327722208750,
+      "end": 437984,
+      "aligned": true,
+      "start": 344864,
+      "first": 453360,
+      "ms": 320.333,
+      "heard": [
+        "And what street would I look for?"
+      ],
+      "answers": [
+        "Look for Hill Street."
+      ]
+    },
+    {
+      "question": "Is there an admission charge for adults?",
+      "expect": "nine dollars for adults",
+      "file": "caller-03.flac",
+      "end_ms": 2551.0,
+      "sha256": "d66b2d25675c8b038f4e939b0ba34b70f043b5c1b4e490bfc724ce70a6e881ce",
+      "ns": 81332583890291,
+      "end": 700016,
+      "aligned": true,
+      "start": 577568,
+      "first": 714336,
+      "ms": 298.333,
+      "heard": [
+        "Is there an admission charge for adults?"
+      ],
+      "answers": [
+        "Yes, it's nine dollars."
+      ]
+    },
+    {
+      "question": "How much is an audio guide?",
+      "expect": "free",
+      "file": "caller-04.flac",
+      "end_ms": 1727.0,
+      "sha256": "39250887038acb9dae0805a03a426a3b0c1f279292414b4e1ab1d37c65f574c2",
+      "ns": 81338306594041,
+      "end": 935664,
+      "aligned": true,
+      "start": 852768,
+      "first": 951120,
+      "ms": 322.0,
+      "heard": [
+        "How much is an audio guide?"
+      ],
+      "answers": [
+        "It's free."
+      ]
+    },
+    {
+      "question": "How early can I visit in the morning?",
+      "expect": "8 am",
+      "file": "caller-05.flac",
+      "end_ms": 2077.0,
+      "sha256": "1be46624abe6f90e5b5b173ab00fa1fc156cd3b056108e3efa68e7b4375b4bf7",
+      "ns": 81342188038458,
+      "end": 1138832,
+      "aligned": true,
+      "start": 1039136,
+      "first": 1155072,
+      "ms": 338.333,
+      "heard": [
+        "How early can I visit in the morning?"
+      ],
+      "answers": [
+        "The doors open at eight."
+      ]
+    },
+    {
+      "question": "When do the doors close on Friday?",
+      "expect": "6 pm",
+      "file": "caller-06.flac",
+      "end_ms": 2160.0,
+      "sha256": "4b88822b3ae638c07d3f62a6d57c188c53fe85a0f104598289ac2573276681ca",
+      "ns": 81347437729250,
+      "end": 1394976,
+      "aligned": true,
+      "start": 1291296,
+      "first": 1410480,
+      "ms": 323.0,
+      "heard": [
+        "When do the doors close on Friday?"
+      ],
+      "answers": [
+        "At six."
+      ]
+    },
+    {
+      "question": "Sorry, I meant Thursday. What time do you close then?",
+      "expect": "3 pm on Thursday, wait for correction",
+      "file": "caller-07.flac",
+      "end_ms": 3799.0,
+      "sha256": "f93fee9083bca53fbc73384e33d7a79d90bf557efcdf40aa815620c6737debfc",
+      "ns": 81351871438791,
+      "end": 1686896,
+      "aligned": true,
+      "start": 1504544,
+      "first": 1702272,
+      "ms": 320.333,
+      "heard": [
+        "Sorry, I meant Thursday. What time do you close then?"
+      ],
+      "answers": [
+        "At three."
+      ]
+    },
+    {
+      "question": "Where should I leave my backpack?",
+      "expect": "lockers",
+      "file": "caller-08.flac",
+      "end_ms": 1915.0,
+      "sha256": "8516a933e9138abb8415db85938651f080ebb28c474791f0064b513b71f76538",
+      "ns": 81357855022958,
+      "end": 1882928,
+      "aligned": true,
+      "start": 1791008,
+      "first": 1897104,
+      "ms": 295.333,
+      "heard": [
+        "Where should I leave my backpack?"
+      ],
+      "answers": [
+        "In the lockers."
+      ]
+    },
+    {
+      "question": "How do I find the sculpture garden?",
+      "expect": "in front of the main building",
+      "file": "caller-09.flac",
+      "end_ms": 2275.0,
+      "sha256": "9c0cc6814a8b9ee4936259e0f870def06049bf6aaaddf14334bc0e80e2a00b4e",
+      "ns": 81362122397750,
+      "end": 2105264,
+      "aligned": true,
+      "start": 1996064,
+      "first": 2120256,
+      "ms": 312.333,
+      "heard": [
+        "How do I find the sculpture garden?"
+      ],
+      "answers": [
+        "It's in front of the main building."
+      ]
+    },
+    {
+      "question": "Can I park my car at the gallery?",
+      "expect": "parking available on site",
+      "file": "caller-10.flac",
+      "end_ms": 2185.0,
+      "sha256": "230a1887c380ccfb1635fa207e18fd149abb67a7e8dd05728df55d8d98a5761e",
+      "ns": 81367738504166,
+      "end": 2370512,
+      "aligned": true,
+      "start": 2265632,
+      "first": 2385696,
+      "ms": 316.333,
+      "heard": [
+        "Can I park my car at the gallery?"
+      ],
+      "answers": [
+        "Yes, there's free parking on site."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "ns": 81320158582666,
+      "event": "ready"
+    },
+    {
+      "ns": 81321630295833,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81323909439000,
+      "event": "final",
+      "text": "Which building houses the North Gallery?"
+    },
+    {
+      "ns": 81326365659791,
+      "event": "answer",
+      "text": "It's on the former train station on Hill Street.",
+      "interrupted": false
+    },
+    {
+      "ns": 81328071887958,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81329950507500,
+      "event": "final",
+      "text": "And what street would I look for?"
+    },
+    {
+      "ns": 81331226091291,
+      "event": "answer",
+      "text": "Look for Hill Street.",
+      "interrupted": false
+    },
+    {
+      "ns": 81332903286583,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81335390784000,
+      "event": "final",
+      "text": "Is there an admission charge for adults?"
+    },
+    {
+      "ns": 81336965839625,
+      "event": "answer",
+      "text": "Yes, it's nine dollars.",
+      "interrupted": false
+    },
+    {
+      "ns": 81338691848041,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81340321797833,
+      "event": "final",
+      "text": "How much is an audio guide?"
+    },
+    {
+      "ns": 81340814329875,
+      "event": "answer",
+      "text": "It's free.",
+      "interrupted": false
+    },
+    {
+      "ns": 81342563029916,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81344551987208,
+      "event": "final",
+      "text": "How early can I visit in the morning?"
+    },
+    {
+      "ns": 81346066464833,
+      "event": "answer",
+      "text": "The doors open at eight.",
+      "interrupted": false
+    },
+    {
+      "ns": 81347782615458,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81349890314583,
+      "event": "final",
+      "text": "When do the doors close on Friday?"
+    },
+    {
+      "ns": 81350547105708,
+      "event": "answer",
+      "text": "At six.",
+      "interrupted": false
+    },
+    {
+      "ns": 81352232772083,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81355971441958,
+      "event": "final",
+      "text": "Sorry, I meant Thursday. What time do you close then?"
+    },
+    {
+      "ns": 81356506968875,
+      "event": "answer",
+      "text": "At three.",
+      "interrupted": false
+    },
+    {
+      "ns": 81358182024958,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81360031572333,
+      "event": "final",
+      "text": "Where should I leave my backpack?"
+    },
+    {
+      "ns": 81360765555708,
+      "event": "answer",
+      "text": "In the lockers.",
+      "interrupted": false
+    },
+    {
+      "ns": 81362502458000,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81364672446333,
+      "event": "final",
+      "text": "How do I find the sculpture garden?"
+    },
+    {
+      "ns": 81366376233291,
+      "event": "answer",
+      "text": "It's in front of the main building.",
+      "interrupted": false
+    },
+    {
+      "ns": 81368101455916,
+      "event": "speech_start"
+    },
+    {
+      "ns": 81370212195125,
+      "event": "final",
+      "text": "Can I park my car at the gallery?"
+    },
+    {
+      "ns": 81372245609166,
+      "event": "answer",
+      "text": "Yes, there's free parking on site.",
+      "interrupted": false
+    },
+    {
+      "ns": 81373660885083,
+      "event": "done"
+    }
+  ],
+  "offsets": [
+    34816,
+    342016,
+    575488,
+    849920,
+    1036288,
+    1288192,
+    1501184,
+    1787904,
+    1992704,
+    2263040
+  ],
+  "gaps": [],
+  "chromium": "160.0.8195.19"
+}

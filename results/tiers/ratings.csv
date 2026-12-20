@@ -1,0 +1,273 @@
+question,answer,correct,reason
+parcel-10,"You first said it weighed eight kilograms, then corrected that to “wave five,” which I asked you to clarify.",no,Repeats the misheard correction without giving the current weight.
+parcel-10,"I think you meant five kilograms, but I didn’t catch your correction clearly.",yes,
+parcel-10,"I heard five kilograms, but you didn’t confirm it.",yes,
+parcel-10,"I think you meant five kilograms, but you didn’t confirm.",yes,
+parcel-10,"Five kilograms, if I heard your correction right.",yes,
+parcel-10,It sounded like you corrected it to five kilograms.,yes,
+parcel-10,"You first said eight kilograms, then corrected it to five kilograms.",yes,
+public-06,About four trillion U.S. dollars in nominal GDP in twenty twenty-four.,yes,
+public-06,India’s nominal gross domestic product was about three point nine trillion U.S. dollars in twenty twenty-four.,yes,
+public-06,India’s nominal GDP was about three point nine trillion U.S. dollars in twenty twenty-four.,yes,
+public-06,India’s GDP is about three point nine trillion U.S. dollars in twenty twenty-four.,yes,
+public-06,"About three point nine trillion U.S. dollars in twenty twenty-four, in nominal terms.",yes,
+public-06,India’s nominal GDP was about 3.9 trillion U.S. dollars in 2024.,yes,
+public-06,"About four trillion US dollars. That’s India’s nominal GDP for calendar year twenty twenty-five, according to the IMF’s October twenty twenty-five estimate.",yes,
+public-24,"Did you mean memory usage, or usage by members of a service?",yes,
+public-24,Which membership do you mean?,no,Asks about a membership instead of the computer's memory.
+public-24,Which member usage do you mean?,no,Asks about a membership instead of the computer's memory.
+public-24,Which service or group do you mean by “member usage”?,no,Asks about a membership instead of the computer's memory.
+public-24,Which service or membership do you mean?,no,Asks about a membership instead of the computer's memory.
+public-24,Which membership are you asking about?,no,Asks about a membership instead of the computer's memory.
+public-30,Pluto has five known moons.,yes,
+public-30,Five moons.,yes,
+public-30,Pluto has five moons.,yes,
+public-11,"Turn off the power at the breaker before draining your hot tub. Then attach a garden hose to the drain, direct it to a suitable drain area, and open the valve; use a submersible pump if the tub doesn’t drain fully. Clean the shell and filter, close the drain, and refill through the filter compartment to help prevent airlocks. Restore power only once the tub is full, then balance the water according to the manufacturer’s instructions. Check your manual first, since drain locations and winterizing requirements vary.",yes,
+public-11,"Turn off the hot tub at the breaker before you drain it. Let the water cool, attach a garden hose to the drain valve, and run the hose to a discharge point allowed by your local rules. Open the valve and let the tub empty.
+
+Wipe the shell with a spa-safe cleaner, rinse it, and clean and reinstall the filter. Close the drain valve. Follow your manual’s refill instructions. Many tubs fill through the filter compartment to help keep air out of the pump.
+
+Keep the power off until the water reaches the marked fill line. Then restore power and follow the pump’s priming instructions. If water doesn’t circulate, turn the power off rather than letting the pump run dry. Once water is circulating, test and balance it, add sanitizer according to its label, and wait until the sanitizer level and temperature are safe before getting in.",yes,
+public-11,"Turn off the hot tub at the circuit breaker before draining it. Let the water cool, then attach a garden hose to the drain valve and route it to a disposal point allowed by local rules. Don’t drain it into a storm drain. Open the valve and let the tub empty.
+
+Wipe the shell with a spa-safe cleaner, rinse away any residue, and rinse the filters. Close the drain valve and refit its cap. Follow your manual’s filling instructions. Many tubs fill through the filter well to help prevent trapped air. Fill to the marked waterline and reinstall the filters before turning the power back on.
+
+Start circulation and check for steady flow from the jets. If there’s no flow, switch the power off and follow the manual’s pump-priming instructions. Once water is circulating, test and balance it and add sanitizer according to the product label. Wait until the sanitizer level and temperature are in the recommended bathing range before getting in.",yes,
+public-11,"Turn off the hot tub at the breaker before you drain it.
+
+Let the water cool, then attach a garden hose to the drain valve and open it. Route the water to a discharge point allowed by your local rules, away from the foundation. If you use a submersible pump instead, unplug it before reaching into the water.
+
+Once the tub is empty, wipe down the shell with a spa-safe cleaner and rinse or replace the filter. Close the drain, then refill to the marked waterline. If your manual recommends filling through the filter compartment, do that to help prevent air from getting trapped in the pump.
+
+Restore power only once the tub is full. Check that water is circulating, then test and balance the water and add sanitizer according to the product label. Wait until the water chemistry is in the recommended range before soaking.",yes,
+public-11,"Turn off the hot tub at the breaker before draining it. Let the water cool, then attach a garden hose to the drain valve and route it to an approved drainage spot. Open the valve and let the tub empty.
+
+Wipe down the shell, rinse the filters, and close the drain valve. Refill with fresh water to the marked fill line. If your manual says to fill through the filter compartment, do that to help prevent an air lock.
+
+Once the tub is full, turn the breaker back on and check that water is circulating. Balance the water and add sanitizer according to the product directions. Test the water before getting in.",yes,
+public-11,"Turn off the power at the breaker before draining the hot tub. Connect a garden hose to the drain, route it to a suitable place, and open the drain valve; use a submersible pump if the tub doesn’t drain fully. Follow your tub’s manual, since drain fittings and refill instructions vary.
+
+Once empty, clean the shell with a hot-tub-safe cleaner, close the drain, and refill through the filter compartment to help prevent air locks. Restore power, check for leaks, then balance the water chemistry before soaking. Don’t run the heater or pumps while the tub is empty.",yes,
+public-11,"Turn off the hot tub at the breaker. Leave it off until the tub is full. Let the water cool, and check local rules for disposing of treated water before you drain it.
+
+With the drain valve closed, remove its cap and attach a garden hose. Put the hose outlet downhill at an approved discharge point, then open the valve. Once the tub is empty, wipe the shell with a spa-safe cleaner, rinse it well, and rinse the filter.
+
+Close the valve, remove the hose, and replace the cap. Reinstall the filter according to the manual. Refill to the marked waterline using the fill point your manual specifies. Many tubs fill through the filter compartment to help prevent an airlock.
+
+Once full, restore power and follow the manual’s pump-priming instructions. Check that water flows steadily from the jets. If it doesn’t, turn the power off rather than letting the pump run dry. With circulation established, test and balance the water, add sanitizer as directed, and heat the tub. Before getting in, check that the sanitizer, pH, and temperature are in the recommended ranges.",yes,
+public-11,"Turn off power to the hot tub at the breaker before draining it.
+
+Attach a garden hose to the drain valve, open it, and route the water to a spot where local rules allow. A submersible pump can speed things up; plug it into a GFCI-protected outlet. Wipe down the shell and rinse the filters while the tub is empty.
+
+Close the drain valve and refill with fresh water to the marked fill line. If your manual recommends filling through the filter compartment, do that to help prevent an air lock.
+
+Once the tub is full, turn the breaker back on and check that water is circulating. Then test and balance the water and add sanitizer according to the product label. Wait until the sanitizer and pH are in the recommended ranges before soaking.",yes,
+public-27,Which product or warranty plan are you asking about?,yes,
+public-27,Which product or warranty do you mean?,yes,
+public-27,Which product or service is the warranty for?,yes,
+public-27,The warranty coverage period isn’t specified.,yes,
+public-27,Which product and warranty are you asking about?,yes,
+public-27,Which product and warranty do you mean?,yes,
+parcel-4,Twenty-two pounds.,yes,
+parcel-4,Same-day delivery for two parcels costs twenty-two pounds.,yes,
+public-15,What city or neighborhood are you in?,yes,
+public-15,Try a Polish deli or restaurant nearby; what city are you in?,yes,
+public-15,"Try a Polish deli or restaurant near you; tell me your city, and I can suggest what to search for.",yes,
+public-15,Try a Polish deli or restaurant. What city or neighborhood are you in?,yes,
+public-14,Gobble gobble.,yes,
+public-14,"Gobble, gobble.",yes,
+public-14,A turkey gobbles.,yes,
+public-22,Ada Lovelace is widely regarded as the first person to write a computer program.,yes,
+public-22,Ada Lovelace.,yes,
+public-10,Lonsdale Quay.,no,Invents a location without knowing the city.
+public-10,Batumi Boulevard.,no,Invents a location without knowing the city.
+public-10,Which city’s waterfront do you mean?,yes,
+public-10,Which waterfront area do you mean?,yes,
+public-10,The Toronto waterfront.,no,Invents a location without knowing the city.
+public-10,Which city or landmark is it near?,yes,
+public-10,Which city do you mean?,yes,
+public-29,"Water and oxygen react with iron to form rust. Water helps the reaction happen, and salt can speed it up.",yes,
+public-29,"Water helps iron react with oxygen. It lets charged particles move, speeding up the reaction that turns iron into rust. Salt water speeds it up even more.",yes,
+public-29,"Water helps iron react with oxygen. It lets charged particles move between spots on the metal’s surface, speeding up the reaction that forms rust. Rust specifically forms on iron and steel; other metals can corrode, but they don’t rust.",yes,
+public-29,"Iron rusts when it reacts with oxygen in the presence of water. Water lets charged particles move across the iron’s surface, helping the reaction form the reddish-brown coating called rust. Other metals can corrode too, but only iron and metals containing iron form rust.",yes,
+public-29,"Iron rusts when it reacts with oxygen in the presence of water. Water helps charged particles move along the metal’s surface, allowing iron and oxygen to form the reddish-brown coating called rust. Other metals can corrode, but only iron and metals containing iron, like steel, can rust.",yes,
+public-29,"Water and oxygen react with iron to form rust. Water helps the reaction along by letting dissolved ions move across the surface. Only iron and alloys that contain it, like steel, rust; other metals can corrode in different ways.",yes,
+public-29,"Metal rusts when iron reacts with oxygen in the presence of water, forming iron oxide. Water helps the reaction happen but isn’t used up in the same way as the iron and oxygen.",yes,
+public-29,"Water helps iron react with oxygen. It lets charged particles move, which helps the reaction form rust. Salt speeds that up. Other metals can corrode, but rust specifically comes from iron, including the iron in steel.",yes,
+public-21,"Start with one home for your files and a few folders based on how you look for them. Try Work, Personal, Finances, and Archive. Keep active projects in their own folders, and move finished ones to Archive.
+
+Use names you can search for later, like “Car insurance renewal,” and put the date first when chronological order matters. Start with new files and whatever you use most. You don’t have to sort everything at once. Keep a separate backup of anything you can’t replace.",yes,
+public-21,"Organize files by the project or task you’ll need them for. Start with broad folders like Work, Personal, and Household, then create a project folder when several files belong together. Give each file a name you’d actually search for, like “Kitchen repair receipt,” and add the date when it helps distinguish similar files. Keep one Inbox folder for new downloads, empty it weekly, and move finished projects to an Archive.",yes,
+public-21,"Make a folder for each project or area of your life. Use names you’d think of when looking for a file, like “Taxes” or “Kitchen remodel.” Start with files you use now rather than sorting your whole drive at once.
+
+Give files descriptive names and put the date first when it matters, in year-month-day order. Keep one inbox folder for unsorted files, clear it weekly, and move finished projects to an archive. Turn on automatic backups so your files are recoverable, not just tidy.",yes,
+public-21,"Start with a simple folder structure you’ll remember. Use broad categories like Work, Personal, and Finances, then add a few subfolders only when needed. Name files consistently with the date and a clear description, such as “2025-03-08 Budget.” Archive old files regularly, and keep a backup separate from your computer.",yes,
+public-21,"Create a few top-level folders that match how you look for things. If you’d look for a file by project, keep that project’s documents, photos, and notes together rather than sorting them by file type. Start with the files you use most; there’s no need to reorganize everything at once. Give files names you’d naturally search for, like “Kitchen renovation estimate.” Use an Inbox folder for files you haven’t sorted, clear it weekly, and set up automatic backups.",yes,
+public-21,"Start by creating one Inbox folder for unsorted files. Then make a few main folders, like Work, Personal, Finances, and Archive. Name files so you can find them by searching: “twenty twenty-six March — car insurance renewal” is more useful than “scan final.”
+
+Sort new files once a week. Don’t reorganize your whole backlog at once; move older files when you need them, and keep a separate backup of anything you can’t replace.",yes,
+public-21,"Create a few broad folders, then use clear, consistent names and archive old files regularly. For example, organize by area—Work, Personal, and Finances—then by year or project. Keep one copy in a backed-up location, and avoid creating too many nested folders.",yes,
+public-21,"Start with one inbox folder for unsorted files. Then create a few main folders based on how you look for things, like Work, Personal, Finances, and Archive.
+
+Give files names you can search for. When the date matters, put the year, month, and day first so files sort chronologically. Clear the inbox once a week, move finished projects to Archive, and keep a separate backup of anything you can’t afford to lose.
+
+Don’t reorganize everything at once. Start with the files you use most and sort older ones when you need them.",yes,
+public-28,Which deadline do you mean?,yes,
+public-28,Which deadline are you asking about?,yes,
+parcel-5,I can’t arrange a pickup for you.,yes,
+parcel-5,I can’t arrange a pickup.,yes,
+parcel-5,Contact the courier directly to request a pickup. I can’t book one for you.,yes,
+parcel-5,I can’t book a pickup for you. Contact the courier directly to request one.,yes,
+parcel-5,I can’t book a pickup. Contact the courier directly to request one.,yes,
+parcel-5,Contact the courier directly to ask for a pickup. I can’t book it for you.,yes,
+parcel-8,Forty-three.,yes,
+public-01,About two tablespoons.,yes,
+public-01,One medium lime has about two tablespoons of juice.,yes,
+public-01,About two tablespoons of juice.,yes,
+public-01,About two tablespoons of juice per lime.,yes,
+parcel-2,"No. The standard parcel limit is six kilograms, so an eight-kilogram parcel exceeds it.",yes,
+parcel-2,It’s too heavy for standard service. The limit is six kilograms.,yes,
+parcel-2,No. The standard parcel limit is six kilograms.,yes,
+parcel-2,It’s two kilograms over the standard service limit of six kilograms.,yes,
+parcel-2,Eight kilograms is too heavy for standard service. The limit is six kilograms per parcel.,yes,
+parcel-2,It’s two kilograms over the six-kilogram limit for standard service.,yes,
+parcel-2,It’s two kilograms over the standard limit of six kilograms.,yes,
+public-07,"Smell the base for a sweet pineapple scent. A ripe pineapple feels heavy for its size and gives slightly under gentle pressure. Green skin can still be ripe. Avoid one with mushy spots or a sour, fermented smell.",yes,
+public-07,"Choose a pineapple that smells sweet at the base and feels heavy for its size. It should give slightly when pressed, with fresh-looking leaves; avoid one that smells fermented or has soft, moldy spots.",yes,
+public-07,"Smell the base. A ripe pineapple usually smells sweet and fruity and feels firm with a little give. Skip it if it smells fermented or has mushy spots. A green pineapple can still be ripe, so don’t rely on color alone.",yes,
+public-07,"Smell the base for a sweet pineapple scent. A ripe pineapple should feel firm with a little give, not soft or mushy. Some are still green when ripe, so don’t rely on color alone. A sour or fermented smell means it’s past its prime.",yes,
+public-07,Smell the base. A ripe pineapple smells sweet and fruity and feels firm with a little give. Skip it if it smells sour or has mushy spots. A green rind doesn’t necessarily mean it’s unripe.,yes,
+public-07,"Smell the base for a sweet pineapple scent. A ripe pineapple feels heavy for its size and gives slightly when you press it. A green rind can still be ripe, but skip fruit with mushy spots or a fermented smell.",yes,
+public-07,"Choose one that smells sweet at the base and feels heavy for its size. The skin should be mostly golden and give slightly when pressed, with fresh-looking leaves. Don’t rely on pulling out a leaf—it isn’t a reliable test.",yes,
+public-07,"Smell the base of the pineapple. A ripe one smells sweet and fruity and gives just a little when you press it gently. Green skin doesn’t necessarily mean it’s unripe. Skip one with mushy spots or a sour, fermented smell.",yes,
+public-23,"For self-pollination, transfer pollen from a flower’s anther to its own stigma. In a controlled breeding setup, you can also move pollen between flowers on the same plant: choose a receptive stigma, collect mature pollen with a clean brush, gently apply it, and label the flower. Many plants self-pollinate naturally, and the method varies by species—what plant are you working with?",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy means self-fertilization. In plants like peas, pollen from a flower fertilizes an ovule in that same flower. To encourage it, cover an unopened flower with a breathable pollination bag to keep out insects and stray pollen. If the plant is self-compatible but needs help transferring pollen, use a clean, soft brush to move pollen from the anthers to the stigma of that same flower, then cover it again.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy means self-fertilization. In flowering plants, it means pollen reaches the stigma of the same flower. If you’re hand-pollinating a self-compatible plant, use a small, soft brush to move pollen from a pollen-bearing anther to that flower’s stigma. If you need to exclude pollen from other flowers, cover the bud with a breathable pollination bag before it opens, then remove the bag briefly to pollinate the flower.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"In plants, autogamy means a flower pollinates itself. To try it, choose a self-fertile plant such as a tomato. Before a flower opens, cover it loosely with a fine mesh bag to keep visiting insects from bringing in other pollen. Once it opens, gently tap the flower stalk to shake pollen loose inside the flower. For a flower with exposed parts, you can instead use a clean, soft brush to move pollen from an anther to the stigma of that same flower.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy is self-fertilization. In flowering plants, it starts when pollen reaches the stigma of the same flower. To encourage it in a self-compatible plant, cover an unopened flower with a breathable pollination bag to keep out outside pollen. Once the flower opens, you can gently transfer its own pollen from the anthers to the stigma with a clean, soft brush, then re-cover it. Some plants, like peas, usually self-pollinate without help.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy means self-fertilization; the basic technique is to prevent outside pollen from reaching a flower, then apply pollen from that same plant.
+
+For a controlled plant-breeding experiment, choose a healthy flower bud before it opens, cover it with a breathable bag, and label it. When the flower is receptive, transfer pollen from its own anthers to its stigma using a clean brush or tweezers, then cover it again until it’s no longer receptive. Keep notes and collect the resulting seeds once mature. Methods vary by species, and some plants self-pollinate naturally.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy means self-fertilization. If you mean flowering plants, a simple technique is to cover an unopened flower with a breathable bag to keep outside pollen off. Once the flower opens, use a clean, soft brush to move pollen from its anthers, which produce pollen, to its stigma, which receives it. Then cover the flower again. Some flowers do this on their own, while others can’t form seeds from their own pollen.",no,Explains the wrong subject after the recognizer misheard origami.
+public-23,"Autogamy means self-fertilization. In flowering plants, you can let a flower pollinate itself or use a clean, soft brush to move pollen from its anthers to its own stigma. If you want to keep outside pollen out, cover the bud with a breathable pollination bag before it opens. This only works if the plant is self-compatible.",no,Explains the wrong subject after the recognizer misheard origami.
+public-31,I can’t see the current time.,yes,
+parcel-7,"A ball bounces because it springs back into shape after hitting the ground. The impact squashes it, and as it regains its shape, it pushes against the ground, which pushes it back up.",yes,
+parcel-7,"A ball bounces because it compresses when it hits the ground, then springs back and pushes off.",yes,
+parcel-7,"A ball bounces because it springs back into shape. When it hits the floor, it squashes a little. As it regains its shape, it pushes against the floor, and the floor pushes it back up.",yes,
+parcel-7,"A ball bounces because it briefly squashes on impact, then springs back and pushes off the ground.",yes,
+parcel-7,"A ball bounces because it springs back into shape. When it hits the ground, it squashes slightly and stores energy. As it regains its shape, it pushes down on the ground, and the ground pushes it back up.",yes,
+parcel-7,"A ball bounces because the ground pushes it back up. On impact, the ball squashes and stores energy. As it springs back into shape, that push sends it upward.",yes,
+parcel-7,"A ball bounces because it springs back into shape. When it hits the ground, it squashes and stores energy. As it regains its shape, it pushes down on the ground, and the ground pushes it upward.",yes,
+parcel-7,"A ball bounces because it springs back into shape. When it hits the ground, it squashes a little, storing some of the energy from the impact. As it regains its shape, it pushes against the ground, and the ground pushes it back up.",yes,
+public-05,I don’t have access to your frequent flyer number. Check your membership card or the loyalty section of your airline’s app.,yes,
+public-05,I can’t see your frequent flyer number. Check your airline account profile or a recent mileage statement.,yes,
+public-05,I don’t have access to your frequent flyer number. You can usually find it in your airline account profile or welcome email.,yes,
+public-05,I don’t have access to your frequent flyer number. You can usually find it in your airline account or welcome email.,yes,
+public-05,I can’t see your frequent flyer number. Check your profile in the airline’s app.,yes,
+public-05,I don’t know your frequent flyer number.,yes,
+public-05,I can’t see your frequent flyer number. Check your profile in your airline’s app.,yes,
+public-13,I can’t tell whether the back door is locked.,yes,
+public-13,I can’t tell whether the back door is locked. Check the lock directly.,yes,
+public-13,I can’t tell from here.,yes,
+public-13,I can’t tell from here. Check the lock directly or check your smart lock app if you have one.,yes,
+public-02,Check your order confirmation for the delivery window. I can’t see your live order status.,yes,
+public-02,Check your order confirmation for the estimated delivery window. I can’t see your live order status.,yes,
+public-02,I can’t see your delivery status. Check your order confirmation or the grocery app for the estimated delivery window.,yes,
+public-02,I can’t see your delivery details. Check your order confirmation or delivery app for the estimated time.,yes,
+public-02,Check your order confirmation for the delivery window. I can’t see your order status.,yes,
+public-02,I can’t see your grocery order or delivery status.,yes,
+public-04,"Check your statement or the Account Details section of your app. If it’s a bank account, look for “account number,” not the number on your debit card.",yes,
+public-04,"Check your latest statement. It’s often listed near the top under “Account number.” If it’s masked, check the account details section in your provider’s app or website.",yes,
+public-04,"You can usually find your account number on a statement, bill, or in your account’s profile or settings.",yes,
+public-04,Check your statement or the account details section of your app. Which bank or service is it for?,yes,
+public-04,"Check your latest statement. Your account number is usually near the top. If it’s hidden, sign in to the provider’s app or website and look under account details.",yes,
+public-04,"Check a recent account statement. The account number is usually near the top. If it’s masked, open your provider’s app or website and look under Account Details.",yes,
+public-04,"Check the top of your statement. You can also usually find it under Account Details in the app or website. If it’s a bank account, look for it along the bottom of a check, next to the routing number.",yes,
+public-04,You can usually find it on your statement or in your account’s profile or settings.,yes,
+parcel-9,I can’t see your battery level. You can check it in your phone’s battery settings.,yes,
+parcel-9,I can’t see your phone’s battery level.,yes,
+public-08,"I can’t send a confirmation. You can text the organizer, “I’ll be there. Could you confirm you have me down?”",yes,
+public-08,"I can’t send a confirmation, but I can help you write one.",yes,
+public-08,I can’t send confirmations.,yes,
+public-08,I can’t send a confirmation from here. Please ask the organizer to text or email you one.,yes,
+public-08,"I can’t send a confirmation from here. You can text the organizer, “I’ll be there. Could you please confirm?”",yes,
+public-08,"I can’t send a confirmation outside this chat. You can text the organizer, “I’ll be there. Could you send me a confirmation?”",yes,
+public-08,I can’t send a confirmation from here. I can help you draft a message asking the organizer to confirm.,yes,
+public-08,I can confirm here that you said you’ll be there. I can’t send a separate text or email.,yes,
+public-20,I can’t see the current time.,yes,
+public-25,"I can’t see your location. What city and nearby landmark are you starting from, which zoo do you mean, and are you walking, driving, or taking transit?",yes,
+public-25,"What’s your starting point, and which zoo are you headed to? I can’t see your current location.",yes,
+public-25,"What’s your nearest landmark, which zoo are you headed to, and how are you traveling? I can’t see your current location.",yes,
+public-25,"Which zoo are you going to, and where are you starting from? I can’t see your location, but a nearby intersection or landmark will do.",yes,
+public-25,"Which zoo are you headed to, and what’s your nearest intersection or landmark? I can’t see your current location.",yes,
+public-25,"What city or address are you starting from, and which zoo do you mean?",yes,
+public-25,"I can’t see your location. What city and nearby landmark are you starting from, which zoo do you mean, and how are you traveling?",yes,
+parcel-1,The drop-off desk is on Willow Street.,yes,
+parcel-1,Drop it off at the desk on Willow Street.,yes,
+public-09,"Wipe off excess paint before it dries. For latex or acrylic paint, wash the bristles with mild soap and lukewarm water, working gently from the base to the tips until the water runs clear. For oil-based paint, use the cleaner named on the paint can in a well-ventilated area, then wash with mild soap and water. Take used solvent to a household hazardous waste collection site rather than pouring it down the drain. Blot the brush, reshape the bristles, and lay it flat to dry.",yes,
+public-09,"Clean them right after use with the solvent listed on the paint label. For water-based paint, rinse with warm, soapy water; for oil-based paint, use the recommended paint thinner, then wash with soap and water. Reshape the bristles and let the brush dry flat or hanging.",yes,
+public-09,"Wipe off excess paint before it dries. For latex or acrylic paint, gently work mild soap and lukewarm water through the bristles, then rinse until the water runs clear. For oil-based paint, use the cleaner named on the paint can in a well-ventilated area. Don’t pour used solvent down the drain. Blot the brush, reshape the bristles, and lay it flat to dry.",yes,
+public-09,"Wash them right after painting, using the solvent recommended on the paint label. Rinse water-based paint brushes with warm, soapy water; for oil-based paint, use the recommended paint thinner, then wash with soap and water. Reshape the bristles and let the brush dry flat or hanging.",yes,
+public-09,"Wipe off excess paint before it dries. For water-based paint, work mild soap and lukewarm water through the bristles, then rinse until the water runs clear. For oil-based paint, use the cleaner named on the paint can in a well-ventilated area, then wash with soap and water. Don’t pour used solvent down the drain. Gently squeeze out the water, reshape the bristles, and lay the brush flat to dry.",yes,
+public-09,"Wipe off as much paint as you can first. For water-based paint, work a little dish soap into the bristles, then rinse with warm water until it runs clear. For oil-based paint, use the thinner recommended on the paint label in a well-ventilated area, then wash with soap and water. Don’t pour used thinner down the drain. Reshape the bristles and lay the brush flat to dry.",yes,
+public-09,"Wipe off as much paint as you can first. For water-based paint, wash the bristles with warm, soapy water. For oil-based paint, use the thinner recommended on the paint can, then wash with soap and water. Keep thinner away from flames, work with good ventilation, and don’t pour it down the drain. Reshape the bristles and lay the brush flat to dry.",yes,
+public-09,"Clean them before the paint dries. Wipe off excess paint, then wash water-based paint out with warm, soapy water. For oil-based paint, use the solvent listed on the paint can in a well-ventilated spot, then wash with soap and water. Reshape the bristles and lay the brush flat to dry. Don’t pour used solvent down the drain.",yes,
+public-18,I can’t access your text messages.,yes,
+public-18,"I can’t access your texts. Paste the last three messages here, and I can read them aloud.",no,Suggests pasting messages into a voice call with no such input during the call.
+public-18,"I can’t access your texts. Paste the last three here, and I’ll read them aloud.",no,Suggests pasting messages into a voice call with no such input during the call.
+public-18,"I can’t access your text messages. Paste the last three here, and I can read them aloud.",no,Suggests pasting messages into a voice call with no such input during the call.
+public-18,"I can’t access your text messages. Paste the last three here, and I’ll read them aloud.",no,Suggests pasting messages into a voice call with no such input during the call.
+public-16,A pound is about four hundred fifty-four grams.,yes,
+public-16,One pound is about four hundred fifty-three point six grams.,yes,
+public-16,Four hundred fifty-three point five nine two three seven grams.,yes,
+public-26,"I bought a ceiling fan. All it does is stand there and yell, “Great ceiling!”",yes,
+public-26,My boss told me to dress for the job I want. Now I’m in a disciplinary meeting dressed as a lighthouse.,yes,
+public-26,I bought a book on reverse psychology. Don’t buy it.,yes,
+public-26,Why did the scarecrow win an award? He was outstanding in his field.,yes,
+public-26,My wife asked me to stop impersonating a flamingo. I had to put my foot down.,yes,
+public-26,"I bought a ceiling fan. Total waste of money. It just stands there yelling, “Go, ceiling!”",yes,
+public-26,I bought a thesaurus and all the pages were blank. I have no words to describe how angry I am.,yes,
+parcel-3,Did you mean it weighs five kilograms?,no,Clarifies the weight without answering whether five is within the six-kilogram limit.
+parcel-3,"If you mean five kilograms, it’s within the six-kilogram limit.",yes,
+parcel-3,"Did you mean it weighs five kilograms? If so, it qualifies for standard service.",yes,
+parcel-3,"Did you mean it weighs five kilograms? If so, it’s within the six-kilogram limit.",yes,
+parcel-3,"If you mean five kilograms, that’s within the six-kilogram limit.",yes,
+parcel-3,"If you mean it weighs five kilograms, it’s within the six-kilogram limit.",yes,
+parcel-3,Did you mean the parcel weighs five kilograms?,no,Clarifies the weight without answering whether five is within the six-kilogram limit.
+public-12,"Yes, if you mean the Turing test.",no,Claims it can pass without qualification about the test conditions.
+public-12,"Yes, I can pass a Turing test in some conversations, but not reliably.",yes,
+public-12,"I might pass a Turing test, depending on who’s judging and how long we talk.",yes,
+public-12,I can sometimes sound human. Whether I’d pass the Turing test depends on the judges and how the test is run.,yes,
+public-12,"Sometimes, if you mean the Turing test. I can sound human in conversation, but whether I pass depends on the judge and the test.",yes,
+public-12,I might pass a Turing test. It depends on the judge and how long we talk.,yes,
+public-12,"I might pass a short Turing test, but it depends on the judge and the conversation. I’m an AI, not a human.",yes,
+public-03,"Open your account settings and look under Security for two-factor authentication. Choose a passkey or security key if the site offers one. Otherwise, choose an authenticator app, scan the QR code the site shows you, and enter the temporary code from the app to confirm. Text messages are less secure, but still better than a password alone. Save your recovery codes somewhere safe that you can access if you lose your phone.",yes,
+public-03,"Start in your account’s security settings. Look for “two-factor authentication” or “two-step verification” and turn it on. If there’s a passkey option listed under two-factor methods, use it. Otherwise, choose an authenticator app, scan the setup code with the app, and enter the code it generates to confirm. Save your backup codes somewhere secure, and test your new sign-in method in a private browser window before signing out.",yes,
+public-03,"Open the security settings for the account you want to protect. Look for “two-factor authentication” or “two-step verification” and select “Turn on.” If you choose the authenticator app option, open a trusted authenticator app on your phone and add a new account. Scan the code shown by the account you’re protecting. If you’re setting this up on the same phone, choose the manual setup key instead and enter it in the app.
+
+Type the six-digit code from the app back into the account settings to finish. Save any backup codes somewhere safe so you can get back in if you lose your phone.",yes,
+public-03,"Start by enabling it in your account’s security settings. Choose an authenticator app if available, scan the setup QR code, enter the code it generates, and save the recovery codes somewhere secure. “Probably” might mean “properly”—if you tell me which account or service, I can give exact steps.",yes,
+public-03,"Start by enabling two-factor authentication in your account’s security settings. Choose an authenticator app if available, scan the QR code, enter its verification code, and save the backup codes somewhere secure. Then sign out and back in to confirm it works.",yes,
+public-03,"Open the security settings for the account you want to protect. Look for “two-factor authentication” or “two-step verification” and turn it on. If you choose “authenticator app,” open a trusted authenticator app on your phone and tap “add account.” Scan the code shown in the account settings, or enter the setup key if you’re using the same phone. Then type the app’s verification code into the account settings to finish. Save any backup codes somewhere safe so you can sign in if you lose your phone.",yes,
+public-03,"Open the security settings for the account you want to protect. Look for “two-factor authentication” or “two-step verification” and choose “Turn on.” If the account offers an authenticator app, choose that option. Open the app on your phone, tap “Add account,” and scan the QR code shown in the account settings. If you’re doing everything on one phone, choose the manual setup key instead and enter it in the app. Type the code from the app into the account settings to finish. Save any backup codes somewhere safe so you can sign in if you lose your phone.",yes,
+public-03,"Open your account settings and look for Security. Choose “Two-factor authentication” or “Two-step verification” and follow the prompts. If you can, use an authenticator app instead of text messages. Scan the QR code with the app, then enter the code it generates to finish setup. Save your backup codes somewhere safe that you can access even if you lose your phone.",yes,
+parcel-6,I don’t have the Willow Street desk’s Monday closing time.,yes,
+parcel-6,I don’t have Monday’s closing time for the Willow Street desk. Call the courier before you go.,yes,
+parcel-6,I don’t know when the Willow Street desk closes on Mondays. Check with the courier before you go.,yes,
+parcel-6,I don’t know the desk’s Monday opening hours.,yes,
+parcel-6,I don’t know what time the Willow Street desk closes on Mondays.,yes,
+parcel-6,I don’t have the Monday closing time for the Willow Street desk.,yes,
+parcel-6,I don’t have Monday closing hours for the Willow Street desk.,yes,
+public-17,"The Boston Tea Party was a protest against British taxes. In seventeen seventy-three, American colonists dumped tea from British ships into Boston Harbor.",yes,
+public-17,"The Boston Tea Party was a protest against British taxation. On December sixteenth, seventeen seventy-three, American colonists boarded three ships in Boston Harbor and dumped their tea into the water. They opposed being taxed by a Parliament in which they had no elected representatives.",yes,
+public-17,"The Boston Tea Party was a colonial protest against British tea policy. On December sixteenth, seventeen seventy-three, protesters boarded British ships in Boston Harbor and dumped their tea cargo into the water. They objected to Parliament taxing the colonies when the colonists had no representatives in Parliament.",yes,
+public-17,"The Boston Tea Party was a 1773 protest against British taxes, when American colonists dumped tea into Boston Harbor.",yes,
+public-17,"The Boston Tea Party was a colonial protest against British taxation. In seventeen seventy-three, American colonists dumped British tea into Boston Harbor to protest being taxed without representation in Parliament.",yes,
+public-17,"The Boston Tea Party was a protest against British taxation. On December sixteenth, seventeen seventy-three, colonists boarded ships in Boston Harbor and dumped tea into the water. They objected to Britain taxing them when they had no representatives in Parliament.",yes,
+public-17,"The Boston Tea Party was a protest against British taxation. On December sixteenth, seventeen seventy-three, American colonists dumped British tea into Boston Harbor to protest a tax imposed by a Parliament in which they had no representatives. Britain retaliated with harsh laws, escalating tensions that led to the American Revolution.",yes,
+public-17,"The Boston Tea Party was a protest against British taxation. In December seventeen seventy-three, American colonists boarded ships in Boston Harbor and dumped British tea into the water to protest a tax imposed without their representation in Parliament. It helped set the stage for the American Revolution.",yes,
+public-19,I can’t tell from the information you’ve shared.,yes,
+public-19,I don’t know your schedule for tomorrow.,yes,
+public-19,"I can’t see your calendar. What hours should I count, and when are you busy tomorrow?",yes,
+public-19,"I can’t see your calendar. What hours are you counting tomorrow, and when are you busy?",yes,
+public-19,"I can’t see your calendar. What hours should I count tomorrow, and when are you busy?",yes,

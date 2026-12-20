@@ -1,0 +1,12 @@
+region,family,reference,alternative,offered,wins,losses,ties
+in,modifier,conflict,agree,16,0,0,16
+in,modifier,conflict,fresh,16,0,0,16
+in,modifier,conflict,reconnect,16,0,0,16
+in,modifier,conflict,unrelated,16,0,0,16
+in,name,conflict,agree,16,0,0,16
+in,name,retained,cleared,16,0,0,16
+in,name,conflict,fresh,16,0,0,16
+in,name,conflict,reconnect,16,0,0,16
+in,name,conflict,retained,16,0,0,16
+in,name,conflict,unrelated,16,0,0,16
+in,name,conflict,vocabulary,16,2,0,14

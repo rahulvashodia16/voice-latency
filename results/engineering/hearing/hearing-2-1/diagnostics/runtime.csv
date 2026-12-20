@@ -1,0 +1,5 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+clarify,hearing-2-1-clarify,livekit,10,1,True,321,2.156,0,7.41,8.376,3568,8.135292,2513,14.134083,0,0,0,1556,1,0,0,0,0,0,0,0,0,54,9,0,1
+clarify,hearing-2-1-clarify,pipecat,10,1,True,303,12.616,0,8.514,10.096,3478,8.89875,2332,14.48675,0,0,0,1787,1,0,0,0,0,0,0,0,0,61,10,0,1
+hearing,hearing-2-1-hearing,livekit,10,1,True,330,2.699,0,8.364,8.744,3672,11.6865,2601,12.339833,0,0,0,1624,1,0,0,0,0,0,0,0,0,56,10,0,1
+hearing,hearing-2-1-hearing,pipecat,10,1,True,313,3.232,0,8.913,9.351,3601,12.219292,2510,24.437959,0,0,0,1579,1,0,0,0,0,0,0,0,0,57,12,1,2

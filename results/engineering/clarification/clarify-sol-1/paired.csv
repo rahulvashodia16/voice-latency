@@ -1,0 +1,13 @@
+worker,index,arm,base_uid,base_recorded,base_aligned,base_ms,base_quality,base_correct,base_fast,base_success,base_early,base_louder_success,base_starts,base_submitted,base_released,base_both_20,candidate_uid,candidate_recorded,candidate_aligned,candidate_ms,candidate_quality,candidate_correct,candidate_fast,candidate_success,candidate_early,candidate_louder_success,candidate_starts,candidate_submitted,candidate_released,candidate_both_20,correct_delta,success_delta
+livekit,1,clarify,925d421dbb819986,True,True,858.333,False,False,False,False,False,False,5,38,38,False,7544183983c471c1,True,True,1283.667,True,True,False,False,False,False,6,47,47,False,1,0
+livekit,2,clarify,a953840b15294e20,True,True,783.0,False,False,False,False,False,False,4,30,30,False,0cc1e73e51cebfe1,True,True,1000.333,False,False,False,False,False,False,5,30,30,False,0,0
+livekit,3,clarify,7e50d9cb1bd13ea2,True,True,1103.333,True,True,False,False,False,False,4,29,29,False,98b298c2c598c8d7,True,True,920.667,True,True,False,False,False,False,6,29,29,False,0,0
+livekit,4,clarify,18b83c749ace53fb,True,True,624.333,True,True,False,False,False,False,6,43,43,False,daa108f89fde559c,True,True,1618.667,True,True,False,False,False,False,5,43,43,False,0,0
+livekit,5,clarify,99b7ed1c7ebce806,True,True,891.0,False,False,False,False,False,False,7,59,59,False,1ecffe96c8365e61,True,True,,False,False,False,False,False,False,5,43,0,False,0,0
+livekit,6,clarify,83ed25f92c47283b,True,True,1098.0,True,True,False,False,False,False,3,46,46,False,3a83ab90e33ac3f3,True,True,904.333,True,True,False,False,False,False,4,55,55,False,0,0
+pipecat,1,clarify,a097951f4718472f,True,True,903.667,False,False,False,False,False,False,6,38,38,False,cc9fcab6eff317f0,True,True,917.333,True,True,False,False,False,False,5,47,47,False,1,0
+pipecat,2,clarify,21611f1b73f88d89,True,True,1071.333,False,False,False,False,False,False,5,30,30,False,2843ec91c4d5b8ab,True,True,1318.0,False,False,False,False,False,False,5,30,30,False,0,0
+pipecat,3,clarify,03a0533c74d08d05,True,True,730.667,True,True,False,False,False,False,5,29,29,False,8376eef875b63749,True,True,961.333,True,True,False,False,False,False,6,29,29,False,0,0
+pipecat,4,clarify,49f4bf83faa535b3,True,True,630.667,True,True,False,False,False,False,6,43,43,False,55978dad2a768849,True,True,962.333,False,False,False,False,False,False,7,43,43,False,-1,0
+pipecat,5,clarify,e79c04ec25cccf22,True,True,1068.333,False,False,False,False,False,False,5,50,50,False,d15a6b7309f8a57b,True,True,1069.0,True,True,False,False,False,False,6,47,47,False,1,0
+pipecat,6,clarify,08e20a642b9a7c06,True,True,1096.333,True,True,False,False,False,False,4,46,46,False,5d7e25cb473c35d2,True,True,1017.0,True,True,False,False,False,False,5,60,60,False,0,0

@@ -1,0 +1,13 @@
+source,codec,model,policy,n,words,edits,exact,normalized_words,normalized_edits,normalized_exact,empty,decodes,gained,lost,fewer_edits,more_edits,changed,wer,normalized_wer
+.local/work/corpus/new-v1,PCMU,small,dither,945,22886,1337,418,22917,1289,428,0,945,128,24,366,63,463,0.05842,0.056246
+.local/work/corpus/new-v1,PCMU,small,raw,945,22886,8280,314,22917,8241,324,241,945,0,0,0,0,0,0.361793,0.359602
+.local/work/corpus/new-v1,PCMU,small,retry_empty,945,22886,1530,402,22917,1479,413,0,1186,88,0,241,0,241,0.066853,0.064537
+.local/work/corpus/new-v1,PCMU,v2,dither,945,22886,995,484,22917,944,502,1,945,176,43,373,71,461,0.043476,0.041192
+.local/work/corpus/new-v1,PCMU,v2,raw,945,22886,9550,351,22917,9526,360,303,945,0,0,0,0,0,0.417286,0.415674
+.local/work/corpus/new-v1,PCMU,v2,retry_empty,945,22886,1007,496,22917,965,511,0,1248,145,0,302,1,303,0.044001,0.042108
+.local/work/corpus/new-v1,linear,small,dither,945,22886,1203,433,22917,1150,447,2,945,15,24,42,67,154,0.052565,0.050181
+.local/work/corpus/new-v1,linear,small,raw,945,22886,1159,442,22917,1107,455,0,945,0,0,0,0,0,0.050642,0.048305
+.local/work/corpus/new-v1,linear,small,retry_empty,945,22886,1159,442,22917,1107,455,0,945,0,0,0,0,0,0.050642,0.048305
+.local/work/corpus/new-v1,linear,v2,dither,945,22886,905,508,22917,859,522,3,945,21,30,56,55,136,0.039544,0.037483
+.local/work/corpus/new-v1,linear,v2,raw,945,22886,920,517,22917,885,529,2,945,0,0,0,0,0,0.040199,0.038618
+.local/work/corpus/new-v1,linear,v2,retry_empty,945,22886,913,518,22917,878,530,0,947,1,0,2,0,2,0.039893,0.038312

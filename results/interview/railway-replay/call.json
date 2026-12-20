@@ -1,0 +1,83 @@
+{
+  "notes": "The Railway Museum is next to Central Station. The main entrance faces River Road. The museum is closed on Tuesdays. Guided tours begin at two in the afternoon and last forty minutes. A tour costs six pounds per person. Visitors may bring a packed lunch and eat in the courtyard. Lockers are free. Dogs are not allowed except for assistance dogs.",
+  "order": [
+    "pipecat",
+    "livekit"
+  ],
+  "voice": "Daniel",
+  "setting": "adaptive",
+  "tuned": true,
+  "turns": [
+    {
+      "question": "Which station is closest to the Railway Museum?",
+      "expect": "Central Station",
+      "file": "caller-01.flac",
+      "end_ms": 2954.0,
+      "sha256": "e2d9a143a4bfb61e7873d4bb2a9dedb374f92f9c8359081bbad52a1a760889e3"
+    },
+    {
+      "question": "What road is the main entrance on?",
+      "expect": "River Road",
+      "file": "caller-02.flac",
+      "end_ms": 1967.0,
+      "sha256": "72ad2235ae6f08a40d0bdb7cd6258367c053e7b808f7f8d4cc4d1aeeb9b03073"
+    },
+    {
+      "question": "Can we visit on a Tuesday?",
+      "expect": "closed on Tuesdays",
+      "file": "caller-03.flac",
+      "end_ms": 1744.0,
+      "sha256": "35933af40694f794fbfcac04fb3e3819f93348a945169cdf0ba9b7aa183bc77d"
+    },
+    {
+      "question": "When does the guided tour start?",
+      "expect": "two in the afternoon",
+      "file": "caller-04.flac",
+      "end_ms": 1925.0,
+      "sha256": "60486859cfff5f2d578e62108ceaa88d80e61b044a5ec37fa303ad8b6f6300d5"
+    },
+    {
+      "question": "How long does it last?",
+      "expect": "forty minutes",
+      "file": "caller-05.flac",
+      "end_ms": 1582.0,
+      "sha256": "2278f4340bfd585e7380358305db758b35fb5323cc3f721f923da89b05786dc5"
+    },
+    {
+      "question": "What's the price for one person on the tour?",
+      "expect": "six pounds",
+      "file": "caller-06.flac",
+      "end_ms": 2519.0,
+      "sha256": "d4e281f5c59d02395ee466b6abfe0531ee1b48d06a7b4f0ce5d0dc0206ce9827"
+    },
+    {
+      "question": "Is there somewhere we can eat our packed lunch?",
+      "expect": "courtyard",
+      "file": "caller-07.flac",
+      "end_ms": 2601.0,
+      "sha256": "06ff43fb9abad206d3820ddc4ce5378832b675d55288c7e3293a61f6e9416c2a"
+    },
+    {
+      "question": "How much will it cost to use a locker?",
+      "expect": "free",
+      "file": "caller-08.flac",
+      "end_ms": 2098.0,
+      "sha256": "e4ca297d98f6f044b3a68fab1e5ce3f0bcf088b7fe37336d29b43c181c80fa2d"
+    },
+    {
+      "question": "Can I take my pet dog inside?",
+      "expect": "ordinary pets not allowed",
+      "file": "caller-09.flac",
+      "end_ms": 2231.0,
+      "sha256": "c59fbe53c4f2e4b63c7464aa108072acce9f81931ead85b8676fac4b0806c1cd"
+    },
+    {
+      "question": "What if it's an assistance dog?",
+      "expect": "assistance dogs allowed",
+      "file": "caller-10.flac",
+      "end_ms": 1821.0,
+      "sha256": "952a6efdfc73c8c58059612692e5705eaec90ed9f8b500455647093929bfa24c"
+    }
+  ],
+  "reference_mode": true
+}

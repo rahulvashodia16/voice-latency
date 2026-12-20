@@ -1,0 +1,371 @@
+{
+  "worker": "pipecat",
+  "recording": "pipecat.flac",
+  "sha256": "1d64cb95d500eb44fb4981619866bf02aca534ba2c4faf95a297fb44bdc22ebb",
+  "turns": [
+    {
+      "question": "Which station is closest to the Railway Museum?",
+      "expect": "Central Station",
+      "file": "caller-01.flac",
+      "end_ms": 2954.0,
+      "sha256": "e2d9a143a4bfb61e7873d4bb2a9dedb374f92f9c8359081bbad52a1a760889e3",
+      "ns": 80521455315500,
+      "end": 178432,
+      "aligned": true,
+      "start": 36640,
+      "first": 194976,
+      "ms": 344.667,
+      "heard": [
+        "Which station is closest to the railway museum?"
+      ],
+      "answers": [
+        "The museum is next to Central Station."
+      ]
+    },
+    {
+      "question": "What road is the main entrance on?",
+      "expect": "River Road",
+      "file": "caller-02.flac",
+      "end_ms": 1967.0,
+      "sha256": "72ad2235ae6f08a40d0bdb7cd6258367c053e7b808f7f8d4cc4d1aeeb9b03073",
+      "ns": 80528470238083,
+      "end": 467440,
+      "aligned": true,
+      "start": 373024,
+      "first": 483888,
+      "ms": 342.667,
+      "heard": [
+        "What road is the main entrance on?"
+      ],
+      "answers": [
+        "The main entrance faces River Road."
+      ]
+    },
+    {
+      "question": "Can we visit on a Tuesday?",
+      "expect": "closed on Tuesdays",
+      "file": "caller-03.flac",
+      "end_ms": 1744.0,
+      "sha256": "35933af40694f794fbfcac04fb3e3819f93348a945169cdf0ba9b7aa183bc77d",
+      "ns": 80534238176291,
+      "end": 733984,
+      "aligned": true,
+      "start": 650272,
+      "first": 750816,
+      "ms": 350.667,
+      "heard": [
+        "Can we visit on a Tuesday?"
+      ],
+      "answers": [
+        "The museum is closed on Tuesdays."
+      ]
+    },
+    {
+      "question": "When does the guided tour start?",
+      "expect": "two in the afternoon",
+      "file": "caller-04.flac",
+      "end_ms": 1925.0,
+      "sha256": "60486859cfff5f2d578e62108ceaa88d80e61b044a5ec37fa303ad8b6f6300d5",
+      "ns": 80539902767625,
+      "end": 1014800,
+      "aligned": true,
+      "start": 922400,
+      "first": 1033056,
+      "ms": 380.333,
+      "heard": [
+        "When does the guided tour start?"
+      ],
+      "answers": [
+        "Guided tours begin at two in the afternoon."
+      ]
+    },
+    {
+      "question": "How long does it last?",
+      "expect": "forty minutes",
+      "file": "caller-05.flac",
+      "end_ms": 1582.0,
+      "sha256": "2278f4340bfd585e7380358305db758b35fb5323cc3f721f923da89b05786dc5",
+      "ns": 80546002700666,
+      "end": 1290432,
+      "aligned": true,
+      "start": 1214496,
+      "first": 1306224,
+      "ms": 329.0,
+      "heard": [
+        "How long does it last?"
+      ],
+      "answers": [
+        "It lasts forty minutes."
+      ]
+    },
+    {
+      "question": "What's the price for one person on the tour?",
+      "expect": "six pounds",
+      "file": "caller-06.flac",
+      "end_ms": 2519.0,
+      "sha256": "d4e281f5c59d02395ee466b6abfe0531ee1b48d06a7b4f0ce5d0dc0206ce9827",
+      "ns": 80550815082500,
+      "end": 1566576,
+      "aligned": true,
+      "start": 1445664,
+      "first": 1584288,
+      "ms": 369.0,
+      "heard": [
+        "What's the price for one person on the tour?"
+      ],
+      "answers": [
+        "A tour costs six pounds per person."
+      ]
+    },
+    {
+      "question": "Is there somewhere we can eat our packed lunch?",
+      "expect": "courtyard",
+      "file": "caller-07.flac",
+      "end_ms": 2601.0,
+      "sha256": "06ff43fb9abad206d3820ddc4ce5378832b675d55288c7e3293a61f6e9416c2a",
+      "ns": 80557520176916,
+      "end": 1893072,
+      "aligned": true,
+      "start": 1768224,
+      "first": 1912512,
+      "ms": 405.0,
+      "heard": [
+        "Is there somewhere we can eat our packed lunch?"
+      ],
+      "answers": [
+        "Visitors may eat in the courtyard."
+      ]
+    },
+    {
+      "question": "How much will it cost to use a locker?",
+      "expect": "free",
+      "file": "caller-08.flac",
+      "end_ms": 2098.0,
+      "sha256": "e4ca297d98f6f044b3a68fab1e5ce3f0bcf088b7fe37336d29b43c181c80fa2d",
+      "ns": 80563835187500,
+      "end": 2171264,
+      "aligned": true,
+      "start": 2070560,
+      "first": 2189520,
+      "ms": 380.333,
+      "heard": [
+        "How much will it cost to use a locker?"
+      ],
+      "answers": [
+        "Lockers are free."
+      ]
+    },
+    {
+      "question": "Can I take my pet dog inside?",
+      "expect": "ordinary pets not allowed",
+      "file": "caller-09.flac",
+      "end_ms": 2231.0,
+      "sha256": "c59fbe53c4f2e4b63c7464aa108072acce9f81931ead85b8676fac4b0806c1cd",
+      "ns": 80568568036916,
+      "end": 2404976,
+      "aligned": true,
+      "start": 2297888,
+      "first": 2421696,
+      "ms": 348.333,
+      "heard": [
+        "Can I take my pet dog inside?"
+      ],
+      "answers": [
+        "Dogs are not allowed except for assistance dogs."
+      ]
+    },
+    {
+      "question": "What if it's an assistance dog?",
+      "expect": "assistance dogs allowed",
+      "file": "caller-10.flac",
+      "end_ms": 1821.0,
+      "sha256": "952a6efdfc73c8c58059612692e5705eaec90ed9f8b500455647093929bfa24c",
+      "ns": 80575400225083,
+      "end": 2713232,
+      "aligned": true,
+      "start": 2625824,
+      "first": 2730048,
+      "ms": 350.333,
+      "heard": [
+        "What if it's an assistant's dog?"
+      ],
+      "answers": [
+        "I can't confirm if an assistant's dog is allowed. Please ask for details about assistance dogs."
+      ]
+    }
+  ],
+  "events": [
+    {
+      "ns": 80520363876250,
+      "event": "ready"
+    },
+    {
+      "ns": 80521787651083,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80524706960500,
+      "event": "final",
+      "text": "Which station is closest to the railway museum?"
+    },
+    {
+      "ns": 80527113455125,
+      "event": "answer",
+      "text": "The museum is next to Central Station.",
+      "interrupted": false
+    },
+    {
+      "ns": 80528797479291,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80530716653583,
+      "event": "final",
+      "text": "What road is the main entrance on?"
+    },
+    {
+      "ns": 80532893881291,
+      "event": "answer",
+      "text": "The main entrance faces River Road.",
+      "interrupted": false
+    },
+    {
+      "ns": 80534627915125,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80536285936958,
+      "event": "final",
+      "text": "Can we visit on a Tuesday?"
+    },
+    {
+      "ns": 80538532947958,
+      "event": "answer",
+      "text": "The museum is closed on Tuesdays.",
+      "interrupted": false
+    },
+    {
+      "ns": 80540257521333,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80542106211583,
+      "event": "final",
+      "text": "When does the guided tour start?"
+    },
+    {
+      "ns": 80544653653041,
+      "event": "answer",
+      "text": "Guided tours begin at two in the afternoon.",
+      "interrupted": false
+    },
+    {
+      "ns": 80546366817208,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80547866199166,
+      "event": "final",
+      "text": "How long does it last?"
+    },
+    {
+      "ns": 80549483574750,
+      "event": "answer",
+      "text": "It lasts forty minutes.",
+      "interrupted": false
+    },
+    {
+      "ns": 80551166001625,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80553626072833,
+      "event": "final",
+      "text": "What's the price for one person on the tour?"
+    },
+    {
+      "ns": 80556133353875,
+      "event": "answer",
+      "text": "A tour costs six pounds per person.",
+      "interrupted": false
+    },
+    {
+      "ns": 80557857964416,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80560415930875,
+      "event": "final",
+      "text": "Is there somewhere we can eat our packed lunch?"
+    },
+    {
+      "ns": 80562472984750,
+      "event": "answer",
+      "text": "Visitors may eat in the courtyard.",
+      "interrupted": false
+    },
+    {
+      "ns": 80564187785250,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80566206031750,
+      "event": "final",
+      "text": "How much will it cost to use a locker?"
+    },
+    {
+      "ns": 80567203883833,
+      "event": "answer",
+      "text": "Lockers are free.",
+      "interrupted": false
+    },
+    {
+      "ns": 80568926817208,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80571066166541,
+      "event": "final",
+      "text": "Can I take my pet dog inside?"
+    },
+    {
+      "ns": 80574044123958,
+      "event": "answer",
+      "text": "Dogs are not allowed except for assistance dogs.",
+      "interrupted": false
+    },
+    {
+      "ns": 80575747234541,
+      "event": "speech_start"
+    },
+    {
+      "ns": 80577506233916,
+      "event": "final",
+      "text": "What if it's an assistant's dog?"
+    },
+    {
+      "ns": 80582702833208,
+      "event": "answer",
+      "text": "I can't confirm if an assistant's dog is allowed. Please ask for details about assistance dogs.",
+      "interrupted": false
+    },
+    {
+      "ns": 80584107172916,
+      "event": "done"
+    }
+  ],
+  "offsets": [
+    34816,
+    370688,
+    647168,
+    919552,
+    1212416,
+    1443840,
+    1765376,
+    2068480,
+    2295808,
+    2623488
+  ],
+  "gaps": [],
+  "chromium": "160.0.8195.19"
+}

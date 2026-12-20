@@ -1,0 +1,12 @@
+arm,n,returned,accepted,bad,with_fallback,lost,gained,median_ms
+cloud,36,36,36,0,36,0,0,366.24
+full_agreement,36,0,0,0,36,0,0,
+full_bounded,36,1,0,1,35,1,0,14.582
+full_checked_grammar,36,0,0,0,36,0,0,
+full_reader,36,23,12,11,25,11,0,12.794
+int8_agreement,36,0,0,0,36,0,0,
+int8_bounded,36,0,0,0,36,0,0,
+int8_checked_grammar,36,0,0,0,36,0,0,
+int8_grammar,36,0,0,0,36,0,0,
+int8_local_quote,36,14,11,3,33,3,0,253.22
+int8_reader,36,23,12,11,25,11,0,10.081

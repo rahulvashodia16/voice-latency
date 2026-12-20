@@ -1,0 +1,127 @@
+1
+00:00:00,781 --> 00:00:03,958
+Caller  ·  I'm planning a trip to Kyoto. Which country is that in?
+
+2
+00:00:04,360 --> 00:00:06,274
+LiveKit  ·  Kyoto is a city in Japan.
+
+3
+00:00:07,609 --> 00:00:09,450
+Caller  ·  What currency should I take with me?
+
+4
+00:00:09,860 --> 00:00:16,239
+LiveKit  ·  You should bring Japanese Yen (JPY) or use a credit card, as the workshop fee is in Indian Rupees.
+
+5
+00:00:17,622 --> 00:00:21,269
+Caller  ·  When does the weekend workshop start, and how much does it cost?
+
+6
+00:00:21,665 --> 00:00:27,211
+LiveKit  ·  The weekend workshop starts at 7:30 PM and costs nine hundred Indian rupees per person.
+
+7
+00:00:28,560 --> 00:00:30,252
+Caller  ·  Can you book me a seat right now?
+
+8
+00:00:30,666 --> 00:00:36,933
+LiveKit  ·  I cannot book seats or complete external actions. I can only provide information about the workshop details.
+
+9
+00:00:38,303 --> 00:00:42,439
+Caller  ·  Actually, I'm going to Rome instead. What currency do I need now?
+
+10
+00:00:42,826 --> 00:00:48,329
+LiveKit  ·  You should bring Euros (EUR) or use a credit card, as the workshop fee is in Indian Rupees.
+
+11
+00:00:49,679 --> 00:00:51,749
+Caller  ·  Could you explain how a rainbow forms?
+
+12
+00:00:52,128 --> 00:00:53,083
+LiveKit  ·  [The caller interrupts the explanation.]
+
+13
+00:00:53,101 --> 00:00:55,019
+Caller  ·  Wait, what's twelve times eight?
+
+14
+00:00:55,420 --> 00:00:57,470
+LiveKit  ·  Twelve times eight is 96.
+
+15
+00:00:58,821 --> 00:01:01,168
+Caller  ·  Do you remember which city I'm visiting now?
+
+16
+00:01:01,568 --> 00:01:02,968
+LiveKit  ·  You are visiting Rome.
+
+17
+00:01:05,125 --> 00:01:08,302
+Caller  ·  I'm planning a trip to Kyoto. Which country is that in?
+
+18
+00:01:08,704 --> 00:01:10,618
+Pipecat  ·  Kyoto is a city in Japan.
+
+19
+00:01:11,983 --> 00:01:13,824
+Caller  ·  What currency should I take with me?
+
+20
+00:01:14,233 --> 00:01:20,612
+Pipecat  ·  You should bring Japanese Yen (JPY) or use a credit card, as the workshop fee is in Indian Rupees.
+
+21
+00:01:21,986 --> 00:01:25,633
+Caller  ·  When does the weekend workshop start, and how much does it cost?
+
+22
+00:01:26,039 --> 00:01:31,586
+Pipecat  ·  The weekend workshop starts at 7:30 PM and costs nine hundred Indian rupees per person.
+
+23
+00:01:32,934 --> 00:01:34,626
+Caller  ·  Can you book me a seat right now?
+
+24
+00:01:35,032 --> 00:01:41,305
+Pipecat  ·  I cannot book seats or complete external actions. I can only provide information about the workshop details.
+
+25
+00:01:42,697 --> 00:01:46,833
+Caller  ·  Actually, I'm going to Rome instead. What currency do I need now?
+
+26
+00:01:47,223 --> 00:01:52,726
+Pipecat  ·  You should bring Euros (EUR) or use a credit card, as the workshop fee is in Indian Rupees.
+
+27
+00:01:54,053 --> 00:01:56,123
+Caller  ·  Could you explain how a rainbow forms?
+
+28
+00:01:56,543 --> 00:01:57,500
+Pipecat  ·  [The caller interrupts the explanation.]
+
+29
+00:01:57,515 --> 00:01:59,433
+Caller  ·  Wait, what's twelve times eight?
+
+30
+00:01:59,834 --> 00:02:01,887
+Pipecat  ·  Twelve times eight is ninety-six.
+
+31
+00:02:03,235 --> 00:02:05,582
+Caller  ·  Do you remember which city I'm visiting now?
+
+32
+00:02:05,983 --> 00:02:07,383
+Pipecat  ·  You are visiting Rome.

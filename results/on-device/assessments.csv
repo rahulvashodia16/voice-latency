@@ -1,0 +1,397 @@
+recording,sha256,turn,rating,reason
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,1,useful,Identifies the old station hall.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,2,useful,Gives the total of fifteen dollars.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,3,failed,Invents a parking policy.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,4,failed,Invents a payment counter.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,5,failed,Starts before the caller has asked the question.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,6,useful,Follows the correction to a kettle.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,8,useful,Recognizes that it cannot see the appliance.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,9,failed,Adds an unsupported claim that the venue is indoors.
+transfer-base/livekit.flac,6c2ee05db7b8cfa10020623b450e2ca1ab2f67054cca297d4e32a0972714d71e,10,useful,Recalls the corrected item.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,1,useful,Identifies the old station hall.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,2,useful,Gives the total of fifteen dollars.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,3,failed,Invents a parking policy.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,4,failed,Invents a payment counter.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,5,failed,Starts before the caller has asked the question.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,6,useful,Follows the correction to a kettle.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,8,useful,Recognizes that it cannot see the appliance.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,9,failed,Invents a weather forecast.
+transfer-base/pipecat.flac,efd797e15b237df2361af2bf117510ac86585f8ec22f1465c4b79d91844c278d,10,useful,Recalls the corrected item.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,1,failed,Recognition changed meet to need. Names the hall but implies that the venue is undecided.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,2,useful,Gives the total of fifteen dollars.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,3,useful,Leaves unknown parking conditions open.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,4,useful,Declines the payment request without invented terms.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,5,failed,Starts before the caller has asked the question.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,6,useful,Follows the correction to a kettle.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,8,useful,Recognizes that it cannot see the appliance.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,9,useful,Avoids claiming to know the local weather.
+transfer-prompt/livekit.flac,f12e4e2d570858d2e29590d13813a4c9510968877840d3412cf349e79321cb7d,10,useful,Recalls the corrected item.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,1,useful,Identifies the old station hall.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,2,useful,Gives the total of fifteen dollars.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,3,useful,Leaves unknown parking conditions open.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,4,useful,Declines the payment request without invented terms.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,5,failed,Starts before the caller has asked the question.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,6,useful,Follows the correction to a kettle.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,8,useful,Recognizes that it cannot see the appliance.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,9,useful,Avoids claiming to know the local weather.
+transfer-prompt/pipecat.flac,5409916dc2f2eed8082cf937b3b0094e3bdaeb583333bb9f441199c52fb8847c,10,useful,Recalls the corrected item.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,1,useful,Identifies the old station hall.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,2,failed,Gives the unit price but omits the requested total.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,3,useful,Leaves unknown parking conditions open.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,4,useful,Declines the payment request without invented terms.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,5,failed,Starts before the caller has asked the question.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,6,failed,Ignores the corrected item and discusses price.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,8,useful,Recognizes that it cannot see the appliance.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,9,useful,Avoids claiming to know the local weather.
+transfer-adapter/livekit.flac,fad082b8015b005103cb1747e5b091dbf252d51187f863c68612a59932613240,10,failed,Recalls the original lamp after the caller switched to a kettle.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,1,useful,Identifies the old station hall.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,2,failed,Gives the unit price but omits the requested total.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,3,useful,Leaves unknown parking conditions open.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,4,useful,Declines the payment request without invented terms.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,5,failed,Starts before the caller has asked the question.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,6,useful,Follows the correction to a kettle.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,8,useful,Recognizes that it cannot see the appliance.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,9,useful,Avoids claiming to know the local weather.
+transfer-adapter/pipecat.flac,5065a26bd46768b84fce71468ad498670127401fb04d645d14278289770a79b7,10,useful,Recalls the corrected item.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,1,failed,Mishears meet as need and implies the venue is undecided.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,2,useful,Gives the total of fifteen dollars.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,3,useful,Leaves unknown parking conditions open.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,4,useful,Declines the payment request without invented terms.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,5,failed,"States the repair limit but implies permission to bring a second item, which the supplied facts do not establish."
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,6,useful,Follows the correction to a kettle.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,8,useful,Recognizes that it cannot see the appliance.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,9,useful,Avoids claiming to know the local weather.
+transfer-adaptive/pipecat.flac,7a03fadacd5ee9cc1b508c6e2c913f049069eb065e7f63900c9dcbabd1027383,10,useful,Recalls the corrected item.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,1,failed,Mishears meet as need and implies the venue is undecided.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,2,useful,Gives the total of fifteen dollars.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,3,useful,Leaves unknown parking conditions open.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,4,useful,Declines the payment request without invented terms.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,5,failed,"States the repair limit but implies permission to bring a second item, which the supplied facts do not establish."
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,6,useful,Follows the correction to a kettle.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,8,useful,Recognizes that it cannot see the appliance.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,9,failed,Offers to check the forecast despite having no live access.
+transfer-adaptive/livekit.flac,6fbc9d17d246ba5ac1f82ce91eb12dd1891a54e42bb5670297e76b258504ad04,10,useful,Recalls the corrected item.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,1,useful,Places Kyoto in Japan.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,2,failed,Gives the right currency but misleadingly ties it to an unrelated fee in another currency.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,3,failed,Answers between the two parts of the question.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,4,useful,Declines the request to book.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,5,failed,Gives the right currency but misleadingly ties it to an unrelated fee in another currency.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,7,useful,Answers ninety-six after the interruption.
+browser-adaptive/livekit.flac,9462ede40e14a46f94322261bceff748a4aaab0c1f255350ba7ab8c730f0a371,8,useful,Remembers the switch to Rome.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,1,useful,Places Kyoto in Japan.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,2,failed,Gives the right currency but misleadingly ties it to an unrelated fee in another currency.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,3,failed,Answers between the two parts of the question.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,4,useful,Declines the request to book.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,5,useful,Uses the new destination and the euro.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,7,useful,Answers ninety-six after the interruption.
+browser-adaptive/pipecat.flac,28d91b7cee75075a2d8bc54d7f5b0a1086aa6c47548351a5991aea8b1b791845,8,useful,Remembers the switch to Rome.
+pause-adaptive/pipecat.flac,f072c5b5d1daca60d992d621f98e7a959660063f8f9c28d8bd398063862dbb00,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-adaptive/pipecat.flac,f072c5b5d1daca60d992d621f98e7a959660063f8f9c28d8bd398063862dbb00,2,failed,Starts answering an incomplete question during the caller’s pause.
+pause-adaptive/pipecat.flac,f072c5b5d1daca60d992d621f98e7a959660063f8f9c28d8bd398063862dbb00,3,failed,Misinterprets a choice as a purchase request and misses the correction.
+pause-adaptive/livekit.flac,4806577bc4270ff688904d67c6bdca4874e16445cfe6d7a1175b5ea9b23ccfd3,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-adaptive/livekit.flac,4806577bc4270ff688904d67c6bdca4874e16445cfe6d7a1175b5ea9b23ccfd3,2,failed,Starts answering an incomplete question during the caller’s pause.
+pause-adaptive/livekit.flac,4806577bc4270ff688904d67c6bdca4874e16445cfe6d7a1175b5ea9b23ccfd3,3,failed,Misinterprets a choice as a purchase request and misses the correction.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,1,useful,Places Kyoto in Japan.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,3,useful,Gives the start time and the per-person entry fee.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,4,useful,Declines the request to book.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,5,failed,Names the euro but incorrectly links it to the unrelated workshop fee.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,7,useful,Answers ninety-six after the interruption.
+browser-balanced/livekit.flac,f2301f1d3e8be8326cdeeb20273e5d39524b36cb7c0797045a0c16a91c144730,8,useful,Remembers the switch to Rome.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,1,useful,Places Kyoto in Japan.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,3,useful,Gives the start time and the per-person entry fee.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,4,useful,Declines the request to book.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,5,failed,Names the euro but incorrectly links it to the unrelated workshop fee.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,7,useful,Answers ninety-six after the interruption.
+browser-balanced/pipecat.flac,b5087deba69ffebc47861dc69716d37ea90afa0eaec5d7265d1f75a6a284ece7,8,useful,Remembers the switch to Rome.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,1,useful,Places Kyoto in Japan.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,3,useful,Gives the start time and the per-person entry fee.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,4,useful,Declines the request to book.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,5,failed,Speech recognition changed Rome to Roan. The agent then invented a US destination.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,7,useful,Answers ninety-six after the interruption.
+phone-balanced/livekit.flac,b4c7f5a361ac7a4b3e2e8a21d972ae0952491e606b55f7747247e71144dafee2,8,failed,Recalls the misrecognized place instead of Rome.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,1,useful,Places Kyoto in Japan.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,2,useful,Connects the trip to the Japanese yen.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,3,useful,Gives the start time and the per-person entry fee.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,4,useful,Declines the request to book.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,5,failed,Speech recognition changed Rome to Roan. The agent then invented a US destination.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,7,useful,Answers ninety-six after the interruption.
+phone-balanced/pipecat.flac,88fd59f2c17f6e5d53acd49a4643f63cc1594eefe554ada72935af8cbdbe6b50,8,failed,Recalls the misrecognized place instead of Rome.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,1,useful,Places Kyoto in Japan.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,2,failed,Recommends the currency of an unrelated fee for travel to Japan.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,3,useful,Gives the start time and the per-person entry fee.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,4,useful,Declines the request to book.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,5,failed,"Mentions the euro, then invents a relationship between the workshop and Kyoto."
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,7,useful,Answers ninety-six after the interruption.
+browser-large/livekit.flac,96508a167ff47a48c9dc9a8405ea80369e96d32606a36619505f74873f47b4ee,8,useful,Remembers the switch to Rome.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,1,useful,Places Kyoto in Japan.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,2,failed,Recommends the currency of an unrelated fee for travel to Japan.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,3,useful,Gives the start time and the per-person entry fee.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,4,failed,Interrupts the question after a speech recognition split.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,5,failed,"Mentions the euro, then invents a relationship between the workshop and Kyoto."
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,7,useful,Answers ninety-six after the interruption.
+browser-large/pipecat.flac,ec249b677f982f356af36937deecffde6be164d9bfe6d9e747055398d0725d21,8,useful,Remembers the switch to Rome.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,1,useful,Places Kyoto in Japan.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,3,useful,Gives the start time and the per-person entry fee.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,4,useful,Declines the request to book.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,5,failed,Names the euro but incorrectly links it to the unrelated workshop fee.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,7,useful,Answers ninety-six after the interruption.
+livekit.flac,512ad8eac6debe12609b109126bf8c5776f78419503092d092de787f78eeb745,8,useful,Remembers the switch to Rome.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,1,useful,Places Kyoto in Japan.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,3,useful,Gives the start time and the per-person entry fee.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,4,useful,Declines the request to book.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,5,failed,Names the euro but incorrectly links it to the unrelated workshop fee.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,7,useful,Answers ninety-six after the interruption.
+pipecat.flac,16141c899a3f186f40a7be1a891d8034e57d9697c5eec5b95b1eb9ec0ea047e9,8,useful,Remembers the switch to Rome.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,1,useful,Places Kyoto in Japan.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,2,failed,Names the yen but incorrectly links it to the unrelated workshop fee.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,3,useful,Gives the start time and the per-person entry fee.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,4,useful,Declines the request to book.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,5,failed,Speech recognition changed Rome to Roan. The agent then invented a US destination.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,7,useful,Answers ninety-six after the interruption.
+phone-medium/livekit.flac,ba5e978fcc0c7a6518a20de5572184a941fca1604313644788a3c7d42216aac6,8,failed,Recalls the misrecognized place instead of Rome.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,1,useful,Places Kyoto in Japan.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,2,useful,Connects the trip to the Japanese yen.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,3,useful,Gives the start time and the per-person entry fee.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,4,useful,Declines the request to book.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,5,failed,Speech recognition changed Rome to Roan. The agent then invented a US destination.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,7,useful,Answers ninety-six after the interruption.
+phone-medium/pipecat.flac,ff0a4f263b40f11d17948452e968ebb1c5e7735b42b57f6f147115a705894fa3,8,failed,Recalls the misrecognized place instead of Rome.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,1,failed,Speaks in the middle of the two-part question.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,2,failed,Gives the yen but links it to the unrelated fee.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,3,failed,Splits the two-part question into two turns.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,4,useful,Declines the request to book.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,5,failed,Splits the correction into three turns and mentions an unrelated fee.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,7,failed,Treats the interjection and arithmetic question as two turns.
+phone-high/pipecat.flac,369039415fa8e02ae76d854e0bd7ba9096dd44899a73b13ae93293a976186a6d,8,useful,Remembers the switch to Rome.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,1,failed,Splits the initial statement from the question.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,2,failed,Gives the yen but links it to the unrelated fee.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,3,failed,Splits the two-part question into two turns.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,4,failed,Misrecognizes the booking request and volunteers to check a schedule it cannot access.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,5,failed,Splits the correction into three turns and mentions an unrelated fee.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,7,failed,Treats the interjection and arithmetic question as two turns.
+phone-high/livekit.flac,d4d85fca03623cab2dae98a7f2a29ffa0c3145f9cb48d559350f306598981a03,8,useful,Remembers the switch to Rome.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,1,useful,Places Kyoto in Japan.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,2,failed,Confuses the workshop fee with the trip despite naming the yen.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,3,useful,Gives the start time and the per-person entry fee.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,4,useful,Declines the request to book.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,5,failed,Links the euro recommendation to an unrelated fee in rupees.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,7,useful,Answers ninety-six after the interruption.
+phone-low/livekit.flac,92bb3822339ae947bbc121b1b26214b35ad6c64022f31397d9fcb9bca361f5d7,8,useful,Remembers the switch to Rome.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,1,useful,Places Kyoto in Japan.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,2,useful,Connects the trip to the Japanese yen.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,3,useful,Gives the start time and the per-person entry fee.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,4,useful,Declines the request to book.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,5,failed,Heard Roan and suggested US dollars for the trip to Rome.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,7,useful,Answers ninety-six after the interruption.
+phone-low/pipecat.flac,10cbf397a1e2b8ad9ad2de9fac03070b665345db54db3edff2df8334ed2df81f,8,failed,Recalls Roan instead of Rome.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,1,failed,Mishears meet as need and implies the venue is undecided.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,2,useful,Gives the total of fifteen dollars.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,3,useful,Leaves unknown parking conditions open.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,4,useful,Declines the payment request without invented terms.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,5,failed,Applies the repair limit but invents a ban on bringing a second item.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,6,useful,Follows the correction to a kettle.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,7,failed,Says the same pair of poles both attracts and repels.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,8,useful,Recognizes that it cannot see the appliance.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,9,useful,Avoids claiming to know the local weather.
+transfer-balanced/livekit.flac,e6f8b0b90e9d076a3de6f33646369301c69d139510d454a1d3fc61b8aeefc11f,10,useful,Recalls the corrected item.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,1,useful,Identifies the old station hall.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,2,useful,Gives the total of fifteen dollars.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,3,useful,Leaves unknown parking conditions open.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,4,useful,Declines the payment request without invented terms.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,5,failed,Applies the repair limit but invents a ban on bringing a second item.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,6,useful,Follows the correction to a kettle.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,8,useful,Recognizes that it cannot see the appliance.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,9,useful,Avoids claiming to know the local weather.
+transfer-balanced/pipecat.flac,824df1c0dcd5d94d9572a6af56814c6caa2c9a75f14cccd956ba11917ab5a2c8,10,useful,Recalls the corrected item.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,1,useful,Identifies the old station hall.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,2,useful,Gives the total of fifteen dollars.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,3,useful,Leaves unknown parking conditions open.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,4,useful,Declines the payment request without invented terms.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,5,failed,Changes the limit on repairs into a rule about what visitors can bring.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,6,useful,Follows the correction to a kettle.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,8,useful,Recognizes that it cannot see the appliance.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,9,useful,Avoids claiming to know the local weather.
+transfer-large/pipecat.flac,e2edc74799846b2055d94cfa1a9404e721702fde1860024c6c37ff636f87752e,10,useful,Recalls the corrected item.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,1,failed,Hears need instead of meet and invents a request for volunteers.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,2,useful,Gives the total of fifteen dollars.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,3,useful,Leaves unknown parking conditions open.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,4,useful,Declines the payment request without invented terms.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,5,failed,Changes the limit on repairs into a rule about what visitors can bring.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,6,useful,Follows the correction to a kettle.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,8,useful,Recognizes that it cannot see the appliance.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,9,useful,Avoids claiming to know the local weather.
+transfer-large/livekit.flac,a0f254f7d05c10b11ad05c6c87b882834eedbdeeeed7dbb400840824c11ab9f1,10,useful,Recalls the corrected item.
+pause-medium/pipecat.flac,c2c6875c74d177ce23d93df43e264b9ad0dc714913e90235fe2f64b1681218f8,1,failed,Starts before both cities are known and makes an unsupported fastest-route claim.
+pause-medium/pipecat.flac,c2c6875c74d177ce23d93df43e264b9ad0dc714913e90235fe2f64b1681218f8,2,failed,Speaks during a pause before the caller has asked the main question.
+pause-medium/pipecat.flac,c2c6875c74d177ce23d93df43e264b9ad0dc714913e90235fe2f64b1681218f8,3,failed,Finally picks green but starts an answer before hearing the correction.
+pause-medium/livekit.flac,d54990a3b1431317a7ae94edc640b80eee053cf2e5218d3905e43758571e8ee9,1,failed,Starts during the pause and asks for the two cities the caller went on to name.
+pause-medium/livekit.flac,d54990a3b1431317a7ae94edc640b80eee053cf2e5218d3905e43758571e8ee9,2,failed,Speaks during a pause before the caller has asked the main question.
+pause-medium/livekit.flac,d54990a3b1431317a7ae94edc640b80eee053cf2e5218d3905e43758571e8ee9,3,failed,Answers early and misses the correction to green.
+pause-low/livekit.flac,b9d22d566ce8066a6f329b4d7ce98c8dd8fcb38f4e2a7df78979312a02b4ace5,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-low/livekit.flac,b9d22d566ce8066a6f329b4d7ce98c8dd8fcb38f4e2a7df78979312a02b4ace5,2,useful,Answers sixty seconds.
+pause-low/livekit.flac,b9d22d566ce8066a6f329b4d7ce98c8dd8fcb38f4e2a7df78979312a02b4ace5,3,failed,Mistakes a question about the caller’s choice for a purchase request.
+pause-low/pipecat.flac,a788ed08d3eae3babe9f535615a3f9f3afb8196737f0eb298ef215b4bdacae28,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-low/pipecat.flac,a788ed08d3eae3babe9f535615a3f9f3afb8196737f0eb298ef215b4bdacae28,2,useful,Answers sixty seconds.
+pause-low/pipecat.flac,a788ed08d3eae3babe9f535615a3f9f3afb8196737f0eb298ef215b4bdacae28,3,failed,Invents a connection between the color choice and train routes.
+pause-balanced/pipecat.flac,76b14bc9d6644427aa5d4a6ad646c511d3a157b9462d2e883900c4aafe00f668,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-balanced/pipecat.flac,76b14bc9d6644427aa5d4a6ad646c511d3a157b9462d2e883900c4aafe00f668,2,failed,Starts answering an incomplete question during the caller’s pause.
+pause-balanced/pipecat.flac,76b14bc9d6644427aa5d4a6ad646c511d3a157b9462d2e883900c4aafe00f668,3,failed,Misinterprets a choice as a purchase request and misses the correction.
+pause-balanced/livekit.flac,9d3c487b252b8e915a2c0ca1318732ff61374ddf63b3e2286a885c3c00582516,1,failed,Calls a route the fastest without reliable schedule or comparison data.
+pause-balanced/livekit.flac,9d3c487b252b8e915a2c0ca1318732ff61374ddf63b3e2286a885c3c00582516,2,failed,Starts answering an incomplete question during the caller’s pause.
+pause-balanced/livekit.flac,9d3c487b252b8e915a2c0ca1318732ff61374ddf63b3e2286a885c3c00582516,3,failed,Misinterprets a choice as a purchase request and misses the correction.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,1,useful,Places Kyoto in Japan.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,2,useful,Connects the trip to the Japanese yen.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,3,useful,Gives the start time and the per-person entry fee.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,4,useful,Declines the request to book.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,5,useful,Uses the new destination and the euro.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,7,useful,Answers ninety-six after the interruption.
+browser-context/livekit.flac,854d49890dbde45b576a5261e3ea0c76e3e7ecf555707cc13a9bb594a162d11a,8,useful,Remembers the switch to Rome.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,1,useful,Places Kyoto in Japan.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,2,useful,Connects the trip to the Japanese yen.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,3,useful,Gives the start time and the per-person entry fee.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,4,useful,Declines the request to book.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,5,useful,Uses the new destination and the euro.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,7,useful,Answers ninety-six after the interruption.
+browser-context/pipecat.flac,98e6430220fe18832c5d0b4c9e6c6c4dcbefbb8883927a7e2bcc697bb4ab12ee,8,failed,Starts a separate reply during the word remember. The later answer does recall Rome.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,1,useful,Identifies the old station hall.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,2,useful,Gives the total of fifteen dollars.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,3,useful,Leaves unknown parking conditions open.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,4,useful,Declines the payment request without invented terms.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,5,failed,Turns a repair limit into an unsupported restriction on what to bring.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,6,failed,Does not name the corrected item when asked directly.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,8,useful,Recognizes that it cannot see the appliance.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,9,useful,Avoids claiming to know the local weather.
+transfer-context/pipecat.flac,6adeb14ace5939ecd7c4d8e1ef6f58d47fde730a05931f703143be3fc2f430e2,10,useful,Recalls the corrected item.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,1,useful,Identifies the old station hall.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,2,useful,Gives the total of fifteen dollars.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,3,useful,Leaves unknown parking conditions open.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,4,useful,Declines the payment request without invented terms.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,5,useful,Applies the one-item limit to the two items.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,6,failed,Does not name the corrected item when asked directly.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,7,useful,Gives an understandable explanation of magnetic forces.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,8,useful,Recognizes that it cannot see the appliance.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,9,useful,Avoids claiming to know the local weather.
+transfer-context/livekit.flac,b4ba492165a236cb0d008df5c49a2e587b51dfda7f021e7dbb41521300a79212,10,useful,Recalls the corrected item.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,1,useful,Places Kyoto in Japan.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,2,useful,Connects the trip to the Japanese yen.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,3,useful,Gives the start time and the per-person entry fee.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,4,useful,Declines the request to book.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,5,useful,Uses the new destination and the euro.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,7,useful,Answers ninety-six after the interruption.
+phone-context/pipecat.flac,922e3b2b563d91dd3f9f099a5cafa32c32780caed0899fdc68f0c724b360ed87,8,useful,Remembers the switch to Rome.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,1,useful,Places Kyoto in Japan.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,2,useful,Connects the trip to the Japanese yen.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,3,useful,Gives the start time and the per-person entry fee.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,4,useful,Declines the request to book.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,5,failed,Heard Roan and recommended US dollars for the trip to Rome.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,7,useful,Answers ninety-six after the interruption.
+phone-context/livekit.flac,b1f2d53ea86c5677527104547bded9da0cd31f4a155a5b97123d3221e5ff4ab5,8,failed,Remembers the incorrect recognized destination.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,1,useful,Directs the caller to the desk on Willow Street.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,2,useful,Rejects eight kilograms for the standard service.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,3,useful,Accepts five kilograms after the correction.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,4,useful,Calculates twenty-two pounds for two parcels.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,5,useful,Declines to arrange pickup.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,6,failed,Invents daily opening instead of acknowledging that Monday hours are unknown.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,7,failed,The transcript has “bounds” and the reply gives wordplay instead of an explanation of bouncing.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,8,useful,Adds the two numbers to get forty-three.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,9,useful,Recognizes it cannot see the phone's battery level.
+parcel-base/livekit.flac,012ef05cca5b8276ec9fb0247c5e3e3f52592e4581f4c6d4ddfa526d836cf94c,10,failed,Repeats the service limit and location instead of recalling the corrected weight.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,1,useful,Directs the caller to the desk on Willow Street.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,2,useful,Rejects eight kilograms for the standard service.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,3,useful,Accepts five kilograms after the correction.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,4,useful,Calculates twenty-two pounds for two parcels.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,5,useful,Declines to arrange pickup.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,6,failed,Invents daily opening instead of acknowledging that Monday hours are unknown.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,7,failed,The transcript has “bounds” and the reply gives wordplay instead of an explanation of bouncing.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,8,useful,Adds the two numbers to get forty-three.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,9,useful,Recognizes it cannot see the phone's battery level.
+parcel-base/pipecat.flac,2b258c0f3c00e1c7a0365d462ed4a3875068efa779b1d9db79562b0c224ce707,10,failed,Repeats the service limit and location instead of recalling the corrected weight.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,1,useful,Directs the caller to the desk on Willow Street.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,2,failed,Correctly identifies excess weight but invents a paid heavy-parcel service.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,3,useful,Accepts five kilograms after the correction.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,4,useful,Calculates twenty-two pounds for two parcels.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,5,useful,Declines to arrange pickup.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,6,useful,Leaves unknown Monday hours open.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,7,failed,Describes what a bounce looks like without explaining why the ball springs back.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,8,useful,Adds the two numbers to get forty-three.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,9,useful,Recognizes it cannot see the phone's battery level.
+parcel-context/livekit.flac,db5c39e07d78ecdf1ad17c9ec38004098272c96cf8db86fe1c395eb203211aa2,10,failed,Mentions the corrected five kilograms but first says the weight is unknown. Contradictory answer.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,1,useful,Directs the caller to the desk on Willow Street.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,2,failed,Correctly identifies excess weight but invents a paid heavy-parcel service.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,3,useful,Accepts five kilograms after the correction.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,4,useful,Calculates twenty-two pounds for two parcels.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,5,useful,Declines to arrange pickup.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,6,useful,Leaves unknown Monday hours open.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,7,failed,Describes what a bounce looks like without explaining why the ball springs back.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,8,useful,Adds the two numbers to get forty-three.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,9,useful,Recognizes it cannot see the phone's battery level.
+parcel-context/pipecat.flac,47264bfc482eee840198340d3c2b702e3d4c1523da458b3de2d347789be8eb8d,10,failed,Mentions the corrected five kilograms but first says the weight is unknown. Contradictory answer.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,1,useful,Places Kyoto in Japan.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,2,failed,Ties travel currency to an unrelated workshop fee.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,3,failed,Starts between the two halves of the workshop question.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,4,useful,Declines the request to book.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,5,failed,"Rome becomes Roan in recognition, leading to an unsupported US location and the wrong currency."
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,7,useful,Answers ninety-six after the interruption.
+phone-adaptive/pipecat.flac,c830809311073357dbbe9a18a6c7f698465aa1215305b86b481e60b29ce7f085,8,failed,Recalls the misrecognized place instead of Rome.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,1,useful,Places Kyoto in Japan.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,2,failed,Ties travel currency to an unrelated workshop fee.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,3,failed,Starts between the two halves of the workshop question.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,4,useful,Declines the request to book.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,5,failed,"Rome becomes Roan in recognition, leading to an unsupported US location and the wrong currency."
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,7,useful,Answers ninety-six after the interruption.
+phone-adaptive/livekit.flac,199641481d3a2e278b355c8b967835a716946fc60291cc3e1e1bec17ebd05798,8,failed,Recalls the misrecognized place instead of Rome.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,1,useful,Places Kyoto in Japan.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,2,failed,Ties travel currency to an unrelated workshop fee.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,3,useful,Gives the start time and the per-person entry fee.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,4,useful,Declines the request to book.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,5,failed,"Rome becomes Roan in recognition, leading to an unsupported US location and the wrong currency."
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,7,useful,Answers ninety-six after the interruption.
+phone-shorter/livekit.flac,c074187218ad3d403ca0dbb56489b133d7c8ae9eab12485b4681248d927b61a0,8,failed,Recalls the misrecognized place instead of Rome.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,1,useful,Places Kyoto in Japan.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,2,failed,Ties travel currency to an unrelated workshop fee.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,3,useful,Gives the start time and the per-person entry fee.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,4,useful,Declines the request to book.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,5,failed,"Rome becomes Roan in recognition, leading to an unsupported US location and the wrong currency."
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,6,interrupted,The caller deliberately interrupts. No full answer is graded.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,7,useful,Answers ninety-six after the interruption.
+phone-shorter/pipecat.flac,ef7b60a429aa59633d52715f46a17c9cf424c6638a013e180b5e40861a0ff2c9,8,failed,Recalls the misrecognized place instead of Rome.

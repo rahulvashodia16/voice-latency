@@ -1,0 +1,11 @@
+arm,run,label,offers,attempts,recorded,controller_callbacks,controller_peak_ms,controller_over_20ms,load1_median,load1_peak,loop_samples,loop_peak_ms,capture_samples,capture_peak_ms,capture_pending,gaps,callback_delays,preview_start_ms,preview_connected,preview_unavailable,preview_dropped,preview_disconnected,idle_connection_retired,draft_retry,speech_retry,draft_error,provider_error,generation_sent,manual_end_requested,conditional_hold,continuation
+combined,dev5-combined,livekit,10,1,True,421,62.753,2,34.804,44.813,4639,130.335542,4891,140.935375,0,0,0,2905,1,0,8,0,0,0,0,0,0,46,7,1,1
+combined,dev5-combined,pipecat,10,1,True,434,116.492,5,97.473,112.775,4213,549.043209,4034,208.572042,0,0,0,,0,1,0,0,0,0,0,0,0,25,6,1,1
+confirmed,dev5-confirmed,livekit,10,1,True,412,20.154,1,34.911,51.753,4483,34.420667,3981,46.217084,0,0,0,4352,1,0,2,0,0,0,0,0,0,16,0,2,0
+confirmed,dev5-confirmed,pipecat,10,1,True,412,37.178,1,54.665,74.153,4633,65.191916,4308,26.837625,0,0,0,3979,1,0,9,0,0,0,0,0,0,17,0,0,0
+early,dev5-early,livekit,10,1,True,379,6.746,0,31.118,38.476,4186,31.427958,3856,43.717333,0,0,0,3156,1,0,2,0,0,0,0,0,0,56,9,1,2
+early,dev5-early,pipecat,10,1,True,395,129.482,6,91.466,106.942,4144,261.881625,3874,45.701167,0,0,0,,0,1,0,0,0,0,0,0,0,29,8,0,2
+private,dev5-private,livekit,10,1,True,382,10.006,0,28.663,37.649,4171,18.290041,3834,27.865333,0,0,0,3546,1,0,2,0,0,0,0,0,0,47,0,2,0
+private,dev5-private,pipecat,10,1,True,392,73.462,4,76.038,94.485,4131,111.129541,3794,90.991458,0,0,0,,0,1,0,0,0,0,0,0,0,28,0,2,0
+text,dev5-text,livekit,10,1,True,407,72.391,4,38.071,48.54,4409,99.903208,4210,140.2,0,0,0,6338,1,0,3,0,0,0,0,0,0,42,0,1,0
+text,dev5-text,pipecat,10,1,True,416,25.997,6,88.088,99.651,4216,57.402625,3812,78.638042,0,2,0,,0,1,0,0,0,0,0,0,0,27,0,2,0

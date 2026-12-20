@@ -78,3 +78,16 @@ async def test_only_received_audio_can_inform_followups():
     pcm[turns[0]["first_frame"], 1] = 0
     with pytest.raises(ValueError, match="does not match"):
         check(pcm, record)
+
+
+@pytest.mark.asyncio
+async def test_cloud_visitor_has_no_agent_answers_or_fixed_questions():
+    from bench.dialogue import BEGIN, FOLLOW, GOAL, OPEN, VISITOR, ask
+
+    visitor = AI()
+    await setup(visitor, VISITOR)
+    await ask(visitor, None, goal=VISITOR, opening=BEGIN)
+    await ask(visitor, wire(visitor.audio), goal=VISITOR, opening=BEGIN)
+    prompts = [m["response"]["instructions"] for m in visitor.sent if m["type"] == "response.create"]
+    assert prompts == [VISITOR + BEGIN, VISITOR + FOLLOW]
+    assert OPEN not in str(visitor.sent) and GOAL not in str(visitor.sent)

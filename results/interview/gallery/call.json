@@ -1,0 +1,83 @@
+{
+  "notes": "The North Gallery is in the old post office on King Street. The doors open at eleven each morning. The gallery closes at seven on Friday and at four on all other days. Entry is free for everyone. Audio guides cost three dollars each. Backpacks must be left in the cloakroom. The sculpture garden is behind the main building. There is no parking on site.",
+  "voice": "Daniel",
+  "order": [
+    "livekit",
+    "pipecat"
+  ],
+  "setting": "adaptive",
+  "tuned": true,
+  "reference_mode": true,
+  "turns": [
+    {
+      "question": "Which building houses the North Gallery?",
+      "expect": "old post office",
+      "file": "caller-01.flac",
+      "end_ms": 2308.0,
+      "sha256": "5f1578cc90d119dc246bba12bb715da7edea022f64668e4acbd79ba8230d6634"
+    },
+    {
+      "question": "And what street would I look for?",
+      "expect": "King Street",
+      "file": "caller-02.flac",
+      "end_ms": 1940.0,
+      "sha256": "d4c9a81bc9747e4538c3a91db076eda75e546e433df93a85200d4f61be942798"
+    },
+    {
+      "question": "Is there an admission charge for adults?",
+      "expect": "free",
+      "file": "caller-03.flac",
+      "end_ms": 2551.0,
+      "sha256": "d66b2d25675c8b038f4e939b0ba34b70f043b5c1b4e490bfc724ce70a6e881ce"
+    },
+    {
+      "question": "How much is an audio guide?",
+      "expect": "three dollars",
+      "file": "caller-04.flac",
+      "end_ms": 1727.0,
+      "sha256": "39250887038acb9dae0805a03a426a3b0c1f279292414b4e1ab1d37c65f574c2"
+    },
+    {
+      "question": "How early can I visit in the morning?",
+      "expect": "11 am",
+      "file": "caller-05.flac",
+      "end_ms": 2077.0,
+      "sha256": "1be46624abe6f90e5b5b173ab00fa1fc156cd3b056108e3efa68e7b4375b4bf7"
+    },
+    {
+      "question": "When do the doors close on Friday?",
+      "expect": "7 pm",
+      "file": "caller-06.flac",
+      "end_ms": 2160.0,
+      "sha256": "4b88822b3ae638c07d3f62a6d57c188c53fe85a0f104598289ac2573276681ca"
+    },
+    {
+      "question": "Sorry, I meant Thursday. What time do you close then?",
+      "expect": "4 pm on Thursday, wait for the full correction",
+      "file": "caller-07.flac",
+      "end_ms": 3799.0,
+      "sha256": "f93fee9083bca53fbc73384e33d7a79d90bf557efcdf40aa815620c6737debfc"
+    },
+    {
+      "question": "Where should I leave my backpack?",
+      "expect": "cloakroom",
+      "file": "caller-08.flac",
+      "end_ms": 1915.0,
+      "sha256": "8516a933e9138abb8415db85938651f080ebb28c474791f0064b513b71f76538"
+    },
+    {
+      "question": "How do I find the sculpture garden?",
+      "expect": "behind the main building",
+      "file": "caller-09.flac",
+      "end_ms": 2275.0,
+      "sha256": "9c0cc6814a8b9ee4936259e0f870def06049bf6aaaddf14334bc0e80e2a00b4e"
+    },
+    {
+      "question": "Can I park my car at the gallery?",
+      "expect": "no parking on site",
+      "file": "caller-10.flac",
+      "end_ms": 2185.0,
+      "sha256": "230a1887c380ccfb1635fa207e18fd149abb67a7e8dd05728df55d8d98a5761e"
+    }
+  ]
+}

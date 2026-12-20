@@ -1,0 +1,7 @@
+delay_ms,duration_ms,enabled,first_message_ms,index,micros,ready_ms,released,requests,retry_ms,sha256,state,text,used_http
+0,1474.33,True,1030.34,1,9000,1034.15,1,2,811.08,484674db88591521085f8fd4623bf3a415a73f384f8cf7475fe47aedcce0073d,recorded,The hall opens at noon.,False
+2500,1536.62,False,222.14,2,4500,2511.97,1,1,,af84aebc0f05c20d348067e8aa49be1fe885d3e81da0c10a8052885a0571c2a0,recorded,The hall opens at noon.,False
+2500,1510.0,True,238.73,3,9000,1026.36,1,2,808.41,9142492cb672b81cfdaf9637bdcc2e780bad31f071f521d650bc3d60de2ead4f,recorded,The hall opens at noon.,True
+2500,1764.71,True,218.82,4,10440,1035.15,1,2,809.67,6a552b2947312f7cda82cc44ecd65dd3a0015afb5b42e1f76994d2eb84556ab9,recorded,Four times three is twelve.,True
+2500,1932.33,False,237.55,5,5220,2508.98,1,1,,8678bcfe85bc5014839efd9e65a75db25a3a27cd91e4521b9cfcfa0b905b3eed,recorded,Four times three is twelve.,False
+0,1838.83,True,231.67,6,5220,232.43,1,1,,76adff9df62749866f2183774283f99b1d675986333c1e56f3071be2570ab7da,recorded,Four times three is twelve.,False

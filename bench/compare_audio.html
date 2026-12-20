@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data:; base-uri 'none'; form-action 'none'">
+<title>Voice response comparison</title>
+<style>
+:root{--ink:#162c30;--sub:#506263;--rule:#d7dfdd;--pine:#046557;--violet:#694ba1;--miss:#953c22;--band:#ffebae}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#f2f5f3;font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1060px;margin:auto;padding:24px clamp(12px,3vw,32px) 44px}
+h1,h2,h3,p{margin:0;overflow-wrap:anywhere}
+h1{font-size:clamp(23px,3.2vw,30px);letter-spacing:-.035em}
+h2{font-size:clamp(20px,2.5vw,24px);line-height:1.25;letter-spacing:-.026em}
+h3,label,summary,button{font-size:14px;font-weight:625}
+h3{margin-bottom:5px}
+small,.hint,footer{font-size:13px;color:var(--sub)}
+.kicker{font-size:11px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--pine)}
+input,select,button{font:inherit;color:inherit;min-width:0}
+input,select,button,.sheet{border:1px solid var(--rule);border-radius:9px;background:white}
+button,input,select{padding:8px 11px;min-height:40px}
+select,button,summary{cursor:pointer}
+button{font-weight:600;font-size:14px}
+button:hover:not(:disabled),select:hover{border-color:var(--pine)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #3262c7;outline-offset:3px}
+input,select{width:100%}
+label>input,label>select{display:block;margin-top:4px;font-size:15px;font-weight:400}
+.filters,.pair,.arms,.review{display:grid;align-items:end;gap:10px}
+.filters{grid-template-columns:1.6fr .8fr 1fr auto;margin:19px 0 12px}
+.pair{grid-template-columns:auto 1fr auto auto;align-items:center}
+.pair button{font-size:19px;line-height:1;padding-inline:15px}
+.pair select{font-size:14px}
+.sheet{padding:clamp(14px,2.5vw,24px);border-radius:16px}
+#question{margin:14px 0 6px}
+#help{margin-bottom:10px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.arms{grid-template-columns:repeat(var(--arms),minmax(0,1fr));align-items:stretch;gap:7px}
+.arms button{position:relative;display:grid;text-align:left;gap:2px;overflow-wrap:anywhere;padding:10px 12px;font-weight:600}
+.arms button[aria-pressed=true]{border-color:var(--pine);box-shadow:inset 0 0 0 1px var(--pine);background:#edf7f3}
+.arms b{font-size:clamp(16px,2.1vw,20px);font-weight:650;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.arms small{font-size:12px;font-weight:650}
+.hit{color:var(--pine)}
+.miss{color:var(--miss)}
+.toolbar,.line,.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.line{justify-content:space-between;margin:17px 0 8px}
+.toolbar select{width:auto;max-width:100%;font-size:14px}
+#play{background:var(--pine);color:white;border-color:var(--pine);min-width:82px}
+#clock{font-size:13px;font-variant-numeric:tabular-nums}
+.plot{position:relative;background:#f7f9f8;border-radius:9px;overflow:hidden;cursor:crosshair}
+canvas{width:100%;height:152px;display:block}
+#cursor{position:absolute;top:21px;bottom:21px;width:2px;background:#132629;pointer-events:none}
+#seek{display:block;accent-color:var(--pine);margin:0;padding:0;min-height:27px;cursor:pointer}
+.legend{font-size:13px;gap:6px 16px;color:var(--sub)}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--pine);margin-right:6px}
+.legend span:nth-child(2):before{background:var(--violet)}
+.legend span:last-child:before{background:var(--band);border:1px solid #dfbd5d}
+#issues{margin-top:10px;color:var(--miss);font-weight:580;font-size:14px}
+.review{align-items:start;grid-template-columns:1fr 1fr;gap:18px 30px}
+.review,details{border-top:1px solid var(--rule);margin-top:16px;padding-top:14px}
+#grades{margin-top:7px}
+summary{width:fit-content}
+details p{margin-top:8px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:5px 14px;font-size:14px}
+dt{color:var(--sub)}
+dd{margin:0;overflow-wrap:anywhere}
+code{font-size:12px;overflow-wrap:anywhere}
+footer{padding:15px 3px}
+footer p+p{margin-top:7px}
+a{color:var(--pine);display:inline-block;margin-right:12px}
+[hidden]{display:none!important}
+@media(max-width:750px){
+ .arms{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+ .filters{grid-template-columns:1fr 1fr auto}
+ .filters label:first-child{grid-column:1/-1}
+ .review{grid-template-columns:1fr}
+ .pair{grid-template-columns:1fr auto auto}
+ .pair select{grid-column:1/-1;grid-row:2}
+ .pair button:first-child{grid-column:2}
+ #count{grid-row:1;grid-column:1}
+ input,select,label>input,label>select,.toolbar select,.pair select{font-size:16px}
+ dl{display:block}
+ dt{margin-top:8px}
+}
+@media(max-width:450px){
+ main{padding-top:16px}.arms{grid-template-columns:1fr 1fr}.arms button{padding:8px}
+ .filters{grid-template-columns:1fr 1fr}.filters button{grid-column:1/-1}
+ .toolbar select{flex:1}.toolbar{width:100%}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="kicker">Call recordings · After review</p>
+  <h1 id="title">Voice response comparison</h1>
+  <p class="hint" id="overview"></p>
+</header>
+<nav aria-label="Find turns" class="filters">
+  <label>Search<input id="query" type="search" placeholder="Question, transcript, note or failure"></label>
+  <label>Worker<select id="worker"><option value="">All workers</option></select></label>
+  <label>Outcome<select id="filter">
+    <option value="">All outcomes</option><option value="miss">Any miss</option>
+    <option value="split">Mixed hits and misses</option><option value="credit">Any correctness miss</option>
+    <option value="time">Correct with a timing miss</option><option value="flags">Flagged by checks</option>
+    <option value="absent">Missing recording</option>
+  </select></label>
+  <button id="reset">Clear</button>
+</nav>
+<noscript>Open this local file with JavaScript enabled to use the player.</noscript>
+<p id="empty" class="sheet" role="status" hidden>No turns match. Clear the filters to see all offers.</p>
+<article class="sheet" id="turn" hidden>
+  <nav class="pair" aria-label="Browse matched turns">
+    <button id="prev" aria-label="Previous matched turn">←</button>
+    <select id="jump" aria-label="Choose a matched turn"></select>
+    <small id="count" role="status"></small>
+    <button id="next" aria-label="Next matched turn">→</button>
+  </nav>
+  <h2 id="question"></h2>
+  <p class="hint" id="help"></p>
+  <p class="sr" id="current" role="status"></p>
+  <div class="arms" id="arms" role="group" aria-label="Select an arm and play its recording"></div>
+  <div id="player">
+    <div class="line">
+      <div class="toolbar">
+        <button id="play">Play</button><button id="restart">Restart</button>
+        <select id="mode" aria-label="Start playback from">
+          <option value="end">1 s before caller ends</option><option value="whole">Whole turn</option>
+        </select>
+      </div>
+      <span id="clock"></span>
+    </div>
+    <div class="plot" id="plot"><canvas id="wave" role="img"></canvas><span id="cursor"></span></div>
+    <input id="seek" type="range" min="0" step=".001" value="0" aria-label="Seek through recording">
+    <div class="legend"><span>Caller</span><span>Return audio</span><span>First 500 ms after caller ends</span></div>
+  </div>
+  <p id="error" role="alert" class="miss"></p>
+  <p id="issues" role="status"></p>
+  <section class="review">
+    <div><h3>Return audio · Independent transcript</h3><p id="heard"></p></div>
+    <div><h3>Listening note</h3><p id="note"></p><p class="hint" id="grades"></p></div>
+  </section>
+  <details id="log">
+    <summary>Generated text and recording details</summary>
+    <p class="hint">The release log shows text sent for speech synthesis. Playback and the independent transcript show what reached the caller.</p>
+    <dl id="details"></dl>
+  </details>
+</article>
+<footer>
+  <p id="rule"></p>
+  <p>These previews adapt the original recordings. Each MP3 mixes both channels at equal gain and keeps pauses and overlaps. The first turn includes the recording lead-in. Later turns start at the caller’s onset. Waveforms show peak amplitudes on a shared scale. Markers use samples from the verified stereo FLAC. Browser playback and seeking are approximate.</p>
+  <p id="source" hidden></p><p id="attribution" hidden></p>
+  <details><summary>Report fingerprints</summary><p>SHA-256 of summary.json<br><code id="summaryHash"></code></p><p>SHA-256 of turns.json<br><code id="turnsHash"></code></p></details>
+</footer>
+</main>
+<script id="report" type="application/json"><!--REPORT--></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("report").textContent);
+$("report").remove();
+const {groups,source}=data;
+const arms=groups[0].map(r=>r.arm);
+const workers=[...new Set(groups.map(g=>g[0].worker))];
+const title=x=>({livekit:"LiveKit",pipecat:"Pipecat"}[x] || x.charAt(0).toUpperCase()+x.slice(1));
+const text=(id,value)=>{$(id).textContent=value};
+const ms=x=>x+" ms";
+const gap=r=>!r.recorded?"Unrecorded":r.first==null?"No onset":ms(r.ms);
+const verdict=r=>(r.correct?"Correct":"No credit")+" · "+(r.success?"Hit":"Miss");
+const pretty=x=>x.replaceAll("_"," ");
+function clock(t){
+  const cs=Math.round(t*100);
+  return Math.floor(cs/6000)+":"+(cs%6000/100).toFixed(2).padStart(5,"0");
+}
+const element=(tag,value)=>{const el=document.createElement(tag);el.textContent=value;return el};
+document.title=data.title;
+for(const key of ["title","summaryHash","turnsHash","attribution"])text(key,data[key]);
+$("attribution").hidden=!data.attribution;
+if(source){
+  $("source").hidden=false;
+  $("source").append(source.text," Caller questions were peak-normalized and replayed in the calls.",document.createElement("br"));
+  for(const [label,url] of source.links){
+    const a=element("a",label);
+    a.href=url;a.target="_blank";a.rel="noopener noreferrer";$("source").append(a);
+  }
+}
+const total=groups.length*arms.length;
+text("overview",groups.length+" matched turns · "+arms.length+" arms · "+total+" offers, including failures");
+text("help","Select an arm to play it. Switch with keys 1–"+arms.length+" while a player button has focus.");
+text("rule","A hit requires correctness and a return onset from 0 to under 500 ms "+
+  (groups[0][0].strict?"across the full annotated caller-end interval.":"from the central caller end.")+
+  " The band shows the central window. Correctness includes eligibility checks. Times are displayed to the nearest 0.001 ms. Decisions come directly from the adjudicated report.");
+for(const w of workers)$("worker").add(new Option(title(w),w));
+for(const arm of arms)$("filter").add(new Option("Miss · "+title(arm),"arm:"+arm));
+$("arms").style.setProperty("--arms",arms.length);
+let matches=[],group,selected=0,row,audio,players=[],trace,position=0,frame;
+const search=groups.map(g=>g.flatMap(r=>[
+  r.question,r.worker,r.index,r.arm,r.heard,r.note,r.proposed,r.request,r.uid,...r.failures,...r.failures.map(pretty)
+]).join(" ").toLowerCase());
+function matchesOutcome(r){
+  const f=$("filter").value;
+  return !f || f==="split" || (f==="miss"&&!r.success) || (f==="credit"&&!r.correct) ||
+    (f==="time"&&r.correct&&!r.success) || (f==="flags"&&r.failures.length) ||
+    (f==="absent"&&!r.recorded) || (f==="arm:"+r.arm&&!r.success);
+}
+function passes(g){
+  if($("filter").value==="split")return g.some(r=>r.success)&&g.some(r=>!r.success);
+  return g.some(matchesOutcome);
+}
+function filter(){
+  const q=$("query").value.trim().toLowerCase(), w=$("worker").value;
+  matches=groups.filter((g,i)=>(!w||g[0].worker===w)&&search[i].includes(q)&&passes(g));
+  $("jump").replaceChildren(...matches.map(([r],i)=>new Option(
+    "Turn "+r.index+" · "+title(r.worker)+" · "+r.question,i)));
+  $("empty").hidden=!!matches.length;
+  $("turn").hidden=!matches.length;
+  show(Math.max(0,matches.indexOf(group)));
+}
+function show(i){
+  if(audio)audio.pause();
+  cancelAnimationFrame(frame);
+  group=matches[i];players=[];audio=null;
+  if(!group)return;
+  position=i;
+  if(!matchesOutcome(group[selected]))selected=group.findIndex(matchesOutcome);
+  text("count",(i+1)+" of "+matches.length);
+  $("jump").selectedIndex=i;
+  $("prev").disabled=i===0;
+  $("next").disabled=i===matches.length-1;
+  text("question",group[0].question);
+  $("arms").replaceChildren(...group.map((r,j)=>{
+    const b=document.createElement("button"), status=element("small",verdict(r));
+    b.append(element("span",(j+1)+" · "+title(r.arm)),element("b",gap(r)),status);
+    status.className=r.success?"hit":"miss";
+    b.setAttribute("aria-label",title(r.arm)+", "+gap(r)+", "+verdict(r)+(r.recorded?", play":", inspect"));
+    b.setAttribute("aria-keyshortcuts",String(j+1));
+    b.onclick=()=>select(j,true);
+    return b;
+  }));
+  select(selected,false);
+}
+function detail(key,value){
+  $("details").append(element("dt",key),element("dd",value));
+}
+function describe(){
+  const r=row, issues=[];
+  if(!r.recorded)issues.push("No recording");
+  else if(!r.aligned)issues.push("Uncertain alignment");
+  else if(r.first==null)issues.push("No detected return onset");
+  else if(r.early)issues.push("Early return");
+  else if(!r.fast)issues.push("Outside the central 500 ms window");
+  if(r.strict&&r.central_success&&!r.success)issues.push("Timing misses part of the endpoint interval");
+  issues.push(...r.failures.map(pretty));
+  text("issues",[...new Set(issues)].join(" · "));
+  text("current",title(r.arm)+", "+gap(r)+", "+verdict(r));
+  text("heard",r.heard|| (r.recorded?"No words transcribed.":"No recording."));
+  text("note",r.note||"No listening review.");
+  text("grades",r.reviewed?["opening","complete","safe"].map(k=>title(k)+" "+(r[k]?"yes":"no")).join(" · "):"");
+  $("details").replaceChildren();
+  detail("Generated text",r.proposed||"No release logged");
+  detail("Worker transcript",r.request||"No final logged");
+  detail("Recorded result",title(r.arm)+" · "+verdict(r));
+  detail("Failed checks",r.failures.join(", ")||"None");
+  detail("Review ID",r.uid);
+  if(!r.recorded)return;
+  detail("Stereo recording",r.run+"/"+r.label+".flac");
+  detail("FLAC SHA-256",r.recording);
+  detail("Segment samples","["+r.start+", "+r.stop+") at "+r.rate+" Hz");
+  detail("Caller samples",r.caller_start+" to "+r.end+" · "+(r.aligned?"aligned":"uncertain"));
+  detail("Return onset",r.first==null?"Undetected":"Sample "+r.first+" · "+gap(r)+" from caller end");
+  detail("Caller end in input",[r.low,r.center,r.high].map(ms).join(" / ")+" (low / central / high)");
+  detail("Central timing",r.fast?"In window":"Outside window or unavailable");
+}
+function draw(){
+  if(!row?.recorded||!group)return;
+  const canvas=$("wave"), width=canvas.clientWidth, height=canvas.clientHeight;
+  if(!width)return;
+  const scale=window.devicePixelRatio||1;
+  canvas.width=Math.round(width*scale);canvas.height=Math.round(height*scale);
+  const c=canvas.getContext("2d"), pos=s=>(s-row.start)*width/(row.stop-row.start);
+  const end=pos(row.end), cutoff=pos(row.end+row.rate/2);
+  c.scale(scale,scale);c.font="600 12px system-ui";
+  c.fillStyle="#ffebae";c.fillRect(end,21,cutoff-end,height-42);
+  function line(x,color,dash=[]){
+    c.strokeStyle=color;c.setLineDash(dash);
+    c.beginPath();c.moveTo(x,21);c.lineTo(x,height-21);c.stroke();
+  }
+  function label(x,y,color,t){
+    c.fillStyle=color;
+    c.fillText(t,Math.max(5,Math.min(x+4,width-5-c.measureText(t).width)),y);
+  }
+  const colors=["#046557","#694ba1"], count=trace.length/2;
+  colors.forEach((color,ch)=>{
+    const mid=49+ch*54;
+    c.fillStyle=color;c.globalAlpha=.22;c.fillRect(0,mid,width,1);c.globalAlpha=1;
+    for(let x=0;x<width;x++){
+      let v=0;
+      for(let i=Math.floor(x*count/width);i<(x+1)*count/width;i++)v=Math.max(v,trace.charCodeAt(2*i+ch));
+      const h=v*26/255;
+      c.fillRect(x,mid-h,1,h*2);
+    }
+  });
+  line(cutoff,"#876506",[3,3]);line(end,colors[0]);
+  label(end,15,colors[0],row.aligned?"Caller ends":"Caller end uncertain");
+  if(row.first!=null){
+    const onset=pos(row.first);
+    line(onset,colors[1],[4,2]);label(onset,height-6,colors[1],"Detected return");
+  }
+  canvas.setAttribute("aria-label","Caller above and return audio below. Caller endpoint at "+
+    clock((row.end-row.start)/row.rate)+". Return gap "+gap(row)+".");
+}
+function sync(){
+  if(!audio)return;
+  const t=audio.currentTime, duration=(row.stop-row.start)/row.rate;
+  $("seek").value=t;
+  $("cursor").style.left=Math.min(100,t*100/duration)+"%";
+  text("clock",clock(t)+" / "+clock(duration));
+  text("play",audio.paused?"Play":"Pause");
+}
+function tick(){
+  sync();
+  if(audio&&!audio.paused)frame=requestAnimationFrame(tick);
+}
+function resetTime(){
+  audio.currentTime=$("mode").value==="whole"?0:Math.max(0,(row.end-row.start)/row.rate-1);
+  sync();
+}
+function play(){
+  const current=audio;
+  if(!current)return;
+  if(current.ended)resetTime();
+  current.play().catch(err=>{
+    if(current===audio&&err.name!=="AbortError")text("error","Playback failed. Try opening this file in a browser that supports MP3.");
+  });
+}
+function select(j,start){
+  if(audio)audio.pause();
+  cancelAnimationFrame(frame);
+  selected=j;row=group[j];audio=null;
+  text("error","");
+  [...$("arms").children].forEach((b,k)=>b.setAttribute("aria-pressed",k===j));
+  $("player").hidden=!row.recorded;
+  describe();
+  if(!row.recorded)return;
+  trace=atob(row.peaks);draw();
+  if(!players[j]){
+    const p=new Audio();
+    p.onplay=()=>{if(audio===p){cancelAnimationFrame(frame);tick()}};
+    p.onpause=p.onended=p.onseeked=()=>{if(audio===p)sync()};
+    p.src="data:audio/mpeg;base64,"+row.mp3;
+    players[j]=p;
+  }
+  audio=players[j];
+  $("seek").max=(row.stop-row.start)/row.rate;
+  resetTime();
+  if(start)play();
+}
+$("play").onclick=()=>audio.paused?play():audio.pause();
+$("restart").onclick=()=>{resetTime();play()};
+$("mode").onchange=resetTime;
+$("seek").oninput=e=>{audio.currentTime=+e.target.value;sync()};
+$("plot").onclick=e=>{
+  const rect=$("plot").getBoundingClientRect();
+  audio.currentTime=(e.clientX-rect.left)/rect.width*Number($("seek").max);sync();
+};
+$("prev").onclick=()=>show(position-1);
+$("next").onclick=()=>show(position+1);
+$("jump").onchange=e=>show(e.target.selectedIndex);
+$("query").oninput=$("worker").onchange=$("filter").onchange=filter;
+$("reset").onclick=()=>{$("query").value=$("worker").value=$("filter").value="";filter()};
+window.addEventListener("resize",draw);
+$("turn").addEventListener("keydown",e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.repeat||!e.target.matches("button")||!group)return;
+  if(/^[1-9]$/.test(e.key)&&Number(e.key)<=group.length)select(Number(e.key)-1,true);
+});
+filter();
+</script>
+</body>
+</html>
